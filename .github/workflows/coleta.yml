@@ -19,6 +19,9 @@ jobs:
         run: python robos/sondar.py
       - name: Baixar e conferir
         run: python robos/coleta_federal.py
+      - name: Ministérios (camada 2)
+        run: python robos/coleta_ministerios.py 2025 2026
+        continue-on-error: true
       - name: Guardar relatório
         run: |
           git config user.name "robo-coleta"
