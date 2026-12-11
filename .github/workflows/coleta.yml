@@ -15,6 +15,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pandas requests tabulate
+      - name: Testar chave da API
+        run: python robos/testar_api.py
+        env:
+          PORTAL_API_KEY: ${{ secrets.PORTAL_API_KEY }}
+        continue-on-error: true
       - name: Sondar fontes
         run: python robos/sondar.py
       - name: Baixar e conferir

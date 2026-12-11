@@ -3,7 +3,7 @@ Fonte: Portal da Transparência, despesas-execucao, um arquivo por mês.
 Também separa por "modalidade de aplicação", que diz para quem o dinheiro foi:
 estados (30/31), cidades (40/41), entidades sem fins lucrativos (50) ou gasto direto (90).
 Regra: nenhum número é descartado. Mês que falhar fica listado no relatório."""
-import io, os, re, sys, zipfile, datetime, tempfile, requests
+import io, os, re, sys, time, zipfile, datetime, tempfile, requests
 import pandas as pd
 
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
@@ -28,12 +28,21 @@ for ano in ANOS:
         url = f"https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao/{ano}{mes:02d}"
         try:
             with tempfile.TemporaryFile() as tmp:
-                with requests.get(url, headers=UA, timeout=900, stream=True) as r:
-                    if not r.ok:
-                        falhas.append(f"{ano}-{mes:02d}: status {r.status_code}")
-                        continue
-                    for bloco in r.iter_content(1 << 20):
-                        tmp.write(bloco)
+                ok = False
+                for espera in (0, 30, 90, 240):  # o Portal recusa (405/429) quando baixamos muitos arquivos seguidos
+                    time.sleep(espera)
+                    with requests.get(url, headers=UA, timeout=900, stream=True) as r:
+                        if r.ok:
+                            tmp.seek(0); tmp.truncate()
+                            for bloco in r.iter_content(1 << 20):
+                                tmp.write(bloco)
+                            ok = True
+                            break
+                        ultimo_status = r.status_code
+                if not ok:
+                    falhas.append(f"{ano}-{mes:02d}: status {ultimo_status} depois de 4 tentativas")
+                    continue
+                time.sleep(5)
                 tmp.seek(0)
                 z = zipfile.ZipFile(tmp)
                 csvs = [i for i in z.infolist() if i.filename.lower().endswith(".csv")]
