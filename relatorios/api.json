@@ -1,0 +1,23 @@
+{
+ "chave_configurada": true,
+ "tamanho_da_chave": 32,
+ "status": 200,
+ "registros_na_pagina_1": 15,
+ "exemplo_campos": [
+  "ano",
+  "autor",
+  "codigoEmenda",
+  "funcao",
+  "localidadeDoGasto",
+  "nomeAutor",
+  "numeroEmenda",
+  "subfuncao",
+  "tipoEmenda",
+  "valorEmpenhado",
+  "valorLiquidado",
+  "valorPago",
+  "valorRestoCancelado",
+  "valorRestoInscrito",
+  "valorRestoPago"
+ ]
+}
