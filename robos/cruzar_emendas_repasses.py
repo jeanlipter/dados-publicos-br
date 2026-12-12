@@ -94,3 +94,42 @@ for ano in ["2025", "2026"]:
 
 open("relatorios/cruzamento.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out)[:20000])
+
+# ---------- Versão 2: quem de fato recebeu (arquivo PorFavorecido) ----------
+F = "dados/EmendasParlamentares_PorFavorecido.csv.gz"
+if os.path.exists(F):
+    fv = pd.read_csv(F, sep=";", dtype=str)
+    colf = lambda p: next(c for c in fv.columns if re.search(p, c, re.I))
+    c_am, c_tf, c_uff, c_mf = colf(r"^ano/m"), colf(r"^tipo favorecido"), colf(r"^uf favorecido"), colf(r"^munic.pio favorecido")
+    c_vr, c_aut2, c_tipo2 = colf(r"^valor recebido"), colf(r"^nome do autor"), colf(r"^tipo de emenda")
+    fv["valor"] = num(fv[c_vr])
+    fv["ano"] = fv[c_am].astype(str).str[:4]
+    o2 = ["\n\n# Versão 2 — quem de fato recebeu o dinheiro da emenda (arquivo PorFavorecido)\n",
+          "Aqui o ano é o do pagamento, não o da emenda. Por isso inclui restos a pagar de emendas antigas pagos no ano.\n"]
+    for ano in ["2025", "2026"]:
+        d = fv[fv.ano == ano]
+        o2.append(f"\n## {ano}\n\nRecebido por favorecidos: **R$ {d.valor.sum():,.2f}** · linhas: {len(d):,} · negativas: {(d.valor < 0).sum():,}\n")
+        o2.append("Por tipo de quem recebeu:\n\n" + d.groupby(c_tf).valor.sum().sort_values(ascending=False).to_frame("R$").to_markdown(floatfmt=",.2f"))
+        o2.append("\nPor tipo de emenda:\n\n" + d.groupby(c_tipo2).valor.sum().sort_values(ascending=False).to_frame("R$").to_markdown(floatfmt=",.2f"))
+        d = d.assign(k=[chave(u, m) for u, m in zip(d[c_uff], d[c_mf])])
+        cid = d.groupby("k").agg(emenda_recebida=("valor", "sum"), autores=(c_aut2, "nunique"), favorecidos=("valor", "size"))
+        t = tr[tr.ano == int(ano)]
+        t = t.assign(k=[chave(u, m) for u, m in zip(t.uf, t.nome_municipio)],
+                     obrig=t.tipo.str.contains("Constitucion", case=False, na=False))
+        rep = t.groupby("k").agg(nome=("nome_municipio", "first"), uf=("uf", "first"), repasse_total=("valor", "sum"),
+                                 obrigatorio=("valor", lambda v: v[t.loc[v.index, "obrig"]].sum()))
+        rep["nao_obrigatorio"] = rep.repasse_total - rep.obrigatorio
+        j = rep.join(cid, how="outer")
+        nao = j[j.repasse_total.isna()]
+        j = j.dropna(subset=["repasse_total"]).fillna({"emenda_recebida": 0, "autores": 0})
+        j["parte_emenda"] = (j.emenda_recebida / j.nao_obrigatorio).where(j.nao_obrigatorio > 0)
+        o2.append(f"\nCidades com alguma emenda recebida: {(j.emenda_recebida != 0).sum():,} de {len(j):,} · "
+                  f"locais de emenda que não ligaram com cidade: {len(nao):,} (R$ {nao.emenda_recebida.sum():,.2f})")
+        o2.append(f"Conferência: ligadas R$ {j.emenda_recebida.sum():,.2f} + não ligadas R$ {nao.emenda_recebida.sum():,.2f} = R$ {j.emenda_recebida.sum() + nao.emenda_recebida.sum():,.2f} (tem que dar R$ {d.valor.sum():,.2f})")
+        if len(nao):
+            o2.append("\nLocais que não ligaram (maiores):\n\n" + nao.emenda_recebida.sort_values(ascending=False).head(20).to_frame("R$").to_markdown(floatfmt=",.2f"))
+        cols = ["nome", "uf", "repasse_total", "nao_obrigatorio", "emenda_recebida", "parte_emenda", "autores"]
+        o2.append("\nCidades que mais receberam emenda:\n\n" + j.sort_values("emenda_recebida", ascending=False)[cols].head(30).to_markdown(floatfmt=",.2f"))
+        j[cols].to_csv(f"dados/cruzamento_v2_{ano}.csv.gz", compression="gzip", sep=";")
+    open("relatorios/cruzamento.md", "a").write("\n".join(o2) + "\n")
+    print("\n".join(o2)[:15000])
