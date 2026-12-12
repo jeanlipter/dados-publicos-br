@@ -4,7 +4,10 @@ Primeira aproximação, dita no relatório: compara o que foi pago no próprio a
 com o que entrou na cidade naquele ano. Restos a pagar de anos anteriores ficam numa coluna à parte.
 Ligação por UF + nome da cidade (sem acento e em maiúsculas); o que não ligar é listado."""
 import os, re, unicodedata
+import sys
 import pandas as pd
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from comum import chave, sigla, sem_acento
 
 os.makedirs("relatorios", exist_ok=True)
 E = "dados/EmendasParlamentares.csv.gz"
@@ -13,29 +16,6 @@ if not (os.path.exists(E) and os.path.exists(T)):
     open("relatorios/cruzamento.md", "w").write("# Cruzamento\n\nFaltam os arquivos de emendas ou de repasses desta rodada.\n")
     raise SystemExit(0)
 
-# mesma cidade escrita de jeitos diferentes nas bases (nome antigo ou grafia) -> nome usado nos repasses
-APELIDOS = {"SP|EMBU": "SP|EMBU DAS ARTES", "RJ|PARATY": "RJ|PARATI", "TO|COUTO MAGALHAES": "TO|COUTO DE MAGALHAES",
-            "TO|SAO VALERIO": "TO|SAO VALERIO DA NATIVIDADE", "PE|LAGOA DE ITAENGA": "PE|LAGOA DO ITAENGA",
-            "PE|BELEM DO SAO FRANCISCO": "PE|BELEM DE SAO FRANCISCO", "RN|AUGUSTO SEVERO": "RN|CAMPO GRANDE",
-            "PB|SAO DOMINGOS": "PB|SAO DOMINGOS DE POMBAL", "RN|PRESIDENTE JUSCELINO": "RN|SERRA CAIADA"}
-
-def chave(uf, nome):
-    n = unicodedata.normalize("NFKD", str(nome)).encode("ascii", "ignore").decode().upper()
-    n = re.sub(r"[^A-Z ]", " ", n)
-    k = f"{sigla(uf)}|{' '.join(n.split())}"
-    return APELIDOS.get(k, k)
-
-UFS = {"ACRE":"AC","ALAGOAS":"AL","AMAPA":"AP","AMAZONAS":"AM","BAHIA":"BA","CEARA":"CE","DISTRITO FEDERAL":"DF",
-       "ESPIRITO SANTO":"ES","GOIAS":"GO","MARANHAO":"MA","MATO GROSSO":"MT","MATO GROSSO DO SUL":"MS","MINAS GERAIS":"MG",
-       "PARA":"PA","PARAIBA":"PB","PARANA":"PR","PERNAMBUCO":"PE","PIAUI":"PI","RIO DE JANEIRO":"RJ","RIO GRANDE DO NORTE":"RN",
-       "RIO GRANDE DO SUL":"RS","RONDONIA":"RO","RORAIMA":"RR","SANTA CATARINA":"SC","SAO PAULO":"SP","SERGIPE":"SE","TOCANTINS":"TO"}
-
-def sem_acento(x):
-    return " ".join(unicodedata.normalize("NFKD", str(x)).encode("ascii", "ignore").decode().upper().split())
-
-def sigla(uf):
-    u = sem_acento(uf)
-    return u if len(u) == 2 else UFS.get(u, u)
 
 def num(s):
     t = s.astype(str).str.strip().str.replace(".", "", regex=False).str.replace(",", ".", regex=False)

@@ -33,6 +33,9 @@ jobs:
       - name: Cruzar emendas e repasses
         run: python robos/cruzar_emendas_repasses.py
         continue-on-error: true
+      - name: Emenda por cidade
+        run: python robos/cidades.py
+        continue-on-error: true
       - name: Guardar dados da rodada
         uses: actions/upload-artifact@v4
         with:
@@ -43,6 +46,6 @@ jobs:
         run: |
           git config user.name "robo-coleta"
           git config user.email "robo@users.noreply.github.com"
-          git add relatorios
+          git add relatorios site_dados
           git commit -m "Relatório de coleta $(date -u +%F)" || echo "nada novo"
           git push
