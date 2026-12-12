@@ -23,6 +23,7 @@ def achar(cols, *padroes):
     return None
 
 rel, falhas, partes, cabecalhos = [], [], [], set()
+CHAVES = ["ano", "mes", "tipo", "linguagem_cidada", "acao", "favorecido", "uf", "municipio", "nome_municipio", "orgao"]
 for ano in ANOS:
     ultimo = 12 if ano < hoje.year else hoje.month
     for mes in range(1, ultimo + 1):
@@ -53,9 +54,12 @@ for ano in ANOS:
                     c_ling = achar(cab, r"linguagem cidad")
                     c_uf = achar(cab, r"^uf$", r"sigla uf", r"\buf\b")
                     c_mun = achar(cab, r"c.digo ibge", r"c.digo siafi munic", r"c.digo munic")
-                    c_org = achar(cab, r"nome .rg.o superior")
+                    c_org = achar(cab, r"nome .rg.o superior", r"^nome .rg.o$")
+                    c_acao = achar(cab, r"^nome a..o$")
+                    c_nmun = achar(cab, r"^nome munic")
+                    c_fav = achar(cab, r"tipo favorecido")
                     c_val = achar(cab, r"^valor transferido", r"^valor")
-                    usar = [c for c in dict.fromkeys([c_tipo, c_ling, c_uf, c_mun, c_org, c_val]) if c]
+                    usar = [c for c in dict.fromkeys([c_tipo, c_ling, c_acao, c_fav, c_uf, c_mun, c_nmun, c_org, c_val]) if c]
                     linhas = 0
                     for ch in pd.read_csv(z.open(info), sep=";", encoding="latin-1", dtype=str, usecols=usar, chunksize=200_000):
                         linhas += len(ch)
@@ -66,12 +70,15 @@ for ano in ANOS:
                             "linguagem_cidada": ch[c_ling].fillna("(sem)") if c_ling and c_ling != c_tipo else "",
                             "uf": ch[c_uf].fillna("(sem UF)") if c_uf else "(sem coluna)",
                             "municipio": ch[c_mun].fillna("") if c_mun else "",
+                            "nome_municipio": ch[c_nmun].fillna("") if c_nmun else "",
+                            "acao": ch[c_acao].fillna("(sem ação)") if c_acao else "(sem coluna)",
+                            "favorecido": ch[c_fav].fillna("(sem tipo)") if c_fav else "(sem coluna)",
                             "orgao": ch[c_org].fillna("(sem órgão)") if c_org else "(sem coluna)",
                             "valor": v.fillna(0),
                             "sem_numero": v.isna().astype(int),
                             "negativos": (v < 0).astype(int),
                             "linhas": 1,
-                        }).groupby(["ano", "mes", "tipo", "linguagem_cidada", "uf", "municipio", "orgao"], as_index=False).sum()
+                        }).groupby(CHAVES, as_index=False).sum()
                         partes.append(g)
                     rel.append(f"- {ano}-{mes:02d} `{info.filename}`: {linhas:,} linhas · colunas usadas: {', '.join(usar)}")
         except Exception as e:
@@ -82,7 +89,7 @@ out = ["# Camada 4 — repasses para estados, cidades e entidades\n",
        "## Colunas encontradas nos arquivos\n", *[f"- {c}" for c in sorted(cabecalhos)],
        "\n## Meses lidos\n", *rel, "\n## Meses que falharam\n", *(falhas or ["nenhum"])]
 if partes:
-    df = pd.concat(partes).groupby(["ano", "mes", "tipo", "linguagem_cidada", "uf", "municipio", "orgao"], as_index=False).sum()
+    df = pd.concat(partes).groupby(CHAVES, as_index=False).sum()
     df.to_csv("dados/transferencias_mes.csv.gz", index=False, compression="gzip", sep=";")
     for ano in ANOS:
         d = df[df.ano == ano]
@@ -97,6 +104,18 @@ if partes:
             out.append("\nPor ação, em linguagem cidadã (40 maiores):\n\n" + t.to_frame("R$").to_markdown(floatfmt=",.2f"))
         u = d.groupby("uf").valor.sum().sort_values(ascending=False)
         out.append("\nPor UF:\n\n" + u.to_frame("R$").to_markdown(floatfmt=",.2f"))
+        sem = d[d.linguagem_cidada.astype(str).str.strip().str.lower().isin(["sem informação", "sem informacao", "(sem)"])]
+        if not sem.empty:
+            a = sem.groupby("acao").valor.sum().sort_values(ascending=False).head(40)
+            out.append(f"\nO que está em \"Sem informação\" (R$ {sem.valor.sum():,.2f}), pelo nome oficial da ação (40 maiores):\n\n" + a.to_frame("R$").to_markdown(floatfmt=",.2f"))
+        f = d.groupby("favorecido").agg(valor=("valor", "sum"), cidades=("municipio", "nunique")).sort_values("valor", ascending=False)
+        out.append("\nPor tipo de quem recebeu:\n\n" + f.to_markdown(floatfmt=",.2f"))
+        m = d[d.municipio.astype(str).str.len() > 0].groupby(["municipio"]).agg(nome=("nome_municipio", "first"), uf=("uf", "first"), valor=("valor", "sum"))
+        estranhos = m[~m.nome.astype(str).str.contains(r"[A-Za-zÀ-ú]", regex=True) | m.nome.astype(str).str.contains(r"sem informa|n.o informad|exterior", case=False, regex=True)]
+        out.append(f"\nCódigos de cidade sem nome válido ({len(estranhos)}):\n\n" + (estranhos.to_markdown(floatfmt=",.2f") if len(estranhos) else "nenhum"))
+        repet = m.groupby(["uf", "nome"]).size()
+        repet = repet[repet > 1]
+        out.append(f"\nMesma cidade com mais de um código ({len(repet)}):\n\n" + (repet.to_frame("códigos").to_markdown() if len(repet) else "nenhuma"))
         o = d.groupby("orgao").valor.sum().sort_values(ascending=False)
         out.append("\nPor ministério que repassou:\n\n" + o.to_frame("R$").to_markdown(floatfmt=",.2f"))
         dif = max(abs(t.sum() - tot) if False else 0, abs(u.sum() - tot), abs(o.sum() - tot))
