@@ -2,7 +2,7 @@ name: Coleta federal
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 7 * * *"
+    - cron: "43 9 * * *"
 permissions:
   contents: write
 jobs:
@@ -29,6 +29,9 @@ jobs:
         continue-on-error: true
       - name: Repasses (camada 4)
         run: python robos/coleta_transferencias.py 2025 2026
+        continue-on-error: true
+      - name: Cruzar emendas e repasses
+        run: python robos/cruzar_emendas_repasses.py
         continue-on-error: true
       - name: Guardar relatório
         run: |

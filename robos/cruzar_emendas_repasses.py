@@ -1,0 +1,76 @@
+"""Cruza emendas (camada 3) com repasses (camada 4), cidade por cidade.
+Pergunta: de tudo que cada cidade recebeu de repasses não obrigatórios, quanto veio de emenda, e de quem?
+Primeira aproximação, dita no relatório: compara o que foi pago no próprio ano da emenda
+com o que entrou na cidade naquele ano. Restos a pagar de anos anteriores ficam numa coluna à parte.
+Ligação por UF + nome da cidade (sem acento e em maiúsculas); o que não ligar é listado."""
+import os, re, unicodedata
+import pandas as pd
+
+os.makedirs("relatorios", exist_ok=True)
+E = "dados/EmendasParlamentares.csv.gz"
+T = "dados/transferencias_mes.csv.gz"
+if not (os.path.exists(E) and os.path.exists(T)):
+    open("relatorios/cruzamento.md", "w").write("# Cruzamento\n\nFaltam os arquivos de emendas ou de repasses desta rodada.\n")
+    raise SystemExit(0)
+
+def chave(uf, nome):
+    n = unicodedata.normalize("NFKD", str(nome)).encode("ascii", "ignore").decode().upper()
+    n = re.sub(r"[^A-Z ]", " ", n)
+    return f"{str(uf).strip().upper()}|{' '.join(n.split())}"
+
+def num(s):
+    t = s.astype(str).str.strip().str.replace(".", "", regex=False).str.replace(",", ".", regex=False)
+    return pd.to_numeric(t, errors="coerce").fillna(0)
+
+em = pd.read_csv(E, sep=";", dtype=str)
+col = lambda p: next(c for c in em.columns if re.search(p, c, re.I))
+c_ano, c_uf, c_mun, c_tipo = col(r"^ano da emenda"), col(r"^uf$"), col(r"^munic.pio$"), col(r"^tipo de emenda")
+c_aut, c_pag, c_rap = col(r"^nome do autor"), col(r"^valor pago"), col(r"restos a pagar pagos")
+em["pago"], em["rap_pago"] = num(em[c_pag]), num(em[c_rap])
+em = em[em[c_ano].isin(["2025", "2026"])]
+tem_cidade = em[c_mun].notna() & ~em[c_mun].astype(str).str.contains("sem informa|^-$|M.ltiplo", case=False, regex=True)
+out = ["# Cruzamento emendas x repasses, cidade por cidade\n",
+       "Primeira aproximação: emenda paga no próprio ano x repasses não obrigatórios que a cidade recebeu no ano. "
+       "Emendas para entidades ou com gasto direto do ministério na cidade também contam como emenda da cidade, "
+       "então uma cidade pode aparecer com mais emenda do que repasse. Isso não é erro: vira item para explicar.\n"]
+
+tr = pd.read_csv(T, sep=";", dtype={"municipio": str, "nome_municipio": str, "uf": str})
+tr = tr[tr.municipio.astype(str).str.len() > 0]
+
+for ano in ["2025", "2026"]:
+    e = em[(em[c_ano] == ano)]
+    e_cid = e[tem_cidade.loc[e.index]]
+    out.append(f"\n## {ano}\n")
+    out.append(f"Emendas pagas no ano: R$ {e.pago.sum():,.2f} · com cidade definida: R$ {e_cid.pago.sum():,.2f} · "
+               f"sem cidade (estado, nacional ou várias): R$ {e.pago.sum() - e_cid.pago.sum():,.2f}")
+    e_cid = e_cid.assign(k=[chave(u, m) for u, m in zip(e_cid[c_uf], e_cid[c_mun])])
+    t = tr[tr.ano == int(ano)]
+    t = t.assign(k=[chave(u, m) for u, m in zip(t.uf, t.nome_municipio)],
+                 obrig=t.tipo.str.contains("Constitucion", case=False, na=False))
+    rep = t.groupby("k").agg(nome=("nome_municipio", "first"), uf=("uf", "first"),
+                             repasse_total=("valor", "sum"),
+                             obrigatorio=("valor", lambda v: v[t.loc[v.index, "obrig"]].sum()))
+    rep["nao_obrigatorio"] = rep.repasse_total - rep.obrigatorio
+    emc = e_cid.groupby("k").agg(emenda_paga=("pago", "sum"), restos_pagos=("rap_pago", "sum"),
+                                 autores=(c_aut, lambda a: a.nunique()))
+    j = rep.join(emc, how="outer")
+    sem_rep = j[j.repasse_total.isna()]
+    sem_em = j[j.emenda_paga.isna()]
+    j = j.dropna(subset=["repasse_total"]).fillna({"emenda_paga": 0, "restos_pagos": 0, "autores": 0})
+    j["parte_emenda"] = (j.emenda_paga / j.nao_obrigatorio).where(j.nao_obrigatorio > 0)
+    out.append(f"\nCidades ligadas: {len(j):,} · cidades com repasse e sem nenhuma emenda paga: {len(sem_em):,} · "
+               f"cidades de emenda que não acharam repasse pelo nome: {len(sem_rep):,}")
+    out.append(f"\nSoma de conferência: emenda com cidade ligada R$ {j.emenda_paga.sum():,.2f} + não ligada R$ {sem_rep.emenda_paga.sum():,.2f} "
+               f"= R$ {j.emenda_paga.sum() + sem_rep.emenda_paga.sum():,.2f} (tem que dar R$ {e_cid.pago.sum():,.2f})")
+    if len(sem_rep):
+        out.append("\nNomes de cidade da base de emendas que não ligaram (para corrigir):\n\n" +
+                   sem_rep.emenda_paga.sort_values(ascending=False).head(30).to_frame("emenda paga R$").to_markdown(floatfmt=",.2f"))
+    cols = ["nome", "uf", "repasse_total", "nao_obrigatorio", "emenda_paga", "parte_emenda", "autores"]
+    out.append("\nCidades que mais receberam emenda:\n\n" + j.sort_values("emenda_paga", ascending=False)[cols].head(25).to_markdown(floatfmt=",.2f"))
+    maior = j[j.emenda_paga > j.nao_obrigatorio * 1.0001].sort_values("emenda_paga", ascending=False)
+    out.append(f"\nCidades com mais emenda paga do que repasse não obrigatório ({len(maior):,}) — ponto para explicar, não acusação:\n\n" +
+               (maior[cols].head(25).to_markdown(floatfmt=",.2f") if len(maior) else "nenhuma"))
+    j[cols + ["restos_pagos"]].to_csv(f"dados/cruzamento_{ano}.csv.gz", compression="gzip", sep=";")
+
+open("relatorios/cruzamento.md", "w").write("\n".join(out) + "\n")
+print("\n".join(out)[:20000])
