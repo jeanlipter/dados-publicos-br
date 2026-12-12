@@ -27,6 +27,10 @@ def categoria(natureza, nome):
         return "Prefeitura e órgãos da cidade"
     if re.search(r"ESTAD|DISTRITO FEDERAL", n) or re.search(r"^(ESTADO|GOVERNO DO ESTADO|SECRETARIA DE ESTADO|FUNDO ESTADUAL)", f):
         return "Governo do estado"
+    if re.search(r"EMPRESA PUBLICA|ECONOMIA MISTA", n):
+        return "Banco ou empresa pública (ex.: Caixa, que opera contratos)"
+    if re.search(r"CONSORCIO PUBLICO", n):
+        return "Consórcio de cidades"
     if re.search(r"FEDERAL|UNIAO", n):
         return "Órgão federal"
     if re.search(r"ASSOCIA|FUNDACAO PRIVADA|ORGANIZACAO|SERVICO SOCIAL|ENTIDADE|SINDICAL|RELIGIOS|COOPERATIVA", n):
