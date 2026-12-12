@@ -17,7 +17,7 @@
   "url": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao/202610",
   "final": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202610_Despesas.zip",
   "status": 200,
-  "tipo": "binary/octet-stream",
+  "tipo": "application/x-zip-compressed",
   "tamanho": "7237854"
  },
  "transferencias_202610": {
@@ -29,10 +29,7 @@
  },
  "transferegov_dados_abertos": {
   "url": "https://repositorio.dados.gov.br/seges/detru/",
-  "final": "https://repositorio.dados.gov.br/seges/detru/",
-  "status": 404,
-  "tipo": "text/html; charset=UTF-8",
-  "tamanho": "153"
+  "erro": "HTTPSConnectionPool(host='repositorio.dados.gov.br', port=443): Max retries exceeded with url: /seges/detru/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='repositorio.dados.gov.br', port=443) at 0x791de7877ce0>, 'Connection to repositorio.dados.gov.br timed out. (connect timeout=60)'))"
  },
  "ibge_municipios": {
   "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
