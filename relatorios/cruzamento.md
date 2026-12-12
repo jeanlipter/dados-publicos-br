@@ -27,17 +27,9 @@ Para onde vai a emenda sem cidade definida (15 maiores):
 | PIAUÍ (UF)                           |     78,510,615.63 |
 | AMAPÁ (UF)                           |     63,296,158.03 |
 
-Cidades ligadas: 5,572 · cidades com repasse e sem nenhuma emenda paga: 5,101 · cidades de emenda que não acharam repasse pelo nome: 3
+Cidades ligadas: 5,572 · cidades com repasse e sem nenhuma emenda paga: 5,098 · cidades de emenda que não acharam repasse pelo nome: 0
 
-Soma de conferência: emenda com cidade ligada R$ 1,056,538,284.86 + não ligada R$ 27,550,318.15 = R$ 1,084,088,603.01 (tem que dar R$ 1,084,088,603.01)
-
-Nomes de cidade da base de emendas que não ligaram (para corrigir):
-
-| k                         |   emenda paga R$ |
-|:--------------------------|-----------------:|
-| SP|EMBU                   |    27,227,225.15 |
-| RJ|PARATY                 |       323,093.00 |
-| PE|BELEM DO SAO FRANCISCO |             0.00 |
+Soma de conferência: emenda com cidade ligada R$ 1,084,088,603.01 + não ligada R$ 0.00 = R$ 1,084,088,603.01 (tem que dar R$ 1,084,088,603.01)
 
 Cidades que mais receberam emenda:
 
@@ -51,6 +43,7 @@ Cidades que mais receberam emenda:
 | MG|UBERLANDIA         | UBERLANDIA         | MG   |   802,335,345.88 |    493,175,826.83 | 37,289,605.08 |           0.08 |      2.00 |
 | AC|RIO BRANCO         | RIO BRANCO         | AC   |   924,481,140.51 |    211,109,741.59 | 34,747,646.42 |           0.16 |      5.00 |
 | RJ|SAO JOAO DE MERITI | SAO JOAO DE MERITI | RJ   |   492,089,089.48 |    299,644,301.35 | 27,791,453.10 |           0.09 |      2.00 |
+| SP|EMBU DAS ARTES     | EMBU DAS ARTES     | SP   |   312,859,848.99 |    174,201,192.46 | 27,227,225.15 |           0.16 |      3.00 |
 | SP|OSASCO             | OSASCO             | SP   |   477,715,331.27 |    302,801,266.52 | 25,600,000.00 |           0.08 |      5.00 |
 | AP|MACAPA             | MACAPA             | AP   | 1,243,654,974.20 |    466,865,701.72 | 24,638,000.00 |           0.05 |      4.00 |
 | AC|SENA MADUREIRA     | SENA MADUREIRA     | AC   |   139,718,604.91 |     64,961,824.80 | 19,144,611.09 |           0.29 |      3.00 |
@@ -67,7 +60,6 @@ Cidades que mais receberam emenda:
 | MG|ALFENAS            | ALFENAS            | MG   |   373,799,783.99 |    281,251,109.43 |  7,855,231.58 |           0.03 |      3.00 |
 | MS|CAMPO GRANDE       | CAMPO GRANDE       | MS   | 1,416,656,952.64 |    900,951,105.32 |  7,708,645.90 |           0.01 |      4.00 |
 | SP|PIRACICABA         | PIRACICABA         | SP   |   456,025,237.50 |    304,054,390.02 |  7,557,993.00 |           0.02 |      2.00 |
-| PE|RECIFE             | RECIFE             | PE   | 3,275,892,027.14 |  1,945,672,888.68 |  6,921,041.00 |           0.00 |      2.00 |
 
 Cidades com mais emenda paga do que repasse não obrigatório (0) — ponto para explicar, não acusação:
 
@@ -97,20 +89,15 @@ Para onde vai a emenda sem cidade definida (15 maiores):
 | RIO GRANDE DO SUL (UF)               |     56,255,097.11 |
 | PERNAMBUCO (UF)                      |     46,476,519.62 |
 
-Cidades ligadas: 5,570 · cidades com repasse e sem nenhuma emenda paga: 5,064 · cidades de emenda que não acharam repasse pelo nome: 1
+Cidades ligadas: 5,570 · cidades com repasse e sem nenhuma emenda paga: 5,063 · cidades de emenda que não acharam repasse pelo nome: 0
 
-Soma de conferência: emenda com cidade ligada R$ 679,908,792.67 + não ligada R$ 34,289,807.00 = R$ 714,198,599.67 (tem que dar R$ 714,198,599.67)
-
-Nomes de cidade da base de emendas que não ligaram (para corrigir):
-
-| k       |   emenda paga R$ |
-|:--------|-----------------:|
-| SP|EMBU |    34,289,807.00 |
+Soma de conferência: emenda com cidade ligada R$ 714,198,599.67 + não ligada R$ 0.00 = R$ 714,198,599.67 (tem que dar R$ 714,198,599.67)
 
 Cidades que mais receberam emenda:
 
 | k                     | nome               | uf   |    repasse_total |   nao_obrigatorio |   emenda_paga |   parte_emenda |   autores |
 |:----------------------|:-------------------|:-----|-----------------:|------------------:|--------------:|---------------:|----------:|
+| SP|EMBU DAS ARTES     | EMBU DAS ARTES     | SP   |   281,086,923.30 |    159,691,051.34 | 34,289,807.00 |           0.21 |      3.00 |
 | CE|FORTALEZA          | FORTALEZA          | CE   | 4,806,971,682.39 |  2,193,922,632.40 | 25,400,000.00 |           0.01 |      5.00 |
 | PA|ANANINDEUA         | ANANINDEUA         | PA   |   722,522,061.28 |    356,291,223.70 | 20,130,000.00 |           0.06 |      1.00 |
 | MS|CAMPO GRANDE       | CAMPO GRANDE       | MS   | 1,316,337,256.13 |    868,432,788.66 | 19,828,482.95 |           0.02 |      3.00 |
@@ -128,14 +115,13 @@ Cidades que mais receberam emenda:
 | RJ|DUQUE DE CAXIAS    | DUQUE DE CAXIAS    | RJ   | 1,115,660,790.25 |    792,445,699.89 |  8,600,000.00 |           0.01 |      2.00 |
 | RJ|CABO FRIO          | CABO FRIO          | RJ   |   761,068,131.44 |    294,444,898.48 |  8,000,000.00 |           0.03 |      3.00 |
 | CE|PACATUBA           | PACATUBA           | CE   |   228,474,370.98 |     68,922,202.99 |  7,847,500.00 |           0.11 |      1.00 |
-| PA|CURUCA             | CURUCA             | PA   |   141,206,679.62 |     52,245,042.98 |  7,462,500.00 |           0.14 |      1.00 |
 | PA|TERRA ALTA         | TERRA ALTA         | PA   |    70,534,250.56 |     42,000,208.75 |  7,462,500.00 |           0.18 |      1.00 |
+| PA|CURUCA             | CURUCA             | PA   |   141,206,679.62 |     52,245,042.98 |  7,462,500.00 |           0.14 |      1.00 |
 | RJ|RIO DAS OSTRAS     | RIO DAS OSTRAS     | RJ   |   460,976,480.43 |    104,534,658.10 |  7,000,000.00 |           0.07 |      3.00 |
 | RR|AMAJARI            | AMAJARI            | RR   |    62,999,142.57 |     43,763,751.19 |  6,758,982.27 |           0.15 |      2.00 |
 | RJ|BELFORD ROXO       | BELFORD ROXO       | RJ   |   543,150,649.20 |    327,164,470.26 |  6,500,000.00 |           0.02 |      1.00 |
 | AC|CRUZEIRO DO SUL    | CRUZEIRO DO SUL    | AC   |   268,685,078.39 |    120,801,240.52 |  6,445,000.00 |           0.05 |      3.00 |
 | RJ|ITABORAI           | ITABORAI           | RJ   |   471,114,762.54 |    158,307,487.35 |  6,000,000.00 |           0.04 |      2.00 |
-| MA|COROATA            | COROATA            | MA   |   216,175,063.63 |     61,873,957.94 |  5,500,000.00 |           0.09 |      1.00 |
 
 Cidades com mais emenda paga do que repasse não obrigatório (0) — ponto para explicar, não acusação:
 
@@ -171,25 +157,18 @@ Por tipo de emenda:
 | Emenda Individual - Transferências Especiais               |  6,896,254,216.50 |
 | Emenda de Relator                                          |    892,306,718.38 |
 
-Cidades com alguma emenda recebida: 5,541 de 5,572 · locais de emenda que não ligaram com cidade: 12 (R$ 120,843,750.27)
-Conferência: ligadas R$ 43,387,015,383.79 + não ligadas R$ 120,843,750.27 = R$ 43,507,859,134.06 (tem que dar R$ 43,507,859,134.06)
+Cidades com alguma emenda recebida: 5,548 de 5,572 · locais de emenda que não ligaram com cidade: 5 (R$ 28,412,094.93)
+Conferência: ligadas R$ 43,479,447,039.13 + não ligadas R$ 28,412,094.93 = R$ 43,507,859,134.06 (tem que dar R$ 43,507,859,134.06)
 
 Locais que não ligaram (maiores):
 
-| k                         |            R$ |
-|:--------------------------|--------------:|
-| SP|EMBU                   | 63,889,514.35 |
-| NAN|SEM INFORMACAO        | 15,221,864.17 |
-| RJ|PARATY                 | 10,812,787.00 |
-| RN|PRESIDENTE JUSCELINO   |  9,932,049.80 |
-| TO|COUTO MAGALHAES        |  3,805,189.64 |
-| TO|SAO VALERIO            |  3,652,682.00 |
-| PB|SAO DOMINGOS           |  3,565,288.00 |
-| PE|LAGOA DE ITAENGA       |  3,375,100.00 |
-| PE|BELEM DO SAO FRANCISCO |  3,331,094.35 |
-| RN|AUGUSTO SEVERO         |  2,688,294.62 |
-| -1|SEM INFORMACAO         |    565,074.49 |
-| NAN|NAN                   |      4,811.85 |
+| k                  |            R$ |
+|:-------------------|--------------:|
+| NAN|SEM INFORMACAO | 15,221,864.17 |
+| RN|SERRA CAIADA    |  9,932,049.80 |
+| RN|CAMPO GRANDE    |  2,688,294.62 |
+| -1|SEM INFORMACAO  |    565,074.49 |
+| NAN|NAN            |      4,811.85 |
 
 Cidades que mais receberam emenda:
 
@@ -251,25 +230,18 @@ Por tipo de emenda:
 | Emenda Individual - Transferências Especiais               |  6,146,235,482.27 |
 | Emenda de Relator                                          |    459,903,666.13 |
 
-Cidades com alguma emenda recebida: 5,541 de 5,570 · locais de emenda que não ligaram com cidade: 12 (R$ 202,745,786.49)
-Conferência: ligadas R$ 39,952,232,988.67 + não ligadas R$ 202,745,786.49 = R$ 40,154,978,775.16 (tem que dar R$ 40,154,978,775.16)
+Cidades com alguma emenda recebida: 5,548 de 5,570 · locais de emenda que não ligaram com cidade: 5 (R$ 120,052,067.00)
+Conferência: ligadas R$ 40,034,926,708.16 + não ligadas R$ 120,052,067.00 = R$ 40,154,978,775.16 (tem que dar R$ 40,154,978,775.16)
 
 Locais que não ligaram (maiores):
 
-| k                         |             R$ |
-|:--------------------------|---------------:|
-| NAN|SEM INFORMACAO        | 104,150,911.52 |
-| SP|EMBU                   |  50,567,461.15 |
-| RN|PRESIDENTE JUSCELINO   |  11,419,133.78 |
-| RJ|PARATY                 |   8,791,044.00 |
-| TO|COUTO MAGALHAES        |   7,080,579.00 |
-| PE|LAGOA DE ITAENGA       |   5,440,994.00 |
-| PE|BELEM DO SAO FRANCISCO |   5,197,489.00 |
-| RN|AUGUSTO SEVERO         |   4,307,595.29 |
-| TO|SAO VALERIO            |   3,252,071.00 |
-| PB|SAO DOMINGOS           |   2,364,081.34 |
-| -1|SEM INFORMACAO         |     174,405.39 |
-| RO|BOA VISTA              |          21.02 |
+| k                  |             R$ |
+|:-------------------|---------------:|
+| NAN|SEM INFORMACAO | 104,150,911.52 |
+| RN|SERRA CAIADA    |  11,419,133.78 |
+| RN|CAMPO GRANDE    |   4,307,595.29 |
+| -1|SEM INFORMACAO  |     174,405.39 |
+| RO|BOA VISTA       |          21.02 |
 
 Cidades que mais receberam emenda:
 
