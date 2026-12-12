@@ -8,7 +8,7 @@ permissions:
 jobs:
   coleta:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,6 +26,9 @@ jobs:
         run: python robos/coleta_federal.py
       - name: Ministérios (camada 2)
         run: python robos/coleta_ministerios.py 2025 2026
+        continue-on-error: true
+      - name: Repasses (camada 4)
+        run: python robos/coleta_transferencias.py 2025 2026
         continue-on-error: true
       - name: Guardar relatório
         run: |
