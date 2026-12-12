@@ -16,7 +16,19 @@ if not (os.path.exists(E) and os.path.exists(T)):
 def chave(uf, nome):
     n = unicodedata.normalize("NFKD", str(nome)).encode("ascii", "ignore").decode().upper()
     n = re.sub(r"[^A-Z ]", " ", n)
-    return f"{str(uf).strip().upper()}|{' '.join(n.split())}"
+    return f"{sigla(uf)}|{' '.join(n.split())}"
+
+UFS = {"ACRE":"AC","ALAGOAS":"AL","AMAPA":"AP","AMAZONAS":"AM","BAHIA":"BA","CEARA":"CE","DISTRITO FEDERAL":"DF",
+       "ESPIRITO SANTO":"ES","GOIAS":"GO","MARANHAO":"MA","MATO GROSSO":"MT","MATO GROSSO DO SUL":"MS","MINAS GERAIS":"MG",
+       "PARA":"PA","PARAIBA":"PB","PARANA":"PR","PERNAMBUCO":"PE","PIAUI":"PI","RIO DE JANEIRO":"RJ","RIO GRANDE DO NORTE":"RN",
+       "RIO GRANDE DO SUL":"RS","RONDONIA":"RO","RORAIMA":"RR","SANTA CATARINA":"SC","SAO PAULO":"SP","SERGIPE":"SE","TOCANTINS":"TO"}
+
+def sem_acento(x):
+    return " ".join(unicodedata.normalize("NFKD", str(x)).encode("ascii", "ignore").decode().upper().split())
+
+def sigla(uf):
+    u = sem_acento(uf)
+    return u if len(u) == 2 else UFS.get(u, u)
 
 def num(s):
     t = s.astype(str).str.strip().str.replace(".", "", regex=False).str.replace(",", ".", regex=False)
@@ -26,9 +38,15 @@ em = pd.read_csv(E, sep=";", dtype=str)
 col = lambda p: next(c for c in em.columns if re.search(p, c, re.I))
 c_ano, c_uf, c_mun, c_tipo = col(r"^ano da emenda"), col(r"^uf$"), col(r"^munic.pio$"), col(r"^tipo de emenda")
 c_aut, c_pag, c_rap = col(r"^nome do autor"), col(r"^valor pago"), col(r"restos a pagar pagos")
+c_loc = col(r"^localidade de aplica")
+# cidade: coluna Município; se vazia, tenta "NOME - UF" da localidade
+loc = em[c_loc].fillna("").astype(str).str.extract(r"^(.*\S)\s+-\s+([A-Z]{2})$")
+vazio = em[c_mun].isna() | em[c_mun].astype(str).str.contains("sem informa|^-$|M.ltiplo", case=False, regex=True)
+em["cid_nome"] = em[c_mun].where(~vazio, loc[0])
+em["cid_uf"] = em[c_uf].where(~vazio, loc[1])
 em["pago"], em["rap_pago"] = num(em[c_pag]), num(em[c_rap])
 em = em[em[c_ano].isin(["2025", "2026"])]
-tem_cidade = em[c_mun].notna() & ~em[c_mun].astype(str).str.contains("sem informa|^-$|M.ltiplo", case=False, regex=True)
+tem_cidade = em.cid_nome.notna() & (em.cid_nome.astype(str).str.len() > 0)
 out = ["# Cruzamento emendas x repasses, cidade por cidade\n",
        "Primeira aproximação: emenda paga no próprio ano x repasses não obrigatórios que a cidade recebeu no ano. "
        "Emendas para entidades ou com gasto direto do ministério na cidade também contam como emenda da cidade, "
@@ -43,7 +61,9 @@ for ano in ["2025", "2026"]:
     out.append(f"\n## {ano}\n")
     out.append(f"Emendas pagas no ano: R$ {e.pago.sum():,.2f} · com cidade definida: R$ {e_cid.pago.sum():,.2f} · "
                f"sem cidade (estado, nacional ou várias): R$ {e.pago.sum() - e_cid.pago.sum():,.2f}")
-    e_cid = e_cid.assign(k=[chave(u, m) for u, m in zip(e_cid[c_uf], e_cid[c_mun])])
+    e_cid = e_cid.assign(k=[chave(u, m) for u, m in zip(e_cid.cid_uf, e_cid.cid_nome)])
+    sem_c = e[~tem_cidade.loc[e.index]].groupby(c_loc).pago.sum().sort_values(ascending=False).head(15)
+    out.append("\nPara onde vai a emenda sem cidade definida (15 maiores):\n\n" + sem_c.to_frame("R$").to_markdown(floatfmt=",.2f"))
     t = tr[tr.ano == int(ano)]
     t = t.assign(k=[chave(u, m) for u, m in zip(t.uf, t.nome_municipio)],
                  obrig=t.tipo.str.contains("Constitucion", case=False, na=False))

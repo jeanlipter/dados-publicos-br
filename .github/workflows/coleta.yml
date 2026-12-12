@@ -33,6 +33,12 @@ jobs:
       - name: Cruzar emendas e repasses
         run: python robos/cruzar_emendas_repasses.py
         continue-on-error: true
+      - name: Guardar dados da rodada
+        uses: actions/upload-artifact@v4
+        with:
+          name: dados
+          path: dados/
+          retention-days: 14
       - name: Guardar relatório
         run: |
           git config user.name "robo-coleta"
