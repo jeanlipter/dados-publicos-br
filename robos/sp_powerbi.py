@@ -13,10 +13,16 @@ MODO = os.environ.get("MODO", "esquema")
 os.makedirs("relatorios", exist_ok=True); os.makedirs("site_dados", exist_ok=True)
 out = [f"# SP — painéis de emendas impositivas estaduais (modo {MODO})\n"]
 
-def painel(url):
-    h = requests.get(url, headers=UA, timeout=60).text
-    m = re.search(r"app\.powerbi\.com/view\?r=([A-Za-z0-9_\-=%]+)", h)
-    if not m: return None
+CONHECIDOS = {"2025": "eyJrIjoiYzUzYTU0ZTctOWM2My00ZDg0LWJlMWEtNTExMWJmMjc1NmQ4IiwidCI6IjNhNzhiMGNkLTdjOGUtNDkyOS04M2Q1LTE5MGE2Y2MwMTM2NSJ9"}
+def painel(url, ano=None):
+    h = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}, timeout=60)
+    txt = h.text
+    m = re.search(r"powerbi\.com/view\?r=([A-Za-z0-9_\-=%]+)", txt)
+    if not m and ano in CONHECIDOS:
+        m = re.match(r"(.*)", CONHECIDOS[ano])
+    if not m:
+        out.append(f"\n## {ano}: página {h.status_code}, {len(txt)} caracteres, sem link do painel; trechos: " + "; ".join(sorted(set(re.findall(r"https?://[^\"' <>]+", txt)))[:5]))
+        return None
     r = m.group(1).replace("%3D", "=")
     js = json.loads(base64.b64decode(r + "=" * (-len(r) % 4)))
     return js["k"], js["t"]
@@ -76,7 +82,9 @@ def query(base, k, mid, ent, colunas, top=30000):
 
 for ano, url in PAG.items():
     try:
-        k, t = painel(url)
+        pk_ = painel(url, ano)
+        if not pk_: continue
+        k, t = pk_
         base = api_base(requests.get(f"https://api.powerbi.com/public/routing/cluster/{t}", headers=UA, timeout=60).json()["FixedClusterUri"].rstrip("/"))
         me, mid, ents = esquema(base, k)
         out.append(f"\n## {ano} — modelo {mid} · servidor {base}")
