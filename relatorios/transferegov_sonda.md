@@ -1,67 +1,100 @@
-# Arquivos do Transferegov
+# Estrutura dos arquivos do Transferegov
 
-- apoiadores_emendas_programas.zip · 6.8 MB · Sat, 12 Dec 2026 11:13:45 GMT
-- app_parceriasgov_necessidades.zip · 0.3 MB · Sat, 12 Dec 2026 11:14:09 GMT
-- app_parceriasgov_necessidades_aprovadas.zip · 0.1 MB · Sat, 12 Dec 2026 11:13:47 GMT
-- data_carga_mobile.zip · 0.0 MB · Sat, 12 Dec 2026 11:14:09 GMT
-- data_carga_siconv.zip · 0.0 MB · Sat, 12 Dec 2026 11:13:54 GMT
-- siconv_acomp_obras_contratos_medicoes_modulo_empresas.zip · 0.8 MB · Sat, 12 Dec 2026 11:13:47 GMT
-- siconv_acomp_obras_valores_itens_medicao_modulo_empresas.zip · 0.4 MB · Sat, 12 Dec 2026 11:14:02 GMT
-- siconv_consorcios.zip · 1.3 MB · Sat, 12 Dec 2026 11:13:48 GMT
-- siconv_contrato.zip · 76.6 MB · Sat, 12 Dec 2026 11:13:58 GMT
-- siconv_contrato_cipi.zip · 4.4 MB · Sat, 12 Dec 2026 11:13:48 GMT
-- siconv_convenio.zip · 18.6 MB · Sat, 12 Dec 2026 11:13:47 GMT
-- siconv_coordenadas_obra.zip · 3.0 MB · Sat, 12 Dec 2026 11:13:53 GMT
-- siconv_cronograma_desembolso.zip · 19.7 MB · Sat, 12 Dec 2026 11:13:43 GMT
-- siconv_dados_obrasgov_geral.zip · 0.8 MB · Sat, 12 Dec 2026 11:14:00 GMT
-- siconv_desbloqueio_cr.zip · 12.9 MB · Sat, 12 Dec 2026 11:13:53 GMT
-- siconv_desbloqueio_recurso_cr.zip · 0.9 MB · Sat, 12 Dec 2026 11:13:46 GMT
-- siconv_desembolso.zip · 17.2 MB · Sat, 12 Dec 2026 11:14:09 GMT
-- siconv_dl.zip · 219.3 MB · Sat, 12 Dec 2026 11:14:08 GMT
-- siconv_emenda.zip · 8.3 MB · Sat, 12 Dec 2026 11:13:44 GMT
-- siconv_empenho.zip · 24.0 MB · Sat, 12 Dec 2026 11:13:48 GMT
-- siconv_empenho_cipi.zip · 1.7 MB · Sat, 12 Dec 2026 11:13:52 GMT
-- siconv_empenho_desembolso.zip · 4.0 MB · Sat, 12 Dec 2026 11:13:45 GMT
-- siconv_etapa_crono_fisico.zip · 200.3 MB · Sat, 12 Dec 2026 11:14:01 GMT
-- siconv_execucao_fisica_cipi.zip · 0.4 MB · Sat, 12 Dec 2026 11:14:10 GMT
-- siconv_historico_projeto_basico.zip · 5.0 MB · Sat, 12 Dec 2026 11:13:42 GMT
-- siconv_historico_situacao.zip · 105.0 MB · Sat, 12 Dec 2026 11:13:49 GMT
-- siconv_ingresso_contrapartida.zip · 3.6 MB · Sat, 12 Dec 2026 11:13:54 GMT
-- siconv_inst_cont_contratos_lotes_empresas_modulo_empresas.zip · 1.4 MB · Sat, 12 Dec 2026 11:13:52 GMT
-- siconv_inst_cont_metas_submetas_po_modulo_empresas.zip · 2.3 MB · Sat, 12 Dec 2026 11:14:00 GMT
-- siconv_inst_cont_proposta_aio_modulo_empresas.zip · 0.4 MB · Sat, 12 Dec 2026 11:14:06 GMT
-- siconv_itens_dl.zip · 553.8 MB · Sat, 12 Dec 2026 11:14:06 GMT
-- siconv_itens_licitacao.zip · 238.6 MB · Sat, 12 Dec 2026 11:13:57 GMT
-- siconv_justificativas_proposta.zip · 753.2 MB · Sat, 12 Dec 2026 11:14:04 GMT
-- siconv_licitacao.zip · 27.5 MB · Sat, 12 Dec 2026 11:14:01 GMT
-- siconv_meta_crono_fisico.zip · 112.8 MB · Sat, 12 Dec 2026 11:13:45 GMT
-- siconv_obtv_convenente.zip · 59.1 MB · Sat, 12 Dec 2026 11:13:51 GMT
-- siconv_pagamento.zip · 379.0 MB · Sat, 12 Dec 2026 11:14:07 GMT
-- siconv_pagamento_tributo.zip · 4.9 MB · Sat, 12 Dec 2026 11:13:53 GMT
-- siconv_pergunta_selecao_pac.zip · 0.1 MB · Sat, 12 Dec 2026 11:14:00 GMT
-- siconv_plano_aplicacao_detalhado.zip · 295.9 MB · Sat, 12 Dec 2026 11:13:56 GMT
-- siconv_programa.zip · 11.2 MB · Sat, 12 Dec 2026 11:13:45 GMT
-- siconv_programa_proponentes.zip · 2.5 MB · Sat, 12 Dec 2026 11:13:46 GMT
-- siconv_programa_proposta.zip · 6.5 MB · Sat, 12 Dec 2026 11:13:54 GMT
-- siconv_projeto_basico_acffo_modulo_empresas.zip · 2.1 MB · Sat, 12 Dec 2026 11:13:47 GMT
-- siconv_projeto_basico_lae_modulo_empresas.zip · 3.4 MB · Sat, 12 Dec 2026 11:13:46 GMT
-- siconv_projeto_basico_metas_modulo_empresas.zip · 7.5 MB · Sat, 12 Dec 2026 11:14:10 GMT
-- siconv_projeto_basico_proposta_modulo_empresas.zip · 1.1 MB · Sat, 12 Dec 2026 11:13:54 GMT
-- siconv_projeto_basico_submetas_modulo_empresas.zip · 16.7 MB · Sat, 12 Dec 2026 11:13:54 GMT
-- siconv_prop_inst_indicadores_estados.zip · 1.0 MB · Sat, 12 Dec 2026 11:14:00 GMT
-- siconv_prop_inst_indicadores_municipios.zip · 10.7 MB · Sat, 12 Dec 2026 11:13:57 GMT
-- siconv_proponentes.zip · 6.4 MB · Sat, 12 Dec 2026 11:14:09 GMT
-- siconv_proposta.zip · 206.7 MB · Sat, 12 Dec 2026 11:13:52 GMT
-- siconv_proposta_cancelada.zip · 10.7 MB · Sat, 12 Dec 2026 11:13:51 GMT
-- siconv_proposta_formalizacao_pac.zip · 0.1 MB · Sat, 12 Dec 2026 11:13:47 GMT
-- siconv_proposta_selecao_pac.zip · 39.9 MB · Sat, 12 Dec 2026 11:13:43 GMT
-- siconv_prorroga_oficio.zip · 2.0 MB · Sat, 12 Dec 2026 11:13:48 GMT
-- siconv_resposta_selecao_pac.zip · 18.8 MB · Sat, 12 Dec 2026 11:14:09 GMT
-- siconv_resumo_fisico_financeiro.zip · 0.4 MB · Sat, 12 Dec 2026 11:13:56 GMT
-- siconv_solicitacao_ajuste_pt.zip · 1.9 MB · Sat, 12 Dec 2026 11:13:54 GMT
-- siconv_solicitacao_alteracao.zip · 14.1 MB · Sat, 12 Dec 2026 11:13:47 GMT
-- siconv_solicitacao_rendimento_aplicacao.zip · 0.3 MB · Sat, 12 Dec 2026 11:14:06 GMT
-- siconv_termo_aditivo.zip · 62.4 MB · Sat, 12 Dec 2026 11:14:00 GMT
-- siconv_vrpl_lotes_fornecedores_licitacao_modulo_empresas.zip · 2.2 MB · Sat, 12 Dec 2026 11:13:43 GMT
-- siconv_vrpl_metas_submetas_modulo_empresas.zip · 8.7 MB · Sat, 12 Dec 2026 11:13:46 GMT
-- siconv_vrpl_proposta_licitacao_modulo_empresas.zip · 1.2 MB · Sat, 12 Dec 2026 11:13:46 GMT
+
+## siconv_convenio / siconv_convenio.csv — 289,913 linhas
+
+Colunas: NR_CONVENIO, ID_PROPOSTA, DIA, MES, ANO, DIA_ASSIN_CONV, SIT_CONVENIO, SUBSITUACAO_CONV, SITUACAO_PUBLICACAO, INSTRUMENTO_ATIVO, IND_OPERA_OBTV, NR_PROCESSO, UG_EMITENTE, DIA_PUBL_CONV, DIA_INIC_VIGENC_CONV, DIA_FIM_VIGENC_CONV, DIA_FIM_VIGENC_ORIGINAL_CONV, DIAS_PREST_CONTAS, DIA_LIMITE_PREST_CONTAS, DATA_SUSPENSIVA, DATA_RETIRADA_SUSPENSIVA, DIAS_CLAUSULA_SUSPENSIVA, SITUACAO_CONTRATACAO, IND_ASSINADO, MOTIVO_SUSPENSAO, IND_FOTO, QTDE_CONVENIOS, QTD_TA, QTD_PRORROGA, VL_GLOBAL_CONV, VL_REPASSE_CONV, VL_CONTRAPARTIDA_CONV, VL_EMPENHADO_CONV, VL_DESEMBOLSADO_CONV, VL_SALDO_REMAN_TESOURO, VL_SALDO_REMAN_CONVENENTE, VL_RENDIMENTO_APLICACAO, VL_INGRESSO_CONTRAPARTIDA, VL_SALDO_CONTA, VALOR_GLOBAL_ORIGINAL_CONV
+- soma VL_GLOBAL_CONV: R$ 365,101,794,867.32 · vazios 0
+- soma VL_REPASSE_CONV: R$ 336,717,766,082.03 · vazios 0
+- soma VL_CONTRAPARTIDA_CONV: R$ 26,461,693,353.73 · vazios 0
+- soma VL_EMPENHADO_CONV: R$ 196,581,379,437.99 · vazios 13,358
+- soma VL_DESEMBOLSADO_CONV: R$ 159,620,553,368.79 · vazios 98,128
+- soma VL_SALDO_REMAN_TESOURO: R$ 12,518,208,308.20 · vazios 142,435
+- soma VL_SALDO_REMAN_CONVENENTE: R$ 1,117,266,766.20 · vazios 212,454
+- soma VL_RENDIMENTO_APLICACAO: R$ 1,922,375,431.56 · vazios 280,865
+- soma VL_INGRESSO_CONTRAPARTIDA: R$ 13,614,454,884.52 · vazios 139,998
+- soma VL_SALDO_CONTA: R$ 1,756,249,527,251.00 · vazios 55,720
+- soma VALOR_GLOBAL_ORIGINAL_CONV: R$ 92,576,994,577.11 · vazios 203,809
+- MES: 12 (145,226); 11 (20,339); 7 (14,020); 10 (13,305); 6 (12,566); 8 (12,460); 9 (11,325); 5 (6,198); 4 (2,053); 3 (1,196); 1 (1,149); 2 (898)
+- ANO: 2009 (20,687); 2010 (19,853); 2017 (16,887); 2018 (15,403); 2025 (15,056); 2013 (14,773); 2021 (14,379); 2019 (13,299); 2016 (12,967); 2024 (12,924); 2023 (12,157); 2011 (11,397); 2020 (11,128); 2026 (11,046); 2014 (10,982)
+- SIT_CONVENIO: Prestação de Contas Concluída (93,770); Em execução (46,560); Prestação de Contas Aprovada (43,252); Proposta/Plano de Trabalho Aprovado (23,415); Convênio Anulado (23,375); Prestação de Contas enviada para Análise (9,079); Cancelado (7,468); Prestação de Contas em Análise (6,305); Prestação de Contas Aprovada com Ressalvas (4,007); Aguardando Prestação de Contas (3,482); Prestação de Contas Comprovada em Análise (2,468); Convênio Rescindido (2,404); Prestação de Contas Rejeitada (2,152); Prestação de Contas em Complementação (1,966); Proposta/Plano de Trabalho Complementado Enviado para Análise (1,120)
+- SITUACAO_PUBLICACAO: Publicado (289,880); Transferido para IN (33)
+- SITUACAO_CONTRATACAO: Normal (204,939); Cláusula Suspensiva (18,742); Liminar Judicial (2,485); Sob Liminar Judicial e Cláusula Suspensiva (595)
+Exemplo (sem dados pessoais): NR_CONVENIO=733369 | ID_PROPOSTA=288415 | DIA=8 | MES=11 | ANO=2010 | DIA_ASSIN_CONV=08/11/2010 | SIT_CONVENIO=Prestação de Contas Aprovada | SUBSITUACAO_CONV=nan | SITUACAO_PUBLICACAO=Publicado | INSTRUMENTO_ATIVO=NÃO | IND_OPERA_OBTV=NÃO | NR_PROCESSO=043683/2010 | UG_EMITENTE=175004 | DIA_PUBL_CONV=11/11/2010 | DIA_INIC_VIGENC_CONV=08/11/2010 | DIA_FIM_VIGENC_CONV=30/12/2013 | DIA_FIM_VIGENC_ORIGINAL_CONV=30/12/2011 | DIAS_PREST_CONTAS=0 | DIA_LIMITE_PREST_CONTAS=30/12/2013 | DATA_SUSPENSIVA=nan | DATA_RETIRADA_SUSPENSIVA=26/05/2012 | DIAS_CLAUSULA_SUSPENSIVA=nan | SITUACAO_CONTRATACAO=Normal | IND_ASSINADO=SIM | MOTIVO_SUSPENSAO=nan | IND_FOTO=NÃO | QTDE_CONVENIOS=1 | QTD_TA=2 | QTD_PRORROGA=1 | VL_GLOBAL_CONV=185474,9 | VL_REPASSE_CONV=146950 | VL_CONTRAPARTIDA_CONV=38524,9 | VL_EMPENHADO_CONV=146950 | VL_DESEMBOLSADO_CONV=146950 | VL_SALDO_REMAN_TESOURO=2919,42 | VL_SALDO_REMAN_CONVENENTE=nan | VL_RENDIMENTO_APLICACAO=nan | VL_INGRESSO_CONTRAPARTIDA=38524,9 | VL_SALDO_CONTA=0 | VALOR_GLOBAL_ORIGINAL_CONV=150011,22
+
+## siconv_proposta / siconv_proposta.csv — 1,163,156 linhas
+
+Colunas: ID_PROPOSTA, UF_PROPONENTE, MUNIC_PROPONENTE, COD_MUNIC_IBGE, COD_ORGAO_SUP, DESC_ORGAO_SUP, NATUREZA_JURIDICA, NR_PROPOSTA, DIA_PROP, MES_PROP, ANO_PROP, DIA_PROPOSTA, COD_ORGAO, DESC_ORGAO, MODALIDADE, IDENTIF_PROPONENTE, NM_PROPONENTE, CEP_PROPONENTE, ENDERECO_PROPONENTE, BAIRRO_PROPONENTE, NM_BANCO, SITUACAO_CONTA, SITUACAO_PROJETO_BASICO, SIT_PROPOSTA, DIA_INIC_VIGENCIA_PROPOSTA, DIA_FIM_VIGENCIA_PROPOSTA, OBJETO_PROPOSTA, ITEM_INVESTIMENTO, ENVIADA_MANDATARIA, NOME_SUBTIPO_PROPOSTA, DESCRICAO_SUBTIPO_PROPOSTA, VL_GLOBAL_PROP, VL_REPASSE_PROP, VL_CONTRAPARTIDA_PROP, CD_AGENCIA, CD_CONTA
+- soma VL_GLOBAL_PROP: R$ 1,507,071,004,755.06 · vazios 0
+- soma VL_REPASSE_PROP: R$ 1,434,749,841,256.54 · vazios 0
+- soma VL_CONTRAPARTIDA_PROP: R$ 72,321,203,498.52 · vazios 0
+- MES_PROP: 3 (166,050); 5 (152,834); 12 (127,347); 6 (119,870); 4 (103,304); 11 (100,187); 7 (83,589); 8 (83,238); 9 (71,506); 2 (69,538); 10 (67,767); 1 (17,926)
+- ANO_PROP: 2009 (127,286); 2010 (100,625); 2017 (98,962); 2013 (91,503); 2011 (74,854); 2023 (69,922); 2025 (68,080); 2018 (62,725); 2021 (57,835); 2019 (54,026); 2014 (53,072); 2012 (52,977); 2015 (48,792); 2026 (39,460); 2016 (36,284)
+- MODALIDADE: CONTRATO DE REPASSE (541,179); CONVENIO (502,291); CONVENIO OU CONTRATO DE REPASSE (53,305); TERMO DE COMPROMISSO (32,225); TERMO DE FOMENTO (28,802); TERMO DE COLABORACAO (3,503); TERMO DE PARCERIA (1,851)
+- SITUACAO_CONTA: Cadastrada (890,617); Regularizada (243,706); Pendente de Regularização (16,652); Registrada (6,395); Erro na Abertura de Conta (5,471); Enviada (101); Aguardando Retorno do Banco (95); A Verificar (85); Aguardando Envio (34)
+- SITUACAO_PROJETO_BASICO: Não Cadastrado (703,807); Em Análise (121,205); Aprovado (100,851); Homologado Automaticamente pelo Sistema (44,663); Aguardando (9,310); Em Elaboração (8,323); Homologada (5,505); Enviada para Análise (2,589); Em Complementação (2,260); Rejeitado (1,673); Solicitada Complementação (1,654); Aceito / Fase de Análise (44); Solicitada Complementação pelo Concedente (18); Em homologação (11)
+- SIT_PROPOSTA: Proposta/Plano de Trabalho Enviado para Análise (372,573); Proposta/Plano de Trabalho Aprovados (281,204); Proposta/Plano de Trabalho Rejeitados (217,755); Proposta/Plano de Trabalho Cadastrados (97,972); Proposta/Plano de Trabalho em Análise (90,888); Proposta/Plano de Trabalho Rejeitados por Impedimento técnico (27,757); Proposta/Plano de Trabalho em Complementação (22,620); Proposta/Plano de Trabalho Complementado Enviado para Análise (18,861); Proposta Aprovada e Plano de Trabalho em Análise (13,926); Proposta Eliminada em Chamamento Público (5,993); Proposta/Plano de Trabalho Complementado em Análise (5,115); Proposta Aprovada e Plano de Trabalho em Complementação (3,124); Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise (1,913); Proposta Aprovada/Aguardando Plano de Trabalho (1,788); Proposta Aprovada e Plano de Trabalho Complementado em Análise (985)
+Exemplo (sem dados pessoais): ID_PROPOSTA=73142 | UF_PROPONENTE=SP | MUNIC_PROPONENTE=BARRA DO TURVO | COD_MUNIC_IBGE=3505401 | COD_ORGAO_SUP=55000 | DESC_ORGAO_SUP=MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA  | NATUREZA_JURIDICA=Administração Pública Municipal | NR_PROPOSTA=36490/2009 | DIA_PROP=5 | MES_PROP=6 | ANO_PROP=2009 | DIA_PROPOSTA=05/06/2009 | COD_ORGAO=55000 | DESC_ORGAO=MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA  | MODALIDADE=CONTRATO DE REPASSE | IDENTIF_PROPONENTE=46634317000180 | CEP_PROPONENTE=11955000 | BAIRRO_PROPONENTE=CENTRO | SITUACAO_CONTA=Cadastrada | SITUACAO_PROJETO_BASICO=Não Cadastrado | SIT_PROPOSTA=Proposta/Plano de Trabalho Rejeitados | DIA_INIC_VIGENCIA_PROPOSTA=05/06/2009 | DIA_FIM_VIGENCIA_PROPOSTA=31/12/2010 | OBJETO_PROPOSTA=Construção de Centro de Referência de Asistência Social ( CR | ITEM_INVESTIMENTO=nan | ENVIADA_MANDATARIA=NÃO | DESCRICAO_SUBTIPO_PROPOSTA=nan | VL_GLOBAL_PROP=103000,32 | VL_REPASSE_PROP=100000 | VL_CONTRAPARTIDA_PROP=3000,32 | CD_AGENCIA=1222-0 | CD_CONTA=nan
+
+## siconv_emenda / siconv_emenda.csv — 298,892 linhas
+
+Colunas: ID_PROPOSTA, QUALIF_PROPONENTE, COD_PROGRAMA_EMENDA, NR_EMENDA, NOME_PARLAMENTAR, BENEFICIARIO_EMENDA, IND_IMPOSITIVO, TIPO_PARLAMENTAR, VALOR_REPASSE_PROPOSTA_EMENDA, VALOR_REPASSE_EMENDA
+- soma VALOR_REPASSE_PROPOSTA_EMENDA: R$ 146,543,705,667,233.97 · vazios 0
+- soma VALOR_REPASSE_EMENDA: R$ 119,000,652,869.86 · vazios 113,530
+- TIPO_PARLAMENTAR: INDIVIDUAL (239,597); COMISSAO (25,262); RELATOR GERAL (13,791); BANCADA (9,588)
+Exemplo (sem dados pessoais): ID_PROPOSTA=2158600 | QUALIF_PROPONENTE=BENEFICIARIO_EMENDA_PARLAMENTAR | COD_PROGRAMA_EMENDA=5100020250029 | NR_EMENDA=50060001 | BENEFICIARIO_EMENDA=84012012000126 | IND_IMPOSITIVO=NÃO | TIPO_PARLAMENTAR=COMISSAO | VALOR_REPASSE_PROPOSTA_EMENDA=814940 | VALOR_REPASSE_EMENDA=458250
+
+## siconv_ingresso_contrapartida / siconv_ingresso_contrapartida.csv — 352,092 linhas
+
+Colunas: NR_CONVENIO, DT_INGRESSO_CONTRAPARTIDA, VL_INGRESSO_CONTRAPARTIDA
+- soma VL_INGRESSO_CONTRAPARTIDA: R$ 13,614,454,884.52 · vazios 0
+Exemplo (sem dados pessoais): NR_CONVENIO=784955 | DT_INGRESSO_CONTRAPARTIDA=18/02/2020 | VL_INGRESSO_CONTRAPARTIDA=7572,62
+
+## siconv_desembolso / siconv_desembolso.csv — 393,150 linhas
+
+Colunas: ID_DESEMBOLSO, NR_CONVENIO, DT_ULT_DESEMBOLSO, QTD_DIAS_SEM_DESEMBOLSO, DATA_DESEMBOLSO, ANO_DESEMBOLSO, MES_DESEMBOLSO, NR_SIAFI, UG_EMITENTE_DH, OBSERVACAO_DH, VL_DESEMBOLSADO
+- soma VL_DESEMBOLSADO: R$ 159,620,553,368.79 · vazios 0
+- ANO_DESEMBOLSO: 2020 (32,553); 2026 (30,353); 2012 (29,464); 2019 (29,380); 2016 (24,807); 2025 (24,570); 2015 (23,599); 2013 (22,816); 2018 (22,805); 2011 (21,042); 2023 (20,534); 2022 (19,680); 2017 (19,640); 2021 (18,749); 2014 (17,649)
+- MES_DESEMBOLSO: 12 (77,329); 6 (42,743); 7 (36,495); 11 (36,366); 5 (31,112); 10 (30,519); 9 (29,791); 3 (28,309); 8 (27,407); 4 (25,253); 1 (14,554); 2 (13,272)
+Exemplo (sem dados pessoais): ID_DESEMBOLSO=221911 | NR_CONVENIO=771836 | DT_ULT_DESEMBOLSO=31/01/2020 | QTD_DIAS_SEM_DESEMBOLSO=365 | DATA_DESEMBOLSO=02/01/2019 | ANO_DESEMBOLSO=2019 | MES_DESEMBOLSO=1 | NR_SIAFI=2019OB800564 | UG_EMITENTE_DH=180006 | OBSERVACAO_DH=OF ESPORTE 642 de 28/12/2018 Contrato: CR.NR.0010250-PC2012 | VL_DESEMBOLSADO=120000
+
+## siconv_pagamento / siconv_pagamento.csv — 7,658,793 linhas
+
+Colunas: NR_MOV_FIN, NR_CONVENIO, IDENTIF_FORNECEDOR, NOME_FORNECEDOR, TP_MOV_FINANCEIRA, DATA_PAG, NR_DL, DESC_DL, VL_PAGO, ID_DL, DATA_EMISSAO_DL
+- soma VL_PAGO: R$ 141,458,734,268.04 · vazios 0
+Exemplo (sem dados pessoais): NR_MOV_FIN=1477030 | NR_CONVENIO=701197 | IDENTIF_FORNECEDOR=77880268000190 | TP_MOV_FINANCEIRA=PAGAMENTO A FAVORECIDO | DATA_PAG=25/06/2010 | NR_DL=44972 | DESC_DL=NOTA FISCAL | VL_PAGO=47,7 | ID_DL=1253398 | DATA_EMISSAO_DL=2010-06-11
+
+## siconv_obtv_convenente / siconv_obtv_convenente.csv — 3,129,212 linhas
+
+Colunas: NR_MOV_FIN, IDENTIF_FAVORECIDO_OBTV_CONV, NM_FAVORECIDO_OBTV_CONV, TP_AQUISICAO, VL_PAGO_OBTV_CONV
+- soma VL_PAGO_OBTV_CONV: R$ 10,649,624,598.37 · vazios 37,673
+Exemplo (sem dados pessoais): NR_MOV_FIN=2540728 | IDENTIF_FAVORECIDO_OBTV_CONV=03747268000180 | TP_AQUISICAO=PIS | VL_PAGO_OBTV_CONV=4718,96
+
+## siconv_licitacao / siconv_licitacao.csv — 1,004,186 linhas
+
+Colunas: ID_LICITACAO, NR_CONVENIO, NR_LICITACAO, MODALIDADE_LICITACAO, TP_PROCESSO_COMPRA, TIPO_LICITACAO, NR_PROCESSO_LICITACAO, DATA_PUBLICACAO_LICITACAO, DATA_ABERTURA_LICITACAO, DATA_ENCERRAMENTO_LICITACAO, DATA_HOMOLOGACAO_LICITACAO, STATUS_LICITACAO, SITUACAO_ACEITE_PROCESSO_EXECU, SISTEMA_ORIGEM, SITUACAO_SISTEMA, VALOR_LICITACAO, DATA_ANALISE_ACEITE, DATA_ENVIO_ANALISE
+- soma VALOR_LICITACAO: R$ 1,476,662,836,317,716.50 · vazios 1,301
+- MODALIDADE_LICITACAO: Pregão (145,005); Tomada de Preços (83,174); Concorrência (37,388); Convite (10,690); Concurso (4,816); RDC (310); DIALOGO_COMPETI (3)
+- TIPO_LICITACAO: Menor Preço (129,687); Eletrônico (65,563); Presencial (40,023); Eletrônico para Registro de Preço (14,403); Menor Valor (11,053); Presencial para Registro de Preço (5,715); Eletrônico por Maior Desconto (3,774); Técnica e Preço (3,325); Presencial por Maior Desconto (2,750); Melhor Técnica (1,175); MAIOR_DESCONTO (500); Registro de Preço (284); MELHOR_TECNICA_CONTEUDO_ARTISTICO (29); Internacional (20); MAIOR_RETORNO_ECONOMICO (3)
+- SITUACAO_ACEITE_PROCESSO_EXECU: Aceito (152,740); Rejeitado (20,718); Aguardando Aceite (9,219)
+- SITUACAO_SISTEMA: EM_ANDAMENTO (9,518); CONCLUIDA (6,743); HOMOLOGADO (355); FECHADO (32); ABERTO (17); DESERTO (11); DIVULGADO (5); SUSPENSO (4); ENCERRADO (4); DESERTA (2); FRACASSADA (1); HOMOLOGADA (1)
+Exemplo (sem dados pessoais): ID_LICITACAO=1041870 | NR_CONVENIO=947698 | NR_LICITACAO=339033 | MODALIDADE_LICITACAO=nan | TP_PROCESSO_COMPRA=Cotação Prévia de Preços | TIPO_LICITACAO=nan | NR_PROCESSO_LICITACAO=nan | DATA_PUBLICACAO_LICITACAO=nan | DATA_ABERTURA_LICITACAO=nan | DATA_ENCERRAMENTO_LICITACAO=nan | DATA_HOMOLOGACAO_LICITACAO=nan | STATUS_LICITACAO=CONCLUIDO | SITUACAO_ACEITE_PROCESSO_EXECU=nan | SISTEMA_ORIGEM=Plataforma +Brasil | SITUACAO_SISTEMA=nan | VALOR_LICITACAO=1613,19 | DATA_ANALISE_ACEITE=nan | DATA_ENVIO_ANALISE=nan
+
+## siconv_contrato / siconv_contrato.csv — 768,249 linhas
+
+Colunas: ID_LICITACAO, ID_CONTRATO, NR_CONTRATO, DATA_PUBLICACAO_CONTRATO, DATA_ASSINATURA_CONTRATO, DATA_INICIO_VIGENCIA_CONTRATO, DATA_FIM_VIGENCIA_CONTRATO, OBJETO_CONTRATO, TIPO_AQUISICAO_CONTRATO, VALOR_GLOBAL_CONTRATO, ID_FORNECEDOR_CONTRATO, NOME_FORNECEDOR_CONTRATO
+- soma VALOR_GLOBAL_CONTRATO: R$ 214,746,965,122.42 · vazios 0
+- TIPO_AQUISICAO_CONTRATO: Serviço (356,932); Material (277,187); Material e Serviço (64,039); Obras (30,076); Serviço de Engenharia (5,051)
+Exemplo (sem dados pessoais): ID_LICITACAO=603983 | ID_CONTRATO=451678 | NR_CONTRATO=000453 | DATA_PUBLICACAO_CONTRATO=nan | DATA_ASSINATURA_CONTRATO=30/11/2017 | DATA_INICIO_VIGENCIA_CONTRATO=30/11/2017 | DATA_FIM_VIGENCIA_CONTRATO=06/12/2018 | OBJETO_CONTRATO=Mesa Cirúrgica Stretis | TIPO_AQUISICAO_CONTRATO=Material | VALOR_GLOBAL_CONTRATO=70000 | ID_FORNECEDOR_CONTRATO=59233783000104
+
+## siconv_empenho / siconv_empenho.csv — 447,104 linhas
+
+Colunas: ID_EMPENHO, NR_CONVENIO, NR_EMPENHO, TIPO_NOTA, DESC_TIPO_NOTA, DATA_EMISSAO, COD_SITUACAO_EMPENHO, DESC_SITUACAO_EMPENHO, UG_EMITENTE, UG_RESPONSAVEL, FONTE_RECURSO, NATUREZA_DESPESA, PLANO_INTERNO, PTRES, VALOR_EMPENHO, RESULTADO_PRIMARIO, OBSERVACAO_EMPENHO, DESCRICAO_EMENDA_SIAFI, CD_ORIGEM_EMPENHO, DESC_ORIGEM_EMPENHO
+- soma VALOR_EMPENHO: R$ 199,589,803,041.70 · vazios 0
+- TIPO_NOTA: 01 (259,125); 05 (105,023); 13 (43,977); 03 (32,882); 02 (5,113); 15 (477); 17 (151); 07 (108); 14 (107); 04 (55); 09 (38); 16 (16); 11 (14); 18 (11); 06 (6)
+Exemplo (sem dados pessoais): ID_EMPENHO=57428 | NR_CONVENIO=719764 | NR_EMPENHO=2009NE903821 | TIPO_NOTA=03 | DESC_TIPO_NOTA=Anulação de Empenho | DATA_EMISSAO=19/12/2009 | COD_SITUACAO_EMPENHO=4 | DESC_SITUACAO_EMPENHO=Enviado | UG_EMITENTE=175004 | UG_RESPONSAVEL=nan | FONTE_RECURSO=0150200012 | NATUREZA_DESPESA=44404239 | PLANO_INTERNO=MCID00000EM | PTRES=021441 | VALOR_EMPENHO=-7500 | RESULTADO_PRIMARIO=2 | OBSERVACAO_EMPENHO=anulação parcial conforme solicitação do gestor em 19/12/200 | DESCRICAO_EMENDA_SIAFI=nan | CD_ORIGEM_EMPENHO=1 | DESC_ORIGEM_EMPENHO=NE LEGADO
+
+## siconv_dados_obrasgov_geral / siconv_dados_obrasgov_geral.csv — 48,469 linhas
+
+Colunas: id_projeto_investimento, nr_instrumento, programa_governo, link_transparencia
+Exemplo (sem dados pessoais): id_projeto_investimento=9244.22-34 | nr_instrumento=886594 | programa_governo=nan | link_transparencia=https://discricionarias.transferegov.sistema.gov.br/voluntar
