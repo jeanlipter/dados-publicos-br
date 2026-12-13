@@ -40,9 +40,11 @@ for ano in ANOS:
         pg.loc[pf, "nr_identificador_despesa"] = "CPF oculto"; pg.loc[pf, "ds_despesa"] = "Pessoa física"
         pg["federal"] = pg.ds_fonte_recurso.astype(str).str.contains("FEDERA", case=False)
         pg["estadual"] = pg.ds_fonte_recurso.astype(str).str.contains("ESTADU", case=False)
+        K = ["codigo_municipio_ibge", "ds_municipio", "ds_orgao", "nr_identificador_despesa", "ds_despesa", "ds_fonte_recurso", "ds_funcao_governo"]
+        pg[K] = pg[K].fillna("(não informado)")
         partes.append(pg.groupby(["codigo_municipio_ibge", "ds_municipio", "ds_orgao", "nr_identificador_despesa", "ds_despesa", "ds_fonte_recurso", "ds_funcao_governo"],
                                  dropna=False).v.sum())
-    g = pd.concat(partes).groupby(level=list(range(7)), dropna=False).sum().reset_index()
+    g = pd.concat(partes).groupby(level=list(range(7))).sum().reset_index()
     g.columns = ["ibge", "municipio", "orgao", "credor_id", "credor", "fonte", "funcao", "pago"]
     g.to_csv(f"site_dados/sp/pagamentos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
     dif = abs(g.pago.sum() - tot.get("Valor Pago", 0))

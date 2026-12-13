@@ -77,8 +77,9 @@ for ano in ANOS:
             pf = ch[c_cred].map(e_pessoa_fisica)
             ch.loc[pf, c_cred] = "CPF oculto"
             if c_nome: ch.loc[pf, c_nome] = "Pessoa física"
-            partes.append(ch.groupby(keys, dropna=False)[["empenhado", "pago"]].sum())
-        g = pd.concat(partes).groupby(level=list(range(len(keys))), dropna=False).sum().reset_index()
+            ch[keys] = ch[keys].fillna("(não informado)")
+            partes.append(ch.groupby(keys)[["empenhado", "pago"]].sum())
+        g = pd.concat(partes).groupby(level=list(range(len(keys)))).sum().reset_index()
         g.to_csv(f"site_dados/{UF.lower()}/pagamentos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
         out.append(f"Linhas: {n:,} · órgãos/cidades: {g[keys[0]].nunique():,} · credores: {g[c_cred].nunique():,} · empenhado R$ {tot['empenhado']:,.2f} · pago R$ {tot['pago']:,.2f}")
         out.append(f"Conferência — resumo = total do arquivo: diferença R$ {abs(g.pago.sum() - tot['pago']) + abs(g.empenhado.sum() - tot['empenhado']):,.2f}")
