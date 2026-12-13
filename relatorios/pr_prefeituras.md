@@ -6,11 +6,10 @@ Regra: valor pago = pagamentos (vlOperacao) − estornos de pagamento. Pagamento
 
 
 ## 2025
-Arquivos de cidade: 399 · cidades com empenho: 398 · empenhos: 5,076,551 · credores: 88,561
-Empenhado R$ 86,984,426,856.91 · pagamentos R$ 62,272,505,225.70 − estornos R$ 1,135,181,056.70 = pago R$ 61,137,324,169.00
-Pagos de empenhos de anos anteriores (restos a pagar): R$ 2,893,038,090.30
-Conferência resumo = total (pago): diferença R$ 0.06 · (empenhado): R$ 0.07
-Falhas: 2025_411605_Despesa.zip: ParseError reference to invalid character number: line 2, column 24942448; 2025_412040_Despesa.zip: ParseError reference to invalid character number: line 2, column 12198090
+Arquivos de cidade: 399 · cidades com empenho: 398 · empenhos: 5,087,202 · credores: 88,612
+Empenhado R$ 87,070,420,749.87 · pagamentos R$ 62,442,460,452.69 − estornos R$ 1,136,175,637.80 = pago R$ 61,306,284,814.89
+Pagos de empenhos de anos anteriores (restos a pagar): R$ 2,897,948,243.94
+Conferência resumo = total (pago): diferença R$ 0.05 · (empenhado): R$ 0.07
 
 Quem mais recebeu:
 
@@ -18,12 +17,12 @@ Quem mais recebeu:
 |:----------------------------------------------------------|---------------:|
 | ('76105543000135', 'MUNICIPIO DE SAO JOSE DOS PINHAIS')   | 863,420,826.43 |
 | ('76208867000107', 'MUNICIPIO DE CASCAVEL')               | 755,099,870.11 |
+| ('00360305000104', 'CAIXA ECONOMICA FEDERAL')             | 680,482,099.26 |
 | ('76206606000140', 'MUNICIPIO DE FOZ DO IGUACU')          | 678,865,142.43 |
-| ('00360305000104', 'CAIXA ECONOMICA FEDERAL')             | 675,579,593.94 |
 | ('76105535000199', 'MUNICIPIO DE ARAUCARIA')              | 663,722,072.06 |
-| ('04368898000106', 'COPEL DISTRIBUICAO S.A.')             | 611,001,635.10 |
-| ('77821841000194', 'PARANA TRIBUNAL DE JUSTICA')          | 519,141,670.49 |
-| ('29979036000140', 'INSTITUTO NACIONAL DO SEGURO SOCIAL') | 518,608,007.75 |
+| ('04368898000106', 'COPEL DISTRIBUICAO S.A.')             | 613,242,348.06 |
+| ('29979036000140', 'INSTITUTO NACIONAL DO SEGURO SOCIAL') | 520,831,132.11 |
+| ('77821841000194', 'PARANA TRIBUNAL DE JUSTICA')          | 519,881,534.39 |
 
 ## 2024
 Arquivos de cidade: 399 · cidades com empenho: 398 · empenhos: 4,942,291 · credores: 83,501
@@ -64,21 +63,20 @@ Quem mais recebeu:
 | ('76017458000115', 'MUNICIPIO DE PARANAGUA')              | 412,762,219.76 |
 
 ## 2026
-Arquivos de cidade: 399 · cidades com empenho: 399 · empenhos: 4,022,213 · credores: 82,744
-Empenhado R$ 79,832,299,559.22 · pagamentos R$ 62,496,107,133.52 − estornos R$ 633,145,125.34 = pago R$ 61,862,962,008.18
-Pagos de empenhos de anos anteriores (restos a pagar): R$ 4,336,861,971.86
-Conferência resumo = total (pago): diferença R$ 0.02 · (empenhado): R$ 0.02
-Falhas: 2026_410210_Despesa.zip: ParseError reference to invalid character number: line 2, column 30575607; 2026_411160_Despesa.zip: ParseError reference to invalid character number: line 2, column 1273806; 2026_411260_Despesa.zip: ParseError reference to invalid character number: line 2, column 11094755; 2026_411360_Despesa.zip: ParseError reference to invalid character number: line 2, column 2330073; 2026_411480_Despesa.zip: ParseError reference to invalid character number: line 2, column 9211207; 2026_411640_Despesa.zip: ParseError reference to invalid character number: line 2, column 6896602; 2026_411770_Despesa.zip: ParseError reference to invalid character number: line 2, column 7278946; 2026_411940_Despesa.zip: ParseError reference to invalid character number: line 2, column 5390; 2026_412382_Despesa.zip: ParseError reference to invalid character number: line 2, column 14234403
+Arquivos de cidade: 399 · cidades com empenho: 399 · empenhos: 4,295,505 · credores: 84,602
+Empenhado R$ 84,189,630,359.95 · pagamentos R$ 66,713,052,751.34 − estornos R$ 730,816,203.46 = pago R$ 65,982,236,547.88
+Pagos de empenhos de anos anteriores (restos a pagar): R$ 4,425,402,998.59
+Conferência resumo = total (pago): diferença R$ 0.01 · (empenhado): R$ 0.00
 
 Quem mais recebeu:
 
 |                                                          |             pago |
 |:---------------------------------------------------------|-----------------:|
-| ('76417005000186', 'MUNICIPIO DE CURITIBA')              | 2,423,718,810.76 |
-| ('61777062000107', 'FUNDO FINANCEIRO - FF-CURITIBA')     | 1,618,603,305.44 |
-| ('61776939000137', 'FUNDO PREVIDENCIÁRIO - FP-CURITIBA') |   799,666,090.93 |
-| ('76105543000135', 'MUNICIPIO DE SAO JOSE DOS PINHAIS')  |   661,648,155.63 |
-| ('00360305000104', 'CAIXA ECONOMICA FEDERAL')            |   641,289,490.18 |
-| ('76208867000107', 'MUNICIPIO DE CASCAVEL')              |   639,094,704.33 |
-| ('76105535000199', 'MUNICIPIO DE ARAUCARIA')             |   498,493,548.90 |
-| ('04368898000106', 'COPEL DISTRIBUICAO S.A.')            |   479,735,088.68 |
+| ('76417005000186', 'MUNICIPIO DE CURITIBA')              | 2,423,722,220.60 |
+| ('61777062000107', 'FUNDO FINANCEIRO - FF-CURITIBA')     | 1,783,540,640.04 |
+| ('61776939000137', 'FUNDO PREVIDENCIÁRIO - FP-CURITIBA') |   871,474,922.50 |
+| ('76105543000135', 'MUNICIPIO DE SAO JOSE DOS PINHAIS')  |   733,055,347.44 |
+| ('00360305000104', 'CAIXA ECONOMICA FEDERAL')            |   669,898,737.87 |
+| ('76208867000107', 'MUNICIPIO DE CASCAVEL')              |   639,095,706.89 |
+| ('76206606000140', 'MUNICIPIO DE FOZ DO IGUACU')         |   524,226,700.02 |
+| ('04368898000106', 'COPEL DISTRIBUICAO S.A.')            |   514,408,345.53 |
