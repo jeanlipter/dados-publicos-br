@@ -85,7 +85,14 @@ for ano, url in PAG.items():
         pk_ = painel(url, ano)
         if not pk_: continue
         k, t = pk_
-        base = api_base(requests.get(f"https://api.powerbi.com/public/routing/cluster/{t}", headers=UA, timeout=60).json()["FixedClusterUri"].rstrip("/"))
+        rr = requests.get(f"https://api.powerbi.com/public/routing/cluster/{t}", headers={**UA, "X-PowerBI-ResourceKey": k}, timeout=60)
+        out.append(f"\n- roteamento {ano}: {rr.status_code} {rr.text[:300]!r}")
+        try:
+            base = api_base(rr.json()["FixedClusterUri"].rstrip("/"))
+        except Exception:
+            base = "https://wabi-brazil-south-api.analysis.windows.net"
+        t2 = requests.get(f"{base}/public/reports/{k}/modelsAndExploration?preferReadOnlySession=true", headers={**UA, "X-PowerBI-ResourceKey": k}, timeout=60)
+        out.append(f"- modelos {ano} em {base}: {t2.status_code} {t2.text[:300]!r}")
         me, mid, ents = esquema(base, k)
         out.append(f"\n## {ano} — modelo {mid} · servidor {base}")
         for e in ents:
