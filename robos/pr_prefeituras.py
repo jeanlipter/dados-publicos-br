@@ -9,12 +9,15 @@ os.makedirs("site_dados/pr", exist_ok=True); os.makedirs("relatorios", exist_ok=
 out = ["# PR — gastos das prefeituras (TCE-PR, Portal Informação para Todos)\n", "Fonte: https://pit.tce.pr.gov.br/Dados/DadosConsulta/Consolidado\n",
        "Regra: valor pago = pagamentos (vlOperacao) − estornos de pagamento. Pagamento ligado ao empenho para saber quem recebeu.\n"]
 def num(x):
-    try: return float(x)
+    try: return round(float(x), 2)
     except Exception: return 0.0
 def linhas(zi, sufixo, tag):
     nome = next((n for n in zi.namelist() if n.endswith(sufixo)), None)
     if not nome: return
-    for _, el in ET.iterparse(zi.open(nome)):
+    dados = zi.read(nome)
+    # alguns arquivos trazem caracteres de controle escritos como &#x1; — inválidos em XML; removidos sem perder o registro
+    dados = re.sub(rb"&#(?:x0*(?:[0-8bBcCeEfF]|1[0-9a-fA-F])|0*(?:[0-8]|1[1-2]|1[4-9]|2[0-9]|3[01]));", b"", dados)
+    for _, el in ET.iterparse(io.BytesIO(dados)):
         if el.tag == tag:
             yield el.attrib
         el.clear()
@@ -57,7 +60,8 @@ for ano in ANOS:
             falhas.append(f"{n}: {type(e).__name__} {str(e)[:100]}")
     g = pd.DataFrame([(*k, v[0], v[1]) for k, v in agg.items()], columns=["ibge", "municipio", "entidade", "credor_id", "credor", "empenhado", "pago"])
     g.to_csv(f"site_dados/pr/pagamentos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
-    pago = tot["pag"] - tot["est"]
+    pago = round(tot["pag"] - tot["est"], 2)
+    g["pago"] = g.pago.round(2); g["empenhado"] = g.empenhado.round(2)
     out.append(f"\n## {ano}\nArquivos de cidade: {len(desp)} · cidades com empenho: {len(cidades)} · empenhos: {nlin:,} · credores: {g.credor_id.nunique():,}")
     out.append(f"Empenhado R$ {tot['emp']:,.2f} · pagamentos R$ {tot['pag']:,.2f} − estornos R$ {tot['est']:,.2f} = pago R$ {pago:,.2f}")
     out.append(f"Pagos de empenhos de anos anteriores (restos a pagar): R$ {tot['sem_emp']:,.2f}")
