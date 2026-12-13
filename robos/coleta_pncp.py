@@ -85,7 +85,7 @@ out = ["# Parte 1.8 — contratos publicados no PNCP\n",
        f"Conferência — contratos que a API diz ter = contratos baixados: confere em {len(feitos) - len(diverg):,} dias; não confere em {len(diverg):,}\n"]
 tot = []
 for f in sorted(os.listdir("site_dados/pncp")):
-    df = pd.read_csv("site_dados/pncp/" + f, sep=";", dtype=str, usecols=["esfera", "uf", "ibge", "valor_global", "emenda", "orgao_cnpj"])
+    df = pd.read_csv("site_dados/pncp/" + f, sep=";", dtype=str, usecols=["esfera", "uf", "ibge", "valor_global", "emenda", "orgao_cnpj", "municipio", "orgao", "fornecedor", "objeto"])
     df["v"] = pd.to_numeric(df.valor_global, errors="coerce")
     tot.append(df.assign(mes=f[10:16]))
 if tot:
