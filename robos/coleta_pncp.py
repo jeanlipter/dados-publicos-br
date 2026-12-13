@@ -94,6 +94,13 @@ if tot:
     out.append("\nPor esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):\n\n" + t.groupby("esfera").v.agg(["size", "sum"]).to_markdown(floatfmt=",.2f"))
     m = t[t.esfera == "M"]
     out.append(f"\nCidades com pelo menos um contrato no PNCP: {m.ibge.nunique():,} de 5.570 · órgãos municipais diferentes: {m.orgao_cnpj.nunique():,}")
+    # valores fora da realidade (provável erro de digitação): prefeitura acima de R$ 1 bi, qualquer contrato acima de R$ 50 bi
+    sus = ((t.esfera == "M") & (t.v > 1e9)) | (t.v > 5e10)
+    t.loc[sus, "suspeito"] = True
+    out.append(f"\nValores suspeitos de erro de digitação: {sus.sum():,} contratos somando R$ {t.v[sus].sum():,.2f}. Sem eles, o total fica R$ {t.v[~sus].sum():,.2f}.")
+    cols = [c for c in ["mes", "uf", "municipio", "orgao", "fornecedor", "objeto", "v"] if c in t.columns]
+    out.append("\nOs 15 maiores (para conferência):\n\n" + t.sort_values("v", ascending=False).head(15)[cols].assign(objeto=lambda x: x.objeto.astype(str).str[:60]).to_markdown(index=False, floatfmt=",.2f"))
+    out.append("\nPor mês (sem os suspeitos):\n\n" + t[~sus].groupby("mes").v.agg(["size", "sum"]).to_markdown(floatfmt=",.2f"))
     out.append("\nPor mês:\n\n" + t.groupby("mes").v.agg(["size", "sum"]).to_markdown(floatfmt=",.2f"))
     pd.Series(sorted(m.ibge.dropna().unique())).to_csv("site_dados/pncp_cidades_que_publicam.csv", index=False, header=["ibge"])
 out.append("\n## Esta rodada\n\n" + "\n".join(log[:40]) + ("\n…" if len(log) > 40 else ""))
