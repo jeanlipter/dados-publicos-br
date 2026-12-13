@@ -49,7 +49,11 @@ for ano in ANOS:
             mun = n.split("_")[1]
             def chave(ide):
                 return emp.get(ide) or (mun, "", "(empenho de ano anterior)", "(empenho de ano anterior)", "(empenho de ano anterior)")
+            for a in linhas(zi, "_EmpenhoLiquidacao.xml", "EmpenhoLiquidacao"):
+                tot["liq"] = tot.get("liq", 0.0) + num(a.get("vlLiquidacaoLiquido"))
             for a in linhas(zi, "_EmpenhoPagamento.xml", "EmpenhoPagamento"):
+                tot["pag_bruto_campo"] = tot.get("pag_bruto_campo", 0.0) + num(a.get("vlPagamentoBruto"))
+                tot["n_pag"] = tot.get("n_pag", 0) + 1
                 v = num(a.get("vlOperacao")); k = chave(a.get("idEmpenho"))
                 if a.get("idEmpenho") not in emp: tot["sem_emp"] += v
                 agg[k][1] += v; tot["pag"] += v
@@ -64,6 +68,7 @@ for ano in ANOS:
     g["pago"] = g.pago.round(2); g["empenhado"] = g.empenhado.round(2)
     out.append(f"\n## {ano}\nArquivos de cidade: {len(desp)} · cidades com empenho: {len(cidades)} · empenhos: {nlin:,} · credores: {g.credor_id.nunique():,}")
     out.append(f"Empenhado R$ {tot['emp']:,.2f} · pagamentos R$ {tot['pag']:,.2f} − estornos R$ {tot['est']:,.2f} = pago R$ {pago:,.2f}")
+    out.append(f"Liquidado (líquido) R$ {tot.get('liq',0):,.2f} · pagamentos: {tot.get('n_pag',0):,} registros · campo vlPagamentoBruto numérico soma R$ {tot.get('pag_bruto_campo',0):,.2f}")
     out.append(f"Pagos de empenhos de anos anteriores (restos a pagar): R$ {tot['sem_emp']:,.2f}")
     out.append(f"Conferência resumo = total (pago): diferença R$ {abs(g.pago.sum() - pago):,.2f} · (empenhado): R$ {abs(g.empenhado.sum() - tot['emp']):,.2f}")
     if falhas: out.append("Falhas: " + "; ".join(falhas[:20]))
