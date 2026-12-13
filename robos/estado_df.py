@@ -1,5 +1,5 @@
 """DF: emendas dos deputados distritais. Junta a execução (valores) com o autor (arquivos de emendas à LOA da CLDF) pelo ano + número da emenda."""
-import io, os, re, requests
+import io, os, re, time, requests
 import pandas as pd
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
 B = "https://dados.cl.df.gov.br/api/3/action/package_search"
@@ -22,8 +22,16 @@ try:
     aut = []
     for r in loa["resources"]:
         m = re.search(r"LOA-(\d{4})-PL-\d+-\d+-EMENDAS", r.get("name", ""), re.I)
-        if not m: continue
-        js = requests.get(r["url"], headers=UA, timeout=300).json()
+        if not m or int(m.group(1)) < 2021: continue
+        js = None
+        for espera in (0, 10, 30, 60):
+            time.sleep(espera)
+            try:
+                js = requests.get(r["url"], headers=UA, timeout=300).json(); break
+            except Exception:
+                pass
+        if js is None:
+            out.append(f"- não baixou {r.get('name')}"); continue
         for e in (js if isinstance(js, list) else []):
             ac = e.get("contaFuncionalProgramaticaDeAcrescimo") or {}
             aut.append({"k": f"{m.group(1)}|{str(e.get('numero')).lstrip('0')}", "autor": e.get("autor"), "fase": e.get("fase"), "situacao": e.get("situacao"),
