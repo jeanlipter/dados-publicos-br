@@ -1,33 +1,42 @@
 # Distrito Federal — emendas dos deputados distritais
 
-Amostra execução:   ANO_EMENDA NR_EMENDA ID_EMENDA                    LEI_EMENDA                     PT                                                                                  NOME_UO
-0       2021  00287.01       926  LOA - 6778/2021(PL1417-2021)  13.126.8203.2557.5223                                                      ARQUIVO PUBLICO DO DISTRITO FEDERAL
-1       2021  00291.01      1020  LOA - 6778/2021(PL1417-2021)  11.126.8207.1471.5909  SECRETARIA DE ESTADO DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RENDA DO DISTRITO FEDERAL
-2       2021  00295.01      1068  LOA - 6778/2021(PL1417-2021)  11.334.6207.2900.7556  SECRETARIA DE ESTADO DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RENDA DO DISTRITO FEDERAL
-3       2021  00238.01       637  LOA - 6778/2021(PL1417-2021)  13.392.6219.9075.0182                  SECRETARIA DE ESTADO DE CULTURA E ECONOMIA CRIATIVA DO DISTRITO FEDERAL
-4       2021  00320.01       646  LOA - 6778/2021(PL1417-2021)  14.243.6211.9078.0046                                              SECRETARIA DE ESTADO DE JUSTIÇA E CIDADANIA
-5       2021  00300.01       647  LOA - 6778/2021(PL1417-2021)  23.695.6207.9085.0025                                      SECRETARIA DE ESTADO DE TURISMO DO DISTRITO FEDERAL
-Amostra LOA:         k          autor                 fase situacao                                                                                                                   objeto                    local  valor_loa
-0  2024|1  Mesa Diretora  Emendas Individuais  Acatada                                                             CONVERSÃO DE LICENÇA PRÊMIO EM PECÚNIA-CLDF-DISTRITO FEDERAL         DISTRITO FEDERAL     500000
-1  2024|2  Mesa Diretora  Emendas Individuais  Acatada  GESTÃO DA INFORMAÇÃO  E DOS SISTEMAS DE TECNOLOGIA DA INFORMAÇÃO-CÂMARA LEGISLATIVA DO DISTRITO FEDERAL- PLANO PILOTO .         DISTRITO FEDERAL   33000000
-2  2024|3  Mesa Diretora  Emendas Individuais  Acatada                             MODERNIZAÇÃO DE SISTEMA DE INFORMAÇÃO-CÂMARA LEGISLATIVA DO DISTRITO FEDERAL- PLANO PILOTO .         DISTRITO FEDERAL   16000000
-3  2024|4  Mesa Diretora  Emendas Individuais  Acatada                                                         REFORMA E BENFEITORIAS NO EDIFÍCIO SEDE DA CLDF-- PLANO PILOTO .  REGIÃO I - PLANO PILOTO    7000000
-4  2024|5  Mesa Diretora  Emendas Individuais  Acatada                            TRANSFERÊNCIA FINANCEIRA A ENTIDADES-CAMARA LEGISLATIVA DO DISTRITO FEDERAL- DISTRITO FEDERAL         DISTRITO FEDERAL     100000
-5  2024|6  Mesa Diretora  Emendas Individuais  Acatada                                                             ADMINISTRAÇÃO DE PESSOAL-CÂMARA LEGISLATIVA-DISTRITO FEDERAL         DISTRITO FEDERAL   53161771
-Execução: 4,604 emendas (anos 2021, 2022, 2023, 2024, 2025) · emendas à LOA com autor: 12,221
-Ligadas ao autor: 0 de 4,604 (0.0%) · valor ligado R$ 0.00 de R$ 2,947,745,898.46
+ERRO:
+```
+3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 312, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 
-Por ano (ligadas / total):
+During handling of the above exception, another exception occurred:
 
-|   ANO_EMENDA |   emendas |   com_autor |          valor |      empenhado |      liquidado |
-|-------------:|----------:|------------:|---------------:|---------------:|---------------:|
-|         2021 |  1,035.00 |        0.00 | 493,750,118.00 | 388,615,231.33 | 321,461,064.94 |
-|         2022 |    937.00 |        0.00 | 433,217,891.00 | 404,846,777.09 | 354,303,955.91 |
-|         2023 |  1,021.00 |        0.00 | 600,775,839.00 | 538,067,731.00 | 431,439,577.80 |
-|         2024 |    877.00 |        0.00 | 701,239,051.46 | 636,379,587.94 | 581,051,438.16 |
-|         2025 |    734.00 |        0.00 | 718,762,999.00 | 485,561,814.96 | 398,579,022.15 |
+Traceback (most recent call last):
+  File "/home/runner/work/cade-a-emenda-dados/cade-a-emenda-dados/robos/estado_df.py", line 26, in <module>
+    js = requests.get(r["url"], headers=UA, timeout=300).json()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 
-Autores com mais valor (ligados):
-
-| autor   | VL_EMENDA   | VL_LIQUIDADO   |
-|---------|-------------|----------------|
+```
