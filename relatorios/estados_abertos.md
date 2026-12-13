@@ -55,31 +55,4 @@ Autores com mais valor:
 | Maria Imaculada Nogueira           |     7,600,000.00 |   0.00 |
 | Paulo Roberto Duarte               |     7,565,000.00 |   0.00 |
 
-## PE
-Fonte: dados.pe.gov.br (Secretaria da Fazenda de PE). Junta as tabelas completas de cada ano e modalidade (direta, PIX etc.).
-Linhas: 2,424 · deputados/autores: 53 · cidades: 186 · beneficiários: 180
-
-| ano                                                                                                                                                                                                                        |   valor_indicado |      empenhado |      liquidado |           pago |
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------:|---------------:|---------------:|---------------:|
-| 2026                                                                                                                                                                                                                       |   435,637,399.00 | 229,782,608.40 | 164,756,519.72 | 126,889,735.60 |
-| Município de Carpina/PE.                                                                                                                                                                                                   |             0.00 |           0.00 |           0.00 |           0.00 |
-| de Ribeirão - inscrito no CNPJ: 11.343.910/0001-93                                                                                                                                                                         |             0.00 |           0.00 |           0.00 |           0.00 |
-| intertravado em diversas vias do município, visando melhorar a                                                                                                                                                             |             0.00 |           0.00 |           0.00 |           0.00 |
-| mobilidade urbana, a trafegabilidade, a acessibilidade e a qualidade de vida da população, proporcionando mais segurança e melhores condições de infraestrutura urbana.                                                    |             0.00 |           0.00 |           0.00 |           0.00 |
-| município de Sertânia.                                                                                                                                                                                                     |             0.00 |           0.00 |           0.00 |           0.00 |
-| viabilizar a pavimentação e o calçamento de vias públicas no Município de Carpina/PE, medida essencial para o desenvolvimento urbano, melhoria da mobilidade e promoção da dignidade da população residente em Carpina/PE. |             0.00 |           0.00 |           0.00 |           0.00 |
-
-Autores com mais valor:
-
-| deputado                |   valor_indicado |         pago |
-|:------------------------|-----------------:|-------------:|
-| Socorro Pimentel        |    15,735,500.00 | 5,129,676.29 |
-| João Paulo              |    11,452,000.00 | 2,843,380.50 |
-| Coronel Alberto Feitosa |    11,297,396.00 | 1,209,708.10 |
-| Pastor Júnior Tércio    |    10,647,000.00 | 2,475,622.40 |
-| Dannilo Godoy           |    10,437,000.00 | 3,492,960.00 |
-| Renato Antunes          |    10,187,000.00 | 1,603,090.67 |
-| Francismar Pontes       |     9,796,997.00 | 1,399,882.40 |
-| Antônio Moraes          |     9,732,506.00 | 5,046,983.00 |
-| Romero Albuquerque      |     9,447,000.00 | 5,947,000.00 |
-| Eriberto Filho          |     9,372,000.00 | 1,338,997.53 |
+## PE: erro ValueError: No objects to concatenate
