@@ -5,25 +5,45 @@ UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
 ANOS = (os.environ.get("ANOS") or "2026 2025 2024 2023").split()
 os.makedirs("site_dados/pe", exist_ok=True); os.makedirs("relatorios", exist_ok=True)
 out = ["# PE — gastos das prefeituras (API do TCE-PE)\n", "Fonte: https://sistemas.tce.pe.gov.br/DadosAbertos/DespesasMunicipais!json\n"]
-def pede(ano, mes):
+from concurrent.futures import ThreadPoolExecutor
+def pede(ano, mes, mun=None):
+    p = {"ANOREFERENCIA": ano}
+    if mes: p["MESREFERENCIA"] = mes
+    if mun: p["CODIGO_MUNICIPIO"] = mun
     for espera in (0, 10, 30, 90):
         time.sleep(espera)
         try:
-            r = requests.get("https://sistemas.tce.pe.gov.br/DadosAbertos/DespesasMunicipais!json", params={"ANOREFERENCIA": ano, "MESREFERENCIA": mes}, headers=UA, timeout=600)
+            r = requests.get("https://sistemas.tce.pe.gov.br/DadosAbertos/DespesasMunicipais!json", params=p, headers=UA, timeout=600)
             js = json.loads(r.content.decode("iso-8859-1"))["resposta"]
             return js
         except Exception as e:
             erro = e
     raise RuntimeError(f"{ano}-{mes}: {erro}")
+# lista de municípios (códigos do TCE-PE)
+mjs = json.loads(requests.get("https://sistemas.tce.pe.gov.br/DadosAbertos/Municipios!json", headers=UA, timeout=300).content.decode("iso-8859-1"))["resposta"]["conteudo"]
+MUNS = sorted({m.get("CODIGO") or m.get("CODIGOSAGRES") for m in mjs if (m.get("CODIGO") or m.get("CODIGOSAGRES"))})
+out.append(f"Municípios na lista do TCE-PE: {len(MUNS)}")
+def baixa_mun(ano, mun):
+    """Ano inteiro de uma cidade; se bater no limite, mês a mês."""
+    try:
+        js = pede(ano, None, mun)
+        if int(js.get("tamanhoResultado") or 0) < int(js.get("limiteResultado") or 100000):
+            return [js], []
+        res, cheio = [], []
+        for mes in range(1, 13):
+            j = pede(ano, mes, mun); res.append(j)
+            if int(j.get("tamanhoResultado") or 0) >= int(j.get("limiteResultado") or 100000): cheio.append(f"{mun}/{mes}")
+        return res, cheio
+    except Exception as e:
+        return [], [f"FALHA {mun}: {e}"]
 for ano in ANOS:
     partes, n, tot, cheios, falhas = [], 0, {"emp": 0.0, "pago": 0.0}, [], []
-    for mes in range(1, 13):
-        try:
-            js = pede(ano, mes)
-        except Exception as e:
-            falhas.append(str(e)); continue
+    with ThreadPoolExecutor(6) as ex:
+        resultados = list(ex.map(lambda m: baixa_mun(ano, m), MUNS))
+    for lista, avisos in resultados:
+      for a in avisos: (falhas if a.startswith("FALHA") else cheios).append(a)
+      for js in lista:
         d = pd.DataFrame(js.get("conteudo") or [])
-        if js.get("tamanhoResultado") == js.get("limiteResultado"): cheios.append(mes)
         if d.empty: continue
         n += len(d)
         for c in ["VALOREMPENHADO", "VALORPAGO"]:
