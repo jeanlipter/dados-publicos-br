@@ -1,0 +1,47 @@
+"""PE: gastos de todas as prefeituras de Pernambuco pela API de dados abertos do TCE-PE (mês a mês)."""
+import os, re, json, time, requests
+import pandas as pd
+UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
+ANOS = (os.environ.get("ANOS") or "2026 2025 2024 2023").split()
+os.makedirs("site_dados/pe", exist_ok=True); os.makedirs("relatorios", exist_ok=True)
+out = ["# PE — gastos das prefeituras (API do TCE-PE)\n", "Fonte: https://sistemas.tce.pe.gov.br/DadosAbertos/DespesasMunicipais!json\n"]
+def pede(ano, mes):
+    for espera in (0, 10, 30, 90):
+        time.sleep(espera)
+        try:
+            r = requests.get("https://sistemas.tce.pe.gov.br/DadosAbertos/DespesasMunicipais!json", params={"ANOREFERENCIA": ano, "MESREFERENCIA": mes}, headers=UA, timeout=600)
+            js = json.loads(r.content.decode("iso-8859-1"))["resposta"]
+            return js
+        except Exception as e:
+            erro = e
+    raise RuntimeError(f"{ano}-{mes}: {erro}")
+for ano in ANOS:
+    partes, n, tot, cheios, falhas = [], 0, {"emp": 0.0, "pago": 0.0}, [], []
+    for mes in range(1, 13):
+        try:
+            js = pede(ano, mes)
+        except Exception as e:
+            falhas.append(str(e)); continue
+        d = pd.DataFrame(js.get("conteudo") or [])
+        if js.get("tamanhoResultado") == js.get("limiteResultado"): cheios.append(mes)
+        if d.empty: continue
+        n += len(d)
+        for c in ["VALOREMPENHADO", "VALORPAGO"]:
+            d[c] = pd.to_numeric(d.get(c), errors="coerce").fillna(0)
+        tot["emp"] += d.VALOREMPENHADO.sum(); tot["pago"] += d.VALORPAGO.sum()
+        doc = d.CPF_CNPJ.astype(str).str.replace(r"\D", "", regex=True)
+        pf = (doc.str.len() == 11) | (d.get("TIPOCREDOR").astype(str) == "1")
+        d.loc[pf, "CPF_CNPJ"] = "CPF oculto"; d.loc[pf, "FORNECEDOR"] = "Pessoa física"
+        partes.append(d.groupby(["CODIGO_MUNICIPIO", "NOMEUNIDADEGESTORA", "CPF_CNPJ", "FORNECEDOR", "FONTERECURSO"], dropna=False)[["VALOREMPENHADO", "VALORPAGO"]].sum())
+    if not partes:
+        out.append(f"\n## {ano}: nada baixado · falhas: {falhas}"); continue
+    g = pd.concat(partes).groupby(level=list(range(5)), dropna=False).sum().reset_index()
+    g.to_csv(f"site_dados/pe/pagamentos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
+    out.append(f"\n## {ano}\nLinhas: {n:,} · cidades: {g.CODIGO_MUNICIPIO.nunique():,} · credores: {g.CPF_CNPJ.nunique():,} · empenhado R$ {tot['emp']:,.2f} · pago R$ {tot['pago']:,.2f}")
+    out.append(f"Conferência — resumo = total: diferença R$ {abs(g.VALORPAGO.sum() - tot['pago']):,.2f}")
+    if cheios: out.append(f"ATENÇÃO: meses que bateram no limite de 100 mil linhas da API (pode faltar dado): {cheios}")
+    if falhas: out.append("Falhas: " + "; ".join(falhas))
+    top = g[g.CPF_CNPJ != "CPF oculto"].groupby(["CPF_CNPJ", "FORNECEDOR"]).VALORPAGO.sum().sort_values(ascending=False).head(8)
+    out.append("\nQuem mais recebeu:\n\n" + top.to_frame("pago").to_markdown(floatfmt=",.2f"))
+open("relatorios/pe_prefeituras.md", "w").write("\n".join(out) + "\n")
+print("\n".join(out)[:8000])
