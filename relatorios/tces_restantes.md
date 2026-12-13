@@ -45,7 +45,7 @@ status 200 · 306,874 bytes
 - https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Carlos%20Cunha%2C%20S%2FN%2C%20Jaracaty%2C%20S%C3%A3o%20Lu%C3%ADs%20-%20MA%2C%2065076-820
 
 ## TO — https://www.tceto.tc.br/
-status 200 · 142,354 bytes
+status 200 · 142,360 bytes
 - https://fonts.googleapis.com/css?family=Open+Sans%3A300%2C400%2C500%2C600%2C700%2C800&#038;display=swap
 - https://www.tceto.tc.br/comunicados/relacao-do-ementario-da-despesa-e-atualizada-para-o-exercicio-de-2024/
 
