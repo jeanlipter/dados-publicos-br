@@ -1,7 +1,7 @@
 """Emendas estaduais dos estados que publicam em dados abertos: ES, MS e PE (MG tem robô próprio).
 Converte tudo para o mesmo formato: uf, ano, deputado, municipio, beneficiario_cnpj, beneficiario, objeto, valor_indicado, empenhado, liquidado, pago, status.
 Saída: site_dados/estados/<UF>_emendas.csv.gz e relatorios/estados_abertos.md"""
-import io, os, re, requests
+import io, os, re, json, requests
 import pandas as pd
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
 os.makedirs("site_dados/estados", exist_ok=True); os.makedirs("relatorios", exist_ok=True)
@@ -85,10 +85,24 @@ try:
     rs = recursos("https://dados.pe.gov.br", "emendasparlamentaresestaduais")
     parts = []
     for r in rs:
-        if not re.search(r"tabela completa", r["name"], re.I) or (r.get("format") or "").upper().strip(".") != "JSON": continue
-        js = requests.get(r["url"], headers=UA, timeout=600).json()
-        if isinstance(js, dict): js = next((v for v in js.values() if isinstance(v, list)), [js])
-        d = pd.json_normalize(js).astype(str)
+        if not re.search(r"tabela completa", r["name"], re.I): continue
+        c = requests.get(r["url"], headers=UA, timeout=600).content
+        d = pd.DataFrame()
+        if (r.get("format") or "").upper().strip(".") == "JSON" or r["url"].lower().endswith(".json"):
+            js = json.loads(c.decode("utf-8", "replace"))
+            if isinstance(js, dict): js = next((v for v in js.values() if isinstance(v, list)), [js])
+            d = pd.json_normalize(js).astype(str)
+        else:
+            for enc in ("utf-8-sig", "latin-1"):
+                for sep in (";", ","):
+                    try:
+                        t = pd.read_csv(io.BytesIO(c), sep=sep, dtype=str, encoding=enc, engine="python", quotechar='"', on_bad_lines="skip")
+                        a = col(t, r"^ano$")
+                        if a and t[a].astype(str).str.fullmatch(r"20\d\d").mean() > 0.9: d = t; break
+                    except Exception: pass
+                if not d.empty: break
+        out.append(f"- PE arquivo '{r['name']}' ({r.get('format')}): {len(d):,} linhas lidas")
+        if d.empty: continue
         if d.empty: continue
         parts.append(padrao("PE", d, None, {"ano": col(d, r"^ano$"), "deputado": col(d, r"^autor$"), "municipio": col(d, r"^municipio$"),
                      "benef": col(d, r"^beneficiario$", r"^nome_credor$"), "objeto": col(d, r"^objeto$"), "orgao": col(d, r"^nome_ug$"),
