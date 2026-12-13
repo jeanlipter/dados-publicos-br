@@ -1,51 +1,150 @@
-# PR — Download de Dados (PIT)
+# PR — estrutura do arquivo 2025
 
+tamanho 1,404,379,283
+membros 3591; primeiros:
+2025_410010_Combustivel.zip
+2025_410010_Contrato.zip
+2025_410010_Convenio.zip
+2025_410010_Despesa.zip
+2025_410010_Diarias.zip
+2025_410010_Licitacao.zip
+2025_410010_Obra.zip
+2025_410010_Receita.zip
+2025_410010_Relacionamentos.zip
+2025_410020_Combustivel.zip
+2025_410020_Contrato.zip
+2025_410020_Convenio.zip
+2025_410020_Despesa.zip
+2025_410020_Diarias.zip
+2025_410020_Licitacao.zip
+2025_410020_Obra.zip
+2025_410020_Receita.zip
+2025_410020_Relacionamentos.zip
+2025_410030_Combustivel.zip
+2025_410030_Contrato.zip
+2025_410030_Convenio.zip
+2025_410030_Despesa.zip
+2025_410030_Diarias.zip
+2025_410030_Licitacao.zip
+2025_410030_Obra.zip
+2025_410030_Receita.zip
+2025_410030_Relacionamentos.zip
+2025_410040_Combustivel.zip
+2025_410040_Contrato.zip
+2025_410040_Convenio.zip
 
-## https://pit.tce.pr.gov.br/Dados/DadosConsulta/Consolidado → 200 28,200
-- /Dados/DadosConsulta/Consolidado
-- /Dados/DadosConsulta/Consulta
-- /Scripts/AreaDados?v=2LPMANy-r1rsziVbJaEnYpviLqjGKS3GEoB74kqGnfQ1
-- https://pit.tce.pr.gov.br/Arquivos/2013_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2014_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2015_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2016_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2017_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2018_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2019_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2020_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2021_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2022_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2023_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2024_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2025_PIT_TodosArquivos.zip
-- https://pit.tce.pr.gov.br/Arquivos/2026_PIT_TodosArquivos.zip
+temas: [('410010_Combustivel', 1), ('410010_Contrato', 1), ('410010_Convenio', 1), ('410010_Despesa', 1), ('410010_Diarias', 1), ('410010_Licitacao', 1), ('410010_Obra', 1), ('410010_Receita', 1), ('410010_Relacionamentos', 1), ('410020_Combustivel', 1), ('410020_Contrato', 1), ('410020_Convenio', 1), ('410020_Despesa', 1), ('410020_Diarias', 1), ('410020_Licitacao', 1), ('410020_Obra', 1), ('410020_Receita', 1), ('410020_Relacionamentos', 1), ('410030_Combustivel', 1), ('410030_Contrato', 1), ('410030_Convenio', 1), ('410030_Despesa', 1), ('410030_Diarias', 1), ('410030_Licitacao', 1), ('410030_Obra', 1), ('410030_Receita', 1), ('410030_Relacionamentos', 1), ('410040_Combustivel', 1), ('410040_Contrato', 1), ('410040_Convenio', 1), ('410040_Despesa', 1), ('410040_Diarias', 1), ('410040_Licitacao', 1), ('410040_Obra', 1), ('410040_Receita', 1), ('410040_Relacionamentos', 1), ('410045_Combustivel', 1), ('410045_Contrato', 1), ('410045_Convenio', 1), ('410045_Despesa', 1)]
 
-Trechos com ano:
-2026
-https://pit.tce.pr.gov.br/Arquivos/2023_PIT_TodosArquivos.zip
-https://pit.tce.pr.gov.br/Arquivos/2024_PIT_TodosArquivos.zip
-v2024.4.19.0
-https://pit.tce.pr.gov.br/Arquivos/2025_PIT_TodosArquivos.zip
-2024
-2025
-https://pit.tce.pr.gov.br/Arquivos/2026_PIT_TodosArquivos.zip
-2023
+## 2025_410010_Despesa.zip: ['2025_410010_Empenho.xml', '2025_410010_EmpenhoLiquidacao.xml', '2025_410010_EmpenhoLiquidacaoDocumentoFiscal.xml', '2025_410010_EmpenhoLiquidacaoEstorno.xml', '2025_410010_EmpenhoPagamento.xml', '2025_410010_EmpenhoPagamentoEstorno.xml']
 
-## https://servicos.tce.pr.gov.br/TCEPR/Tribunal/Relacon/Dados/DadosConsulta/Consolidado → 503 583
+### 2025_410010_Empenho.xml (11,475,790)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><Empenho cdIBGE="410010" nmMunicipio="ABATIÁ" idPessoa="15308" nmEntidade="SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA E ESGOTO DE ABATIÁ" idEmpenho="145296898" nrEmpenho="1" nrAnoEmpenho="2025" idOrigemEmpenho="15308" nmOrigemEmpenho="SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA E ESGOTO DE ABATIÁ" vlEmpenho="0.85" dtEmpenho="2025-01-06T00:00:00" sgDocCredor="CNPJ        " nrDocCredor="00000000169854" nmCredor="BANCO DO BRASIL SA" cdFontePadrao="001  " dsFontePadrao="Recursos do Tesouro (Descentralizados)" cdFonteReceita="001  " dsFonteReceita="Recursos descentralizados - Administração Indireta" dsFontePlanoPadraoFonte="Recursos do Tesouro (Descentralizados)" cdOrigemFonte="01" dsOrigemFonte="Recursos Ordinários / Livres" cdAplicacaoFonte="07" dsAplicacaoFonte="Recursos de Livre Movimentação" cdDesdobramentoFonte="00" dsDesdobramentoFonte="Detalhamento a Classificar" cdDetalhamentoFonte="00" dsDetalhamentoFonte="Título a Classificar" cdGrupoFonte="1" dsGrupoFonte="Recursos do Exercício Corrente" cdCategoriaEconomica="3" cdGrupoNatureza="3" cdModalidade="90" cdElemento="39" cdDesdobramento="81" cdDetalhamento="00" nrAnoAplicacao="2025" dsDesdobramento="SERVIÇOS BANCÁRIOS" cdUnidade="001" nmUnidade="COORDENAÇÃO DOS SERVICOS ADMINISTRATIVOS" cdOrgao="01" nmOrgao="SAMAE- SERVICO AUTONOMO MUNICIPAL DE AGUA E ESGOTO" cdFuncao="17" dsFuncao="Saneamento" cdSubFuncao="122" dsSubFuncao="Administração Geral" cdPrograma="0001" cdProjet
+```
 
+### 2025_410010_EmpenhoLiquidacao.xml (3,915,349)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacao idLiquidacao="274467680" idEmpenho="145296898" idPessoa="15308" idOrigemLiquidacao="15308" nrLiquidacao="1" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-06T00:00:00" nrDocLiquidante="***.627.***-**" nmLiquidante="RAFAEL PEIXOTO MARTINS                                      " vlLiquidacaoBruto="0.85" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="0.85" DataEnvioParaTCE="2025-02-14" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010"/><EmpenhoLiquidacao idLiquidacao="274467681" idEmpenho="145296899" idPessoa="15308" idOrigemLiquidacao="15308" nrLiquidacao="2" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-14T00:00:00" nrDocLiquidante="***.627.***-**" nmLiquidante="RAFAEL PEIXOTO MARTINS                                      " vlLiquidacaoBruto="2109.35" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="2109.35" DataEnvioParaTCE="2025-02-14" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010"/><EmpenhoLiquidacao idLiquidacao="274467682" idEmpenho="145296900" idPessoa="15308" idOrigemLiquidacao="15308" nrLiquidacao="3" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-14T00:00:00" nrDocLiquidante="***.627.***-**" nmLiquidante="RAFAEL PEIXOTO MARTINS                                      " vlLiquidacaoBruto="891.25" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="891.25" DataEnvioParaTCE="2025-02-14" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2
+```
 
-Trechos com ano:
+### 2025_410010_EmpenhoLiquidacaoDocumentoFiscal.xml (3,412,989)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacaoDocumentoFiscal idPessoa="15308" idDocumentoFiscalLiquidacao="319210477" idLiquidacao="274467680" dsTipoDocumentoFiscal="Aviso de Débito" nrDocumento="830061200167133" idTipoSerieDocFiscal="99" dsTipoSerieDocFiscal="Outras Séries" dtDocumento="2025-01-06T00:00:00" vlDocumento="0.85" DataEnvioParaTCE="2025-02-14" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="15308" idDocumentoFiscalLiquidacao="319210478" idLiquidacao="274467681" dsTipoDocumentoFiscal="Nota Fiscal Eletrônica" nrDocumento="112" idTipoSerieDocFiscal="99" dsTipoSerieDocFiscal="Outras Séries" dtDocumento="2025-01-06T00:00:00" vlDocumento="2109.35" DataEnvioParaTCE="2025-02-14" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="15308" idDocumentoFiscalLiquidacao="319210479" idLiquidacao="274467682" dsTipoDocumentoFiscal="RPA – Serviços" nrDocumento="01/2025" idTipoSerieDocFiscal="99" dsTipoSerieDocFiscal="Outras Séries" dtDocumento="2025-01-14T00:00:00" vlDocumento="891.25" DataEnvioParaTCE="2025-02-14" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="15308" idDocumentoFiscalLiquidacao="319210480" idLiquidacao="274467683" dsTipoDocumentoFisc
+```
 
+### 2025_410010_EmpenhoLiquidacaoEstorno.xml (27,806)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="6958557" idPessoa="12175" nrEstorno="1" nrAnoEstorno="2025" idLiquidacao="276507915" dtEstorno="2025-01-03T00:00:00" vlEstorno="213.38" idEmpenho="146574312" DataEnvioParaTCE="2025-03-17" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="6958558" idPessoa="12175" nrEstorno="2" nrAnoEstorno="2025" idLiquidacao="276507983" dtEstorno="2025-01-15T00:00:00" vlEstorno="12050.20" idEmpenho="146574301" DataEnvioParaTCE="2025-03-17" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="6958559" idPessoa="12175" nrEstorno="3" nrAnoEstorno="2025" idLiquidacao="276508032" dtEstorno="2025-01-20T00:00:00" vlEstorno="734.19" idEmpenho="146574464" DataEnvioParaTCE="2025-03-17" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="6958560" idPessoa="12175" nrEstorno="4" nrAnoEstorno="2025" idLiquidacao="276508038" dtEstorno="2025-01-21T00:00:00" vlEstorno="797.90" idEmpenho="144483467" DataEnvioParaTCE="2025-03-17" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="6958561" idPessoa="12175" nrEstorn
+```
 
-## https://pit.tce.pr.gov.br/Dados/DadosConsulta/Consulta → 200 57,369
-- /Dados/DadosConsulta/Consolidado
-- /Dados/DadosConsulta/Consulta
-- /Scripts/AreaDados?v=2LPMANy-r1rsziVbJaEnYpviLqjGKS3GEoB74kqGnfQ1
-- http://www1.tce.pr.gov.br/conteudo/dados-abertos-tce-pr/318571/area/54
+### 2025_410010_EmpenhoPagamento.xml (3,619,131)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoPagamento idPagamento="486853191" idEmpenho="145296898" idPessoa="15308" nrPagamento="1" nrAnoPagamento="2025" dtOperacao="2025-01-06T00:00:00" vlOperacao="0.85" idLiquidacao="274467680" nrDocResponsavel="***.627.***-**" nmResponsavel="RAFAEL PEIXOTO MARTINS                                      " vlPagamentoBruto="BANCO" cdIBGE="0.85" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="486853192" idEmpenho="145296899" idPessoa="15308" nrPagamento="2" nrAnoPagamento="2025" dtOperacao="2025-01-14T00:00:00" vlOperacao="2109.35" idLiquidacao="274467681" nrDocResponsavel="***.627.***-**" nmResponsavel="RAFAEL PEIXOTO MARTINS                                      " vlPagamentoBruto="BANCO" cdIBGE="2109.35" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="486853193" idEmpenho="145296900" idPessoa="15308" nrPagamento="3" nrAnoPagamento="2025" dtOperacao="2025-01-14T00:00:00" vlOperacao="891.25" idLiquidacao="274467682" nrDocResponsavel="***.627.***-**" nmResponsavel="RAFAEL PEIXOTO MARTINS                                      " vlPagamentoBruto="BANCO" cdIBGE="891.25" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="486853194" idEmpenho="145296901" idPessoa="15308" nrPagamento="4" nrAnoPagamento="2025" dtOperacao="2025-01-14T00:00:00" vlOperacao="358.75" idLiquidacao="274467683" nrDocResponsavel="***.627.***-**" nmResponsavel="RAFAEL PEIXOTO MARTINS                                      " vlPagamentoBruto="BANCO" c
+```
 
-Trechos com ano:
-2026
-v2024.4.19.0
-2024
-2025
-2023
+### 2025_410010_EmpenhoPagamentoEstorno.xml (32,525)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoPagamentoEstorno idEstornoPagamento="8330945" idPessoa="12175" nrEstorno="1" nrAnoEstorno="2025" idPagamento="490818080" idLiquidacao="276508158" idEmpenho="146574495" dtEstorno="2025-01-31T00:00:00" vlEstorno="19.56" DataEnvioParaTCE="2025-03-17" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8330946" idPessoa="12175" nrEstorno="2" nrAnoEstorno="2025" idPagamento="490818040" idLiquidacao="276508042" idEmpenho="146574389" dtEstorno="2025-01-31T00:00:00" vlEstorno="752.09" DataEnvioParaTCE="2025-03-17" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8374804" idPessoa="12175" nrEstorno="3" nrAnoEstorno="2025" idPagamento="490818320" idLiquidacao="276508046" idEmpenho="144483467" dtEstorno="2025-02-21T00:00:00" vlEstorno="6.68" DataEnvioParaTCE="2025-03-17" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8374805" idPessoa="12175" nrEstorno="4" nrAnoEstorno="2025" idPagamento="490818043" idLiquidacao="276508046" idEmpenho="144483467" dtEstorno="2025-02-21T00:00:00" vlEstorno="549.82" DataEnvioParaTCE="2025-03-17" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410010" nrAnoLiquidacao="2025"
+```
+
+## 2025_410020_Despesa.zip: ['2025_410020_Empenho.xml', '2025_410020_EmpenhoLiquidacao.xml', '2025_410020_EmpenhoLiquidacaoDocumentoFiscal.xml', '2025_410020_EmpenhoLiquidacaoEstorno.xml', '2025_410020_EmpenhoPagamento.xml', '2025_410020_EmpenhoPagamentoEstorno.xml']
+
+### 2025_410020_Empenho.xml (11,779,052)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><Empenho cdIBGE="410020" nmMunicipio="ADRIANÓPOLIS" idPessoa="140981" nmEntidade="INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE ADRIANÓPOLIS" idEmpenho="145220844" nrEmpenho="1" nrAnoEmpenho="2025" idOrigemEmpenho="140981" nmOrigemEmpenho="INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE ADRIANÓPOLIS" vlEmpenho="250.00" dtEmpenho="2025-01-02T00:00:00" sgDocCredor="CNPJ        " nrDocCredor="04240760000127" nmCredor="EDNEI DIAS PENICHE - ME" cdFontePadrao="100  " dsFontePadrao="Reservas de Sobras da Taxa de Administração do RPPS" cdFonteReceita="100  " dsFonteReceita="Recurso nao utilizado" dsFontePlanoPadraoFonte="Recursos Vinculados ao RPPS - Taxa de Administração / Reserva de Sobras da Taxa de Administração do RPPS" cdOrigemFonte="08" dsOrigemFonte="Regime Próprio de Previdência" cdAplicacaoFonte="03" dsAplicacaoFonte="Previdência" cdDesdobramentoFonte="00" dsDesdobramentoFonte="Detalhamento a Classificar" cdDetalhamentoFonte="00" dsDetalhamentoFonte="Título a Classificar" cdGrupoFonte="1" dsGrupoFonte="Recursos do Exercício Corrente" cdCategoriaEconomica="3" cdGrupoNatureza="3" cdModalidade="90" cdElemento="39" cdDesdobramento="05" cdDetalhamento="00" nrAnoAplicacao="2025" dsDesdobramento="SERVIÇOS TÉCNICOS PROFISSIONAIS" cdUnidade="001" nmUnidade="ADRIPREV" cdOrgao="12" nmOrgao="ADRIPREV" cdFuncao="09" dsFuncao="Previdência Social" cdSubFuncao="272" dsSubFuncao="Previdência do Regime Estatutário" cdPrograma="0038" cdProje
+```
+
+### 2025_410020_EmpenhoLiquidacao.xml (2,873,941)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacao idLiquidacao="274330458" idEmpenho="145220844" idPessoa="140981" idOrigemLiquidacao="140981" nrLiquidacao="1" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-02T00:00:00" nrDocLiquidante="***.171.***-**" nmLiquidante="MARCIA CRISTINA MOTTIN SANTOS                               " vlLiquidacaoBruto="250.00" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="250.00" DataEnvioParaTCE="2025-02-13" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020"/><EmpenhoLiquidacao idLiquidacao="274330459" idEmpenho="145220845" idPessoa="140981" idOrigemLiquidacao="140981" nrLiquidacao="2" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-15T00:00:00" nrDocLiquidante="***.171.***-**" nmLiquidante="MARCIA CRISTINA MOTTIN SANTOS                               " vlLiquidacaoBruto="819.00" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="819.00" DataEnvioParaTCE="2025-02-13" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020"/><EmpenhoLiquidacao idLiquidacao="274330460" idEmpenho="145220846" idPessoa="140981" idOrigemLiquidacao="140981" nrLiquidacao="3" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-29T00:00:00" nrDocLiquidante="***.171.***-**" nmLiquidante="MARCIA CRISTINA MOTTIN SANTOS                               " vlLiquidacaoBruto="9819.32" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="9819.32" DataEnvioParaTCE="2025-02-13" ultimoEnvioSIMAMNesteExercicio="2025/13" DataRef
+```
+
+### 2025_410020_EmpenhoLiquidacaoDocumentoFiscal.xml (2,477,652)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacaoDocumentoFiscal idPessoa="140981" idDocumentoFiscalLiquidacao="319056464" idLiquidacao="274330458" dsTipoDocumentoFiscal="Nota Fiscal" nrDocumento="1965" idTipoSerieDocFiscal="1" dsTipoSerieDocFiscal="D-1" dtDocumento="2025-01-02T00:00:00" vlDocumento="250.00" DataEnvioParaTCE="2025-02-13" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="140981" idDocumentoFiscalLiquidacao="319056465" idLiquidacao="274330459" dsTipoDocumentoFiscal="Nota Fiscal" nrDocumento="22042" idTipoSerieDocFiscal="1" dsTipoSerieDocFiscal="D-1" dtDocumento="2025-01-15T00:00:00" vlDocumento="819.00" DataEnvioParaTCE="2025-02-13" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="140981" idDocumentoFiscalLiquidacao="319056466" idLiquidacao="274330460" dsTipoDocumentoFiscal="Folha de Pagamento" nrDocumento="0000" idTipoSerieDocFiscal="1" dsTipoSerieDocFiscal="D-1" dtDocumento="2025-01-29T00:00:00" vlDocumento="9819.32" DataEnvioParaTCE="2025-02-13" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="140981" idDocumentoFiscalLiquidacao="319056467" idLiquidacao="274330461" dsTipoDocumentoFiscal="Folha de Pagamento" nrDocumento="0" idTipoSerieDocFisc
+```
+
+### 2025_410020_EmpenhoLiquidacaoEstorno.xml (14,148)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="6991628" idPessoa="9685" nrEstorno="1" nrAnoEstorno="2025" idLiquidacao="278487484" dtEstorno="2025-03-31T00:00:00" vlEstorno="3.00" idEmpenho="148127528" DataEnvioParaTCE="2025-04-04" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7053414" idPessoa="140981" nrEstorno="1" nrAnoEstorno="2025" idLiquidacao="276906213" dtEstorno="2025-04-01T00:00:00" vlEstorno="5149.49" idEmpenho="146959954" DataEnvioParaTCE="2025-03-20" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7073852" idPessoa="9685" nrEstorno="2" nrAnoEstorno="2025" idLiquidacao="283685107" dtEstorno="2025-05-23T00:00:00" vlEstorno="0.02" idEmpenho="151699529" DataEnvioParaTCE="2025-06-03" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7144408" idPessoa="12176" nrEstorno="1" nrAnoEstorno="2025" idLiquidacao="288090966" dtEstorno="2025-04-30T00:00:00" vlEstorno="2327.14" idEmpenho="153733398" DataEnvioParaTCE="2025-07-23" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7154584" idPessoa="12176" nrEstorno="2"
+```
+
+### 2025_410020_EmpenhoPagamento.xml (2,372,554)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoPagamento idPagamento="486623380" idEmpenho="145220844" idPessoa="140981" nrPagamento="1" nrAnoPagamento="2025" dtOperacao="2025-01-29T00:00:00" vlOperacao="250.00" idLiquidacao="274330458" nrDocResponsavel="***.171.***-**" nmResponsavel="MARCIA CRISTINA MOTTIN SANTOS                               " vlPagamentoBruto="BANCO" cdIBGE="250.00" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="486623381" idEmpenho="145220845" idPessoa="140981" nrPagamento="2" nrAnoPagamento="2025" dtOperacao="2025-01-29T00:00:00" vlOperacao="819.00" idLiquidacao="274330459" nrDocResponsavel="***.171.***-**" nmResponsavel="MARCIA CRISTINA MOTTIN SANTOS                               " vlPagamentoBruto="BANCO" cdIBGE="819.00" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="486623382" idEmpenho="145220846" idPessoa="140981" nrPagamento="3" nrAnoPagamento="2025" dtOperacao="2025-01-29T00:00:00" vlOperacao="5956.93" idLiquidacao="274330460" nrDocResponsavel="***.171.***-**" nmResponsavel="MARCIA CRISTINA MOTTIN SANTOS                               " vlPagamentoBruto="BANCO" cdIBGE="5956.93" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="486623383" idEmpenho="145220846" idPessoa="140981" nrPagamento="3" nrAnoPagamento="2025" dtOperacao="2025-01-29T00:00:00" vlOperacao="3862.39" idLiquidacao="274330460" nrDocResponsavel="***.171.***-**" nmResponsavel="MARCIA CRISTINA MOTTIN SANTOS                               " vlPagamentoBruto=
+```
+
+### 2025_410020_EmpenhoPagamentoEstorno.xml (14,691)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoPagamentoEstorno idEstornoPagamento="8363891" idPessoa="9685" nrEstorno="1" nrAnoEstorno="2025" idPagamento="494259613" idLiquidacao="278487484" idEmpenho="148127528" dtEstorno="2025-03-31T00:00:00" vlEstorno="3.00" DataEnvioParaTCE="2025-04-04" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8446955" idPessoa="140981" nrEstorno="1" nrAnoEstorno="2025" idPagamento="491716504" idLiquidacao="276906213" idEmpenho="146959954" dtEstorno="2025-04-01T00:00:00" vlEstorno="5149.49" DataEnvioParaTCE="2025-03-20" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8477660" idPessoa="9685" nrEstorno="2" nrAnoEstorno="2025" idPagamento="503302264" idLiquidacao="283685107" idEmpenho="151699529" dtEstorno="2025-05-23T00:00:00" vlEstorno="0.02" DataEnvioParaTCE="2025-06-03" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8563522" idPessoa="12176" nrEstorno="1" nrAnoEstorno="2025" idPagamento="510014269" idLiquidacao="287824195" idEmpenho="153733408" dtEstorno="2025-03-31T00:00:00" vlEstorno="25.38" DataEnvioParaTCE="2025-07-21" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410020" nrAnoLiquidacao="2025"/>
+```
+
+## 2025_410030_Despesa.zip: ['2025_410030_Empenho.xml', '2025_410030_EmpenhoLiquidacao.xml', '2025_410030_EmpenhoLiquidacaoDocumentoFiscal.xml', '2025_410030_EmpenhoLiquidacaoEstorno.xml', '2025_410030_EmpenhoPagamento.xml', '2025_410030_EmpenhoPagamentoEstorno.xml']
+
+### 2025_410030_Empenho.xml (18,232,979)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><Empenho cdIBGE="410030" nmMunicipio="AGUDOS DO SUL" idPessoa="9686" nmEntidade="CÂMARA MUNICIPAL DE AGUDOS DO SUL" idEmpenho="146399697" nrEmpenho="1" nrAnoEmpenho="2025" idOrigemEmpenho="9686" nmOrigemEmpenho="CÂMARA MUNICIPAL DE AGUDOS DO SUL" vlEmpenho="2218.80" dtEmpenho="2025-01-06T00:00:00" sgDocCredor="CNPJ        " nrDocCredor="32054193000150" nmCredor="INNON - OPERADORA DE SERVICOS MULTIMIDIA  LTDA" cdFontePadrao="001  " dsFontePadrao="Recursos do Tesouro (Descentralizados)" cdFonteReceita="001  " dsFonteReceita="Recursos do Tesouro (Descentralizados)" dsFontePlanoPadraoFonte="Recursos do Tesouro (Descentralizados)" cdOrigemFonte="01" dsOrigemFonte="Recursos Ordinários / Livres" cdAplicacaoFonte="07" dsAplicacaoFonte="Recursos de Livre Movimentação" cdDesdobramentoFonte="00" dsDesdobramentoFonte="Detalhamento a Classificar" cdDetalhamentoFonte="00" dsDetalhamentoFonte="Título a Classificar" cdGrupoFonte="1" dsGrupoFonte="Recursos do Exercício Corrente" cdCategoriaEconomica="3" cdGrupoNatureza="3" cdModalidade="90" cdElemento="40" cdDesdobramento="97" cdDetalhamento="00" nrAnoAplicacao="2025" dsDesdobramento="DESPESAS DE TELEPROCESSAMENTO" cdUnidade="001" nmUnidade="CAMARA MUNICIPAL" cdOrgao="01" nmOrgao="LEGISLATIVO MUNICIPAL" cdFuncao="01" dsFuncao="Legislativa" cdSubFuncao="031" dsSubFuncao="Ação Legislativa" cdPrograma="0001" cdProjetoAtividade="2001" dsProjetoAtividade="MANUTENÇÃO DO PODER LEGISLATIVO" 
+```
+
+### 2025_410030_EmpenhoLiquidacao.xml (4,374,269)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacao idLiquidacao="276180992" idEmpenho="146399697" idPessoa="9686" idOrigemLiquidacao="9686" nrLiquidacao="1" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-06T00:00:00" nrDocLiquidante="***.752.***-**" nmLiquidante="JAKSON PEREIRA DOS SANTOS                                   " vlLiquidacaoBruto="2218.80" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="2218.80" DataEnvioParaTCE="2025-03-12" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030"/><EmpenhoLiquidacao idLiquidacao="276180993" idEmpenho="146399698" idPessoa="9686" idOrigemLiquidacao="9686" nrLiquidacao="2" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-07T00:00:00" nrDocLiquidante="***.752.***-**" nmLiquidante="JAKSON PEREIRA DOS SANTOS                                   " vlLiquidacaoBruto="684.59" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="684.59" DataEnvioParaTCE="2025-03-12" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030"/><EmpenhoLiquidacao idLiquidacao="276180994" idEmpenho="146399699" idPessoa="9686" idOrigemLiquidacao="9686" nrLiquidacao="3" nrAnoLiquidacao="2025" dtLiquidacao="2025-01-16T00:00:00" nrDocLiquidante="***.752.***-**" nmLiquidante="JAKSON PEREIRA DOS SANTOS                                   " vlLiquidacaoBruto="2104.00" vlLiquidacaoEstornado="0.00" vlLiquidacaoLiquido="2104.00" DataEnvioParaTCE="2025-03-12" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2
+```
+
+### 2025_410030_EmpenhoLiquidacaoDocumentoFiscal.xml (4,623,732)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacaoDocumentoFiscal idPessoa="9686" idDocumentoFiscalLiquidacao="321163165" idLiquidacao="276180992" dsTipoDocumentoFiscal="Fatura Telefônica" nrDocumento="21346" idTipoSerieDocFiscal="99" dsTipoSerieDocFiscal="Outras Séries" dtDocumento="2025-01-06T00:00:00" vlDocumento="2218.80" DataEnvioParaTCE="2025-03-12" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="9686" idDocumentoFiscalLiquidacao="321163166" idLiquidacao="276180993" dsTipoDocumentoFiscal="Fatura de Energia Elétrica" nrDocumento="012025" idTipoSerieDocFiscal="99" dsTipoSerieDocFiscal="Outras Séries" dtDocumento="2025-01-07T00:00:00" vlDocumento="684.59" DataEnvioParaTCE="2025-03-12" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="9686" idDocumentoFiscalLiquidacao="321163167" idLiquidacao="276180994" dsTipoDocumentoFiscal="Nota Fiscal Eletrônica" nrDocumento="009" idTipoSerieDocFiscal="11" dsTipoSerieDocFiscal="1" dtDocumento="2025-01-16T00:00:00" vlDocumento="2104.00" DataEnvioParaTCE="2025-03-12" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoDocumentoFiscal idPessoa="9686" idDocumentoFiscalLiquidacao="321163168" idLiquidacao="276180995" dsTipoDocumentoFiscal="Nota Fisc
+```
+
+### 2025_410030_EmpenhoLiquidacaoEstorno.xml (44,487)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7010457" idPessoa="12177" nrEstorno="2" nrAnoEstorno="2025" idLiquidacao="279783906" dtEstorno="2025-02-06T00:00:00" vlEstorno="0.70" idEmpenho="148975859" DataEnvioParaTCE="2025-04-19" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7010458" idPessoa="12177" nrEstorno="3" nrAnoEstorno="2025" idLiquidacao="279586922" dtEstorno="2025-02-10T00:00:00" vlEstorno="56300.00" idEmpenho="148975255" DataEnvioParaTCE="2025-04-16" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7010460" idPessoa="12177" nrEstorno="5" nrAnoEstorno="2025" idLiquidacao="279586877" dtEstorno="2025-02-24T00:00:00" vlEstorno="0.03" idEmpenho="148975268" DataEnvioParaTCE="2025-04-16" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7010463" idPessoa="12177" nrEstorno="8" nrAnoEstorno="2025" idLiquidacao="279587242" dtEstorno="2025-02-28T00:00:00" vlEstorno="3377.34" idEmpenho="148975523" DataEnvioParaTCE="2025-04-16" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoLiquidacaoEstorno idEstornoLiquidacao="7079905" idPessoa="12177" nrEstorno="
+```
+
+### 2025_410030_EmpenhoPagamento.xml (4,484,875)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoPagamento idPagamento="490246683" idEmpenho="146399711" idPessoa="9686" nrPagamento="1" nrAnoPagamento="2025" dtOperacao="2025-01-21T00:00:00" vlOperacao="2605.00" idLiquidacao="276181006" nrDocResponsavel="***.556.***-**" nmResponsavel="KATINERI ALVES GUERREIRO                                    " vlPagamentoBruto="BANCO" cdIBGE="2605.00" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="490246684" idEmpenho="146399704" idPessoa="9686" nrPagamento="2" nrAnoPagamento="2025" dtOperacao="2025-01-21T00:00:00" vlOperacao="2400.00" idLiquidacao="276180998" nrDocResponsavel="***.556.***-**" nmResponsavel="KATINERI ALVES GUERREIRO                                    " vlPagamentoBruto="BANCO" cdIBGE="2400.00" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="490246685" idEmpenho="146399706" idPessoa="9686" nrPagamento="3" nrAnoPagamento="2025" dtOperacao="2025-01-21T00:00:00" vlOperacao="3468.80" idLiquidacao="276181000" nrDocResponsavel="***.556.***-**" nmResponsavel="KATINERI ALVES GUERREIRO                                    " vlPagamentoBruto="BANCO" cdIBGE="3468.80" nrAnoLiquidacao="0.00"/><EmpenhoPagamento idPagamento="490246686" idEmpenho="146399706" idPessoa="9686" nrPagamento="3" nrAnoPagamento="2025" dtOperacao="2025-01-21T00:00:00" vlOperacao="176.38" idLiquidacao="276181000" nrDocResponsavel="***.556.***-**" nmResponsavel="KATINERI ALVES GUERREIRO                                    " vlPagamentoBruto="CAIX
+```
+
+### 2025_410030_EmpenhoPagamentoEstorno.xml (12,468)
+```
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root><EmpenhoPagamentoEstorno idEstornoPagamento="8486138" idPessoa="12177" nrEstorno="2" nrAnoEstorno="2025" idPagamento="500013899" idLiquidacao="279783905" idEmpenho="136975765" dtEstorno="2025-04-08T00:00:00" vlEstorno="362.91" DataEnvioParaTCE="2025-04-19" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8486139" idPessoa="12177" nrEstorno="3" nrAnoEstorno="2025" idPagamento="500013810" idLiquidacao="279783905" idEmpenho="136975765" dtEstorno="2025-04-08T00:00:00" vlEstorno="485.59" DataEnvioParaTCE="2025-04-19" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8486140" idPessoa="12177" nrEstorno="4" nrAnoEstorno="2025" idPagamento="503859188" idLiquidacao="280970017" idEmpenho="149909857" dtEstorno="2025-04-11T00:00:00" vlEstorno="0.01" DataEnvioParaTCE="2025-05-05" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="2025"/><EmpenhoPagamentoEstorno idEstornoPagamento="8525237" idPessoa="12177" nrEstorno="5" nrAnoEstorno="2025" idPagamento="506945304" idLiquidacao="285017728" idEmpenho="151914868" dtEstorno="2025-05-15T00:00:00" vlEstorno="4679.00" DataEnvioParaTCE="2025-06-18" ultimoEnvioSIMAMNesteExercicio="2025/13" DataReferencia="2026/11 " cdIBGE="410030" nrAnoLiquidacao="202
+```
