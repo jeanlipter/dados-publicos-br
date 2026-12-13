@@ -16,6 +16,9 @@ jobs:
       - run: pip install pandas requests tabulate
       - name: Convênios e pagamentos (partes 1.6 e 1.7)
         run: python robos/coleta_convenios.py
+      - name: Empresas e punições (parte 1.9)
+        run: python robos/empresas_punicoes.py
+        continue-on-error: true
       - name: Guardar
         if: always()
         run: |
