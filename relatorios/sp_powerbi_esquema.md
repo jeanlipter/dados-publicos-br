@@ -1,10 +1,10 @@
 # SP — painéis de emendas impositivas estaduais (modo esquema)
 
 
-## 2026: erro TypeError: cannot unpack non-iterable NoneType object
+## 2026: erro JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
-## 2025: erro TypeError: cannot unpack non-iterable NoneType object
+## 2025: erro JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
-## 2024: erro TypeError: cannot unpack non-iterable NoneType object
+## 2024: erro JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
-## 2023: erro TypeError: cannot unpack non-iterable NoneType object
+## 2023: erro JSONDecodeError: Expecting value: line 1 column 1 (char 0)
