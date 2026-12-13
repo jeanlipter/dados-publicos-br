@@ -1,16 +1,15 @@
 import requests, json
 UA={"User-Agent":"Mozilla/5.0 (pesquisa transparencia)"}
 B="https://apidadosabertos.tce.rn.gov.br/api/"
-out=["# RN — amostra\n"]
-r=requests.get(B+"InformacoesBasicasApi/JurisdicionadosTCE/Json",headers=UA,timeout=300)
-out.append(f"jurisdicionados: {r.status_code} {len(r.content):,}\n```\n{r.text[:1500]}\n```")
-try:
-    js=r.json(); lst=js if isinstance(js,list) else next(v for v in js.values() if isinstance(v,list))
-    out.append(f"total {len(lst)} · campos {list(lst[0].keys())}")
-    ids=[x for x in lst if 'MUNIC' in json.dumps(x,ensure_ascii=False).upper()][:3]
-    for x in ids[:2]:
-        uid=x.get("IdUnidadeJurisdicionada") or x.get("Id") or x.get("id") or list(x.values())[0]
-        e=requests.get(B+f"EmpenhosLiquidacoesPagamentosApi/Empenhos/Json/2024/{uid}",headers=UA,timeout=600)
-        out.append(f"\nempenhos {uid} {x}: {e.status_code} {len(e.content):,}\n```\n{e.text[:1500]}\n```")
-except Exception as ex: out.append(f"ERRO {ex}")
+out=["# RN — amostra 2\n"]
+lst=requests.get(B+"InformacoesBasicasApi/JurisdicionadosTCE/Json",headers=UA,timeout=300).json()
+pref=[x for x in lst if x["nomeOrgao"].upper().startswith("PREFEITURA")]
+out.append(f"prefeituras na lista: {len(pref)}")
+for x in pref[:3]:
+    for ano in (2023,2024,2025):
+        for f in ("Json","Csv"):
+            e=requests.get(B+f"EmpenhosLiquidacoesPagamentosApi/Empenhos/{f}/{ano}/{x['identificadorUnidade']}",headers=UA,timeout=600)
+            out.append(f"- {x['nomeOrgao']} {ano} {f}: {e.status_code} {len(e.content):,} · {e.text[:300]!r}")
+    c=requests.get(B+f"ContratosApi/Contratos/Json/{x['identificadorUnidade']}/true",headers=UA,timeout=600)
+    out.append(f"- contratos {x['nomeOrgao']}: {c.status_code} {len(c.content):,} · {c.text[:300]!r}")
 open("relatorios/rn_amostra.md","w").write("\n".join(out)+"\n")
