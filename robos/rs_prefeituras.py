@@ -52,10 +52,11 @@ for ano in ANOS:
             ch.loc[pf, c_cred] = "CPF oculto"
             if c_nome: ch.loc[pf, c_nome] = "Pessoa física"
             keys = [c for c in [c_mun, c_org, c_cred, c_nome] if c]
-            partes.append(ch.groupby(keys, dropna=False)[["empenhado", "pago"]].sum())
-        g = pd.concat(partes).groupby(level=list(range(len(keys))), dropna=False).sum().reset_index()
+            ch[keys] = ch[keys].fillna("(não informado)")  # chave vazia não pode sumir no agrupamento
+            partes.append(ch.groupby(keys)[["empenhado", "pago"]].sum())
+        g = pd.concat(partes).groupby(level=list(range(len(keys)))).sum().reset_index()
         g.to_csv(f"site_dados/rs/pagamentos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
-        out.append(f"Linhas: {n:,} · cidades: {g[c_mun].nunique():,} · credores: {g[c_cred].nunique():,} · empenhado R$ {tot['empenhado']:,.2f} · pago R$ {tot['pago']:,.2f}")
+        out.append(f"Linhas: {n:,} · órgãos municipais (prefeituras, câmaras, fundos): {g[c_mun].nunique():,} · credores: {g[c_cred].nunique():,} · empenhado R$ {tot['empenhado']:,.2f} · pago R$ {tot['pago']:,.2f}")
         out.append(f"Conferência — resumo = total: diferença R$ {abs(g.pago.sum() - tot['pago']):,.2f}")
     except Exception as e:
         out.append(f"\n## {ano}: erro {type(e).__name__}: {e}")
