@@ -40,9 +40,10 @@ for nome in ["ceis", "cnep", "cepim", "acordos-leniencia"]:
     c_ini = col(df, r"DATA IN.CIO", r"IN.CIO")
     c_fim = col(df, r"DATA FINAL", r"DATA FIM", r"FIM")
     c_org = col(df, r"(ÓRGÃO|ORGAO) SANCIONADOR$", r"(ÓRGÃO|ORGAO) SANCIONADOR", r"(ÓRGÃO|ORGAO)")
+    c_abr = col(df, r"ABRAG|ABRANG")
     t = pd.DataFrame({"cadastro": nome.upper(), "id": so_num(df[c_id]) if c_id else "", "nome": df[c_nm] if c_nm else "",
                       "categoria": df[c_cat] if c_cat else "", "inicio": df[c_ini] if c_ini else "", "fim": df[c_fim] if c_fim else "",
-                      "orgao": df[c_org] if c_org else ""})
+                      "orgao": df[c_org] if c_org else "", "abrangencia": df[c_abr] if c_abr else ""})
     lst.append(t)
 pun = pd.concat(lst) if lst else pd.DataFrame(columns=["cadastro", "id"])
 pun = pun[pun.id.str.len() == 14]  # só empresas e entidades (CNPJ); pessoas físicas ficam fora do site
@@ -73,13 +74,16 @@ if os.path.exists(f):
     ct = pd.read_csv(f, sep=";", dtype=str)
     ct["raiz"] = so_num(ct.ID_FORNECEDOR_CONTRATO).str.zfill(14).str[:8]
     ct["ass"] = data(ct.DATA_ASSINATURA_CONTRATO)
-    j = ct.merge(pun, on="raiz")
+    # só punições que proíbem contratar (multa e acordo de leniência cumprido não proíbem)
+    imped = pun[pun.categoria.astype(str).str.contains("Impedimento|proibi|Suspens|Inidoneidade", case=False, regex=True)]
+    j = ct.merge(imped, on="raiz")
     durante = j[(j.ass >= j.ini) & ((j.ass <= j.fim_d) | j.fim_d.isna())]
     out.append(f"\n## Contratos assinados enquanto a empresa estava punida (data exata)\n\nContratos: {durante.ID_CONTRATO.nunique():,} · empresas: {durante.raiz.nunique():,} · valor: R$ {pd.to_numeric(durante.drop_duplicates('ID_CONTRATO').v, errors='coerce').sum():,.2f}")
+    out.append("\nPor alcance da punição:\n\n" + durante.drop_duplicates("ID_CONTRATO").groupby("abrangencia").ID_CONTRATO.count().to_frame("contratos").to_markdown())
     out.append("\nPor tipo de punição:\n\n" + durante.drop_duplicates("ID_CONTRATO").groupby(["cadastro", "categoria"]).ID_CONTRATO.count().sort_values(ascending=False).head(15).to_frame("contratos").to_markdown())
     out.append("\nObs.: algumas punições valem só para o órgão que puniu ou só para um estado. O site precisa mostrar o alcance de cada punição antes de qualquer alerta.")
     durante.drop_duplicates(["ID_CONTRATO", "cadastro", "inicio"])[["ID_CONTRATO", "NR_CONVENIO", "ID_FORNECEDOR_CONTRATO", "NOME_FORNECEDOR_CONTRATO", "DATA_ASSINATURA_CONTRATO", "v",
-        "cadastro", "categoria", "inicio", "fim", "orgao"]].to_csv("site_dados/alerta_contrato_durante_punicao.csv.gz", index=False, sep=";", compression="gzip")
+        "cadastro", "categoria", "inicio", "fim", "orgao", "abrangencia"]].to_csv("site_dados/alerta_contrato_durante_punicao.csv.gz", index=False, sep=";", compression="gzip")
 # 3) favorecidos de emendas
 f = "site_dados/cidades_2025.csv.gz"
 for ano in ["2025", "2026"]:
