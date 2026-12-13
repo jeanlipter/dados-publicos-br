@@ -21,7 +21,8 @@ def pede(ano, mes, mun=None):
     raise RuntimeError(f"{ano}-{mes}: {erro}")
 # lista de municípios (códigos do TCE-PE)
 mjs = json.loads(requests.get("https://sistemas.tce.pe.gov.br/DadosAbertos/Municipios!json", headers=UA, timeout=300).content.decode("iso-8859-1"))["resposta"]["conteudo"]
-MUNS = sorted({m.get("CODIGO") or m.get("CODIGOSAGRES") for m in mjs if (m.get("CODIGO") or m.get("CODIGOSAGRES"))})
+MUNS = sorted({str(m.get("CODIGO")).strip() for m in mjs if str(m.get("UNIDADEFEDERATIVA")).strip() == "PE" and re.match(r"^P\d+$", str(m.get("CODIGO")).strip())})
+if len(MUNS) < 150: raise SystemExit(f"lista de cidades de PE estranha: {len(MUNS)} {MUNS[:5]} {mjs[:2]}")
 out.append(f"Municípios na lista do TCE-PE: {len(MUNS)}")
 def baixa_mun(ano, mun):
     """Ano inteiro de uma cidade; se bater no limite, mês a mês."""
