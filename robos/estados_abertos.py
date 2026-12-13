@@ -109,6 +109,9 @@ try:
                      "status": col(d, r"^tipo$"), "valor_indicado": col(d, r"^orcamento_atual$"), "empenhado": col(d, r"^valor_empenhado$"),
                      "liquidado": col(d, r"^valor_liquidado$"), "pago": col(d, r"^valor_pago$")}).assign(modalidade=r["name"]))
     f = pd.concat(parts)
+    ruim = ~f.ano.astype(str).str.fullmatch(r"20\d\d")
+    out.append(f"\nPE — linhas quebradas no arquivo original (texto com quebra de linha), descartadas e contadas: {ruim.sum():,}")
+    f = f[~ruim]
     out.append("\nPE — tabelas usadas: " + "; ".join(sorted(f.modalidade.unique())))
     relatar("PE", f, "Fonte: dados.pe.gov.br (Secretaria da Fazenda de PE). Junta as tabelas completas de cada ano e modalidade (direta, PIX etc.).")
 except Exception as e:
