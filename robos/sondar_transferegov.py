@@ -1,27 +1,26 @@
-"""Descobre os endereços reais dos arquivos e da API do Transferegov."""
-import re, json, requests
+"""Lista os arquivos completos do Transferegov (repositório dadosgov)."""
+import re, requests
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
-base = "https://api-publica.transferegov.gestao.gov.br/"
-out = ["# Sonda Transferegov\n"]
-html = requests.get(base + "downloads", headers=UA, timeout=60).text
-urls = sorted(set(re.findall(r'(?:https?:)?//[A-Za-z0-9.\-]+(?:/[^"\'`\s<>()\\]*)?', html)))
-out.append("## URLs dentro da página de downloads\n")
-out += [f"- {u}" for u in urls if not re.search(r"w3\.org|googletag|gstatic|fonts\.|youtube|schema\.org|jsdelivr", u)][:200]
-for ctx in re.finditer(r"(fetch\(|axios|\.csv|\.zip|downloads?/)", html):
-    out.append("  …" + html[max(0, ctx.start() - 150):ctx.start() + 200].replace("\n", " ") + "…")
-    if len(out) > 400: break
-for mod in ["discricionarias", "especiais", "fundoafundo", "parcerias"]:
-    for cand in ["openapi.json", "docs/openapi.json", "api/openapi.json"]:
-        r = requests.get(f"{base}{mod}/{cand}", headers=UA, timeout=60)
-        if r.ok and r.text.lstrip().startswith("{"):
-            spec = r.json()
-            out.append(f"\n## {mod} ({cand}) — {spec.get('info',{}).get('title')}\n")
-            for p, ops in spec.get("paths", {}).items():
-                for m, op in ops.items():
-                    params = ",".join(x.get("name","") for x in op.get("parameters", []))
-                    out.append(f"- {m.upper()} {mod}{p} ({params}) — {op.get('summary','')}")
-            break
-    else:
-        out.append(f"\n## {mod}: sem openapi")
+u = "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/?restype=container&comp=list"
+out = ["# Arquivos do Transferegov\n"]
+marker, n = "", 0
+while True:
+    r = requests.get(u + (f"&marker={marker}" if marker else ""), headers=UA, timeout=120)
+    x = r.text
+    for nome, tam, data in re.findall(r"<Name>(.*?)</Name>.*?<Last-Modified>(.*?)</Last-Modified>.*?<Content-Length>(\d+)</Content-Length>", x, re.S):
+        pass
+    blobs = re.findall(r"<Blob>(.*?)</Blob>", x, re.S)
+    for b in blobs:
+        nome = re.search(r"<Name>(.*?)</Name>", b).group(1)
+        tam = re.search(r"<Content-Length>(\d+)</Content-Length>", b)
+        dt = re.search(r"<Last-Modified>(.*?)</Last-Modified>", b)
+        out.append(f"- {nome} · {int(tam.group(1))/1e6:,.1f} MB · {dt.group(1) if dt else ''}")
+        n += 1
+    m = re.search(r"<NextMarker>(.*?)</NextMarker>", x)
+    if not m or not m.group(1) or n > 3000:
+        break
+    marker = m.group(1)
+if n == 0:
+    out.append("status " + str(r.status_code) + "\n```\n" + x[:2000] + "\n```")
 open("relatorios/transferegov_sonda.md", "w").write("\n".join(out) + "\n")
-print("\n".join(out)[:6000])
+print("\n".join(out)[:8000])
