@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install pandas requests tabulate
-      - run: if [ "$UF" = "PE" ]; then python robos/pe_prefeituras.py; else python robos/tce_prefeituras.py; fi
+      - run: if [ "$UF" = "PE" ]; then python robos/pe_prefeituras.py; elif [ "$UF" = "RJ" ]; then python robos/rj_prefeituras.py; else python robos/tce_prefeituras.py; fi
       - name: Guardar
         if: always()
         run: |
