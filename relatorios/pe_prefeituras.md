@@ -2,6 +2,7 @@
 
 Fonte: https://sistemas.tce.pe.gov.br/DadosAbertos/DespesasMunicipais!json
 
+Municípios na lista do TCE-PE: 185
 
 ## 2026
 Linhas: 44,559 · cidades: 1 · credores: 3,330 · empenhado R$ 18,208,162,860.08 · pago R$ 7,589,269,352.19
@@ -38,37 +39,35 @@ Quem mais recebeu:
 | ('00360305000104', 'CAIXA ECONOMICA FEDERAL')                    | 133,277,564.78 |
 
 ## 2024
-Linhas: 1,200,000 · cidades: 184 · credores: 37,109 · empenhado R$ 27,069,588,446.51 · pago R$ 25,677,785,315.31
+Linhas: 1,583,054 · cidades: 184 · credores: 44,038 · empenhado R$ 43,687,924,125.63 · pago R$ 41,440,595,813.30
 Conferência — resumo = total: diferença R$ 0.00
-ATENÇÃO: meses que bateram no limite de 100 mil linhas da API (pode faltar dado): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
 
 Quem mais recebeu:
 
-|                                                                         |             pago |
-|:------------------------------------------------------------------------|-----------------:|
-| ('00000000000000', 'Folha de Pagamento (Fornecedor Padrão)')            | 5,812,258,495.27 |
-| ('00099999999999', 'FOLHA DE PAGAMENTO')                                | 3,153,041,451.14 |
-| ('00360305004525', 'CAIXA ECONOMICA FEDERAL')                           |   638,356,497.74 |
-| ('00011111111111', 'FOLHA DE PAGAMENTO')                                |   390,533,351.96 |
-| ('10404184009912', 'PREFEITURA/FOLHA DE PAGAMENTO')                     |   341,233,151.16 |
-| ('10565000000192', 'PREFEITURA DA CIDADE DO RECIFE')                    |   289,564,701.09 |
-| ('00011111111111', 'FOLHA DE PESSOAL')                                  |   227,413,592.54 |
-| ('10554276000175', 'FUNDO DE PREVIDENCIA SOCIAL DO MUNICIPIO DE OLIND') |   222,243,070.01 |
+|                                                              |             pago |
+|:-------------------------------------------------------------|-----------------:|
+| ('00000000000000', 'Folha de Pagamento (Fornecedor Padrão)') | 9,684,834,078.98 |
+| ('00099999999999', 'FOLHA DE PAGAMENTO')                     | 4,993,638,520.96 |
+| ('00360305004525', 'CAIXA ECONOMICA FEDERAL')                |   649,232,926.56 |
+| ('00011111111111', 'FOLHA DE PAGAMENTO')                     |   524,376,618.19 |
+| ('10404184009912', 'PREFEITURA/FOLHA DE PAGAMENTO')          |   381,369,582.52 |
+| ('10565000000192', 'PREFEITURA DA CIDADE DO RECIFE')         |   354,918,261.45 |
+| ('00011111111111', 'FOLHA DE PESSOAL')                       |   279,939,703.77 |
+| ('10835932000108', 'COMPANHIA ENERGETICA DE PERNAMBUCO')     |   246,921,574.64 |
 
 ## 2023
-Linhas: 1,200,000 · cidades: 184 · credores: 38,555 · empenhado R$ 27,332,242,389.59 · pago R$ 26,571,309,206.49
+Linhas: 1,452,399 · cidades: 184 · credores: 43,469 · empenhado R$ 39,748,088,575.60 · pago R$ 38,651,214,497.64
 Conferência — resumo = total: diferença R$ 0.00
-ATENÇÃO: meses que bateram no limite de 100 mil linhas da API (pode faltar dado): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
 
 Quem mais recebeu:
 
 |                                                                                            |             pago |
 |:-------------------------------------------------------------------------------------------|-----------------:|
-| ('00000000000000', 'Folha de Pagamento (Fornecedor Padrão)')                               | 5,150,818,158.28 |
-| ('00099999999999', 'FOLHA DE PAGAMENTO')                                                   | 3,856,027,077.30 |
-| ('10565000000192', 'FUNCIONARIOS RELACIONADOS EM FOLHA DE PAGAMENTO')                      | 1,476,832,296.21 |
+| ('00000000000000', 'Folha de Pagamento (Fornecedor Padrão)')                               | 8,418,476,662.83 |
+| ('00099999999999', 'FOLHA DE PAGAMENTO')                                                   | 5,713,416,491.09 |
+| ('10565000000192', 'FUNCIONARIOS RELACIONADOS EM FOLHA DE PAGAMENTO')                      | 2,054,512,098.96 |
 | ('07749692000114', 'FUNDO FINANC RECIFIN FUNCIONARIOS RELACIONADOS EM FOLHA DE PAGAMENTO') |   510,710,240.70 |
-| ('10404184009912', 'PREFEITURA/FOLHA DE PAGAMENTO')                                        |   335,993,434.55 |
-| ('00011111111111', 'FOLHA DE PAGAMENTO')                                                   |   277,378,721.05 |
-| ('00360305004525', 'CAIXA ECONOMICA FEDERAL')                                              |   247,332,031.52 |
-| ('45791369000106', 'CONSORCIO RECIFE AMBIENTAL')                                           |   217,990,873.34 |
+| ('00011111111111', 'FOLHA DE PAGAMENTO')                                                   |   396,510,210.07 |
+| ('10404184009912', 'PREFEITURA/FOLHA DE PAGAMENTO')                                        |   354,327,300.36 |
+| ('00360305004525', 'CAIXA ECONOMICA FEDERAL')                                              |   268,224,701.18 |
+| ('10408839000117', 'PREFEITURA DO MUNICIPIO DE PAULISTA')                                  |   234,397,153.69 |
