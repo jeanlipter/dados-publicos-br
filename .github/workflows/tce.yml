@@ -1,0 +1,31 @@
+name: tce
+on:
+  workflow_dispatch:
+    inputs:
+      uf: {description: "UF", required: true, default: "PB"}
+      anos: {description: "anos", required: false, default: "2026 2025"}
+permissions:
+  contents: write
+jobs:
+  tce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+      UF: ${{ inputs.uf }}
+      ANOS: ${{ inputs.anos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas requests tabulate
+      - run: python robos/tce_prefeituras.py
+      - name: Guardar
+        if: always()
+        run: |
+          u=$(echo $UF | tr A-Z a-z)
+          gh release view dados-$u >/dev/null 2>&1 || gh release create dados-$u --title "Dados $UF" --notes "Pagamentos das prefeituras ($UF), resumidos pelo robô"
+          ls site_dados/$u/*.csv.gz >/dev/null 2>&1 && gh release upload dados-$u site_dados/$u/*.csv.gz --clobber
+          git config user.name "robo-cade"; git config user.email "robo@users.noreply.github.com"
+          git add relatorios; git commit -m "Prefeituras $UF $(date -u +%F\ %H:%M)" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
