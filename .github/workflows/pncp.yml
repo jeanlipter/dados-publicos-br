@@ -1,0 +1,36 @@
+name: pncp
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 */4 * * *"
+permissions:
+  contents: write
+concurrency: pncp
+jobs:
+  pncp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas requests tabulate
+      - name: Trazer arquivos já baixados
+        run: |
+          mkdir -p site_dados/pncp
+          gh release view dados-pncp >/dev/null 2>&1 || gh release create dados-pncp --title "Dados PNCP" --notes "Contratos do PNCP por mês (gerado pelo robô)"
+          gh release download dados-pncp -D site_dados/pncp --pattern "*.csv.gz" || true
+      - name: Contratos do PNCP (parte 1.8)
+        run: python robos/coleta_pncp.py
+        env:
+          PNCP_MINUTOS: "110"
+      - name: Guardar
+        if: always()
+        run: |
+          ls site_dados/pncp/*.csv.gz >/dev/null 2>&1 && gh release upload dados-pncp site_dados/pncp/*.csv.gz --clobber
+          git config user.name "robo-cade"; git config user.email "robo@users.noreply.github.com"
+          git add relatorios site_dados/pncp_cidades_que_publicam.csv || true
+          git commit -m "PNCP $(date -u +%F\ %H:%M)" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

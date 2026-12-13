@@ -1,0 +1,102 @@
+"""Parte 1.8: contratos de prefeituras, estados e União publicados no PNCP (Portal Nacional de Contratações Públicas).
+Baixa dia a dia, do mais recente para trás, até 01/01/2025. Guarda em que dia parou (relatorios/pncp_estado.json),
+então cada rodada continua de onde a anterior parou. Os últimos 7 dias são baixados de novo toda vez (recebem correções).
+Pessoa física (CPF) aparece só como "Pessoa física". Saída: site_dados/pncp/contratos_AAAAMM.csv.gz"""
+import os, json, time, datetime, threading, requests
+from concurrent.futures import ThreadPoolExecutor
+import pandas as pd
+
+UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)", "Accept": "application/json"}
+B = "https://pncp.gov.br/api/consulta/v1/contratos"
+INICIO = datetime.date(2025, 1, 1)
+LIMITE_MIN = float(os.environ.get("PNCP_MINUTOS", "100"))
+os.makedirs("site_dados/pncp", exist_ok=True); os.makedirs("relatorios", exist_ok=True)
+EST = "relatorios/pncp_estado.json"
+est = json.load(open(EST)) if os.path.exists(EST) else {"feitos": {}}
+t0 = time.time()
+
+def pagina(dia, p):
+    for espera in (0, 5, 20, 60):
+        time.sleep(espera)
+        try:
+            r = requests.get(B, params=dict(dataInicial=dia, dataFinal=dia, pagina=p, tamanhoPagina=500), headers=UA, timeout=120)
+            if r.status_code == 204: return {"data": [], "totalPaginas": 0, "totalRegistros": 0}
+            if r.ok: return r.json()
+        except Exception:
+            pass
+    raise RuntimeError(f"PNCP não respondeu: {dia} página {p}")
+
+def linha(x):
+    o, u = x.get("orgaoEntidade") or {}, x.get("unidadeOrgao") or {}
+    pf = x.get("tipoPessoa") == "PF"
+    ep = x.get("emendaParlamentar")
+    return {"controle": x.get("numeroControlePNCP"), "compra": x.get("numeroControlePncpCompra"), "assinatura": x.get("dataAssinatura"),
+            "publicacao": (x.get("dataPublicacaoPncp") or "")[:10], "esfera": o.get("esferaId"), "poder": o.get("poderId"),
+            "orgao_cnpj": o.get("cnpj"), "orgao": o.get("razaoSocial"), "unidade": u.get("nomeUnidade"), "ibge": u.get("codigoIbge"),
+            "municipio": u.get("municipioNome"), "uf": u.get("ufSigla"),
+            "fornecedor_id": "CPF oculto" if pf else x.get("niFornecedor"), "fornecedor": "Pessoa física" if pf else x.get("nomeRazaoSocialFornecedor"),
+            "tipo": (x.get("tipoContrato") or {}).get("nome"), "categoria": (x.get("categoriaProcesso") or {}).get("nome"),
+            "objeto": (x.get("objetoContrato") or "")[:300], "valor_global": x.get("valorGlobal"), "valor_inicial": x.get("valorInicial"),
+            "vigencia_fim": x.get("dataVigenciaFim"), "retificacao": x.get("numeroRetificacao"),
+            "emenda": json.dumps(ep, ensure_ascii=False) if ep else ""}
+
+def baixar_dia(d):
+    dia = d.strftime("%Y%m%d")
+    pr = pagina(dia, 1)
+    regs = [linha(x) for x in pr.get("data") or []]
+    tot = pr.get("totalPaginas") or 0
+    with ThreadPoolExecutor(4) as ex:
+        for js in ex.map(lambda p: pagina(dia, p), range(2, tot + 1)):
+            regs += [linha(x) for x in js.get("data") or []]
+    return dia, regs, pr.get("totalRegistros") or 0
+
+hoje = datetime.date.today()
+dias = [hoje - datetime.timedelta(days=k) for k in range((hoje - INICIO).days + 1)]
+recentes = set(dias[:7])
+fila = [d for d in dias if d in recentes or d.strftime("%Y%m%d") not in est["feitos"]]
+por_mes, log, falhas = {}, [], []
+for d in fila:
+    if (time.time() - t0) / 60 > LIMITE_MIN: break
+    try:
+        dia, regs, tot = baixar_dia(d)
+    except Exception as e:
+        falhas.append(f"{d}: {e}"); continue
+    por_mes.setdefault(dia[:6], []).append((dia, regs))
+    est["feitos"][dia] = {"registros_api": tot, "baixados": len(regs)}
+    log.append(f"{dia}: {len(regs):,} de {tot:,}")
+
+for mes, lst in por_mes.items():
+    f = f"site_dados/pncp/contratos_{mes}.csv.gz"
+    novos = pd.DataFrame([r for _, regs in lst for r in regs])
+    dias_novos = {dia for dia, _ in lst}
+    if os.path.exists(f):
+        velho = pd.read_csv(f, sep=";", dtype=str)
+        velho = velho[~velho.publicacao.str.replace("-", "").isin(dias_novos)]
+        novos = pd.concat([velho, novos.astype(str)])
+    novos.drop_duplicates("controle", keep="last").to_csv(f, index=False, sep=";", compression="gzip")
+json.dump(est, open(EST, "w"), indent=0)
+
+# ---------- relatório ----------
+feitos = est["feitos"]
+falta = [d for d in dias if d.strftime("%Y%m%d") not in feitos]
+diverg = {k: v for k, v in feitos.items() if v["registros_api"] != v["baixados"]}
+out = ["# Parte 1.8 — contratos publicados no PNCP\n",
+       f"Dias baixados: {len(feitos):,} de {len(dias):,} (desde 01/01/2025) · faltam {len(falta):,} · nesta rodada: {len(log):,} dias · falhas: {len(falhas)}",
+       f"Conferência — contratos que a API diz ter = contratos baixados: confere em {len(feitos) - len(diverg):,} dias; não confere em {len(diverg):,}\n"]
+tot = []
+for f in sorted(os.listdir("site_dados/pncp")):
+    df = pd.read_csv("site_dados/pncp/" + f, sep=";", dtype=str, usecols=["esfera", "uf", "ibge", "valor_global", "emenda", "orgao_cnpj"])
+    df["v"] = pd.to_numeric(df.valor_global, errors="coerce")
+    tot.append(df.assign(mes=f[10:16]))
+if tot:
+    t = pd.concat(tot)
+    out.append(f"Contratos guardados: {len(t):,} · valor R$ {t.v.sum():,.2f} · com campo de emenda parlamentar preenchido: {(t.emenda.fillna('') != '').sum():,}")
+    out.append("\nPor esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):\n\n" + t.groupby("esfera").v.agg(["size", "sum"]).to_markdown(floatfmt=",.2f"))
+    m = t[t.esfera == "M"]
+    out.append(f"\nCidades com pelo menos um contrato no PNCP: {m.ibge.nunique():,} de 5.570 · órgãos municipais diferentes: {m.orgao_cnpj.nunique():,}")
+    out.append("\nPor mês:\n\n" + t.groupby("mes").v.agg(["size", "sum"]).to_markdown(floatfmt=",.2f"))
+    pd.Series(sorted(m.ibge.dropna().unique())).to_csv("site_dados/pncp_cidades_que_publicam.csv", index=False, header=["ibge"])
+out.append("\n## Esta rodada\n\n" + "\n".join(log[:40]) + ("\n…" if len(log) > 40 else ""))
+if falhas: out.append("\n## Falhas\n\n" + "\n".join(falhas[:40]))
+open("relatorios/pncp.md", "w").write("\n".join(out) + "\n")
+print("\n".join(out)[:8000])
