@@ -28,9 +28,9 @@ Pago por fonte do dinheiro (é aqui que aparece o dinheiro federal e estadual ga
 
 ## 2024
 
-Lançamentos: 28,000,382 · cidades: 644 · credores diferentes: 177,499
+Lançamentos: 28,000,382 · cidades: 644 · credores diferentes: 177,500
 Totais: Empenhado R$ 253,460,554,546.52 · Valor Liquidado R$ 221,147,896,166.40 · Valor Pago R$ 213,137,938,369.67 · Anulação R$ 33,224,825,251.67 · Reforço R$ 9,480,071,025.30
-Conferência — soma do resumo de pagamentos = total pago do arquivo: diferença R$ 1,596.00
+Conferência — soma do resumo de pagamentos = total pago do arquivo: diferença R$ 0.00
 
 Pago por fonte do dinheiro (é aqui que aparece o dinheiro federal e estadual gasto pela prefeitura):
 
@@ -38,7 +38,7 @@ Pago por fonte do dinheiro (é aqui que aparece o dinheiro federal e estadual ga
 |:------------------------------------------------------------------------|-------------------:|
 | TESOURO                                                                 | 132,747,407,274.36 |
 | TRANSFERÊNCIAS E CONVÊNIOS ESTADUAIS-VINCULADOS                         |  30,338,291,105.56 |
-| RECURSOS PRÓPRIOS DA ADMINISTRAÇÃO INDIRETA                             |  20,260,564,900.86 |
+| RECURSOS PRÓPRIOS DA ADMINISTRAÇÃO INDIRETA                             |  20,260,566,496.86 |
 | TRANSFERÊNCIAS E CONVÊNIOS FEDERAIS-VINCULADOS                          |  18,530,214,629.23 |
 | OPERAÇÕES DE CRÉDITO                                                    |   4,632,485,505.22 |
 | RECURSOS PRÓPRIOS DE FUNDOS ESPECIAIS DE DESPESA-VINCULADOS             |   2,925,757,959.52 |
@@ -51,9 +51,9 @@ Pago por fonte do dinheiro (é aqui que aparece o dinheiro federal e estadual ga
 
 ## 2023
 
-Lançamentos: 28,100,126 · cidades: 644 · credores diferentes: 198,010
+Lançamentos: 28,100,126 · cidades: 644 · credores diferentes: 198,011
 Totais: Empenhado R$ 228,255,147,217.88 · Valor Liquidado R$ 198,723,360,540.10 · Valor Pago R$ 190,896,297,945.54 · Anulação R$ 28,046,433,935.87 · Reforço R$ 8,731,661,426.28
-Conferência — soma do resumo de pagamentos = total pago do arquivo: diferença R$ 217,798.78
+Conferência — soma do resumo de pagamentos = total pago do arquivo: diferença R$ 0.00
 
 Pago por fonte do dinheiro (é aqui que aparece o dinheiro federal e estadual gasto pela prefeitura):
 
