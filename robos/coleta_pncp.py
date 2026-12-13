@@ -9,7 +9,7 @@ import pandas as pd
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)", "Accept": "application/json"}
 B = "https://pncp.gov.br/api/consulta/v1/contratos"
 INICIO = datetime.date(2025, 1, 1)
-LIMITE_MIN = float(os.environ.get("PNCP_MINUTOS", "100"))
+LIMITE_MIN = float(os.environ.get("PNCP_MINUTOS", "70"))
 os.makedirs("site_dados/pncp", exist_ok=True); os.makedirs("relatorios", exist_ok=True)
 EST = "relatorios/pncp_estado.json"
 est = json.load(open(EST)) if os.path.exists(EST) else {"feitos": {}}
