@@ -4,8 +4,14 @@ UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)", "Accept": "applicati
 B = "https://pncp.gov.br/api/consulta/v1/"
 out = ["# Sonda PNCP\n"]
 def get(p, **q):
-    r = requests.get(B + p, params=q, headers=UA, timeout=120)
-    return r.status_code, (r.json() if r.headers.get("content-type", "").startswith("application/json") else r.text[:500])
+    try:
+        r = requests.get(B + p, params=q, headers=UA, timeout=120)
+    except Exception as e:
+        return "erro", f"{type(e).__name__}: {e}"
+    try:
+        return r.status_code, r.json()
+    except Exception:
+        return r.status_code, f"{r.headers.get('content-type')} :: {r.text[:800]}"
 for p, q in [("contratos", dict(dataInicial="20261201", dataFinal="20261201", pagina=1, tamanhoPagina=500)),
              ("contratacoes/publicacao", dict(dataInicial="20261201", dataFinal="20261201", codigoModalidadeContratacao=6, pagina=1, tamanhoPagina=50)),
              ("contratacoes/publicacao", dict(dataInicial="20261201", dataFinal="20261201", codigoModalidadeContratacao=8, pagina=1, tamanhoPagina=50)),
