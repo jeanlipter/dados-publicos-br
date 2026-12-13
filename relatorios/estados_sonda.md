@@ -1,0 +1,48 @@
+# Emendas estaduais — o que cada estado publica em dados abertos
+
+- **AC**: catálogo https://dados.ac.gov.br ✓ — 0 conjunto(s) de emendas
+- **AL**: sem catálogo de dados abertos padrão encontrado
+- **AP**: sem catálogo de dados abertos padrão encontrado
+- **AM**: sem catálogo de dados abertos padrão encontrado
+- **BA**: sem catálogo de dados abertos padrão encontrado
+- **CE**: sem catálogo de dados abertos padrão encontrado
+- **DF**: sem catálogo de dados abertos padrão encontrado
+- **ES**: catálogo https://dados.es.gov.br ✓ — 2 conjunto(s) de emendas
+    - [Portal da Transparência] Emendas Parlamentares do Estado · 15 arquivos (CSV) · https://dados.es.gov.br/dataset/portal-da-transparencia-emendas-parlamentares-do-estado
+    - [Portal da Transparência] Emendas Parlamentares da União · 1 arquivos (CSV) · https://dados.es.gov.br/dataset/portal-da-transparencia-emendas-parlamentares-da-uniao
+- **GO**: sem catálogo de dados abertos padrão encontrado
+- **MA**: sem catálogo de dados abertos padrão encontrado
+- **MT**: catálogo https://dadosabertos.mt.gov.br ✓ — 0 conjunto(s) de emendas
+- **MS**: catálogo https://www.dados.ms.gov.br ✓ — 1 conjunto(s) de emendas
+    - Emendas Parlamentares · 5 arquivos (CSV, PDF, XLSX) · https://www.dados.ms.gov.br/dataset/emendas-parlamentares
+- **MG**: catálogo https://dados.mg.gov.br ✓ — 2 conjunto(s) de emendas
+    - Emendas Parlamentares Estaduais · 10 arquivos (CSV, JSON) · https://dados.mg.gov.br/dataset/portal_emendas_estaduais
+    - Emendas Parlamentares Federais · 7 arquivos (CSV, JSON) · https://dados.mg.gov.br/dataset/portal_emendas_federais
+- **PA**: sem catálogo de dados abertos padrão encontrado
+- **PB**: catálogo https://dados.pb.gov.br ✓ — 0 conjunto(s) de emendas
+- **PR**: sem catálogo de dados abertos padrão encontrado
+- **PE**: catálogo https://dados.pe.gov.br ✓ — 4 conjunto(s) de emendas
+    - Emendas Especiais - PIX  (Recebimento) · 3 arquivos (CSV, JSON) · https://dados.pe.gov.br/dataset/emendas-especiais-pix-recebimento
+    - Emendas Especiais - PIX (Execução) · 3 arquivos (CSV, JSON) · https://dados.pe.gov.br/dataset/emendas-especiais-pix-execucao
+    - Emendas Parlamentares Estaduais · 44 arquivos (.CSV, JSON) · https://dados.pe.gov.br/dataset/emendasparlamentaresestaduais
+    - Emendas Individuais e de Bancada · 3 arquivos (CSV, JSON) · https://dados.pe.gov.br/dataset/emendas-individuais-de-bancada
+- **PI**: sem catálogo de dados abertos padrão encontrado
+- **RJ**: catálogo https://dadosabertos.rj.gov.br ✓ — 4 conjunto(s) de emendas
+    - Emendas Parlamentares · 1 arquivos (CSV) · https://dadosabertos.rj.gov.br/dataset/emendas-parlamentares
+    - Detalhamento das Emendas Impositivas · 1 arquivos (HTML) · https://dadosabertos.rj.gov.br/dataset/detalhamento-das-emendas-impositivas
+    - Relatório de Execução Orçamentária das Emendas Impositivas · 1 arquivos (HTML) · https://dadosabertos.rj.gov.br/dataset/relatorio-de-execucao-orcamentaria-das-emendas-impositivas
+    - Diário Oficial do Estado do Rio de Janeiro - Publicações por Tipo: I - Emenda Constitucional · 2 arquivos (JSON) · https://dadosabertos.rj.gov.br/dataset/secc_doerj_i_emenda_constitucional
+- **RN**: sem catálogo de dados abertos padrão encontrado
+- **RS**: sem catálogo de dados abertos padrão encontrado
+- **RO**: sem catálogo de dados abertos padrão encontrado
+- **RR**: sem catálogo de dados abertos padrão encontrado
+- **SC**: catálogo https://dados.sc.gov.br ✓ — 0 conjunto(s) de emendas
+- **SP**: catálogo https://dadosabertos.sp.gov.br ✓ — 4 conjunto(s) de emendas
+    - Emendas Voluntárias · 1 arquivos (?) · https://dadosabertos.sp.gov.br/dataset/emendas-voluntarias
+    - Emendas impositivas - 2025 · 1 arquivos (?) · https://dadosabertos.sp.gov.br/dataset/emendas-impositivas-2025
+    - Emendas Parlamentares Estaduais Impositivas · 1 arquivos (?) · https://dadosabertos.sp.gov.br/dataset/emendas-parlamentares-estaduais-impositivas
+    - Emendas Parlamentares Impositivas e Transferências Voluntárias · 1 arquivos (CSV) · https://dadosabertos.sp.gov.br/dataset/emendas-parlamentares-impositivas-e-transferencias-voluntarias
+- **SE**: sem catálogo de dados abertos padrão encontrado
+- **TO**: sem catálogo de dados abertos padrão encontrado
+
+Estados com conjunto de emendas no catálogo: 6 · com catálogo mas sem emendas: 4 · sem catálogo: 17
