@@ -17,7 +17,7 @@ try:
         ex = pd.concat([pd.read_csv(io.BytesIO(requests.get(r["url"], headers=UA, timeout=300).content), sep=None, engine="python", dtype=str) for r in p["resources"] if r["url"].lower().endswith(".csv")])
     for c in ["VL_EMENDA", "VL_EMPENHADO", "VL_LIQUIDADO", "VL_LEI_ALTERACAO"]:
         ex[c] = num(ex[c])
-    ex["k"] = ex.ANO_EMENDA.astype(str) + "|" + ex.NR_EMENDA.astype(str).str.lstrip("0")
+    ex["k"] = ex.ANO_EMENDA.astype(str) + "|" + ex.NR_EMENDA.astype(str).str.split(".").str[0].str.lstrip("0")
     loa = next(p for p in requests.get(B, params={"q": "Orçamentárias"}, headers=UA, timeout=60).json()["result"]["results"] if "Orçament" in p["title"])
     aut = []
     for r in loa["resources"]:
@@ -31,8 +31,8 @@ try:
                         "valor_loa": sum(v.get("valor", 0) or 0 for v in ac.get("valores", []) or [])})
     au = pd.DataFrame(aut).drop_duplicates("k")
     j = ex.merge(au, on="k", how="left")
-    out.append("Amostra execução: " + ex[["ANO_EMENDA","NR_EMENDA","ID_EMENDA","LEI_EMENDA","PT","NOME_UO"]].head(6).to_string())
-    out.append("Amostra LOA: " + au.head(6).to_string())
+
+
     lig = j.autor.notna()
     out.append(f"Execução: {len(ex):,} emendas (anos {', '.join(sorted(ex.ANO_EMENDA.dropna().unique()))}) · emendas à LOA com autor: {len(au):,}")
     out.append(f"Ligadas ao autor: {lig.sum():,} de {len(j):,} ({100*lig.mean():.1f}%) · valor ligado R$ {j[lig].VL_EMENDA.sum():,.2f} de R$ {j.VL_EMENDA.sum():,.2f}")
