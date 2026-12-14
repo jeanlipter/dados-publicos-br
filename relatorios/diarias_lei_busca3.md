@@ -1,0 +1,638 @@
+# Busca 3 — Câmara de Macedônia (legislação) e busca do Diário Oficial
+
+Normas lidas na Câmara: 599
+Normas que falam de diária: 0
+
+## Todos os títulos
+- 1: Câmara Municipal  de Macedônia
+- 2: Câmara Municipal  de Macedônia
+- 3: Câmara Municipal  de Macedônia
+- 4: Câmara Municipal  de Macedônia
+- 5: Câmara Municipal  de Macedônia
+- 6: Câmara Municipal  de Macedônia
+- 7: Câmara Municipal  de Macedônia
+- 8: Câmara Municipal  de Macedônia
+- 9: Câmara Municipal  de Macedônia
+- 10: Câmara Municipal  de Macedônia
+- 11: Câmara Municipal  de Macedônia
+- 12: Câmara Municipal  de Macedônia
+- 13: Câmara Municipal  de Macedônia
+- 14: Câmara Municipal  de Macedônia
+- 15: Câmara Municipal  de Macedônia
+- 16: Câmara Municipal  de Macedônia
+- 17: Câmara Municipal  de Macedônia
+- 18: Câmara Municipal  de Macedônia
+- 19: Câmara Municipal  de Macedônia
+- 20: Câmara Municipal  de Macedônia
+- 21: Câmara Municipal  de Macedônia
+- 22: Câmara Municipal  de Macedônia
+- 23: Câmara Municipal  de Macedônia
+- 24: Câmara Municipal  de Macedônia
+- 25: Câmara Municipal  de Macedônia
+- 26: Câmara Municipal  de Macedônia
+- 27: Câmara Municipal  de Macedônia
+- 28: Câmara Municipal  de Macedônia
+- 29: Câmara Municipal  de Macedônia
+- 30: Câmara Municipal  de Macedônia
+- 31: Câmara Municipal  de Macedônia
+- 32: Câmara Municipal  de Macedônia
+- 33: Câmara Municipal  de Macedônia
+- 34: Câmara Municipal  de Macedônia
+- 35: Câmara Municipal  de Macedônia
+- 36: Câmara Municipal  de Macedônia
+- 37: Câmara Municipal  de Macedônia
+- 38: Câmara Municipal  de Macedônia
+- 39: Câmara Municipal  de Macedônia
+- 40: Câmara Municipal  de Macedônia
+- 41: Câmara Municipal  de Macedônia
+- 42: Câmara Municipal  de Macedônia
+- 43: Câmara Municipal  de Macedônia
+- 44: Câmara Municipal  de Macedônia
+- 45: Câmara Municipal  de Macedônia
+- 46: Câmara Municipal  de Macedônia
+- 47: Câmara Municipal  de Macedônia
+- 48: Câmara Municipal  de Macedônia
+- 49: Câmara Municipal  de Macedônia
+- 50: Câmara Municipal  de Macedônia
+- 51: Câmara Municipal  de Macedônia
+- 52: Câmara Municipal  de Macedônia
+- 53: Câmara Municipal  de Macedônia
+- 54: Câmara Municipal  de Macedônia
+- 55: Câmara Municipal  de Macedônia
+- 56: Câmara Municipal  de Macedônia
+- 57: Câmara Municipal  de Macedônia
+- 58: Câmara Municipal  de Macedônia
+- 59: Câmara Municipal  de Macedônia
+- 60: Câmara Municipal  de Macedônia
+- 61: Câmara Municipal  de Macedônia
+- 62: Câmara Municipal  de Macedônia
+- 63: Câmara Municipal  de Macedônia
+- 64: Câmara Municipal  de Macedônia
+- 65: Câmara Municipal  de Macedônia
+- 66: Câmara Municipal  de Macedônia
+- 67: Câmara Municipal  de Macedônia
+- 68: Câmara Municipal  de Macedônia
+- 69: Câmara Municipal  de Macedônia
+- 70: Câmara Municipal  de Macedônia
+- 71: Câmara Municipal  de Macedônia
+- 72: Câmara Municipal  de Macedônia
+- 73: Câmara Municipal  de Macedônia
+- 74: Câmara Municipal  de Macedônia
+- 75: Câmara Municipal  de Macedônia
+- 76: Câmara Municipal  de Macedônia
+- 77: Câmara Municipal  de Macedônia
+- 78: Câmara Municipal  de Macedônia
+- 79: Câmara Municipal  de Macedônia
+- 80: Câmara Municipal  de Macedônia
+- 81: Câmara Municipal  de Macedônia
+- 82: Câmara Municipal  de Macedônia
+- 83: Câmara Municipal  de Macedônia
+- 84: Câmara Municipal  de Macedônia
+- 85: Câmara Municipal  de Macedônia
+- 86: Câmara Municipal  de Macedônia
+- 87: Câmara Municipal  de Macedônia
+- 88: Câmara Municipal  de Macedônia
+- 89: Câmara Municipal  de Macedônia
+- 90: Câmara Municipal  de Macedônia
+- 91: Câmara Municipal  de Macedônia
+- 92: Câmara Municipal  de Macedônia
+- 93: Câmara Municipal  de Macedônia
+- 94: Câmara Municipal  de Macedônia
+- 95: Câmara Municipal  de Macedônia
+- 96: Câmara Municipal  de Macedônia
+- 97: Câmara Municipal  de Macedônia
+- 98: Câmara Municipal  de Macedônia
+- 99: Câmara Municipal  de Macedônia
+- 100: Câmara Municipal  de Macedônia
+- 101: Câmara Municipal  de Macedônia
+- 102: Câmara Municipal  de Macedônia
+- 103: Câmara Municipal  de Macedônia
+- 104: Câmara Municipal  de Macedônia
+- 105: Câmara Municipal  de Macedônia
+- 106: Câmara Municipal  de Macedônia
+- 107: Câmara Municipal  de Macedônia
+- 108: Câmara Municipal  de Macedônia
+- 109: Câmara Municipal  de Macedônia
+- 110: Câmara Municipal  de Macedônia
+- 111: Câmara Municipal  de Macedônia
+- 112: Câmara Municipal  de Macedônia
+- 113: Câmara Municipal  de Macedônia
+- 114: Câmara Municipal  de Macedônia
+- 115: Câmara Municipal  de Macedônia
+- 116: Câmara Municipal  de Macedônia
+- 117: Câmara Municipal  de Macedônia
+- 118: Câmara Municipal  de Macedônia
+- 119: Câmara Municipal  de Macedônia
+- 120: Câmara Municipal  de Macedônia
+- 121: Câmara Municipal  de Macedônia
+- 122: Câmara Municipal  de Macedônia
+- 123: Câmara Municipal  de Macedônia
+- 124: Câmara Municipal  de Macedônia
+- 125: Câmara Municipal  de Macedônia
+- 126: Câmara Municipal  de Macedônia
+- 127: Câmara Municipal  de Macedônia
+- 128: Câmara Municipal  de Macedônia
+- 129: Câmara Municipal  de Macedônia
+- 130: Câmara Municipal  de Macedônia
+- 131: Câmara Municipal  de Macedônia
+- 132: Câmara Municipal  de Macedônia
+- 133: Câmara Municipal  de Macedônia
+- 134: Câmara Municipal  de Macedônia
+- 135: Câmara Municipal  de Macedônia
+- 136: Câmara Municipal  de Macedônia
+- 137: Câmara Municipal  de Macedônia
+- 138: Câmara Municipal  de Macedônia
+- 139: Câmara Municipal  de Macedônia
+- 140: Câmara Municipal  de Macedônia
+- 141: Câmara Municipal  de Macedônia
+- 142: Câmara Municipal  de Macedônia
+- 143: Câmara Municipal  de Macedônia
+- 144: Câmara Municipal  de Macedônia
+- 145: Câmara Municipal  de Macedônia
+- 146: Câmara Municipal  de Macedônia
+- 147: Câmara Municipal  de Macedônia
+- 148: Câmara Municipal  de Macedônia
+- 149: Câmara Municipal  de Macedônia
+- 150: Câmara Municipal  de Macedônia
+- 151: Câmara Municipal  de Macedônia
+- 152: Câmara Municipal  de Macedônia
+- 153: Câmara Municipal  de Macedônia
+- 154: Câmara Municipal  de Macedônia
+- 155: Câmara Municipal  de Macedônia
+- 156: Câmara Municipal  de Macedônia
+- 157: Câmara Municipal  de Macedônia
+- 158: Câmara Municipal  de Macedônia
+- 159: Câmara Municipal  de Macedônia
+- 160: Câmara Municipal  de Macedônia
+- 161: Câmara Municipal  de Macedônia
+- 162: Câmara Municipal  de Macedônia
+- 163: Câmara Municipal  de Macedônia
+- 164: Câmara Municipal  de Macedônia
+- 165: Câmara Municipal  de Macedônia
+- 166: Câmara Municipal  de Macedônia
+- 167: Câmara Municipal  de Macedônia
+- 168: Câmara Municipal  de Macedônia
+- 169: Câmara Municipal  de Macedônia
+- 170: Câmara Municipal  de Macedônia
+- 171: Câmara Municipal  de Macedônia
+- 172: Câmara Municipal  de Macedônia
+- 173: Câmara Municipal  de Macedônia
+- 174: Câmara Municipal  de Macedônia
+- 175: Câmara Municipal  de Macedônia
+- 176: Câmara Municipal  de Macedônia
+- 177: Câmara Municipal  de Macedônia
+- 178: Câmara Municipal  de Macedônia
+- 179: Câmara Municipal  de Macedônia
+- 180: Câmara Municipal  de Macedônia
+- 181: Câmara Municipal  de Macedônia
+- 182: Câmara Municipal  de Macedônia
+- 183: Câmara Municipal  de Macedônia
+- 184: Câmara Municipal  de Macedônia
+- 185: Câmara Municipal  de Macedônia
+- 186: Câmara Municipal  de Macedônia
+- 187: Câmara Municipal  de Macedônia
+- 188: Câmara Municipal  de Macedônia
+- 189: Câmara Municipal  de Macedônia
+- 190: Câmara Municipal  de Macedônia
+- 191: Câmara Municipal  de Macedônia
+- 192: Câmara Municipal  de Macedônia
+- 193: Câmara Municipal  de Macedônia
+- 194: Câmara Municipal  de Macedônia
+- 195: Câmara Municipal  de Macedônia
+- 196: Câmara Municipal  de Macedônia
+- 197: Câmara Municipal  de Macedônia
+- 198: Câmara Municipal  de Macedônia
+- 199: Câmara Municipal  de Macedônia
+- 200: Câmara Municipal  de Macedônia
+- 201: Câmara Municipal  de Macedônia
+- 202: Câmara Municipal  de Macedônia
+- 203: Câmara Municipal  de Macedônia
+- 204: Câmara Municipal  de Macedônia
+- 205: Câmara Municipal  de Macedônia
+- 206: Câmara Municipal  de Macedônia
+- 207: Legislação - Estabelece o cancelamento das Sessões Extraordinárias da Câmara Municipal de Macedônia - SP, nos ... - Câmara Municipal  de Macedônia
+- 208: Legislação - 1 - Lei Orgânica - Câmara Municipal  de Macedônia
+- 209: Legislação - Ato da Mesa nº 68 de 16 de dezembro de 2021 - Câmara Municipal  de Macedônia
+- 210: Legislação - Ato da Mesa nº 67 de 26 de outubro de 2021  - Câmara Municipal  de Macedônia
+- 211: Legislação - Ato da Mesa nº 01 de 30 de agosto de 2021  - Câmara Municipal  de Macedônia
+- 212: Legislação - Ato da Mesa nº 65 - COVID-19  - Câmara Municipal  de Macedônia
+- 213: Legislação - GRIFON BRASIL ASSESSORIA LTDA - Câmara Municipal  de Macedônia
+- 214: Legislação - INFO SETE TELECOMUNICAÇÕES LTDA - Câmara Municipal  de Macedônia
+- 215: Legislação - PORTARIA 23.2023 - Considera ponto facultativo no dia 06 de Abril de 2023. - Câmara Municipal  de Macedônia
+- 216: Legislação - PORTARIA 30.2023 - Considera Ponto Facultativo no dia 13 de Outubro de 2023. - Câmara Municipal  de Macedônia
+- 217: Legislação - Decreto Legislativo 118.2024. Contas Prefeitura ano de 2021. - Câmara Municipal  de Macedônia
+- 218: Legislação - Portaria 10. Estabelece Ponto Facultativo no dia 28 de março de 2024. - Câmara Municipal  de Macedônia
+- 219: Legislação - Portaria 13. Estabelece Ponto Facultativo nos dias 02 e 03 de Maio de 2024. - Câmara Municipal  de Macedônia
+- 220: Legislação - Portaria 15. Estabelece Ponto Facultativo nos dia 14 de Junho de 2024. - Câmara Municipal  de Macedônia
+- 221: Legislação - Ato da Mesa nº 73 de 27 de Junho de 2024. - Câmara Municipal  de Macedônia
+- 222: Legislação - Portaria 16 - Estabelece Ponto Facultativo no dia 08 de Julho de 2024. - Câmara Municipal  de Macedônia
+- 223: Legislação - PROJETO DE LEI 39.2024 LOA - Câmara Municipal  de Macedônia
+- 224: Legislação - Projeto de Lei 40.2024 Alt. Lei 1.336 de 23.09.2021 PPA - Câmara Municipal  de Macedônia
+- 225: Legislação - Proj. Lei 41.2024 - Alt. lei 1.448 de 26.06.2024 LDO - Câmara Municipal  de Macedônia
+- 226: Legislação - Proj. Lei Compl. 09.2025 - Alt. lei compl. 100.2009 - Câmara Municipal  de Macedônia
+- 227: Legislação - Decreto Legislativo 001.2025. Fica Declarado Perda e Cassação de Mandato parlamentar de Vereador. - Câmara Municipal  de Macedônia
+- 228: Legislação - Resolução nº 01/2025 - Câmara Municipal  de Macedônia
+- 229: Legislação - LEI COMPLEMENTAR N° 223/2025, DE 24 DE JANEIRO DE 2025 - Câmara Municipal  de Macedônia
+- 230: Legislação - Resolução 78/1992 - Regimento Inteno da Câmara Municipal - Câmara Municipal  de Macedônia
+- 231: Legislação - Portaria 3. Nomeação de Membros para formação de CEI - Câmara Municipal  de Macedônia
+- 232: Legislação - Portaria 6. Nomeação de Membros para formação de CEI - Câmara Municipal  de Macedônia
+- 233: Legislação - Portaria 8. Nomeação de Membros para formação de CP  - Câmara Municipal  de Macedônia
+- 234: Legislação - PORTARIA 01.2023 - Comissão Permanente de Licitação - Câmara Municipal  de Macedônia
+- 235: Legislação - PORTARIA 02.2023 - Nomeação e dá outras providências - Câmara Municipal  de Macedônia
+- 236: Legislação - PORTARIA 03.2023 - Nomeação de Tesoureiro da Câmara Municipal - Câmara Municipal  de Macedônia
+- 237: Legislação - PORTARIA 04.2023 - Nomeação de Responsável pela Área de Compras da Câmara Municipal - Câmara Municipal  de Macedônia
+- 238: Legislação - PORTARIA 05.2023 - Nomeação de Responsável pela Área de Finanças da Câmara Municipal  - Câmara Municipal  de Macedônia
+- 239: Legislação - PORTARIA 06.2023 - Nomeação de Responsável pelo Almoxarifado da Câmara Municipal - Câmara Municipal  de Macedônia
+- 240: Legislação - PORTARIA 07.2023 - Nomeação de Responsável pela Ouvidoria da Câmara Municipal - Câmara Municipal  de Macedônia
+- 241: Legislação - PORTARIA 08.2023 - Nomeação de Responsável pelo atendimento ao Tribunal de Contas - Câmara Municipal  de Macedônia
+- 242: Legislação - PORTARIA 09.2023 - Nomeação de servidor - Câmara Municipal  de Macedônia
+- 243: Legislação - PORTARIA 10.2023 - Nomeação de servidor - Câmara Municipal  de Macedônia
+- 244: Legislação - PORTARIA 11.2023 - Nomeação de Responsável pelo Patrimônio da Câmara Municipal - Câmara Municipal  de Macedônia
+- 245: Legislação - PORTARIA 14.2023 - Comissões Permanentes - Câmara Municipal  de Macedônia
+- 246: Legislação - Portarias 01 a 16/2022 - Câmara Municipal  de Macedônia
+- 247: Legislação - Portarias 17 a 21/2022 - Câmara Municipal  de Macedônia
+- 248: Legislação - PORTARIA 18.2023 - Gratificação por função gratificada  - Câmara Municipal  de Macedônia
+- 249: Legislação - PORTARIA 01.2024 - Dispõe sobre nomeação - Câmara Municipal  de Macedônia
+- 250: Legislação - PORTARIA 02.2024 - Dispõe sobre nomeação - Câmara Municipal  de Macedônia
+- 251: Legislação - PORTARIA 19.2023 - Gratificação por função gratificada - Câmara Municipal  de Macedônia
+- 252: Legislação - PORTARIA 20.2023 - Gratificação por função gratificada - Câmara Municipal  de Macedônia
+- 253: Legislação - PORTARIA 03.2024 - Dispõe sobre nomeação - Câmara Municipal  de Macedônia
+- 254: Legislação - PORTARIA 21.2023 - Gratificação por função gratificada - Câmara Municipal  de Macedônia
+- 255: Legislação - PORTARIA 04.2024 - Dispõe sobre nomeação - Câmara Municipal  de Macedônia
+- 256: Legislação - PORTARIA 22.2023 - Gratificação por função gratificada - Câmara Municipal  de Macedônia
+- 257: Legislação - PORTARIA 25.2023 - PONTO FACULTATIVO NO ÂMBITO DA CÂMARA DE VEREADORES  - Câmara Municipal  de Macedônia
+- 258: Legislação - PORTARIA 05.2024 - Dispõe sobre nomeação - Câmara Municipal  de Macedônia
+- 259: Legislação - PORTARIA 06.2024 - Dispõe sobre gratificação - Câmara Municipal  de Macedônia
+- 260: Legislação - PORTARIA 07.2024 - Dispõe sobre gratificação  - Câmara Municipal  de Macedônia
+- 261: Legislação - PORTARIA 04.2025 - Gratificação por função gratificada - Câmara Municipal  de Macedônia
+- 262: Legislação - PORTARIA 08.2024 - Dispõe sobre gratificação - Câmara Municipal  de Macedônia
+- 263: Legislação - PORTARIA 05.2025 - Comissões Permanentes - Câmara Municipal  de Macedônia
+- 264: Legislação - PORTARIA 17.2024 - Dispõe sobre Comissões Permanentes - Câmara Municipal  de Macedônia
+- 265: Legislação - PORTARIA 07.2025 - Concede férias à servidor - Câmara Municipal  de Macedônia
+- 266: Legislação - PORTARIA 19.2024 - Estabelece recesso administrativo - Câmara Municipal  de Macedônia
+- 267: Legislação - PORTARIA 10.2024 - Dispõe sobre as Comissões Permanentes - Câmara Municipal  de Macedônia
+- 268: Legislação - Ato da Mesa n° 01 de 20 de Junho de 2025 - Câmara Municipal  de Macedônia
+- 269: Legislação - Resolução nº 01/2024 - Câmara Municipal  de Macedônia
+- 270: Legislação - Decreto Legislativo nº 02/2025 - Fica Declarada Perda de Mandado de Vereador. - Câmara Municipal  de Macedônia
+- 271: Legislação - Resolução nº 02/2025 - Câmara Municipal  de Macedônia
+- 272: Legislação - Decreto Legislativo nº 04/2025 - Fica Declarada Perda de Mandado de Vereador. - Câmara Municipal  de Macedônia
+- 273: Legislação - Resolução 04.2025 - Câmara Municipal  de Macedônia
+- 274: Legislação - Resolução 05.2025 - Câmara Municipal  de Macedônia
+- 275: Legislação - PORTARIA 02.2025 - Concede férias a servidor e dá outras providências - Câmara Municipal  de Macedônia
+- 276: Legislação - PORTARIA 03.2025 - Concede férias a servidor e da outras providências - Câmara Municipal  de Macedônia
+- 277: Legislação - PORTARIA 01.2025 - Concede férias a servidor e dá outras providências - Câmara Municipal  de Macedônia
+- 278: Legislação - PORTARIA 06.2025 - Câmara Municipal  de Macedônia
+- 279: Legislação - PORTARIA 08.2025 - Concede férias a servidor e dá outras providências. - Câmara Municipal  de Macedônia
+- 280: Legislação - PORTARIA 09.2025 - Câmara Municipal  de Macedônia
+- 281: Legislação - PORTARIA 10.2025 - Autoriza a concessão de gratificação aos servidores efetivos do Poder Legislat... - Câmara Municipal  de Macedônia
+- 282: Legislação - PORTARIA 11.2025 - Autoriza a concessão de gratificação aos servidores efetivos do Poder Legislat... - Câmara Municipal  de Macedônia
+- 283: Legislação - PORTARIA 12.2025 - Autoriza a concessão de gratificação aos servidores efetivos do Poder Legislat... - Câmara Municipal  de Macedônia
+- 284: Legislação - PORTARIA 13.2025 - Autoriza a concessão de gratificação aos servidores efetivos do Poder Legislat... - Câmara Municipal  de Macedônia
+- 285: Legislação - PORTARIA 14.2025 - Autoriza a concessão de gratificação aos servidores efetivos do Poder Legislat... - Câmara Municipal  de Macedônia
+- 286: Legislação - PORTARIA 15.2025 - Câmara Municipal  de Macedônia
+- 287: Legislação - PORTARIA 01.2026 - Dispõe sobre nomeação para Cargo em Comissão e dá outras providências - Câmara Municipal  de Macedônia
+- 288: Legislação - /public/admin/globalarq/uploads/files/Publica%C3%A7%C3%A3o%20de%20Subsidio%20e%20Salario.pdf/publ... - Câmara Municipal  de Macedônia
+- 289: Legislação - PORTARIA 02.2026 - Concede férias a servidor e dá outras providências. - Câmara Municipal  de Macedônia
+- 290: Legislação - PORTARIA 03.2026 - Concede férias a servidor e dá outras providências - Câmara Municipal  de Macedônia
+- 291: Legislação - PORTARIA 04.2026 - Concede férias a servidor e dá outras providências - Câmara Municipal  de Macedônia
+- 292: Legislação - PORTARIA 05.2026 - Concede férias a servidor e dá outras providências. - Câmara Municipal  de Macedônia
+- 293: Legislação - PORTARIA 06.2026 - Concede férias a servidor e dá outras providências. - Câmara Municipal  de Macedônia
+- 294: Legislação - PORTARIA 07.2026 - Estabelece ponto facultativo. - Câmara Municipal  de Macedônia
+- 295: Legislação - Constitui as Comissões Permanentes de 2026 - Câmara Municipal  de Macedônia
+- 296: Legislação - Fica suspenso o expediente administrativo e atendimento presencial ao público no dia 11/08/2026 e... - Câmara Municipal  de Macedônia
+- 297: Legislação - PORTARIA 11.2026 - Estabelece ponto facultativo no dia 26 e 28 do 10/2026. - Câmara Municipal  de Macedônia
+- 298: Legislação - Decreto Legislativo n° 121/2026 - Declara perda e cassação do mandato do vereador Anderson Luiz V... - Câmara Municipal  de Macedônia
+- 299: Legislação - Resolução n° 01/2026 - Câmara Municipal  de Macedônia
+- 300: Câmara Municipal  de Macedônia
+- 301: Câmara Municipal  de Macedônia
+- 302: Câmara Municipal  de Macedônia
+- 303: Câmara Municipal  de Macedônia
+- 304: Câmara Municipal  de Macedônia
+- 305: Câmara Municipal  de Macedônia
+- 306: Câmara Municipal  de Macedônia
+- 307: Câmara Municipal  de Macedônia
+- 308: Câmara Municipal  de Macedônia
+- 309: Câmara Municipal  de Macedônia
+- 310: Câmara Municipal  de Macedônia
+- 311: Câmara Municipal  de Macedônia
+- 312: Câmara Municipal  de Macedônia
+- 313: Câmara Municipal  de Macedônia
+- 314: Câmara Municipal  de Macedônia
+- 315: Câmara Municipal  de Macedônia
+- 316: Câmara Municipal  de Macedônia
+- 317: Câmara Municipal  de Macedônia
+- 318: Câmara Municipal  de Macedônia
+- 319: Câmara Municipal  de Macedônia
+- 320: Câmara Municipal  de Macedônia
+- 321: Câmara Municipal  de Macedônia
+- 322: Câmara Municipal  de Macedônia
+- 323: Câmara Municipal  de Macedônia
+- 324: Câmara Municipal  de Macedônia
+- 325: Câmara Municipal  de Macedônia
+- 326: Câmara Municipal  de Macedônia
+- 327: Câmara Municipal  de Macedônia
+- 328: Câmara Municipal  de Macedônia
+- 329: Câmara Municipal  de Macedônia
+- 330: Câmara Municipal  de Macedônia
+- 331: Câmara Municipal  de Macedônia
+- 332: Câmara Municipal  de Macedônia
+- 333: Câmara Municipal  de Macedônia
+- 334: Câmara Municipal  de Macedônia
+- 335: Câmara Municipal  de Macedônia
+- 336: Câmara Municipal  de Macedônia
+- 337: Câmara Municipal  de Macedônia
+- 338: Câmara Municipal  de Macedônia
+- 339: Câmara Municipal  de Macedônia
+- 340: Câmara Municipal  de Macedônia
+- 341: Câmara Municipal  de Macedônia
+- 342: Câmara Municipal  de Macedônia
+- 343: Câmara Municipal  de Macedônia
+- 344: Câmara Municipal  de Macedônia
+- 345: Câmara Municipal  de Macedônia
+- 346: Câmara Municipal  de Macedônia
+- 347: Câmara Municipal  de Macedônia
+- 348: Câmara Municipal  de Macedônia
+- 349: Câmara Municipal  de Macedônia
+- 350: Câmara Municipal  de Macedônia
+- 351: Câmara Municipal  de Macedônia
+- 352: Câmara Municipal  de Macedônia
+- 353: Câmara Municipal  de Macedônia
+- 354: Câmara Municipal  de Macedônia
+- 355: Câmara Municipal  de Macedônia
+- 356: Câmara Municipal  de Macedônia
+- 357: Câmara Municipal  de Macedônia
+- 358: Câmara Municipal  de Macedônia
+- 359: Câmara Municipal  de Macedônia
+- 360: Câmara Municipal  de Macedônia
+- 361: Câmara Municipal  de Macedônia
+- 362: Câmara Municipal  de Macedônia
+- 363: Câmara Municipal  de Macedônia
+- 364: Câmara Municipal  de Macedônia
+- 365: Câmara Municipal  de Macedônia
+- 366: Câmara Municipal  de Macedônia
+- 367: Câmara Municipal  de Macedônia
+- 368: Câmara Municipal  de Macedônia
+- 369: Câmara Municipal  de Macedônia
+- 370: Câmara Municipal  de Macedônia
+- 371: Câmara Municipal  de Macedônia
+- 372: Câmara Municipal  de Macedônia
+- 373: Câmara Municipal  de Macedônia
+- 374: Câmara Municipal  de Macedônia
+- 375: Câmara Municipal  de Macedônia
+- 376: Câmara Municipal  de Macedônia
+- 377: Câmara Municipal  de Macedônia
+- 378: Câmara Municipal  de Macedônia
+- 379: Câmara Municipal  de Macedônia
+- 380: Câmara Municipal  de Macedônia
+- 381: Câmara Municipal  de Macedônia
+- 382: Câmara Municipal  de Macedônia
+- 383: Câmara Municipal  de Macedônia
+- 384: Câmara Municipal  de Macedônia
+- 385: Câmara Municipal  de Macedônia
+- 386: Câmara Municipal  de Macedônia
+- 387: Câmara Municipal  de Macedônia
+- 388: Câmara Municipal  de Macedônia
+- 389: Câmara Municipal  de Macedônia
+- 390: Câmara Municipal  de Macedônia
+- 391: Câmara Municipal  de Macedônia
+- 392: Câmara Municipal  de Macedônia
+- 393: Câmara Municipal  de Macedônia
+- 394: Câmara Municipal  de Macedônia
+- 395: Câmara Municipal  de Macedônia
+- 396: Câmara Municipal  de Macedônia
+- 397: Câmara Municipal  de Macedônia
+- 398: Câmara Municipal  de Macedônia
+- 399: Câmara Municipal  de Macedônia
+- 400: Câmara Municipal  de Macedônia
+- 401: Câmara Municipal  de Macedônia
+- 402: Câmara Municipal  de Macedônia
+- 403: Câmara Municipal  de Macedônia
+- 404: Câmara Municipal  de Macedônia
+- 405: Câmara Municipal  de Macedônia
+- 406: Câmara Municipal  de Macedônia
+- 407: Câmara Municipal  de Macedônia
+- 408: Câmara Municipal  de Macedônia
+- 409: Câmara Municipal  de Macedônia
+- 410: Câmara Municipal  de Macedônia
+- 411: Câmara Municipal  de Macedônia
+- 412: Câmara Municipal  de Macedônia
+- 413: Câmara Municipal  de Macedônia
+- 414: Câmara Municipal  de Macedônia
+- 415: Câmara Municipal  de Macedônia
+- 416: Câmara Municipal  de Macedônia
+- 417: Câmara Municipal  de Macedônia
+- 418: Câmara Municipal  de Macedônia
+- 419: Câmara Municipal  de Macedônia
+- 420: Câmara Municipal  de Macedônia
+- 421: Câmara Municipal  de Macedônia
+- 422: Câmara Municipal  de Macedônia
+- 423: Câmara Municipal  de Macedônia
+- 424: Câmara Municipal  de Macedônia
+- 425: Câmara Municipal  de Macedônia
+- 426: Câmara Municipal  de Macedônia
+- 427: Câmara Municipal  de Macedônia
+- 428: Câmara Municipal  de Macedônia
+- 429: Câmara Municipal  de Macedônia
+- 430: Câmara Municipal  de Macedônia
+- 431: Câmara Municipal  de Macedônia
+- 432: Câmara Municipal  de Macedônia
+- 433: Câmara Municipal  de Macedônia
+- 434: Câmara Municipal  de Macedônia
+- 435: Câmara Municipal  de Macedônia
+- 436: Câmara Municipal  de Macedônia
+- 437: Câmara Municipal  de Macedônia
+- 438: Câmara Municipal  de Macedônia
+- 439: Câmara Municipal  de Macedônia
+- 440: Câmara Municipal  de Macedônia
+- 441: Câmara Municipal  de Macedônia
+- 442: Câmara Municipal  de Macedônia
+- 443: Câmara Municipal  de Macedônia
+- 444: Câmara Municipal  de Macedônia
+- 445: Câmara Municipal  de Macedônia
+- 446: Câmara Municipal  de Macedônia
+- 447: Câmara Municipal  de Macedônia
+- 448: Câmara Municipal  de Macedônia
+- 449: Câmara Municipal  de Macedônia
+- 450: Câmara Municipal  de Macedônia
+- 451: Câmara Municipal  de Macedônia
+- 452: Câmara Municipal  de Macedônia
+- 453: Câmara Municipal  de Macedônia
+- 454: Câmara Municipal  de Macedônia
+- 455: Câmara Municipal  de Macedônia
+- 456: Câmara Municipal  de Macedônia
+- 457: Câmara Municipal  de Macedônia
+- 458: Câmara Municipal  de Macedônia
+- 459: Câmara Municipal  de Macedônia
+- 460: Câmara Municipal  de Macedônia
+- 461: Câmara Municipal  de Macedônia
+- 462: Câmara Municipal  de Macedônia
+- 463: Câmara Municipal  de Macedônia
+- 464: Câmara Municipal  de Macedônia
+- 465: Câmara Municipal  de Macedônia
+- 466: Câmara Municipal  de Macedônia
+- 467: Câmara Municipal  de Macedônia
+- 468: Câmara Municipal  de Macedônia
+- 469: Câmara Municipal  de Macedônia
+- 470: Câmara Municipal  de Macedônia
+- 471: Câmara Municipal  de Macedônia
+- 472: Câmara Municipal  de Macedônia
+- 473: Câmara Municipal  de Macedônia
+- 474: Câmara Municipal  de Macedônia
+- 475: Câmara Municipal  de Macedônia
+- 476: Câmara Municipal  de Macedônia
+- 477: Câmara Municipal  de Macedônia
+- 478: Câmara Municipal  de Macedônia
+- 479: Câmara Municipal  de Macedônia
+- 480: Câmara Municipal  de Macedônia
+- 481: Câmara Municipal  de Macedônia
+- 482: Câmara Municipal  de Macedônia
+- 483: Câmara Municipal  de Macedônia
+- 484: Câmara Municipal  de Macedônia
+- 485: Câmara Municipal  de Macedônia
+- 486: Câmara Municipal  de Macedônia
+- 487: Câmara Municipal  de Macedônia
+- 488: Câmara Municipal  de Macedônia
+- 489: Câmara Municipal  de Macedônia
+- 490: Câmara Municipal  de Macedônia
+- 491: Câmara Municipal  de Macedônia
+- 492: Câmara Municipal  de Macedônia
+- 493: Câmara Municipal  de Macedônia
+- 494: Câmara Municipal  de Macedônia
+- 495: Câmara Municipal  de Macedônia
+- 496: Câmara Municipal  de Macedônia
+- 497: Câmara Municipal  de Macedônia
+- 498: Câmara Municipal  de Macedônia
+- 499: Câmara Municipal  de Macedônia
+- 500: Câmara Municipal  de Macedônia
+- 501: Câmara Municipal  de Macedônia
+- 502: Câmara Municipal  de Macedônia
+- 503: Câmara Municipal  de Macedônia
+- 504: Câmara Municipal  de Macedônia
+- 505: Câmara Municipal  de Macedônia
+- 506: Câmara Municipal  de Macedônia
+- 507: Câmara Municipal  de Macedônia
+- 508: Câmara Municipal  de Macedônia
+- 509: Câmara Municipal  de Macedônia
+- 510: Câmara Municipal  de Macedônia
+- 511: Câmara Municipal  de Macedônia
+- 512: Câmara Municipal  de Macedônia
+- 513: Câmara Municipal  de Macedônia
+- 514: Câmara Municipal  de Macedônia
+- 515: Câmara Municipal  de Macedônia
+- 516: Câmara Municipal  de Macedônia
+- 517: Câmara Municipal  de Macedônia
+- 518: Câmara Municipal  de Macedônia
+- 519: Câmara Municipal  de Macedônia
+- 520: Câmara Municipal  de Macedônia
+- 521: Câmara Municipal  de Macedônia
+- 522: Câmara Municipal  de Macedônia
+- 523: Câmara Municipal  de Macedônia
+- 524: Câmara Municipal  de Macedônia
+- 525: Câmara Municipal  de Macedônia
+- 526: Câmara Municipal  de Macedônia
+- 527: Câmara Municipal  de Macedônia
+- 528: Câmara Municipal  de Macedônia
+- 529: Câmara Municipal  de Macedônia
+- 530: Câmara Municipal  de Macedônia
+- 531: Câmara Municipal  de Macedônia
+- 532: Câmara Municipal  de Macedônia
+- 533: Câmara Municipal  de Macedônia
+- 534: Câmara Municipal  de Macedônia
+- 535: Câmara Municipal  de Macedônia
+- 536: Câmara Municipal  de Macedônia
+- 537: Câmara Municipal  de Macedônia
+- 538: Câmara Municipal  de Macedônia
+- 539: Câmara Municipal  de Macedônia
+- 540: Câmara Municipal  de Macedônia
+- 541: Câmara Municipal  de Macedônia
+- 542: Câmara Municipal  de Macedônia
+- 543: Câmara Municipal  de Macedônia
+- 544: Câmara Municipal  de Macedônia
+- 545: Câmara Municipal  de Macedônia
+- 546: Câmara Municipal  de Macedônia
+- 547: Câmara Municipal  de Macedônia
+- 548: Câmara Municipal  de Macedônia
+- 549: Câmara Municipal  de Macedônia
+- 550: Câmara Municipal  de Macedônia
+- 551: Câmara Municipal  de Macedônia
+- 552: Câmara Municipal  de Macedônia
+- 553: Câmara Municipal  de Macedônia
+- 554: Câmara Municipal  de Macedônia
+- 555: Câmara Municipal  de Macedônia
+- 556: Câmara Municipal  de Macedônia
+- 557: Câmara Municipal  de Macedônia
+- 558: Câmara Municipal  de Macedônia
+- 559: Câmara Municipal  de Macedônia
+- 560: Câmara Municipal  de Macedônia
+- 561: Câmara Municipal  de Macedônia
+- 562: Câmara Municipal  de Macedônia
+- 563: Câmara Municipal  de Macedônia
+- 564: Câmara Municipal  de Macedônia
+- 565: Câmara Municipal  de Macedônia
+- 566: Câmara Municipal  de Macedônia
+- 567: Câmara Municipal  de Macedônia
+- 568: Câmara Municipal  de Macedônia
+- 569: Câmara Municipal  de Macedônia
+- 570: Câmara Municipal  de Macedônia
+- 571: Câmara Municipal  de Macedônia
+- 572: Câmara Municipal  de Macedônia
+- 573: Câmara Municipal  de Macedônia
+- 574: Câmara Municipal  de Macedônia
+- 575: Câmara Municipal  de Macedônia
+- 576: Câmara Municipal  de Macedônia
+- 577: Câmara Municipal  de Macedônia
+- 578: Câmara Municipal  de Macedônia
+- 579: Câmara Municipal  de Macedônia
+- 580: Câmara Municipal  de Macedônia
+- 581: Câmara Municipal  de Macedônia
+- 582: Câmara Municipal  de Macedônia
+- 583: Câmara Municipal  de Macedônia
+- 584: Câmara Municipal  de Macedônia
+- 585: Câmara Municipal  de Macedônia
+- 586: Câmara Municipal  de Macedônia
+- 587: Câmara Municipal  de Macedônia
+- 588: Câmara Municipal  de Macedônia
+- 589: Câmara Municipal  de Macedônia
+- 590: Câmara Municipal  de Macedônia
+- 591: Câmara Municipal  de Macedônia
+- 592: Câmara Municipal  de Macedônia
+- 593: Câmara Municipal  de Macedônia
+- 594: Câmara Municipal  de Macedônia
+- 595: Câmara Municipal  de Macedônia
+- 596: Câmara Municipal  de Macedônia
+- 597: Câmara Municipal  de Macedônia
+- 598: Câmara Municipal  de Macedônia
+- 599: Câmara Municipal  de Macedônia
+
+## JS do Diário Transparente
+```
+/js/app.js: ...on(t,s){var d=s(e,n,i);return"string"!=typeof d||o||r[d]?o?!(l=d):void 0:(e.dataTypes.unshift(d),a(d),!1)}),l}var r={},o=t===Be;return a(e.dataTypes[0])||!r["*"]&&a("*")}function nt(t,e){var n,i,a=vt.ajaxSettings.flatOptions||{};for(n in e)void 0!==e[n]&&((a[n]?t:i||(i={}))[n]=e[n]);return i&&vt.extend(!0,t,i),t}function it(t,e,n){for(var i,a,r,o,s=t.contents,l=t.dataTypes;"*"===l[0];)l.shift(),void 0===i&&(i=t.mimeType||e.getResponseHeader("Content-Type"));if(i)for(a in s)if(s[a]&&s[a].test(i)){l.unshift(a);break}if(l[0]in n)r=l[0];else{for(a in n){if(!l[0]||t.converters[a+" "+l[0]]){r=a;break}o||(o=a)}r=r||o}if(r)return r!==l[0]&&l.unshift(r),n[r]}function at(t,e,n,i){var a,r,o,s,l,d={},u=...
+----
+/js/app.js: ...ut|app|app-storage|.+-extension|file|res|widget):$/,Re=/^(?:GET|HEAD)$/,$e=/^\/\//,Ne={},Be={},Ve="*/".concat("*"),qe=ot.createElement("a");qe.href=Se.href,vt.extend({active:0,lastModified:{},etag:{},ajaxSettings:{url:Se.href,type:"GET",isLocal:ze.test(Se.protocol),global:!0,processData:!0,async:!0,contentType:"application/x-www-form-urlencoded; charset=UTF-8",accepts:{"*":Ve,text:"text/plain",html:"text/html",xml:"application/xml, text/xml",json:"application/json, text/javascript"},contents:{xml:/\bxml\b/,html:/\bhtml/,json:/\bjson\b/},responseFields:{xml:"responseXML",text:"responseText",json:"responseJSON"},converters:{"* text":String,"text html":!0,"text json":JSON.parse,"text xml":vt.pa...
+----
+/js/app.js: ...rage|.+-extension|file|res|widget):$/,Re=/^(?:GET|HEAD)$/,$e=/^\/\//,Ne={},Be={},Ve="*/".concat("*"),qe=ot.createElement("a");qe.href=Se.href,vt.extend({active:0,lastModified:{},etag:{},ajaxSettings:{url:Se.href,type:"GET",isLocal:ze.test(Se.protocol),global:!0,processData:!0,async:!0,contentType:"application/x-www-form-urlencoded; charset=UTF-8",accepts:{"*":Ve,text:"text/plain",html:"text/html",xml:"application/xml, text/xml",json:"application/json, text/javascript"},contents:{xml:/\bxml\b/,html:/\bhtml/,json:/\bjson\b/},responseFields:{xml:"responseXML",text:"responseText",json:"responseJSON"},converters:{"* text":String,"text html":!0,"text json":JSON.parse,"text xml":vt.parseXML},flatOp...
+----
+/js/app.js: ...tml/,json:/\bjson\b/},responseFields:{xml:"responseXML",text:"responseText",json:"responseJSON"},converters:{"* text":String,"text html":!0,"text json":JSON.parse,"text xml":vt.parseXML},flatOptions:{url:!0,context:!0}},ajaxSetup:function(t,e){return e?nt(nt(t,vt.ajaxSettings),e):nt(vt.ajaxSettings,t)},ajaxPrefilter:tt(Ne),ajaxTransport:tt(Be),ajax:function(t,e){function i(t,e,i,s){var d,h,f,M,b,L=e;u||(u=!0,l&&n.clearTimeout(l),a=void 0,o=s||"",k.readyState=t>0?4:0,d=t>=200&&t<300||304===t,i&&(M=it(m,k,i)),M=at(m,M,k,d),d?(m.ifModified&&(b=k.getResponseHeader("Last-Modified"),b&&(vt.lastModified[r]=b),b=k.getResponseHeader("etag"),b&&(vt.etag[r]=b)),204===t||"HEAD"===m.type?L="nocontent":30...
+----
+/js/app.js: ...},responseFields:{xml:"responseXML",text:"responseText",json:"responseJSON"},converters:{"* text":String,"text html":!0,"text json":JSON.parse,"text xml":vt.parseXML},flatOptions:{url:!0,context:!0}},ajaxSetup:function(t,e){return e?nt(nt(t,vt.ajaxSettings),e):nt(vt.ajaxSettings,t)},ajaxPrefilter:tt(Ne),ajaxTransport:tt(Be),ajax:function(t,e){function i(t,e,i,s){var d,h,f,M,b,L=e;u||(u=!0,l&&n.clearTimeout(l),a=void 0,o=s||"",k.readyState=t>0?4:0,d=t>=200&&t<300||304===t,i&&(M=it(m,k,i)),M=at(m,M,k,d),d?(m.ifModified&&(b=k.getResponseHeader("Last-Modified"),b&&(vt.lastModified[r]=b),b=k.getResponseHeader("etag"),b&&(vt.etag[r]=b)),204===t||"HEAD"===m.type?L="nocontent":304===t?L="notmodified...
+----
+/js/app.js: ...sponseText",json:"responseJSON"},converters:{"* text":String,"text html":!0,"text json":JSON.parse,"text xml":vt.parseXML},flatOptions:{url:!0,context:!0}},ajaxSetup:function(t,e){return e?nt(nt(t,vt.ajaxSettings),e):nt(vt.ajaxSettings,t)},ajaxPrefilter:tt(Ne),ajaxTransport:tt(Be),ajax:function(t,e){function i(t,e,i,s){var d,h,f,M,b,L=e;u||(u=!0,l&&n.clearTimeout(l),a=void 0,o=s||"",k.readyState=t>0?4:0,d=t>=200&&t<300||304===t,i&&(M=it(m,k,i)),M=at(m,M,k,d),d?(m.ifModified&&(b=k.getResponseHeader("Last-Modified"),b&&(vt.lastModified[r]=b),b=k.getResponseHeader("etag"),b&&(vt.etag[r]=b)),204===t||"HEAD"===m.type?L="nocontent":304===t?L="notmodified":(L=M.state,h=M.data,f=M.error,d=!f)):(f=L,...
+----
+/js/app.js: ...nseJSON"},converters:{"* text":String,"text html":!0,"text json":JSON.parse,"text xml":vt.parseXML},flatOptions:{url:!0,context:!0}},ajaxSetup:function(t,e){return e?nt(nt(t,vt.ajaxSettings),e):nt(vt.ajaxSettings,t)},ajaxPrefilter:tt(Ne),ajaxTransport:tt(Be),ajax:function(t,e){function i(t,e,i,s){var d,h,f,M,b,L=e;u||(u=!0,l&&n.clearTimeout(l),a=void 0,o=s||"",k.readyState=t>0?4:0,d=t>=200&&t<300||304===t,i&&(M=it(m,k,i)),M=at(m,M,k,d),d?(m.ifModified&&(b=k.getResponseHeader("Last-Modified"),b&&(vt.lastModified[r]=b),b=k.getResponseHeader("etag"),b&&(vt.etag[r]=b)),204===t||"HEAD"===m.type?L="nocontent":304===t?L="notmodified":(L=M.state,h=M.data,f=M.error,d=!f)):(f=L,!t&&L||(L="error",t<0&&...
+----
+/js/app.js: ...ers:{"* text":String,"text html":!0,"text json":JSON.parse,"text xml":vt.parseXML},flatOptions:{url:!0,context:!0}},ajaxSetup:function(t,e){return e?nt(nt(t,vt.ajaxSettings),e):nt(vt.ajaxSettings,t)},ajaxPrefilter:tt(Ne),ajaxTransport:tt(Be),ajax:function(t,e){function i(t,e,i,s){var d,h,f,M,b,L=e;u||(u=!0,l&&n.clearTimeout(l),a=void 0,o=s||"",k.readyState=t>0?4:0,d=t>=200&&t<300||304===t,i&&(M=it(m,k,i)),M=at(m,M,k,d),d?(m.ifModified&&(b=k.getResponseHeader("Last-Modified"),b&&(vt.lastModified[r]=b),b=k.getResponseHeader("etag"),b&&(vt.etag[r]=b)),204===t||"HEAD"===m.type?L="nocontent":304===t?L="notmodified":(L=M.state,h=M.data,f=M.error,d=!f)):(f=L,!t&&L||(L="error",t<0&&(t=0))),k.status=...
+----
+/js/app.js: ..."text html":!0,"text json":JSON.parse,"text xml":vt.parseXML},flatOptions:{url:!0,context:!0}},ajaxSetup:function(t,e){return e?nt(nt(t,vt.ajaxSettings),e):nt(vt.ajaxSettings,t)},ajaxPrefilter:tt(Ne),ajaxTransport:tt(Be),ajax:function(t,e){function i(t,e,i,s){var d,h,f,M,b,L=e;u||(u=!0,l&&n.clearTimeout(l),a=void 0,o=s||"",k.readyState=t>0?4:0,d=t>=200&&t<300||304===t,i&&(M=it(m,k,i)),M=at(m,M,k,d),d?(m.ifModified&&(b=k.getResponseHeader("Last-Modified"),b&&(vt.lastModified[r]=b),b=k.getResponseHeader("etag"),b&&(vt.etag[r]=b)),204===t||"HEAD"===m.type?L="nocontent":304===t?L="notmodified":(L=M.state,h=M.data,f=M.error,d=!f)):(f=L,!t&&L||(L="error",t<0&&(t=0))),k.status=t,k.statusText=(e||L)...
+----
+/js/app.js: ...json":JSON.parse,"text xml":vt.parseXML},flatOptions:{url:!0,context:!0}},ajaxSetup:function(t,e){return e?nt(nt(t,vt.ajaxSettings),e):nt(vt.ajaxSettings,t)},ajaxPrefilter:tt(Ne),ajaxTransport:tt(Be),ajax:function(t,e){function i(t,e,i,s){var d,h,f,M,b,L=e;u||(u=!0,l&&n.clearTimeout(l),a=void 0,o=s||"",k.readyState=t>0?4:0,d=t>=200&&t<300||304===t,i&&(M=it(m,k,i)),M=at(m,M,k,d),d?(m.ifModified&&(b=k.getResponseHeader("Last-Modified"),b&&(vt.lastModified[r]=b),b=k.getResponseHeader("etag"),b&&(vt.etag[r]=b)),204===t||"HEAD"===m.type?L="nocontent":304===t?L="notmodified":(L=M.state,h=M.data,f=M.error,d=!f)):(f=L,!t&&L||(L="error",t<0&&(t=0))),k.status=t,k.statusText=(e||L)+"",d?g.resolveWith(p...
+----
+/js/app.js: ...:(L=M.state,h=M.data,f=M.error,d=!f)):(f=L,!t&&L||(L="error",t<0&&(t=0))),k.status=t,k.statusText=(e||L)+"",d?g.resolveWith(p,[h,L,k]):g.rejectWith(p,[k,L,f]),k.statusCode(v),v=void 0,c&&_.trigger(d?"ajaxSuccess":"ajaxError",[k,m,d?h:f]),y.fireWith(p,[k,L]),c&&(_.trigger("ajaxComplete",[k,m]),--vt.active||vt.event.trigger("ajaxStop")))}"object"==typeof t&&(e=t,t=void 0),e=e||{};var a,r,o,s,l,d,u,c,h,f,m=vt.ajaxSetup({},e),p=m.context||m,_=m.context&&(p.nodeType||p.jquery)?vt(p):vt.event,g=vt.Deferred(),y=vt.Callbacks("once memory"),v=m.statusCode||{},M={},b={},L="canceled",k={readyState:0,getResponseHeader:function(t){var e;if(u){if(!s)for(s={};e=Fe.exec(o);)s[e[1].toLowerCase()]=e[2];e=s[t....
+----
+/js/app.js: ...M.data,f=M.error,d=!f)):(f=L,!t&&L||(L="error",t<0&&(t=0))),k.status=t,k.statusText=(e||L)+"",d?g.resolveWith(p,[h,L,k]):g.rejectWith(p,[k,L,f]),k.statusCode(v),v=void 0,c&&_.trigger(d?"ajaxSuccess":"ajaxError",[k,m,d?h:f]),y.fireWith(p,[k,L]),c&&(_.trigger("ajaxComplete",[k,m]),--vt.active||vt.event.trigger("ajaxStop")))}"object"==typeof t&&(e=t,t=void 0),e=e||{};var a,r,o,s,l,d,u,c,h,f,m=vt.ajaxSetup({},e),p=m.context||m,_=m.context&&(p.nodeType||p.jquery)?vt(p):vt.event,g=vt.Deferred(),y=vt.Callbacks("once memory"),v=m.statusCode||{},M={},b={},L="canceled",k={readyState:0,getResponseHeader:function(t){var e;if(u){if(!s)for(s={};e=Fe.exec(o);)s[e[1].toLowerCase()]=e[2];e=s[t.toLowerCase()]...
+----
+/js/app.js: ...,k.status=t,k.statusText=(e||L)+"",d?g.resolveWith(p,[h,L,k]):g.rejectWith(p,[k,L,f]),k.statusCode(v),v=void 0,c&&_.trigger(d?"ajaxSuccess":"ajaxError",[k,m,d?h:f]),y.fireWith(p,[k,L]),c&&(_.trigger("ajaxComplete",[k,m]),--vt.active||vt.event.trigger("ajaxStop")))}"object"==typeof t&&(e=t,t=void 0),e=e||{};var a,r,o,s,l,d,u,c,h,f,m=vt.ajaxSetup({},e),p=m.context||m,_=m.context&&(p.nodeType||p.jquery)?vt(p):vt.event,g=vt.Deferred(),y=vt.Callbacks("once memory"),v=m.statusCode||{},M={},b={},L="canceled",k={readyState:0,getResponseHeader:function(t){var e;if(u){if(!s)for(s={};e=Fe.exec(o);)s[e[1].toLowerCase()]=e[2];e=s[t.toLowerCase()]}return null==e?null:e},getAllResponseHeaders:function(){re...
+----
+/js/app.js: ...,[h,L,k]):g.rejectWith(p,[k,L,f]),k.statusCode(v),v=void 0,c&&_.trigger(d?"ajaxSuccess":"ajaxError",[k,m,d?h:f]),y.fireWith(p,[k,L]),c&&(_.trigger("ajaxComplete",[k,m]),--vt.active||vt.event.trigger("ajaxStop")))}"object"==typeof t&&(e=t,t=void 0),e=e||{};var a,r,o,s,l,d,u,c,h,f,m=vt.ajaxSetup({},e),p=m.context||m,_=m.context&&(p.nodeType||p.jquery)?vt(p):vt.event,g=vt.Deferred(),y=vt.Callbacks("once memory"),v=m.statusCode||{},M={},b={},L="canceled",k={readyState:0,getResponseHeader:function(t){var e;if(u){if(!s)for(s={};e=Fe.exec(o);)s[e[1].toLowerCase()]=e[2];e=s[t.toLowerCase()]}return null==e?null:e},getAllResponseHeaders:function(){return u?o:null},setRequestHeader:function(t,e){return...
+----
+/js/app.js: ...s":"ajaxError",[k,m,d?h:f]),y.fireWith(p,[k,L]),c&&(_.trigger("ajaxComplete",[k,m]),--vt.active||vt.event.trigger("ajaxStop")))}"object"==typeof t&&(e=t,t=void 0),e=e||{};var a,r,o,s,l,d,u,c,h,f,m=vt.ajaxSetup({},e),p=m.context||m,_=m.context&&(p.nodeType||p.jquery)?vt(p):vt.event,g=vt.Deferred(),y=vt.Callbacks("once memory"),v=m.statusCode||{},M={},b={},L="canceled",k={readyState:0,getResponseHeader:function(t){var e;if(u){if(!s)for(s={};e=Fe.exec(o);)s[e[1].toLowerCase()]=e[2];e=s[t.toLowerCase()]}return null==e?null:e},getAllResponseHeaders:function(){return u?o:null},setRequestHeader:function(t,e){return null==u&&(t=b[t.toLowerCase()]=b[t.toLowerCase()]||t,M[t]=e),this},overrideMimeType:...
+```
