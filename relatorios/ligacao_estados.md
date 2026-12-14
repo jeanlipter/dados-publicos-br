@@ -2,7 +2,8 @@
 
 
 ## PB — 4 arquivos
-- pagamentos_2023.csv.gz · colunas: ['municipio', 'descricao_unidade_gestora', 'cpf_cnpj', 'nome_credor', 'empenhado', 'pago'] · fonte: []
+- pagamentos_2023.csv.gz · colunas: ['municipio', 'descricao_unidade_gestora', 'cpf_cnpj', 'nome_credor', 'codigo_fonte_recurso', 'empenhado', 'pago'] · fonte: ['codigo_fonte_recurso']
+  - codigo_fonte_recurso: 65 valores; exemplos ['500', '600', '660', '540', '550']; com emenda/706: {'706': np.int64(395)}
 
 ## PE — 4 arquivos
 - pagamentos_2023.csv.gz · colunas: ['CODIGO_MUNICIPIO', 'NOMEUNIDADEGESTORA', 'CPF_CNPJ', 'FORNECEDOR', 'FONTERECURSO', 'VALOREMPENHADO', 'VALORPAGO'] · fonte: ['FONTERECURSO']
