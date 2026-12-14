@@ -43,12 +43,13 @@ for ano in ANOS:
                 doc = re.sub(r"\D", "", a.get("nrDocCredor", "")); tipo = a.get("sgDocCredor", "").strip().upper()
                 pf = tipo == "CPF" or len(doc) == 11 or "*" in a.get("nrDocCredor", "")
                 k = (a.get("cdIBGE", ""), a.get("nmMunicipio", ""), a.get("nmEntidade", ""),
-                     "CPF oculto" if pf else (doc or "(não informado)"), "Pessoa física" if pf else (a.get("nmCredor", "") or "(não informado)").strip())
+                     "CPF oculto" if pf else (doc or "(não informado)"), "Pessoa física" if pf else (a.get("nmCredor", "") or "(não informado)").strip(),
+                     " ".join(str(v) for kk, v in a.items() if re.search(r"fonte", kk, re.I))[:120] or "(não informado)")
                 emp[a.get("idEmpenho")] = k
                 v = num(a.get("vlEmpenho")); agg[k][0] += v; tot["emp"] += v; nlin += 1; cidades.add(k[0])
             mun = n.split("_")[1]
             def chave(ide):
-                return emp.get(ide) or (mun, "", "(empenho de ano anterior)", "(empenho de ano anterior)", "(empenho de ano anterior)")
+                return emp.get(ide) or (mun, "", "(empenho de ano anterior)", "(empenho de ano anterior)", "(empenho de ano anterior)", "(empenho de ano anterior)")
             for a in linhas(zi, "_EmpenhoLiquidacao.xml", "EmpenhoLiquidacao"):
                 tot["liq"] = tot.get("liq", 0.0) + num(a.get("vlLiquidacaoLiquido"))
             for a in linhas(zi, "_EmpenhoPagamento.xml", "EmpenhoPagamento"):
@@ -62,7 +63,7 @@ for ano in ANOS:
                 agg[k][1] -= v; tot["est"] += v
         except Exception as e:
             falhas.append(f"{n}: {type(e).__name__} {str(e)[:100]}")
-    g = pd.DataFrame([(*k, v[0], v[1]) for k, v in agg.items()], columns=["ibge", "municipio", "entidade", "credor_id", "credor", "empenhado", "pago"])
+    g = pd.DataFrame([(*k, v[0], v[1]) for k, v in agg.items()], columns=["ibge", "municipio", "entidade", "credor_id", "credor", "fonte", "empenhado", "pago"])
     g.to_csv(f"site_dados/pr/pagamentos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
     pago = round(tot["pag"] - tot["est"], 2)
     g["pago"] = g.pago.round(2); g["empenhado"] = g.empenhado.round(2)
@@ -74,6 +75,7 @@ for ano in ANOS:
     if falhas: out.append("Falhas: " + "; ".join(falhas[:20]))
     top = g[~g.credor_id.isin(["CPF oculto", "(empenho de ano anterior)"])].groupby(["credor_id", "credor"]).pago.sum().sort_values(ascending=False).head(8)
     out.append("\nQuem mais recebeu:\n\n" + top.to_frame().to_markdown(floatfmt=",.2f"))
+    out.append("Fontes de recurso mais pagas:\n\n" + g.groupby("fonte").pago.sum().sort_values(ascending=False).head(12).to_frame().to_markdown(floatfmt=",.2f"))
     os.remove(f)
     open("relatorios/pr_prefeituras.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out))
