@@ -1,8 +1,8 @@
 {
 "feitos": {
 "20261213": {
-"registros_api": 80,
-"baixados": 80
+"registros_api": 83,
+"baixados": 83
 },
 "20261212": {
 "registros_api": 212,
@@ -2333,8 +2333,8 @@
 "baixados": 6840
 },
 "20261214": {
-"registros_api": 0,
-"baixados": 0
+"registros_api": 2,
+"baixados": 2
 },
 "20250625": {
 "registros_api": 9114,
@@ -2675,6 +2675,378 @@
 "20250213": {
 "registros_api": 8660,
 "baixados": 8660
+},
+"20250429": {
+"registros_api": 8783,
+"baixados": 8783
+},
+"20250212": {
+"registros_api": 7051,
+"baixados": 7051
+},
+"20250211": {
+"registros_api": 7447,
+"baixados": 7447
+},
+"20250210": {
+"registros_api": 5339,
+"baixados": 5339
+},
+"20250209": {
+"registros_api": 259,
+"baixados": 259
+},
+"20250208": {
+"registros_api": 2140,
+"baixados": 2140
+},
+"20250207": {
+"registros_api": 6533,
+"baixados": 6533
+},
+"20250206": {
+"registros_api": 7212,
+"baixados": 7212
+},
+"20250205": {
+"registros_api": 6796,
+"baixados": 6796
+},
+"20250204": {
+"registros_api": 6156,
+"baixados": 6156
+},
+"20250203": {
+"registros_api": 5565,
+"baixados": 5565
+},
+"20250202": {
+"registros_api": 142,
+"baixados": 142
+},
+"20250201": {
+"registros_api": 2075,
+"baixados": 2075
+},
+"20250131": {
+"registros_api": 5457,
+"baixados": 5457
+},
+"20250130": {
+"registros_api": 7850,
+"baixados": 7850
+},
+"20250129": {
+"registros_api": 6718,
+"baixados": 6718
+},
+"20250128": {
+"registros_api": 6880,
+"baixados": 6880
+},
+"20250127": {
+"registros_api": 4039,
+"baixados": 4039
+},
+"20250126": {
+"registros_api": 78,
+"baixados": 78
+},
+"20250125": {
+"registros_api": 1797,
+"baixados": 1797
+},
+"20250124": {
+"registros_api": 5937,
+"baixados": 5937
+},
+"20250123": {
+"registros_api": 6758,
+"baixados": 6758
+},
+"20250122": {
+"registros_api": 5821,
+"baixados": 5821
+},
+"20250121": {
+"registros_api": 6106,
+"baixados": 6106
+},
+"20250120": {
+"registros_api": 3710,
+"baixados": 3710
+},
+"20250119": {
+"registros_api": 37,
+"baixados": 37
+},
+"20250118": {
+"registros_api": 1741,
+"baixados": 1741
+},
+"20250117": {
+"registros_api": 5568,
+"baixados": 5568
+},
+"20250116": {
+"registros_api": 6204,
+"baixados": 6204
+},
+"20250115": {
+"registros_api": 5084,
+"baixados": 5084
+},
+"20250114": {
+"registros_api": 4707,
+"baixados": 4707
+},
+"20250113": {
+"registros_api": 3620,
+"baixados": 3620
+},
+"20250112": {
+"registros_api": 74,
+"baixados": 74
+},
+"20250111": {
+"registros_api": 833,
+"baixados": 833
+},
+"20250110": {
+"registros_api": 4280,
+"baixados": 4280
+},
+"20250109": {
+"registros_api": 5217,
+"baixados": 5217
+},
+"20250108": {
+"registros_api": 4166,
+"baixados": 4166
+},
+"20250107": {
+"registros_api": 4350,
+"baixados": 4350
+},
+"20250106": {
+"registros_api": 4005,
+"baixados": 4005
+},
+"20250105": {
+"registros_api": 31,
+"baixados": 31
+},
+"20250104": {
+"registros_api": 159,
+"baixados": 159
+},
+"20250103": {
+"registros_api": 2073,
+"baixados": 2073
+},
+"20250102": {
+"registros_api": 2864,
+"baixados": 2864
+},
+"20250101": {
+"registros_api": 42,
+"baixados": 42
+},
+"20241231": {
+"registros_api": 1282,
+"baixados": 1282
+},
+"20241230": {
+"registros_api": 3244,
+"baixados": 3244
+},
+"20241229": {
+"registros_api": 130,
+"baixados": 130
+},
+"20241228": {
+"registros_api": 256,
+"baixados": 256
+},
+"20241227": {
+"registros_api": 5445,
+"baixados": 5445
+},
+"20241226": {
+"registros_api": 3370,
+"baixados": 3370
+},
+"20241225": {
+"registros_api": 75,
+"baixados": 75
+},
+"20241224": {
+"registros_api": 768,
+"baixados": 768
+},
+"20241223": {
+"registros_api": 3224,
+"baixados": 3224
+},
+"20241222": {
+"registros_api": 43,
+"baixados": 43
+},
+"20241221": {
+"registros_api": 444,
+"baixados": 444
+},
+"20241220": {
+"registros_api": 5685,
+"baixados": 5685
+},
+"20241219": {
+"registros_api": 5385,
+"baixados": 5385
+},
+"20241218": {
+"registros_api": 5326,
+"baixados": 5326
+},
+"20241217": {
+"registros_api": 4784,
+"baixados": 4784
+},
+"20241216": {
+"registros_api": 5209,
+"baixados": 5209
+},
+"20241215": {
+"registros_api": 44,
+"baixados": 44
+},
+"20241214": {
+"registros_api": 550,
+"baixados": 550
+},
+"20241213": {
+"registros_api": 5378,
+"baixados": 5378
+},
+"20241212": {
+"registros_api": 5186,
+"baixados": 5186
+},
+"20241211": {
+"registros_api": 4691,
+"baixados": 4691
+},
+"20241210": {
+"registros_api": 5324,
+"baixados": 5324
+},
+"20241209": {
+"registros_api": 4679,
+"baixados": 4679
+},
+"20241208": {
+"registros_api": 57,
+"baixados": 57
+},
+"20241207": {
+"registros_api": 983,
+"baixados": 983
+},
+"20241206": {
+"registros_api": 3573,
+"baixados": 3573
+},
+"20241205": {
+"registros_api": 4787,
+"baixados": 4787
+},
+"20241204": {
+"registros_api": 5555,
+"baixados": 5555
+},
+"20241203": {
+"registros_api": 6443,
+"baixados": 6443
+},
+"20241202": {
+"registros_api": 4538,
+"baixados": 4538
+},
+"20241201": {
+"registros_api": 49,
+"baixados": 49
+},
+"20241130": {
+"registros_api": 1057,
+"baixados": 1057
+},
+"20241129": {
+"registros_api": 6453,
+"baixados": 6453
+},
+"20241128": {
+"registros_api": 4856,
+"baixados": 4856
+},
+"20241127": {
+"registros_api": 5485,
+"baixados": 5485
+},
+"20241126": {
+"registros_api": 6952,
+"baixados": 6952
+},
+"20241125": {
+"registros_api": 4432,
+"baixados": 4432
+},
+"20241124": {
+"registros_api": 127,
+"baixados": 127
+},
+"20241123": {
+"registros_api": 1304,
+"baixados": 1304
+},
+"20241122": {
+"registros_api": 5883,
+"baixados": 5883
+},
+"20241121": {
+"registros_api": 4166,
+"baixados": 4166
+},
+"20241120": {
+"registros_api": 2240,
+"baixados": 2240
+},
+"20241119": {
+"registros_api": 6560,
+"baixados": 6560
+},
+"20241118": {
+"registros_api": 4517,
+"baixados": 4517
+},
+"20241117": {
+"registros_api": 29,
+"baixados": 29
+},
+"20241116": {
+"registros_api": 80,
+"baixados": 80
+},
+"20241115": {
+"registros_api": 1608,
+"baixados": 1608
+},
+"20241114": {
+"registros_api": 5748,
+"baixados": 5748
+},
+"20241113": {
+"registros_api": 6062,
+"baixados": 6062
 }
 }
 }
