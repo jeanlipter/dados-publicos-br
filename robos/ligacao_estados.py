@@ -39,6 +39,8 @@ REGRAS = {
                padrao=r"Transfer[eê]ncia Especial da Uni[aã]o"),
     "PB": dict(arq="dl/dados-pb/pagamentos_*.csv.gz", mun="municipio", cred="cpf_cnpj", nome="nome_credor", fonte="codigo_fonte_recurso", pago="pago",
                padrao=r"^\s*706"),
+    "PR": dict(arq="dl/dados-pr/pagamentos_*.csv.gz", mun="municipio", cred="credor_id", nome="credor", fonte="fonte", pago="pago",
+               padrao=r"Transfer[eê]ncias? Especia[il]s? da Uni|Emendas? Parlamentares? Individua|\b(1|0)?706\b"),
 }
 PE_NOMES = {}
 try:
