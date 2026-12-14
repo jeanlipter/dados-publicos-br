@@ -21,10 +21,7 @@ jobs:
       - name: Trazer arquivos dos meses do lote
         run: |
           mkdir -p site_dados/pncp
-          a=$(echo $LOTE | cut -c1-4)$(echo $LOTE | cut -c6-7); b=$(echo $LOTE | cut -c12-15)$(echo $LOTE | cut -c17-18)
-          for m in $(python3 -c "import sys;a,b=int('$a'),int('$b');y,mm=divmod(a,100);out=[]
-while y*100+mm<=b: out.append(f'{y}{mm:02d}'); mm+=1; y,mm=(y+1,1) if mm>12 else (y,mm)
-print(' '.join(out))"); do gh release download dados-pncp -D site_dados/pncp -p "contratos_$m.csv.gz" 2>/dev/null || true; done
+          for m in $(python robos/pncp_meses.py); do gh release download dados-pncp -D site_dados/pncp -p "contratos_$m.csv.gz" 2>/dev/null || true; done
       - run: python robos/coleta_pncp.py
       - name: Guardar
         if: always()
