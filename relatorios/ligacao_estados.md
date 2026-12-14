@@ -1,6 +1,12 @@
 # Ligação emenda PIX → pagamento das prefeituras, por estado
 
 
+## AM — 5 arquivos
+- empenhos_2023.csv.gz · colunas: ['idUnidadeGestora', 'nomeUnidadeGestora', 'cnpjCnpjCredor', 'nomCredor', 'desFonteRecurso', 'codFonteRecurso', 'complementoFonteRecurso', 'vlEmpenho'] · fonte: ['desFonteRecurso', 'codFonteRecurso', 'complementoFonteRecurso']
+  - desFonteRecurso: 68 valores; exemplos ['RECURSOS NÃO VINCULADOS DE IMPOSTOS', 'OUTROS RECURSOS NÃO VINCULADOS', 'TRANSFERÊNCIAS FUNDO A FUNDO DE RECURSOS DO SUS PROVENIENTES DO GOVERNO FEDERAL - BLOCO DE MANUTENÇÃO DAS AÇÕES E SERVIÇOS PÚBLICOS DE SAÚDE', 'TRANSFERÊNCIAS DO FUNDEB - IMPOSTOS E TRANSFERÊNCIAS DE IMPOSTOS', 'TRANSFERÊNCIA DE RECURSOS DO FUNDO NACIONAL DE ASSISTÊNCIA SOCIAL - FNAS']; com emenda/706: {'TRANSFERÊNCIA ESPECIAL DA UNIÃO': np.int64(245), 'TRANSFERÊNCIA ESPECIAL DOS ESTADOS [ATUALIZAÇÃO DA PORTARIA Nº 925 DE 08/07/2021]': np.int64(91)}
+  - codFonteRecurso: 119 valores; exemplos ['1500', '1501', '1600', '1540', '1660']; com emenda/706: {'1706': np.int64(233), '2706': np.int64(12)}
+  - complementoFonteRecurso: 196 valores; exemplos ['(não informado)', '0.0', '500.0', '100.0', '1500.0']; com emenda/706: {'706.0': np.int64(20)}
+
 ## PB — 4 arquivos
 - pagamentos_2023.csv.gz · colunas: ['municipio', 'descricao_unidade_gestora', 'cpf_cnpj', 'nome_credor', 'codigo_fonte_recurso', 'empenhado', 'pago'] · fonte: ['codigo_fonte_recurso']
   - codigo_fonte_recurso: 65 valores; exemplos ['500', '600', '660', '540', '550']; com emenda/706: {'706': np.int64(395)}
@@ -202,3 +208,50 @@ Quem mais recebeu dinheiro de emenda das prefeituras:
 | ('77744134000141', 'PEDREIRA SANTIAGO LTDA')                                                |  5,538,137.51 |      4.00 |
 | ('95640322000101', 'CONSORCIO INT DE SAUDE DA COM DOS M DA REG DE C MOURAO')                |  5,536,417.40 |      5.00 |
 | ('82570342000101', 'PAVILLUZZO PAVIMENTACAO LTDA - ME - ME')                                |  5,098,812.40 |      7.00 |
+
+# AM — emenda PIX recebida × paga com a fonte de emenda
+
+Fonte usada: “Transfer[eê]ncia Especial da Uni|\b706\b”
+
+No Amazonas o Tribunal publica só o valor empenhado (reservado), não o pago.
+
+|   ano |   cidades_receberam |   cidades_pagaram |       recebido |           pago |
+|------:|--------------------:|------------------:|---------------:|---------------:|
+|  2023 |               50.00 |             28.00 | 141,356,360.00 |  69,190,889.75 |
+|  2024 |               50.00 |             43.00 | 156,960,730.00 | 154,749,995.52 |
+|  2025 |               40.00 |             43.00 |  82,198,492.20 |  84,704,879.77 |
+|  2026 |               26.00 |             34.00 |  60,381,776.99 | 166,269,203.72 |
+
+Nomes que não casaram (pagaram mas não aparecem recebendo): 29 → ['AGENCIA DE DEFESA AGROPECUARIA E FLORESTAL DO ESTADO DO AMAZONAS ADAF', 'AGENCIA DE DESENVOLVIMENTO SUSTENTAVEL DO AMAZONAS ADS', 'AMAZONAS CEMA', 'CACHOEIRA', 'CENTRO DE EDUCACAO TECNOLOGICA DO AMAZONAS CETAM', 'CULTURA E ECONOMIA CRIATIVA SEC', 'DEFENSORIA PUBLICA DO ESTADO DO AMAZONAS DPE', 'EDUCACAO E DESPORTO ESCOLAR SEDUC', 'EDUCACAO SEMED', 'EVA', 'FUNDACAO DE APOIO AO IDOSO DOUTOR THOMAS FDT', 'FUNDACAO MUNICIPAL DE CULTURA, TURISMO E EVENTOS MANAUSCULT', 'INFRAESTRUTURA SEMINF', 'INSTITUTO DE PROTECAO AMBIENTAL DO ESTADO DO AMAZONAS IPAAM', 'MATERNIDADE DE REFERENCIA DA ZONA LESTE DE MANAUS ANA BRAGA']
+
+Maior dinheiro de emenda PIX ainda não pago:
+
+| mun                   |      recebido |         pago |   ainda_nao_pago |
+|:----------------------|--------------:|-------------:|-----------------:|
+| COARI                 | 77,450,455.99 |         0.00 |    77,450,455.99 |
+| PARINTINS             | 34,004,830.00 | 6,459,580.35 |    27,545,249.65 |
+| MANAUS                | 25,395,750.00 |         0.00 |    25,395,750.00 |
+| NHAMUNDA              | 14,339,682.00 |         0.00 |    14,339,682.00 |
+| RIO PRETO DA EVA      | 11,526,325.00 |         0.00 |    11,526,325.00 |
+| AUTAZES               | 13,387,512.08 | 1,938,098.85 |    11,449,413.23 |
+| EIRUNEPE              | 12,251,162.00 | 2,373,190.80 |     9,877,971.20 |
+| TONANTINS             | 12,381,000.00 | 4,774,859.58 |     7,606,140.42 |
+| LABREA                |  8,400,000.00 | 1,547,482.00 |     6,852,518.00 |
+| SAO PAULO DE OLIVENCA |  6,423,500.00 |         0.00 |     6,423,500.00 |
+
+Quem mais recebeu dinheiro de emenda das prefeituras:
+
+|                                                                          |          pago |   cidades |
+|:-------------------------------------------------------------------------|--------------:|----------:|
+| ('22768840000131', 'CONSTRUTORA ETAM LTDA')                              | 25,457,444.77 |      1.00 |
+| ('34410550000109', 'LUC SERVICOS DE CONSTRUCAO LTDA')                    | 23,288,618.66 |      1.00 |
+| ('4938566000110', 'NALE CONSTRUTORA LTDA')                               | 18,342,219.94 |      1.00 |
+| ('84499755000172', 'MOVENORTE COMERCIO E REPRESENTACOES LTDA')           | 12,485,574.00 |      1.00 |
+| ('26630045000133', 'FKR MEDICOS ASSOCIADOS')                             | 11,030,065.74 |      1.00 |
+| ('23718609000104', 'INPAS - INSTITUTO DOS PROFISSIONAIS DA AREA DE SAU') | 10,067,725.00 |      1.00 |
+| ('42043318000108', 'FL SHELF REPRESENTANTES COMERCIAIS E AGENTES DO CO') |  9,094,799.32 |      4.00 |
+| ('15631381000184', 'HBT CONSTRUÇÕES LTDA- ME')                           |  6,613,022.36 |      1.00 |
+| ('11334963000148', 'LM SOLUÇÕES MÉDICAS LTDA')                           |  6,143,198.18 |      1.00 |
+| ('41318843000118', 'RENATO LEITE DA SILVA LTDA')                         |  5,647,218.31 |      1.00 |
+| ('36090153000114', 'J A SERVICOS MEDICOS LTDA')                          |  4,948,638.38 |      1.00 |
+| ('46165180000162', 'BARRETO ICF CONSTRUCOES LTDA')                       |  4,858,691.60 |      1.00 |
