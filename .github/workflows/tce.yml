@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install pandas requests tabulate
-      - run: if [ "$UF" = "PE" ]; then python robos/pe_prefeituras.py; elif [ "$UF" = "RJ" ]; then python robos/rj_prefeituras.py; elif [ "$UF" = "PR" ]; then python robos/pr_prefeituras.py; elif [ "$UF" = "ES" ]; then python robos/es_prefeituras.py; else python robos/tce_prefeituras.py; fi
+      - run: if [ "$UF" = "PE" ]; then python robos/pe_prefeituras.py; elif [ "$UF" = "RJ" ]; then python robos/rj_prefeituras.py; elif [ "$UF" = "PR" ]; then python robos/pr_prefeituras.py; elif [ "$UF" = "ES" ]; then python robos/es_prefeituras.py && python robos/es_ligacao.py; else python robos/tce_prefeituras.py; fi
       - name: Guardar
         if: always()
         run: |
@@ -27,5 +27,5 @@ jobs:
           gh release view dados-$u >/dev/null 2>&1 || gh release create dados-$u --title "Dados $UF" --notes "Pagamentos das prefeituras ($UF), resumidos pelo robô"
           ls site_dados/$u/*.csv.gz >/dev/null 2>&1 && gh release upload dados-$u site_dados/$u/*.csv.gz --clobber
           git config user.name "robo-cade"; git config user.email "robo@users.noreply.github.com"
-          git add relatorios; git commit -m "Prefeituras $UF $(date -u +%F\ %H:%M)" || exit 0
+          git add relatorios site_dados/*.csv.gz; git commit -m "Prefeituras $UF $(date -u +%F\ %H:%M)" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
