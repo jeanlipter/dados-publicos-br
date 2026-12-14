@@ -1,5 +1,5 @@
 """RJ: gastos (empenhos) e contratos das 91 prefeituras fluminenses pela API do TCE-RJ."""
-import os, json, time, requests
+import os, re, json, time, requests
 import pandas as pd
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
 B = "https://dados.tcerj.tc.br/api/v1/"
@@ -32,7 +32,11 @@ for ano in ANOS:
         for c in ["Empenhado", "Liquidado", "Pago"]: d[c] = pd.to_numeric(d[c], errors="coerce").fillna(0)
         tot = d[["Empenhado", "Liquidado", "Pago"]].sum()
         d = oculta(d, "CPFCNPJ", "TipoPessoa")
-        g = d.groupby(["Ente", "Unidade", "CPFCNPJ", "Funcao"], dropna=False)[["Empenhado", "Liquidado", "Pago"]].sum().reset_index()
+        fonte = [c for c in d.columns if re.search(r"fonte|recurso", c, re.I)][:2]
+        out.append(f"Colunas de fonte do recurso: {fonte} · todas: {list(d.columns)}")
+        kk = ["Ente", "Unidade", "CPFCNPJ", "Funcao"] + fonte
+        d[kk] = d[kk].fillna("(não informado)").astype(str)
+        g = d.groupby(kk)[["Empenhado", "Liquidado", "Pago"]].sum().reset_index()
         g.to_csv(f"site_dados/rj/pagamentos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
         out.append(f"Gastos: {len(d):,} linhas · cidades {d.Ente.nunique()} · credores {g.CPFCNPJ.nunique():,} · empenhado R$ {tot.Empenhado:,.2f} · liquidado R$ {tot.Liquidado:,.2f} · pago R$ {tot.Pago:,.2f}")
         out.append(f"Conferência resumo = total (pago): diferença R$ {abs(g.Pago.sum() - tot.Pago):,.2f}")
