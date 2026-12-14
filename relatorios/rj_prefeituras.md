@@ -4,6 +4,7 @@ Fonte: https://dados.tcerj.tc.br/api/v1/docs
 
 
 ## 2026
+Colunas de fonte do recurso: [] · todas: ['Ente', 'Unidade', 'Ano', 'Mes', 'NumeroEmpenho', 'TipoPessoa', 'CPFCNPJ', 'Funcao', 'Empenhado', 'Liquidado', 'Pago']
 Gastos: 894,817 linhas · cidades 92 · credores 20,423 · empenhado R$ 76,489,234,609.22 · liquidado R$ 60,112,365,606.19 · pago R$ 56,481,055,493.60
 Conferência resumo = total (pago): diferença R$ 0.00
 
@@ -25,6 +26,7 @@ Pago por cidade (10 maiores):
 Contratos: 26,059 · cidades 90 · valor R$ 440,965,914,305.53 · com recurso da União marcado: 0
 
 ## 2025
+Colunas de fonte do recurso: [] · todas: ['Ente', 'Unidade', 'Ano', 'Mes', 'NumeroEmpenho', 'TipoPessoa', 'CPFCNPJ', 'Funcao', 'Empenhado', 'Liquidado', 'Pago']
 Gastos: 1,157,787 linhas · cidades 92 · credores 22,255 · empenhado R$ 77,643,636,829.24 · liquidado R$ 72,710,597,410.02 · pago R$ 69,366,149,681.45
 Conferência resumo = total (pago): diferença R$ 0.00
 
@@ -46,6 +48,7 @@ Pago por cidade (10 maiores):
 Contratos: 43,172 · cidades 90 · valor R$ 4,237,118,301,726.55 · com recurso da União marcado: 0
 
 ## 2024
+Colunas de fonte do recurso: [] · todas: ['Ente', 'Unidade', 'Ano', 'Mes', 'NumeroEmpenho', 'TipoPessoa', 'CPFCNPJ', 'Funcao', 'Empenhado', 'Liquidado', 'Pago']
 Gastos: 1,200,914 linhas · cidades 92 · credores 23,177 · empenhado R$ 78,121,161,958.77 · liquidado R$ 72,144,366,215.85 · pago R$ 69,041,007,027.73
 Conferência resumo = total (pago): diferença R$ 0.00
 
@@ -67,6 +70,7 @@ Pago por cidade (10 maiores):
 Contratos: 52,408 · cidades 91 · valor R$ 167,179,754,507.06 · com recurso da União marcado: 0
 
 ## 2023
+Colunas de fonte do recurso: [] · todas: ['Ente', 'Unidade', 'Ano', 'Mes', 'NumeroEmpenho', 'TipoPessoa', 'CPFCNPJ', 'Funcao', 'Empenhado', 'Liquidado', 'Pago']
 Gastos: 548,817 linhas · cidades 91 · credores 24,688 · empenhado R$ 69,447,140,429.50 · liquidado R$ 63,684,486,223.34 · pago R$ 62,025,847,656.80
 Conferência resumo = total (pago): diferença R$ 0.00
 
