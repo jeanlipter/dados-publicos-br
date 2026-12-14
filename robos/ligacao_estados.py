@@ -1,7 +1,10 @@
 """Para cada estado com gastos das prefeituras já baixados, procura o dinheiro de emenda PIX (fonte 706 / transferência especial)
 nos pagamentos e compara, cidade por cidade, com o que a cidade recebeu (Portal da Transparência)."""
 import pandas as pd, glob, re, unicodedata, os
-def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper()).strip()
+APELIDOS = {"SAO CAITANO": "SAO CAETANO", "LAGOA DO ITAENGA": "LAGOA DE ITAENGA", "EMBU-GUACU": "EMBU GUACU", "EMBU GUACU": "EMBU GUACU", "PALMARES PAULISTA": "PALMARES PAULISTA", "FLORINEA": "FLORINEA"}
+def _n(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper().replace("-", " ").replace("'", " ")).strip()
+def norm(s):
+    x = _n(s); return APELIDOS.get(x, x)
 out = ["# Ligação emenda PIX → pagamento das prefeituras, por estado\n"]
 rec = []
 for ano in (2023, 2024, 2025, 2026):
