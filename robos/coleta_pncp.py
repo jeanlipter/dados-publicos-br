@@ -11,8 +11,13 @@ B = "https://pncp.gov.br/api/consulta/v1/contratos"
 INICIO = datetime.date(2023, 1, 1)  # janela do sistema: 2023 a 2026 (decisão de 13/12/2026)
 LIMITE_MIN = float(os.environ.get("PNCP_MINUTOS", "70"))
 os.makedirs("site_dados/pncp", exist_ok=True); os.makedirs("relatorios", exist_ok=True)
-EST = "relatorios/pncp_estado.json"
+LOTE = os.environ.get("LOTE", "")  # ex.: 2023-01-01:2023-06-30 → robô paralelo só daquele período
+EST = f"relatorios/pncp_estado_{LOTE.replace(':', '_')}.json" if LOTE else "relatorios/pncp_estado.json"
 est = json.load(open(EST)) if os.path.exists(EST) else {"feitos": {}}
+import glob as _g
+ja = {}
+for _f in _g.glob("relatorios/pncp_estado*.json"):
+    ja.update(json.load(open(_f)).get("feitos", {}))
 t0 = time.time()
 
 def pagina(dia, p):
@@ -53,7 +58,11 @@ def baixar_dia(d):
 hoje = datetime.date.today()
 dias = [hoje - datetime.timedelta(days=k) for k in range((hoje - INICIO).days + 1)]
 recentes = set(dias[:7])
-fila = [d for d in dias if d in recentes or d.strftime("%Y%m%d") not in est["feitos"]]
+if LOTE:
+    a, b = [datetime.date.fromisoformat(x) for x in LOTE.split(":")]
+    fila = [d for d in dias if a <= d <= b and d.strftime("%Y%m%d") not in ja]
+else:
+    fila = [d for d in dias if d in recentes or d.strftime("%Y%m%d") not in ja]
 por_mes, log, falhas = {}, [], []
 for d in fila:
     if (time.time() - t0) / 60 > LIMITE_MIN: break
@@ -75,9 +84,13 @@ for mes, lst in por_mes.items():
         novos = pd.concat([velho, novos.astype(str)])
     novos.drop_duplicates("controle", keep="last").to_csv(f, index=False, sep=";", compression="gzip")
 json.dump(est, open(EST, "w"), indent=0)
+if LOTE:
+    open(f"relatorios/pncp_{LOTE.replace(':', '_')}.md", "w").write(f"# PNCP lote {LOTE}\n\nDias baixados nesta rodada: {len(log)} · falhas: {len(falhas)}\n\n" + "\n".join(log) + "\n\n" + "\n".join(falhas) + "\n")
+    raise SystemExit(0)
+ja.update(est["feitos"])
 
 # ---------- relatório ----------
-feitos = est["feitos"]
+feitos = ja
 falta = [d for d in dias if d.strftime("%Y%m%d") not in feitos]
 diverg = {k: v for k, v in feitos.items() if v["registros_api"] != v["baixados"]}
 out = ["# Parte 1.8 — contratos publicados no PNCP\n",
