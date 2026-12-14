@@ -41,6 +41,8 @@ REGRAS = {
                padrao=r"^\s*706"),
     "PR": dict(arq="dl/dados-pr/pagamentos_*.csv.gz", mun="municipio", cred="credor_id", nome="credor", fonte="fonte", pago="pago",
                padrao=r"^\s*1016\b"),
+    "AM": dict(arq="dl/dados-am/empenhos_*.csv.gz", mun="nomeUnidadeGestora", cred="cnpjCnpjCredor", nome="nomCredor", fonte="desFonteRecurso", pago="vlEmpenho",
+               padrao=r"Transfer[eê]ncia Especial da Uni|\b706\b", nota="No Amazonas o Tribunal publica só o valor empenhado (reservado), não o pago."),
 }
 PE_NOMES = {}
 try:
@@ -66,7 +68,7 @@ for uf, r in REGRAS.items():
         if uf == "PE" and "CODIGO_MUNICIPIO" in d.columns and PE_NOMES:
             d["mun"] = d["CODIGO_MUNICIPIO"].astype(str).str.strip().map(PE_NOMES).fillna(d[r["mun"]].map(cidade_de))
         else:
-            d["mun"] = d[r["mun"]].map(cidade_de if uf == "PE" else norm)
+            d["mun"] = d[r["mun"]].map(cidade_de if uf in ("PE", "AM") else norm)
         pags.append(d)
     if not pags:
         out.append(f"\n## {uf}: sem arquivos"); continue
@@ -75,7 +77,7 @@ for uf, r in REGRAS.items():
     rr = rec[rec.uf == uf][["ano", "mun", "valor"]].rename(columns={"valor": "recebido"})
     m = rr.merge(porcid, on=["ano", "mun"], how="outer").fillna({"recebido": 0, "pago": 0})
     m.to_csv(f"site_dados/{uf.lower()}_pix_recebido_x_pago.csv.gz", index=False, sep=";", compression="gzip")
-    out.append(f"\n# {uf} — emenda PIX recebida × paga com a fonte de emenda\n\nFonte usada: “{r['padrao']}”\n")
+    out.append(f"\n# {uf} — emenda PIX recebida × paga com a fonte de emenda\n\nFonte usada: “{r['padrao']}”\n" + (f"\n{r['nota']}\n" if r.get("nota") else ""))
     out.append(m.groupby("ano").agg(cidades_receberam=("recebido", lambda s: (s > 0).sum()), cidades_pagaram=("pago", lambda s: (s > 0).sum()), recebido=("recebido", "sum"), pago=("pago", "sum")).to_markdown(floatfmt=",.2f"))
     sem = sorted(set(porcid.mun) - set(rr.mun))
     out.append(f"\nNomes que não casaram (pagaram mas não aparecem recebendo): {len(sem)} → {sem[:15]}")
