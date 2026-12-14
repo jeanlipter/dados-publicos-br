@@ -37,6 +37,8 @@ REGRAS = {
                padrao=r"EMENDAS PARLAMENTARES INDIVIDUAIS"),
     "PE": dict(arq="dl/dados-pe/pagamentos_*.csv.gz", mun="NOMEUNIDADEGESTORA", cred="CPF_CNPJ", nome="FORNECEDOR", fonte="FONTERECURSO", pago="VALORPAGO",
                padrao=r"Transfer[eê]ncia Especial da Uni[aã]o"),
+    "PB": dict(arq="dl/dados-pb/pagamentos_*.csv.gz", mun="municipio", cred="cpf_cnpj", nome="nome_credor", fonte="codigo_fonte_recurso", pago="pago",
+               padrao=r"^\s*706"),
 }
 PE_NOMES = {}
 try:
@@ -77,7 +79,8 @@ for uf, r in REGRAS.items():
     out.append(f"\nNomes que não casaram (pagaram mas não aparecem recebendo): {len(sem)} → {sem[:15]}")
     tot = m.groupby("mun")[["recebido", "pago"]].sum(); tot["ainda_nao_pago"] = tot.recebido - tot.pago
     out.append("\nMaior dinheiro de emenda PIX ainda não pago:\n\n" + tot.sort_values("ainda_nao_pago", ascending=False).head(10).to_markdown(floatfmt=",.2f"))
-    emp = p[p[r["cred"]] != "CPF oculto"].groupby([r["cred"], r["nome"]]).agg(pago=("pago_v", "sum"), cidades=("mun", "nunique")).sort_values("pago", ascending=False)
+    _d = p[r["cred"]].astype(str).str.replace(r"\D", "", regex=True)
+    emp = p[(p[r["cred"]] != "CPF oculto") & (_d.str.len() > 11)].groupby([r["cred"], r["nome"]]).agg(pago=("pago_v", "sum"), cidades=("mun", "nunique")).sort_values("pago", ascending=False)
     emp.reset_index().to_csv(f"site_dados/{uf.lower()}_pix_empresas.csv.gz", index=False, sep=";", compression="gzip")
     out.append("\nQuem mais recebeu dinheiro de emenda das prefeituras:\n\n" + emp.head(12).to_markdown(floatfmt=",.2f"))
 open("relatorios/ligacao_estados.md", "w").write("\n".join(out) + "\n")
