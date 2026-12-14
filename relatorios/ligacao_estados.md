@@ -10,7 +10,8 @@
   - FONTERECURSO: 121 valores; exemplos ['Recursos não Vinculados de Impostos', 'Outros Recursos não Vinculados', 'Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Manutenção das Ações e Serviços Públicos de Saúde', 'Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS', 'Transferências do FUNDEB - Impostos e Transferências de Impostos']; com emenda/706: {'Transferência Especial da União': np.int64(784), 'Transferência Especial dos Estados': np.int64(23), 'TRANSFERÊNCIA ESPECIAL DA UNIÃO': np.int64(3)}
 
 ## PR — 4 arquivos
-- pagamentos_2023.csv.gz · colunas: ['ibge', 'municipio', 'entidade', 'credor_id', 'credor', 'empenhado', 'pago'] · fonte: []
+- pagamentos_2023.csv.gz · colunas: ['ibge', 'municipio', 'entidade', 'credor_id', 'credor', 'fonte', 'empenhado', 'pago'] · fonte: ['fonte']
+  - fonte: 6971 valores; exemplos ['000   Recursos Ordinários (Livres) 000   Recursos Ordinários (Livres) Recursos Ordinários (Livres) 01 Recursos Ordinário', '001   Recursos do Tesouro (Descentralizados) 001   Recursos do Tesouro (Descentralizados) Recursos do Tesouro (Descentra', '494   Bloco de Custeio das Ações e Serviços Públicos de Saúde 494   Bloco de Custeio das Ações e Serviços Públicos de Sa', '303   Saúde – Receitas Vinculadas (E.C. 29/00 – 15%) 303   Saúde - Receitas Vinculadas (EC 29/00 - 15%) Saúde - Receitas', '000   Recursos Ordinários (Livres) 000   Recursos Ordinários (Livres) - Exercício Corrente Recursos Ordinários (Livres) ']; com emenda/706: {'1018  Emendas Individuais Impositivas – transferência com finalidade definida – (Inciso II do Art. 166-A da E.C. 105/201': np.int64(2240), '1016  Emendas Individuais Impositivas – transferência especial – (Inciso I do Art. 166-A da E.C. 105/2019) 1016  Emendas': np.int64(445), '1017  Emendas de Bancadas (Art. 166, § 12 E.C. 100/2019) 1017  Emendas de Bancadas (Art. 166, § 12 E.C. 100/2019) Emenda': np.int64(251), '494   Bloco de Custeio das Ações e Serviços Públicos de Saúde 99494 Emendas Individuais (§ 13, art. 166 da CF) - Bloco d': np.int64(116), '494   Bloco de Custeio das Ações e Serviços Públicos de Saúde 4494  BLOCO CUSTEIO SAÚDE - EMENDAS INDIVIDUAIS Bloco de C': np.int64(111), '495   Atenção Básica 490   Atenção básica - Emendas Individuais (§13, art. 166 da CF) e com finalidade definida - Inciso': np.int64(110), '1011  Transferências de Outros Programas 11494 EMENDA PARLAMENTAR BLOCO DE CUSTEIO DAS AÇOES E SERVIÇOS PUBLICOS DE SAUD': np.int64(109), '494   Bloco de Custeio das Ações e Serviços Públicos de Saúde 5494  CEF CTA 624.027-6 - CUSTEIO SAÚDE - EMENDAS PARLAMEN': np.int64(95)}
 
 ## RJ — 8 arquivos
 - contratos_2023.csv.gz · colunas: ['Ente', 'UnidadeGestora', 'NumeroContrato', 'AnoContrato', 'TipoPessoa', 'CNPJCPFContratado', 'Contratado', 'ProcessoLicitatorio', 'Modalidade', 'ProcessoDispensa', 'TipoContrato', 'Objeto', 'DataAssinaturaContrato', 'DataVencimentoContrato', 'ValorContrato', 'ValorEmpenhado', 'ValorLiquidado', 'ValorPago', 'PercentualRecursosUniao', 'UtilizaLei14133', 'PossuiRecursoDaUniao'] · fonte: []
@@ -156,3 +157,48 @@ Quem mais recebeu dinheiro de emenda das prefeituras:
 | ('05052764000144', 'CONSTRUTORA GURGEL SOARES LTDA')                      |  3,342,723.98 |      2.00 |
 | ('32666677000150', 'D2R3 SERVICOS DE CONSTRUCAO CIVIL EIRELI')            |  3,010,707.20 |      3.00 |
 | ('32666677000150', 'D2R3 SERVICOS DE CONSTRUCAO CIVIL LTDA')              |  3,005,661.46 |      3.00 |
+
+# PR — emenda PIX recebida × paga com a fonte de emenda
+
+Fonte usada: “Transfer[eê]ncias? Especia[il]s? da Uni|Emendas? Parlamentares? Individua|\b(1|0)?706\b”
+
+|   ano |   cidades_receberam |   cidades_pagaram |       recebido |         pago |
+|------:|--------------------:|------------------:|---------------:|-------------:|
+|  2023 |              364.00 |             14.00 | 508,789,894.00 | 5,216,916.09 |
+|  2024 |              344.00 |             14.00 | 377,582,158.00 | 4,954,453.21 |
+|  2025 |              287.00 |             17.00 | 300,719,539.89 | 8,857,823.30 |
+|  2026 |              241.00 |             16.00 | 199,139,672.15 | 4,792,898.37 |
+
+Nomes que não casaram (pagaram mas não aparecem recebendo): 1 → ['ARAUCARIA']
+
+Maior dinheiro de emenda PIX ainda não pago:
+
+| mun               |      recebido |       pago |   ainda_nao_pago |
+|:------------------|--------------:|-----------:|-----------------:|
+| BITURUNA          | 28,228,663.00 |       0.00 |    28,228,663.00 |
+| LONDRINA          | 21,570,000.00 |       0.00 |    21,570,000.00 |
+| CURITIBA          | 20,658,337.00 |       0.00 |    20,658,337.00 |
+| MARINGA           | 15,720,155.00 |       0.00 |    15,720,155.00 |
+| SARANDI           | 14,758,000.00 |  39,004.00 |    14,718,996.00 |
+| GUARAPUAVA        | 14,550,000.00 |       0.00 |    14,550,000.00 |
+| TOLEDO            | 14,629,618.00 | 164,323.12 |    14,465,294.88 |
+| PEROLA D OESTE    | 14,095,000.00 |       0.00 |    14,095,000.00 |
+| TAPEJARA          | 13,536,658.00 |       0.00 |    13,536,658.00 |
+| FRANCISCO BELTRAO | 13,374,691.75 |       0.00 |    13,374,691.75 |
+
+Quem mais recebeu dinheiro de emenda das prefeituras:
+
+|                                                                                  |         pago |   cidades |
+|:---------------------------------------------------------------------------------|-------------:|----------:|
+| ('16699594000100', 'MUNDO CIRURGICO HOSPITALARES E ODONTOLOGICOS - EIRELI - ME') | 2,223,640.48 |      1.00 |
+| ('76105543000135', 'MUNICIPIO DE SAO JOSE DOS PINHAIS')                          | 2,075,362.36 |      1.00 |
+| ('37340810000105', 'TREVO PAVIMENTAÇÃO LTDA')                                    | 1,824,984.12 |      1.00 |
+| ('03273207000128', 'CONSORCIO INTERGESTORES PARANA SAUDE')                       |   907,054.61 |      3.00 |
+| ('26847096000111', 'CIRURGICA ITAMBE - EIRELI - ME')                             |   829,213.14 |      1.00 |
+| ('19406928000107', 'MARCELO RICARDO FERREIRA - EIRELI')                          |   794,209.13 |      1.00 |
+| ('21033845000153', 'CAROLLINE ZACARIAS SILVA 04239410975')                       |   760,122.85 |      1.00 |
+| ('02786587000131', 'MARIA J. W. MODESTO - EPP')                                  |   609,635.22 |      1.00 |
+| ('15512790000161', 'ENOQUE S CIOSAK - SERVICOS MEDICOS - ME')                    |   567,664.68 |      1.00 |
+| ('95640322000101', 'CONSORCIO INT DE SAUDE DA COM DOS M DA REG DE C MOURAO')     |   527,100.23 |      1.00 |
+| ('18161599000100', 'UBIMED DISTRIBUIDORA MEDICO HOSPITALAR - EIRELI - EPP')      |   522,514.29 |      1.00 |
+| ('06076334000125', 'RUIS ALVES REPRESENTACOES COMERCIAIS LTDA - ME')             |   429,901.54 |      1.00 |
