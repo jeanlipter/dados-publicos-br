@@ -8,7 +8,7 @@ import pandas as pd
 
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)", "Accept": "application/json"}
 B = "https://pncp.gov.br/api/consulta/v1/contratos"
-INICIO = datetime.date(2025, 1, 1)
+INICIO = datetime.date(2023, 1, 1)  # janela do sistema: 2023 a 2026 (decisão de 13/12/2026)
 LIMITE_MIN = float(os.environ.get("PNCP_MINUTOS", "70"))
 os.makedirs("site_dados/pncp", exist_ok=True); os.makedirs("relatorios", exist_ok=True)
 EST = "relatorios/pncp_estado.json"
@@ -81,7 +81,7 @@ feitos = est["feitos"]
 falta = [d for d in dias if d.strftime("%Y%m%d") not in feitos]
 diverg = {k: v for k, v in feitos.items() if v["registros_api"] != v["baixados"]}
 out = ["# Parte 1.8 — contratos publicados no PNCP\n",
-       f"Dias baixados: {len(feitos):,} de {len(dias):,} (desde 01/01/2025) · faltam {len(falta):,} · nesta rodada: {len(log):,} dias · falhas: {len(falhas)}",
+       f"Dias baixados: {len(feitos):,} de {len(dias):,} (desde 01/01/2023) · faltam {len(falta):,} · nesta rodada: {len(log):,} dias · falhas: {len(falhas)}",
        f"Conferência — contratos que a API diz ter = contratos baixados: confere em {len(feitos) - len(diverg):,} dias; não confere em {len(diverg):,}\n"]
 tot = []
 for f in sorted(os.listdir("site_dados/pncp")):
