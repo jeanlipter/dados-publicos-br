@@ -33,7 +33,7 @@ Fonte usada: “EMENDAS PARLAMENTARES INDIVIDUAIS”
 |  2025 |              334.00 |            289.00 | 475,103,195.82 | 766,550,909.46 |
 |  2026 |              278.00 |              0.00 | 294,001,541.33 |           0.00 |
 
-Nomes que não casaram (pagaram mas não aparecem recebendo): 19 → ['BURITIZAL', 'EMBU-GUACU', 'FERNANDO PRESTES', 'FLORINEA', 'GALIA', 'GARCA', 'JERIQUARA', 'JULIO MESQUITA', 'NEVES PAULISTA', 'NHANDEARA', 'PALMARES PAULISTA', 'PARAISO', 'PAULINIA', 'PIRANGI', 'POTIM']
+Nomes que não casaram (pagaram mas não aparecem recebendo): 18 → ['BURITIZAL', 'FERNANDO PRESTES', 'FLORINEA', 'GALIA', 'GARCA', 'JERIQUARA', 'JULIO MESQUITA', 'NEVES PAULISTA', 'NHANDEARA', 'PALMARES PAULISTA', 'PARAISO', 'PAULINIA', 'PIRANGI', 'POTIM', 'RIVERSUL']
 
 Maior dinheiro de emenda PIX ainda não pago:
 
@@ -78,13 +78,13 @@ Fonte usada: “Transfer[eê]ncia Especial da Uni[aã]o”
 |  2025 |              153.00 |              1.00 | 324,396,976.86 |     136,379.70 |
 |  2026 |              141.00 |              1.00 | 304,773,804.36 |     988,101.56 |
 
-Nomes que não casaram (pagaram mas não aparecem recebendo): 2 → ['LAGOA DE ITAENGA', 'SAO CAETANO']
+Nomes que não casaram (pagaram mas não aparecem recebendo): 0 → []
 
 Maior dinheiro de emenda PIX ainda não pago:
 
 | mun          |      recebido |          pago |   ainda_nao_pago |
 |:-------------|--------------:|--------------:|-----------------:|
-| SAO CAITANO  | 42,752,109.05 |          0.00 |    42,752,109.05 |
+| SAO CAETANO  | 42,752,109.05 |    533,227.44 |    42,218,881.61 |
 | BOM JARDIM   | 45,647,520.09 |  8,312,468.69 |    37,335,051.40 |
 | PAUDALHO     | 26,193,166.00 |          0.00 |    26,193,166.00 |
 | SURUBIM      | 24,050,451.00 |  1,533,012.79 |    22,517,438.21 |
@@ -111,3 +111,48 @@ Quem mais recebeu dinheiro de emenda das prefeituras:
 | ('05545366000160', 'CPM CONSTRUTORA LTDA EPP')                           |  4,000,000.00 |      1.00 |
 | ('10641065000170', 'NIEMAIA CONSTRUCOES LTDA')                           |  3,998,142.94 |      1.00 |
 | ('10443512000186', 'INSTITUTO DE DESENVOLVIMENTO HUMANO - IDH')          |  2,918,000.00 |      1.00 |
+
+# PB — emenda PIX recebida × paga com a fonte de emenda
+
+Fonte usada: “^\s*706”
+
+|   ano |   cidades_receberam |   cidades_pagaram |       recebido |           pago |
+|------:|--------------------:|------------------:|---------------:|---------------:|
+|  2023 |              202.00 |             83.00 | 259,768,905.00 |  51,482,312.96 |
+|  2024 |              206.00 |            165.00 | 207,753,122.00 | 172,897,498.01 |
+|  2025 |              202.00 |            157.00 | 211,198,942.35 | 127,914,292.46 |
+|  2026 |              189.00 |            180.00 | 195,119,890.05 | 177,345,712.97 |
+
+Nomes que não casaram (pagaram mas não aparecem recebendo): 2 → ['(NAO INFORMADO)', 'SAO DOMINGOS']
+
+Maior dinheiro de emenda PIX ainda não pago:
+
+| mun                    |      recebido |         pago |   ainda_nao_pago |
+|:-----------------------|--------------:|-------------:|-----------------:|
+| SAO JOSE DO SABUGI     | 15,983,015.00 | 1,835,278.21 |    14,147,736.79 |
+| JACARAU                | 12,175,579.00 |   513,613.97 |    11,661,965.03 |
+| RIACHAO DO BACAMARTE   | 10,052,111.00 | 2,309,755.38 |     7,742,355.62 |
+| LAGOA SECA             | 11,405,000.00 | 4,116,966.68 |     7,288,033.32 |
+| SAO BENTO              |  8,905,250.00 | 1,906,073.27 |     6,999,176.73 |
+| CAMPINA GRANDE         | 10,147,842.00 | 3,448,622.34 |     6,699,219.66 |
+| ZABELE                 |  6,991,960.00 |   704,950.06 |     6,287,009.94 |
+| GUARABIRA              | 10,166,655.00 | 4,413,159.28 |     5,753,495.72 |
+| POCINHOS               | 13,823,876.14 | 8,079,203.31 |     5,744,672.83 |
+| CRUZ DO ESPIRITO SANTO |  4,971,500.00 |         0.00 |     4,971,500.00 |
+
+Quem mais recebeu dinheiro de emenda das prefeituras:
+
+|                                                                           |          pago |   cidades |
+|:--------------------------------------------------------------------------|--------------:|----------:|
+| ('14206183000100', 'MAC CONSTRUTORA EIRELI')                              | 27,793,279.33 |      6.00 |
+| ('25165699000170', 'CLPT CONSTRUTORA EIRELI - EPP')                       |  7,928,065.53 |      2.00 |
+| ('40988463000128', 'PARAIBA CONSTRUCAO E LOCACAO LTDA')                   |  6,311,311.14 |      2.00 |
+| ('44459047000193', 'ANCORA CONSTRUTORA LTDA')                             |  6,013,654.76 |      7.00 |
+| ('40393297000117', 'JP CONSTRUCOES E SERVICOS EIRELI')                    |  5,906,042.39 |      1.00 |
+| ('38347487000156', 'CONORTE CONSTRUTORA NORDESTE LTDA')                   |  4,458,907.38 |      3.00 |
+| ('10641065000170', 'NIEMAIA CONSTRUCOES LTDA - ME')                       |  4,113,772.22 |      1.00 |
+| ('14148901000130', 'M H F DE FREITAS EIRELI')                             |  4,018,944.12 |      1.00 |
+| ('03278968000172', 'MAXICASA COMERCIO CONSTRUCOES E SERVICOS LTDA. - ME') |  3,771,866.78 |      1.00 |
+| ('05052764000144', 'CONSTRUTORA GURGEL SOARES LTDA')                      |  3,342,723.98 |      2.00 |
+| ('32666677000150', 'D2R3 SERVICOS DE CONSTRUCAO CIVIL EIRELI')            |  3,010,707.20 |      3.00 |
+| ('32666677000150', 'D2R3 SERVICOS DE CONSTRUCAO CIVIL LTDA')              |  3,005,661.46 |      3.00 |
