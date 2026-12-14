@@ -217,12 +217,12 @@ No Amazonas o Tribunal publica só o valor empenhado (reservado), não o pago.
 
 |   ano |   cidades_receberam |   cidades_pagaram |       recebido |           pago |
 |------:|--------------------:|------------------:|---------------:|---------------:|
-|  2023 |               50.00 |             28.00 | 141,356,360.00 |  69,190,889.75 |
-|  2024 |               50.00 |             43.00 | 156,960,730.00 | 154,749,995.52 |
-|  2025 |               40.00 |             43.00 |  82,198,492.20 |  84,704,879.77 |
-|  2026 |               26.00 |             34.00 |  60,381,776.99 | 166,269,203.72 |
+|  2023 |               50.00 |             19.00 | 141,356,360.00 |  58,098,787.58 |
+|  2024 |               50.00 |             36.00 | 156,960,730.00 | 134,992,595.58 |
+|  2025 |               40.00 |             35.00 |  82,198,492.20 |  74,906,120.29 |
+|  2026 |               26.00 |             27.00 |  60,381,776.99 | 158,473,316.32 |
 
-Nomes que não casaram (pagaram mas não aparecem recebendo): 29 → ['AGENCIA DE DEFESA AGROPECUARIA E FLORESTAL DO ESTADO DO AMAZONAS ADAF', 'AGENCIA DE DESENVOLVIMENTO SUSTENTAVEL DO AMAZONAS ADS', 'AMAZONAS CEMA', 'CACHOEIRA', 'CENTRO DE EDUCACAO TECNOLOGICA DO AMAZONAS CETAM', 'CULTURA E ECONOMIA CRIATIVA SEC', 'DEFENSORIA PUBLICA DO ESTADO DO AMAZONAS DPE', 'EDUCACAO E DESPORTO ESCOLAR SEDUC', 'EDUCACAO SEMED', 'EVA', 'FUNDACAO DE APOIO AO IDOSO DOUTOR THOMAS FDT', 'FUNDACAO MUNICIPAL DE CULTURA, TURISMO E EVENTOS MANAUSCULT', 'INFRAESTRUTURA SEMINF', 'INSTITUTO DE PROTECAO AMBIENTAL DO ESTADO DO AMAZONAS IPAAM', 'MATERNIDADE DE REFERENCIA DA ZONA LESTE DE MANAUS ANA BRAGA']
+Nomes que não casaram (pagaram mas não aparecem recebendo): 12 → ['CACHOEIRA', 'EDUCACAO SEMED', 'EVA', 'FUNDACAO MUNICIPAL DE CULTURA, TURISMO E EVENTOS MANAUSCULT', 'INFRAESTRUTURA SEMINF', 'MULHER, ASSISTENCIA SOCIAL E CIDADANIA SEMASC', 'NORTE', 'OLIVENCA', 'RAMOS', 'SAUDE FMS', 'UATUMA', 'VARZEA']
 
 Maior dinheiro de emenda PIX ainda não pago:
 
@@ -246,7 +246,6 @@ Quem mais recebeu dinheiro de emenda das prefeituras:
 | ('22768840000131', 'CONSTRUTORA ETAM LTDA')                              | 25,457,444.77 |      1.00 |
 | ('34410550000109', 'LUC SERVICOS DE CONSTRUCAO LTDA')                    | 23,288,618.66 |      1.00 |
 | ('4938566000110', 'NALE CONSTRUTORA LTDA')                               | 18,342,219.94 |      1.00 |
-| ('84499755000172', 'MOVENORTE COMERCIO E REPRESENTACOES LTDA')           | 12,485,574.00 |      1.00 |
 | ('26630045000133', 'FKR MEDICOS ASSOCIADOS')                             | 11,030,065.74 |      1.00 |
 | ('23718609000104', 'INPAS - INSTITUTO DOS PROFISSIONAIS DA AREA DE SAU') | 10,067,725.00 |      1.00 |
 | ('42043318000108', 'FL SHELF REPRESENTANTES COMERCIAIS E AGENTES DO CO') |  9,094,799.32 |      4.00 |
@@ -255,3 +254,4 @@ Quem mais recebeu dinheiro de emenda das prefeituras:
 | ('41318843000118', 'RENATO LEITE DA SILVA LTDA')                         |  5,647,218.31 |      1.00 |
 | ('36090153000114', 'J A SERVICOS MEDICOS LTDA')                          |  4,948,638.38 |      1.00 |
 | ('46165180000162', 'BARRETO ICF CONSTRUCOES LTDA')                       |  4,858,691.60 |      1.00 |
+| ('11371757000108', 'COMPRE BEM COMERCIO DE PRODUTOS FARMACEUTICOS LTDA') |  4,391,330.69 |      1.00 |
