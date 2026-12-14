@@ -38,9 +38,11 @@ for ano in ANOS:
         c_nome = col(cols, r"^nm_credor$")
         c_pago = col(cols, r"^vl_pago|valor_pago|vl_pagamento|pago$")
         c_emp = col(cols, r"^vl_empenho|valor_empenhado|vl_empenhado|empenhado$")
+        c_fonte = next((c for c in cols if re.search(r"fonte|recurso", c, re.I) and not re.search(r"^vl|valor", c, re.I)), None)
+        out.append(f"Coluna de fonte do recurso: {c_fonte}")
         out.append(f"Colunas usadas: cidade={c_mun} órgão={c_org} credor={c_cred} nome={c_nome} pago={c_pago} empenhado={c_emp}")
         if not (c_mun and c_cred and (c_pago or c_emp)): continue
-        usar = [c for c in dict.fromkeys([c_mun, c_org, c_cred, c_nome, c_pago, c_emp]) if c]
+        usar = [c for c in dict.fromkeys([c_mun, c_org, c_cred, c_nome, c_fonte, c_pago, c_emp]) if c]
         partes, n, tot = [], 0, {"pago": 0.0, "empenhado": 0.0}
         for ch in pd.read_csv(z.open(info), sep=sep, dtype=str, usecols=usar, encoding=enc, encoding_errors="replace", chunksize=1_000_000, on_bad_lines="skip"):
             n += len(ch)
@@ -51,7 +53,7 @@ for ano in ANOS:
             pf = idc.str.len() == 11
             ch.loc[pf, c_cred] = "CPF oculto"
             if c_nome: ch.loc[pf, c_nome] = "Pessoa física"
-            keys = [c for c in [c_mun, c_org, c_cred, c_nome] if c]
+            keys = [c for c in [c_mun, c_org, c_cred, c_nome, c_fonte] if c]
             ch[keys] = ch[keys].fillna("(não informado)")  # chave vazia não pode sumir no agrupamento
             partes.append(ch.groupby(keys)[["empenhado", "pago"]].sum())
         g = pd.concat(partes).groupby(level=list(range(len(keys)))).sum().reset_index()
