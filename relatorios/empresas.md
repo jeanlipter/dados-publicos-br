@@ -21,19 +21,26 @@ Recebeu pagamento no mesmo ano em que a punição estava valendo (ponto de aten�
 
 ## Contratos assinados enquanto a empresa estava punida (data exata)
 
-Contratos: 1,095 · empresas: 300 · valor: R$ 676,012,230.24
+Contratos: 786 · empresas: 283 · valor: R$ 519,104,901.92
+
+Por alcance da punição:
+
+| abrangencia                                        |   contratos |
+|:---------------------------------------------------|------------:|
+| Em todos os Poderes da Esfera do órgão sancionador |         409 |
+| Na Esfera e no Poder do órgão sancionador          |          46 |
+| No órgão sancionador                               |         232 |
+| Sem Informação                                     |          76 |
+| Todas as Esferas em todos os Poderes               |          23 |
 
 Por tipo de punição:
 
 |                                                                       |   contratos |
 |:----------------------------------------------------------------------|------------:|
 | ('CEIS', 'Impedimento/proibição de contratar com prazo determinado')  |         550 |
-| ('CNEP', 'Multa')                                                     |         260 |
 | ('CEIS', 'Suspensão')                                                 |         145 |
 | ('CEIS', 'Declaração de Inidoneidade sem prazo determinado')          |          52 |
 | ('CEIS', 'Declaração de Inidoneidade com prazo determinado')          |          38 |
-| ('ACORDOS-LENIENCIA', 'Cumprido')                                     |          25 |
-| ('CNEP', 'Publicação extraordinária da decisão condenatória')         |          24 |
 | ('CEIS', 'Suspensão/Interdição das atividades com prazo determinado') |           1 |
 
 Obs.: algumas punições valem só para o órgão que puniu ou só para um estado. O site precisa mostrar o alcance de cada punição antes de qualquer alerta.
