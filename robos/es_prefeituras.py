@@ -28,7 +28,7 @@ for ano in ANOS:
             for c in c_vals:
                 ch[c] = pd.to_numeric(ch[c].str.replace(",", ".", regex=False), errors="coerce").fillna(0)
                 tot[c] = tot.get(c, 0.0) + ch[c].sum()
-            keys = [c for c in ["UnidadeGestora", "EsferaAdministrativa", c_doc, c_nome, "DescricaoFuncao"] if c and c in ch.columns]
+            keys = [c for c in ["UnidadeGestora", "EsferaAdministrativa", c_doc, c_nome, "DescricaoFuncao", "CodigoFonteReduzida", "NomeFonteReduzida"] if c and c in ch.columns]
             pf = ch[c_doc].map(e_pf) if c_doc else pd.Series(False, index=ch.index)
             if c_doc: ch.loc[pf, c_doc] = "CPF oculto"
             if c_nome: ch.loc[pf, c_nome] = "Pessoa física"
@@ -36,6 +36,12 @@ for ano in ANOS:
             partes.append(ch.groupby(keys)[c_vals].sum())
     g = pd.concat(partes).groupby(level=list(range(len(keys)))).sum().reset_index()
     g.to_csv(f"site_dados/es/empenhos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
+    # dinheiro de emenda: fontes 706 (transferência especial da União), 710 (transferência especial do Estado), e convênios/emendas federais (7xx)
+    fonte = g["CodigoFonteReduzida"].astype(str).str.replace(r"\D", "", regex=True).str[-3:]
+    em = g[fonte.isin(["706", "710"])]
+    em.to_csv(f"site_dados/es/emendas_pix_pagamentos_{ano}.csv.gz", index=False, sep=";", compression="gzip")
+    out.append(f"Fontes de emenda: 706 (PIX federal) pago R$ {em[fonte[em.index]=='706']['Paga'].sum():,.2f} · 710 (PIX estadual) pago R$ {em[fonte[em.index]=='710']['Paga'].sum():,.2f} · cidades com fonte 706: {em[fonte[em.index]=='706']['EsferaAdministrativa'].nunique()}")
+    out.append("Fontes mais usadas (pago):\n\n" + g.groupby(["CodigoFonteReduzida", "NomeFonteReduzida"]).Paga.sum().sort_values(ascending=False).head(15).to_frame().to_markdown(floatfmt=",.2f"))
     out.append(f"Arquivos: {len(recs)} · linhas: {n:,} · unidades: {g['UnidadeGestora'].nunique() if 'UnidadeGestora' in g else '?'} · cidades: {g['EsferaAdministrativa'].nunique() if 'EsferaAdministrativa' in g else '?'}")
     for c in c_vals:
         out.append(f"{c}: total R$ {tot[c]:,.2f} · resumo R$ {g[c].sum():,.2f} · diferença R$ {abs(g[c].sum()-tot[c]):,.2f}")
