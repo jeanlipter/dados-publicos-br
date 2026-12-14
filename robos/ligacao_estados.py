@@ -35,6 +35,14 @@ REGRAS = {
     "PE": dict(arq="dl/dados-pe/pagamentos_*.csv.gz", mun="NOMEUNIDADEGESTORA", cred="CPF_CNPJ", nome="FORNECEDOR", fonte="FONTERECURSO", pago="VALORPAGO",
                padrao=r"Transfer[eê]ncia Especial da Uni[aã]o"),
 }
+PE_NOMES = {}
+try:
+    import requests as _rq, json as _js
+    _m = _js.loads(_rq.get("https://sistemas.tce.pe.gov.br/DadosAbertos/Municipios!json", headers={"User-Agent": "Mozilla/5.0"}, timeout=300).content.decode("iso-8859-1"))["resposta"]["conteudo"]
+    PE_NOMES = {str(x.get("CODIGO")).strip(): norm(x.get("MUNICIPIO") or x.get("NOME") or "") for x in _m if str(x.get("UNIDADEFEDERATIVA")).strip() == "PE"}
+    print("PE nomes:", len(PE_NOMES), list(PE_NOMES.items())[:3])
+except Exception as e:
+    print("PE nomes falhou", e)
 def cidade_de(s):
     s = norm(s)
     m = re.search(r"(?:PREFEITURA|FUNDO|SECRETARIA|CAMARA)[A-Z ]* (?:MUNICIPAL )?D[EOA]S? (.+)$", s)
@@ -47,7 +55,11 @@ for uf, r in REGRAS.items():
         d = pd.read_csv(f, sep=";", dtype=str)
         d = d[d[r["fonte"]].astype(str).str.contains(r["padrao"], case=False, regex=True, na=False)].copy()
         d["pago_v"] = pd.to_numeric(d[r["pago"]], errors="coerce").fillna(0)
-        d["ano"] = ano; d["mun"] = d[r["mun"]].map(cidade_de if uf == "PE" else norm)
+        d["ano"] = ano
+        if uf == "PE" and "CODIGO_MUNICIPIO" in d.columns and PE_NOMES:
+            d["mun"] = d["CODIGO_MUNICIPIO"].astype(str).str.strip().map(PE_NOMES).fillna(d[r["mun"]].map(cidade_de))
+        else:
+            d["mun"] = d[r["mun"]].map(cidade_de if uf == "PE" else norm)
         pags.append(d)
     if not pags:
         out.append(f"\n## {uf}: sem arquivos"); continue
