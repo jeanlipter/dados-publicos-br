@@ -27,3 +27,42 @@ for pasta in sorted(glob.glob("dl/*")):
             out.append(f"  - {c}: {d[c].nunique()} valores; exemplos {list(vals.value_counts().head(5).index)}; com emenda/706: {dict(hit)}")
         break
 open("relatorios/ligacao_estados.md", "w").write("\n".join(out) + "\n"); print("\n".join(out))
+
+# ---------- Ligação de verdade para os estados cuja fonte do recurso identifica emenda ----------
+REGRAS = {
+    "SP": dict(arq="dl/dados-sp/pagamentos_*.csv.gz", mun="municipio", cred="credor_id", nome="credor", fonte="fonte", pago="pago",
+               padrao=r"EMENDAS PARLAMENTARES INDIVIDUAIS"),
+    "PE": dict(arq="dl/dados-pe/pagamentos_*.csv.gz", mun="NOMEUNIDADEGESTORA", cred="CPF_CNPJ", nome="FORNECEDOR", fonte="FONTERECURSO", pago="VALORPAGO",
+               padrao=r"Transfer[eê]ncia Especial da Uni[aã]o"),
+}
+def cidade_de(s):
+    s = norm(s)
+    m = re.search(r"(?:PREFEITURA|FUNDO|SECRETARIA|CAMARA)[A-Z ]* (?:MUNICIPAL )?D[EOA]S? (.+)$", s)
+    return m.group(1).strip() if m else s
+for uf, r in REGRAS.items():
+    pags = []
+    for f in sorted(glob.glob(r["arq"])):
+        ano = int(re.search(r"(\d{4})", f).group(1))
+        if ano < 2023: continue
+        d = pd.read_csv(f, sep=";", dtype=str)
+        d = d[d[r["fonte"]].astype(str).str.contains(r["padrao"], case=False, regex=True, na=False)].copy()
+        d["pago_v"] = pd.to_numeric(d[r["pago"]], errors="coerce").fillna(0)
+        d["ano"] = ano; d["mun"] = d[r["mun"]].map(cidade_de if uf == "PE" else norm)
+        pags.append(d)
+    if not pags:
+        out.append(f"\n## {uf}: sem arquivos"); continue
+    p = pd.concat(pags)
+    porcid = p.groupby(["ano", "mun"]).pago_v.sum().rename("pago").reset_index()
+    rr = rec[rec.uf == uf][["ano", "mun", "valor"]].rename(columns={"valor": "recebido"})
+    m = rr.merge(porcid, on=["ano", "mun"], how="outer").fillna({"recebido": 0, "pago": 0})
+    m.to_csv(f"site_dados/{uf.lower()}_pix_recebido_x_pago.csv.gz", index=False, sep=";", compression="gzip")
+    out.append(f"\n# {uf} — emenda PIX recebida × paga com a fonte de emenda\n\nFonte usada: “{r['padrao']}”\n")
+    out.append(m.groupby("ano").agg(cidades_receberam=("recebido", lambda s: (s > 0).sum()), cidades_pagaram=("pago", lambda s: (s > 0).sum()), recebido=("recebido", "sum"), pago=("pago", "sum")).to_markdown(floatfmt=",.2f"))
+    sem = sorted(set(porcid.mun) - set(rr.mun))
+    out.append(f"\nNomes que não casaram (pagaram mas não aparecem recebendo): {len(sem)} → {sem[:15]}")
+    tot = m.groupby("mun")[["recebido", "pago"]].sum(); tot["ainda_nao_pago"] = tot.recebido - tot.pago
+    out.append("\nMaior dinheiro de emenda PIX ainda não pago:\n\n" + tot.sort_values("ainda_nao_pago", ascending=False).head(10).to_markdown(floatfmt=",.2f"))
+    emp = p[p[r["cred"]] != "CPF oculto"].groupby([r["cred"], r["nome"]]).agg(pago=("pago_v", "sum"), cidades=("mun", "nunique")).sort_values("pago", ascending=False)
+    emp.reset_index().to_csv(f"site_dados/{uf.lower()}_pix_empresas.csv.gz", index=False, sep=";", compression="gzip")
+    out.append("\nQuem mais recebeu dinheiro de emenda das prefeituras:\n\n" + emp.head(12).to_markdown(floatfmt=",.2f"))
+open("relatorios/ligacao_estados.md", "w").write("\n".join(out) + "\n")
