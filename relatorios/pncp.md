@@ -1,23 +1,23 @@
 # Parte 1.8 — contratos publicados no PNCP
 
-Dias baixados: 1,309 de 1,444 (desde 01/01/2023) · faltam 135 · nesta rodada: 99 dias · falhas: 1
-Conferência — contratos que a API diz ter = contratos baixados: confere em 1,309 dias; não confere em 0
+Dias baixados: 1,444 de 1,444 (desde 01/01/2023) · faltam 0 · nesta rodada: 50 dias · falhas: 0
+Conferência — contratos que a API diz ter = contratos baixados: confere em 1,444 dias; não confere em 0
 
-Contratos guardados: 4,841,537 · valor R$ 42,085,184,636,672.22 · com campo de emenda parlamentar preenchido: 815
+Contratos guardados: 5,303,997 · valor R$ 45,934,684,121,043.96 · com campo de emenda parlamentar preenchido: 821
 
 Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):
 
 | esfera   |         size |                   sum |
 |:---------|-------------:|----------------------:|
-| D        |     4,168.00 |  4,047,960,102,037.58 |
-| E        |   699,948.00 |  2,813,730,065,099.64 |
-| F        |   617,579.00 | 11,214,971,272,756.71 |
-| M        | 3,418,065.00 | 21,244,154,462,449.54 |
-| N        |   101,777.00 |  2,764,368,734,328.74 |
+| D        |     4,424.00 |  4,048,152,787,483.98 |
+| E        |   775,252.00 |  2,848,275,900,976.26 |
+| F        |   653,741.00 | 14,863,781,562,766.38 |
+| M        | 3,764,327.00 | 21,331,935,724,774.71 |
+| N        |   106,253.00 |  2,842,538,145,042.63 |
 
-Cidades com pelo menos um contrato no PNCP: 4,701 de 5.570 · órgãos municipais diferentes: 11,676
+Cidades com pelo menos um contrato no PNCP: 4,728 de 5.570 · órgãos municipais diferentes: 11,803
 
-Valores suspeitos de erro de digitação: 160 contratos somando R$ 38,537,640,672,038.84. Sem eles, o total fica R$ 3,547,543,964,633.38.
+Valores suspeitos de erro de digitação: 171 contratos somando R$ 42,100,440,420,720.97. Sem eles, o total fica R$ 3,834,243,700,322.99.
 
 Os 15 maiores (para conferência):
 
@@ -25,6 +25,7 @@ Os 15 maiores (para conferência):
 |-------:|:-----|:---------------------|:--------------------------------------------------------------------------|:-----------------------------------------------------|:-------------------------------------------------------------|---------------------:|
 | 202509 | SP   | São Paulo            | SAO PAULO SECRETARIA MUNICIPAL DE CULTURA                                 | PROSAS TECNOLOGIA SOCIAL LTDA                        | Contratação de palestras para capacitação de servidores dest | 6,025,202,500,178.55 |
 | 202606 | DF   | Brasília             | DISTRITO FEDERAL SECRETARIA DE SAUDE                                      | NEOMED ATENDIMENTO HOSPITALAR HOLDING LTDA           | O Contrato tem por objeto a prestação de SERVIÇOS MÉDICOS DE | 3,935,137,983,935.13 |
+| 202409 | DF   | Brasília             | DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES                     | TRANSPORTADORA NEY DAS MUDANCAS LTDA                 | SERVIÇOS DE TRANSPORTE RODOVIÁRIO DE CARGAS, EM CAMINHÃO FEC | 3,331,581,252,916.00 |
 | 202605 | MS   | Três Lagoas          | INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO DO SUL | M E ENGENHARIA LTDA                                  | ATENDER DESPESA COM CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DO  | 2,809,000,641,300.01 |
 | 202607 | GO   | Palmeiras de Goiás   | FUNDO MUNICIPAL DE SAUDE -FMS                                             | Pessoa física                                        | CREDENCIAMENTO DOS PROFISSIONAIS DE SAUDE N°001/2025.        | 2,371,097,155,200.00 |
 | 202607 | GO   | Palmeiras de Goiás   | FUNDO MUNICIPAL DE SAUDE -FMS                                             | Pessoa física                                        | CREDENCIAMENTO DOS PROFISSIONAIS DE SAUDE N°001/2025.        | 2,371,097,155,200.00 |
@@ -36,7 +37,6 @@ Os 15 maiores (para conferência):
 | 202504 | MA   | Tuntum               | MUNICIPIO DE TUNTUM                                                       | R. MACEDO SOARES                                     | [LICITANET] - Registro de Preço para contratação de empresa  | 1,120,234,527,795.00 |
 | 202511 | ES   | Vitória              | POLICIA PENAL DO ESPIRITO SANTO                                           | COMPANHIA BRASILEIRA DE CARTUCHOS                    | Espingarda calibre 12, tipo repetição (pump-action), cano de | 1,034,440,001,034.44 |
 | 202607 | MA   | Zé Doca              | MUNICIPIO DE ZE DOCA                                                      | P R C DUARTE                                         | Eventuais aquisições de equipamentos e materiais permanentes | 1,000,000,000,000.00 |
-| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | DIAGNOSTICO POR IMAGENS LTDA                         | PRESTAÇÃO DE SERVIÇOS DIAGNOSTICO POR IMAGEM                 |   640,000,000,000.00 |
 | 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | CENTRO OFTALMOLOGICO DE BELEM LTDA                   | PRESTAÇÃO DE SERVIÇOS DE OFTALMOLOGICO                       |   640,000,000,000.00 |
 
 Por mês (sem os suspeitos):
@@ -61,6 +61,10 @@ Por mês (sem os suspeitos):
 | 202404 |  80,648.00 |  57,259,667,690.52 |
 | 202405 |  74,991.00 |  36,862,539,119.67 |
 | 202406 | 102,242.00 |  68,155,145,475.13 |
+| 202407 | 107,651.00 |  33,943,339,061.17 |
+| 202408 | 109,160.00 |  98,148,193,375.73 |
+| 202409 | 122,642.00 | 108,217,605,622.73 |
+| 202410 | 122,996.00 |  46,390,597,629.98 |
 | 202411 |  67,559.00 |  26,388,802,906.38 |
 | 202412 |  96,507.00 |  71,943,896,135.93 |
 | 202501 | 116,197.00 | 479,375,351,843.78 |
@@ -110,6 +114,10 @@ Por mês:
 | 202404 |  80,651.00 |    562,225,451,284.21 |
 | 202405 |  75,003.00 |    668,788,582,719.67 |
 | 202406 | 102,248.00 |     83,558,947,615.39 |
+| 202407 | 107,655.00 |    120,911,846,647.17 |
+| 202408 | 109,163.00 |    102,056,226,025.25 |
+| 202409 | 122,645.00 |  3,449,350,058,538.73 |
+| 202410 | 122,997.00 |    177,181,353,160.59 |
 | 202411 |  67,559.00 |     26,388,802,906.38 |
 | 202412 |  96,507.00 |     71,943,896,135.93 |
 | 202501 | 116,206.00 |  3,066,528,823,843.78 |
@@ -142,45 +150,41 @@ Por mês:
 20261214: 2 de 2
 20261213: 83 de 83
 20261212: 212 de 212
+20261211: 6,801 de 6,801
 20261210: 8,306 de 8,306
 20261209: 9,024 de 9,024
 20261208: 8,277 de 8,277
-20250429: 8,783 de 8,783
-20250212: 7,051 de 7,051
-20250211: 7,447 de 7,447
-20250210: 5,339 de 5,339
-20250209: 259 de 259
-20250208: 2,140 de 2,140
-20250207: 6,533 de 6,533
-20250206: 7,212 de 7,212
-20250205: 6,796 de 6,796
-20250204: 6,156 de 6,156
-20250203: 5,565 de 5,565
-20250202: 142 de 142
-20250201: 2,075 de 2,075
-20250131: 5,457 de 5,457
-20250130: 7,850 de 7,850
-20250129: 6,718 de 6,718
-20250128: 6,880 de 6,880
-20250127: 4,039 de 4,039
-20250126: 78 de 78
-20250125: 1,797 de 1,797
-20250124: 5,937 de 5,937
-20250123: 6,758 de 6,758
-20250122: 5,821 de 5,821
-20250121: 6,106 de 6,106
-20250120: 3,710 de 3,710
-20250119: 37 de 37
-20250118: 1,741 de 1,741
-20250117: 5,568 de 5,568
-20250116: 6,204 de 6,204
-20250115: 5,084 de 5,084
-20250114: 4,707 de 4,707
-20250113: 3,620 de 3,620
-20250112: 74 de 74
-20250111: 833 de 833
+20240812: 3,324 de 3,324
+20240811: 33 de 33
+20240810: 1,412 de 1,412
+20240809: 5,125 de 5,125
+20240808: 4,743 de 4,743
+20240807: 4,505 de 4,505
+20240806: 4,108 de 4,108
+20240805: 2,895 de 2,895
+20240804: 20 de 20
+20240803: 1,172 de 1,172
+20240802: 4,215 de 4,215
+20240801: 4,741 de 4,741
+20240731: 4,550 de 4,550
+20240730: 4,799 de 4,799
+20240729: 3,569 de 3,569
+20240728: 35 de 35
+20240727: 1,225 de 1,225
+20240726: 5,112 de 5,112
+20240725: 4,662 de 4,662
+20240724: 5,462 de 5,462
+20240723: 4,110 de 4,110
+20240722: 2,999 de 2,999
+20240721: 50 de 50
+20240720: 1,281 de 1,281
+20240719: 3,530 de 3,530
+20240718: 5,242 de 5,242
+20240717: 4,556 de 4,556
+20240716: 4,822 de 4,822
+20240715: 3,576 de 3,576
+20240714: 125 de 125
+20240713: 1,504 de 1,504
+20240712: 4,626 de 4,626
+20240711: 4,963 de 4,963
 …
-
-## Falhas
-
-2026-12-11: PNCP não respondeu: 20261211 página 6
