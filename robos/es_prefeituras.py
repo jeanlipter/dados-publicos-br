@@ -21,9 +21,8 @@ for ano in ANOS:
         for ch in pd.read_csv(io.BytesIO(b), sep=";", encoding="latin-1", dtype=str, chunksize=300_000):
             if cols_vistos is None:
                 cols_vistos = list(ch.columns)
-                c_doc = next((c for c in ch.columns if re.search(r"cpf|cnpj|documento", c, re.I) and re.search(r"credor|favorec|benefic|fornec", c, re.I)), None) or next((c for c in ch.columns if re.search(r"cpf|cnpj", c, re.I)), None)
-                c_nome = next((c for c in ch.columns if re.search(r"nome", c, re.I) and re.search(r"credor|favorec|benefic|fornec", c, re.I)), None)
-                c_vals = [c for c in ch.columns if re.search(r"^valor", c, re.I)]
+                c_doc, c_nome = "CodigoCredorFornecedor", "NomeCredorFornecedor"
+                c_vals = [c for c in ["Empenhada", "Liquidada", "Paga", "RPNPPago", "RPPPago"] if c in ch.columns]
                 out.append(f"\n## {ano}\nColunas usadas: credor={c_doc} / {c_nome} · valores={c_vals}")
             n += len(ch)
             for c in c_vals:
