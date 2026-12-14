@@ -1,0 +1,35 @@
+name: pncp_lotes
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  lote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        lote: ["2023-01-01:2023-06-30", "2023-07-01:2023-12-31", "2024-01-01:2024-06-30", "2024-07-01:2024-12-31"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LOTE: ${{ matrix.lote }}
+      PNCP_MINUTOS: "120"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pandas requests tabulate
+      - name: Trazer arquivos dos meses do lote
+        run: |
+          mkdir -p site_dados/pncp
+          a=$(echo $LOTE | cut -c1-4)$(echo $LOTE | cut -c6-7); b=$(echo $LOTE | cut -c12-15)$(echo $LOTE | cut -c17-18)
+          for m in $(python3 -c "import sys;a,b=int('$a'),int('$b');y,mm=divmod(a,100);out=[]
+while y*100+mm<=b: out.append(f'{y}{mm:02d}'); mm+=1; y,mm=(y+1,1) if mm>12 else (y,mm)
+print(' '.join(out))"); do gh release download dados-pncp -D site_dados/pncp -p "contratos_$m.csv.gz" 2>/dev/null || true; done
+      - run: python robos/coleta_pncp.py
+      - name: Guardar
+        if: always()
+        run: |
+          ls site_dados/pncp/*.csv.gz >/dev/null 2>&1 && gh release upload dados-pncp site_dados/pncp/*.csv.gz --clobber
+          git config user.name "robo-cade"; git config user.email "robo@users.noreply.github.com"
+          git add relatorios; git commit -m "PNCP lote $LOTE $(date -u +%F\ %H:%M)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep $((RANDOM % 20 + 5)); done
