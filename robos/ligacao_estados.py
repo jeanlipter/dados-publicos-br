@@ -43,6 +43,8 @@ REGRAS = {
                padrao=r"^\s*1016\b"),
     "AM": dict(arq="dl/dados-am/empenhos_*.csv.gz", mun="nomeUnidadeGestora", cred="cnpjCnpjCredor", nome="nomCredor", fonte="desFonteRecurso", pago="vlEmpenho",
                padrao=r"Transfer[eê]ncia Especial da Uni|\b706\b", nota="No Amazonas o Tribunal publica só o valor empenhado (reservado), não o pago."),
+    "CE": dict(arq="dl/dados-ce/pagamentos_*.csv.gz", mun="municipio", cred="credor_id", nome="credor", fonte="codigo_fonte", pago="pago",
+               padrao=r"^\s*706"),
 }
 PE_NOMES = {}
 try:
