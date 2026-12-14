@@ -1,5 +1,9 @@
 name: ce
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      anos: {default: '[2023, 2024, 2025, 2026]'}
+      partes: {default: '[0, 1, 2, 3]'}
 permissions:
   contents: write
 jobs:
@@ -8,7 +12,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      matrix: {ano: [2023, 2024, 2025, 2026], parte: [0, 1, 2, 3]}
+      matrix: {ano: "${{ fromJSON(inputs.anos) }}", parte: "${{ fromJSON(inputs.partes) }}"}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
