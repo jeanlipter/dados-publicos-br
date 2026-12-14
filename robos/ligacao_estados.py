@@ -64,6 +64,8 @@ for uf, r in REGRAS.items():
         d = pd.read_csv(f, sep=";", dtype=str)
         d = d[d[r["fonte"]].astype(str).str.contains(r["padrao"], case=False, regex=True, na=False)].copy()
         d["pago_v"] = pd.to_numeric(d[r["pago"]], errors="coerce").fillna(0)
+        if uf == "AM":  # o TCE-AM também traz órgãos do Estado: só os municipais
+            d = d[d[r["mun"]].astype(str).map(norm).str.contains(r"MUNICIP|PREFEITURA|CAMARA")].copy()
         d["ano"] = ano
         if uf == "PE" and "CODIGO_MUNICIPIO" in d.columns and PE_NOMES:
             d["mun"] = d["CODIGO_MUNICIPIO"].astype(str).str.strip().map(PE_NOMES).fillna(d[r["mun"]].map(cidade_de))
