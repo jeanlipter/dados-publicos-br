@@ -9,6 +9,7 @@ Primeira linha:
 ```
 Parari;201133;Prefeitura Municipal de Parari;3;02/01/2026;01-Janeiro;00360305004100;CAIXA ECONOMICA FEDERAL;63,6;63,6;63,6;02030;SECRETARIA DE FINANCAS;04;Administração;123;Administração Financeira;0002;REPRESENTACAO SUPERIOR E ATIVIDADES ADMINISTRATIVA;2006;MANUTENCAO DA SECRETARIA DE FINANCAS;3;Despesa Corrente;3;Outras Despesas Correntes;90;Aplicações Diretas;39;Outros Serviços de Terceiros - Pessoa Jurídica;057;Serviços Bancários;000000000;Sem Licitação;00000000;VALOR QUE ORA SE EMPENHA PARA
 ```
+Coluna de fonte do recurso: codigo_fonte_recurso
 Colunas usadas: cidade/órgão=municipio · nome do órgão=descricao_unidade_gestora · credor=cpf_cnpj · nome=nome_credor · pago=valor_pago · empenhado=valor_empenhado
 Linhas: 2,358,475 · órgãos/cidades: 223 · credores: 50,645 · empenhado R$ 24,992,558,212.56 · pago R$ 23,465,987,858.20
 Conferência — resumo = total do arquivo: diferença R$ 0.00
@@ -34,8 +35,9 @@ Primeira linha:
 ```
 Amparo;201009;Prefeitura Municipal de Amparo;10;2025-01-02;01-Janeiro;00008086298167;YISSEL YOANDRA MILANÊS LÒPEZ;1.114;1.114;1.114;06060;FUNDO MUNICIPAL DE SAÚDE;10;Saúde;301;Atenção Básica;0004;Saude para Todos;0232;Manutencao das Atividades de Atencao Primaria em Saude;3;Despesa Corrente;3;Outras Despesas Correntes;90;Aplicações Diretas;46;Auxílio-Alimentação;099;SEM SUBELEMENTO;000000000;Sem Licitação;00000000;referente valor de empenho para pagamento correspondente ao pagamento para despesa
 ```
+Coluna de fonte do recurso: codigo_fonte_recurso
 Colunas usadas: cidade/órgão=municipio · nome do órgão=descricao_unidade_gestora · credor=cpf_cnpj · nome=nome_credor · pago=valor_pago · empenhado=valor_empenhado
-Linhas: 2,387,532 · órgãos/cidades: 223 · credores: 48,713 · empenhado R$ 24,889,530,382.99 · pago R$ 23,724,125,824.09
+Linhas: 2,387,532 · órgãos/cidades: 224 · credores: 48,713 · empenhado R$ 24,889,530,382.99 · pago R$ 23,724,125,824.09
 Conferência — resumo = total do arquivo: diferença R$ 0.00
 
 Quem mais recebeu:
@@ -59,8 +61,9 @@ Primeira linha:
 ```
 Cuité de Mamanguape;101068;Câmara Municipal de Cuité de Mamanguape;1;2024-01-02;01-Janeiro;09095183000140;ENERGISA PARAIBA - DISTRIBUIDORA DE ENERGIA S.A;153,18;153,18;153,18;01010;Camara Municipal de Cuite de Mamanguape;1;Legislativa;031;Ação Legislativa;1110;Acao Legislativa;2001;Manut. das Ativ. do Poder Legislativo;3;Despesa Corrente;3;Outras Despesas Correntes;90;Aplicações Diretas;39;Outros Serviços de Terceiros - Pessoa Jurídica;049;SERVIÇOS DE ENERGIA ELÉTRICA;000000000;Sem Licitação;000
 ```
+Coluna de fonte do recurso: codigo_fonte_recurso
 Colunas usadas: cidade/órgão=municipio · nome do órgão=descricao_unidade_gestora · credor=cpf_cnpj · nome=nome_credor · pago=valor_pago · empenhado=valor_empenhado
-Linhas: 2,406,075 · órgãos/cidades: 223 · credores: 45,905 · empenhado R$ 23,044,597,806.31 · pago R$ 22,255,109,060.84
+Linhas: 2,406,075 · órgãos/cidades: 224 · credores: 45,905 · empenhado R$ 23,044,597,806.31 · pago R$ 22,255,109,060.84
 Conferência — resumo = total do arquivo: diferença R$ 0.00
 
 Quem mais recebeu:
@@ -84,8 +87,9 @@ Primeira linha:
 ```
 São João do Tigre;201184;Prefeitura Municipal de São João do Tigre;2;2023-01-04;01-Janeiro;07074869000120;JURIDICA DIARIOS PUBLICIDADE TRANSPORTE E LOGISTIC;9.748;9.748;9.748;01010;SECRETARIA DE ADMINISTRACAO;4;Administração;122;Administração Geral;2002;ADMINISTRACAO GERAL;2004;MANUTENCAO DAS ATIVIDADES DE ADMINISTRACAO GERAL;3;Despesa Corrente;3;Outras Despesas Correntes;90;Aplicações Diretas;39;Outros Serviços de Terceiros - Pessoa Jurídica;061;OUTROS SERVIÇOS DE TERCEIROS, PESSOA JURÍDICA;000
 ```
+Coluna de fonte do recurso: codigo_fonte_recurso
 Colunas usadas: cidade/órgão=municipio · nome do órgão=descricao_unidade_gestora · credor=cpf_cnpj · nome=nome_credor · pago=valor_pago · empenhado=valor_empenhado
-Linhas: 2,148,364 · órgãos/cidades: 223 · credores: 42,266 · empenhado R$ 19,290,737,822.90 · pago R$ 18,207,574,685.77
+Linhas: 2,148,364 · órgãos/cidades: 224 · credores: 42,266 · empenhado R$ 19,290,737,822.90 · pago R$ 18,207,574,685.77
 Conferência — resumo = total do arquivo: diferença R$ 0.00
 
 Quem mais recebeu:
