@@ -160,45 +160,45 @@ Quem mais recebeu dinheiro de emenda das prefeituras:
 
 # PR — emenda PIX recebida × paga com a fonte de emenda
 
-Fonte usada: “Transfer[eê]ncias? Especia[il]s? da Uni|Emendas? Parlamentares? Individua|\b(1|0)?706\b”
+Fonte usada: “^\s*1016\b”
 
-|   ano |   cidades_receberam |   cidades_pagaram |       recebido |         pago |
-|------:|--------------------:|------------------:|---------------:|-------------:|
-|  2023 |              364.00 |             14.00 | 508,789,894.00 | 5,216,916.09 |
-|  2024 |              344.00 |             14.00 | 377,582,158.00 | 4,954,453.21 |
-|  2025 |              287.00 |             17.00 | 300,719,539.89 | 8,857,823.30 |
-|  2026 |              241.00 |             16.00 | 199,139,672.15 | 4,792,898.37 |
+|   ano |   cidades_receberam |   cidades_pagaram |       recebido |           pago |
+|------:|--------------------:|------------------:|---------------:|---------------:|
+|  2023 |              364.00 |            262.00 | 508,789,894.00 | 175,607,338.49 |
+|  2024 |              344.00 |            323.00 | 377,582,158.00 | 356,508,685.33 |
+|  2025 |              287.00 |            289.00 | 300,719,539.89 | 180,638,042.61 |
+|  2026 |              241.00 |            293.00 | 199,139,672.15 | 149,351,352.90 |
 
-Nomes que não casaram (pagaram mas não aparecem recebendo): 1 → ['ARAUCARIA']
+Nomes que não casaram (pagaram mas não aparecem recebendo): 4 → ['ARAUCARIA', 'MUNHOZ DE MELLO', 'PARANAPOEMA', 'VITORINO']
 
 Maior dinheiro de emenda PIX ainda não pago:
 
-| mun               |      recebido |       pago |   ainda_nao_pago |
-|:------------------|--------------:|-----------:|-----------------:|
-| BITURUNA          | 28,228,663.00 |       0.00 |    28,228,663.00 |
-| LONDRINA          | 21,570,000.00 |       0.00 |    21,570,000.00 |
-| CURITIBA          | 20,658,337.00 |       0.00 |    20,658,337.00 |
-| MARINGA           | 15,720,155.00 |       0.00 |    15,720,155.00 |
-| SARANDI           | 14,758,000.00 |  39,004.00 |    14,718,996.00 |
-| GUARAPUAVA        | 14,550,000.00 |       0.00 |    14,550,000.00 |
-| TOLEDO            | 14,629,618.00 | 164,323.12 |    14,465,294.88 |
-| PEROLA D OESTE    | 14,095,000.00 |       0.00 |    14,095,000.00 |
-| TAPEJARA          | 13,536,658.00 |       0.00 |    13,536,658.00 |
-| FRANCISCO BELTRAO | 13,374,691.75 |       0.00 |    13,374,691.75 |
+| mun                  |      recebido |          pago |   ainda_nao_pago |
+|:---------------------|--------------:|--------------:|-----------------:|
+| LONDRINA             | 21,570,000.00 |          0.00 |    21,570,000.00 |
+| CURITIBA             | 20,658,337.00 |    857,399.93 |    19,800,937.07 |
+| MARINGA              | 15,720,155.00 | -1,959,630.72 |    17,679,785.72 |
+| BITURUNA             | 28,228,663.00 | 14,755,136.50 |    13,473,526.50 |
+| SARANDI              | 14,758,000.00 |  2,107,405.08 |    12,650,594.92 |
+| PEROLA D OESTE       | 14,095,000.00 |  3,983,273.46 |    10,111,726.54 |
+| TOLEDO               | 14,629,618.00 |  5,323,018.05 |     9,306,599.95 |
+| FOZ DO IGUACU        |  8,534,659.00 |    617,718.68 |     7,916,940.32 |
+| BOM SUCESSO          |  8,003,630.00 |    200,000.00 |     7,803,630.00 |
+| RIO BONITO DO IGUACU | 10,786,245.23 |  3,549,019.84 |     7,237,225.39 |
 
 Quem mais recebeu dinheiro de emenda das prefeituras:
 
-|                                                                                  |         pago |   cidades |
-|:---------------------------------------------------------------------------------|-------------:|----------:|
-| ('16699594000100', 'MUNDO CIRURGICO HOSPITALARES E ODONTOLOGICOS - EIRELI - ME') | 2,223,640.48 |      1.00 |
-| ('76105543000135', 'MUNICIPIO DE SAO JOSE DOS PINHAIS')                          | 2,075,362.36 |      1.00 |
-| ('37340810000105', 'TREVO PAVIMENTAÇÃO LTDA')                                    | 1,824,984.12 |      1.00 |
-| ('03273207000128', 'CONSORCIO INTERGESTORES PARANA SAUDE')                       |   907,054.61 |      3.00 |
-| ('26847096000111', 'CIRURGICA ITAMBE - EIRELI - ME')                             |   829,213.14 |      1.00 |
-| ('19406928000107', 'MARCELO RICARDO FERREIRA - EIRELI')                          |   794,209.13 |      1.00 |
-| ('21033845000153', 'CAROLLINE ZACARIAS SILVA 04239410975')                       |   760,122.85 |      1.00 |
-| ('02786587000131', 'MARIA J. W. MODESTO - EPP')                                  |   609,635.22 |      1.00 |
-| ('15512790000161', 'ENOQUE S CIOSAK - SERVICOS MEDICOS - ME')                    |   567,664.68 |      1.00 |
-| ('95640322000101', 'CONSORCIO INT DE SAUDE DA COM DOS M DA REG DE C MOURAO')     |   527,100.23 |      1.00 |
-| ('18161599000100', 'UBIMED DISTRIBUIDORA MEDICO HOSPITALAR - EIRELI - EPP')      |   522,514.29 |      1.00 |
-| ('06076334000125', 'RUIS ALVES REPRESENTACOES COMERCIAIS LTDA - ME')             |   429,901.54 |      1.00 |
+|                                                                                             |          pago |   cidades |
+|:--------------------------------------------------------------------------------------------|--------------:|----------:|
+| ('01382022000126', 'COMPASA DO BRASIL DISTRIBUIDORA DE DERIVADOS DE PETROLEO LTDA')         | 10,210,892.62 |      2.00 |
+| ('03716753000196', 'ANDRE LUIZ LONGUINI - EPP')                                             |  7,958,903.64 |     11.00 |
+| ('16514870000119', 'CONSTRUTORA LONGUINI LTDA - EPP')                                       |  7,815,348.67 |     15.00 |
+| ('77299139000102', 'CONSTRUTORA SUDOESTE LTDA - ME')                                        |  6,949,820.29 |      1.00 |
+| ('06353041000148', 'SISNOR - SISTEMA INTEGRADO DE SAUDE DO NORTE DO PARANA')                |  6,641,767.00 |      1.00 |
+| ('67156943000260', 'SOTRAM CONSTRUTORA E TERRAPLENAGEM LTDA')                               |  6,621,106.67 |      9.00 |
+| ('05326878000135', 'CLAUDINEI SOARES DA ROCHA & CIA LTDA - EPP')                            |  6,416,874.99 |      8.00 |
+| ('00159291000165', 'PEDREIRA ITAIPU INDUSTRIA E COMERCIO DE BRITAS E ASFALTO LTDA - EPP')   |  6,262,570.34 |     10.00 |
+| ('02322413000118', 'ASSOCIACAO INTERMUNICIPAL DE SAUDE DO CENTRO OESTE DO PARANA-ASSISCOP') |  5,821,116.83 |      2.00 |
+| ('77744134000141', 'PEDREIRA SANTIAGO LTDA')                                                |  5,538,137.51 |      4.00 |
+| ('95640322000101', 'CONSORCIO INT DE SAUDE DA COM DOS M DA REG DE C MOURAO')                |  5,536,417.40 |      5.00 |
+| ('82570342000101', 'PAVILLUZZO PAVIMENTACAO LTDA - ME - ME')                                |  5,098,812.40 |      7.00 |
