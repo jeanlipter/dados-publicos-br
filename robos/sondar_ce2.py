@@ -12,12 +12,11 @@ def g(p, **kw):
     r = requests.get(base + p, params=kw, headers=UA, timeout=300); return r
 r = g("/municipios"); out.append(f"\nmunicipios → {r.status_code} {r.text[:600]}")
 try:
-    js = r.json(); lst = js.get("data", js) if isinstance(js, dict) else js
-    if isinstance(lst, dict): lst = lst.get("data") or list(lst.values())[0]
-    out.append(f"n municipios: {len(lst)}"); cod = lst[0]["codigo_municipio"]
+    js = r.json(); lst = js["elements"]
+    out.append(f"n municipios: {len(lst)}"); cod = [x for x in lst if x["nome_municipio"] == "FORTALEZA"][0]["codigo_municipio"] if any(x["nome_municipio"] == "FORTALEZA" for x in lst) else lst[5]["codigo_municipio"]
 except Exception as e:
     out.append(f"erro lendo municipios {e}"); cod = "057"
 for p in ["/notas_empenhos", "/notas_pagamentos"]:
-    for kw in [dict(codigo_municipio=cod, exercicio_orcamento="202400"), dict(codigo_municipio=cod, exercicio_orcamento="2024"), dict(codigo_municipio=cod, exercicio_orcamento="202400", data_referencia_doc="202403")]:
-        r = g(p, **kw, **{"$count": "true"}); out.append(f"\n{p} {kw} → {r.status_code} {len(r.content):,}\n```\n{r.text[:1500]}\n```")
+    for kw in [dict(exercicio_orcamento="2024", data_referencia_doc="202403"), dict(exercicio_orcamento="202400", data_referencia_doc="202403"), dict(exercicio_orcamento="2024", data_referencia_doc="20240301"), dict(exercicio_orcamento="2024", data_referencia_doc="2024")]:
+        r = g(p, codigo_municipio=cod, **kw, **{"$count": 5}); out.append(f"\n{p} {kw} → {r.status_code} {len(r.content):,}\n```\n{r.text[:1800]}\n```")
 open("relatorios/ce_amostra.md", "w").write("\n".join(out) + "\n")
