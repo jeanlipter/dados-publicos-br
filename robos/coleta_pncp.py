@@ -79,7 +79,7 @@ for mes, lst in por_mes.items():
     f = f"site_dados/pncp/contratos_{mes}.csv.gz"
     novos = pd.DataFrame([r for _, regs in lst for r in regs])
     dias_novos = {dia for dia, _ in lst}
-    if os.path.exists(f):
+    if os.path.exists(f) and os.path.getsize(f) > 100:
         velho = pd.read_csv(f, sep=";", dtype=str)
         velho = velho[~velho.publicacao.str.replace("-", "").isin(dias_novos)]
         novos = pd.concat([velho, novos.astype(str)])
@@ -99,7 +99,8 @@ out = ["# Parte 1.8 — contratos publicados no PNCP\n",
        f"Conferência — contratos que a API diz ter = contratos baixados: confere em {len(feitos) - len(diverg):,} dias; não confere em {len(diverg):,}\n"]
 tot = []
 for f in sorted(os.listdir("site_dados/pncp")):
-    df = pd.read_csv("site_dados/pncp/" + f, sep=";", dtype=str, usecols=["esfera", "uf", "ibge", "valor_global", "emenda", "orgao_cnpj", "municipio", "orgao", "fornecedor", "objeto"])
+    try: df = pd.read_csv("site_dados/pncp/" + f, sep=";", dtype=str, usecols=["esfera", "uf", "ibge", "valor_global", "emenda", "orgao_cnpj", "municipio", "orgao", "fornecedor", "objeto"])
+    except Exception: continue
     df["v"] = pd.to_numeric(df.valor_global, errors="coerce")
     tot.append(df.assign(mes=f[10:16]))
 if tot:
