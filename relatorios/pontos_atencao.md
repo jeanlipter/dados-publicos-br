@@ -23,17 +23,18 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 - A prefeitura de ITAREMA/CE pagou R$ 6,339,548.94 de dinheiro de emenda à empresa PRIME CONSTRUCOES  LOCACAO LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de GOIANA/PE pagou R$ 6,085,760.00 de dinheiro de emenda à empresa INCA ESTRUTURAS METALICAS CONSTRUCAO E URBANIZAC, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de TAUA/CE pagou R$ 5,858,298.50 de dinheiro de emenda à empresa URBANA LIMPEZA E MANUTENCAO VIARIA EIRELI, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+Emendas PIX com dinheiro efetivamente mandado pela União: 50,641 · R$ 32,164,048,556.58
 (Relatórios no sistema antigo, sem valor, mas preenchidos: 3,335 planos — ficam fora da pergunta 3)
 
-## P3 — emenda PIX com prazo vencido e R$ 0 declarado executado: 14,456 casos · R$ 8,495,539,833.06
+## P3 — emenda PIX paga pela União, com prazo vencido e R$ 0 declarado executado: 14,456 casos · R$ 8,490,251,639.37
 
 | uf_beneficiario_plano_acao   |    count |            sum |
 |:-----------------------------|---------:|---------------:|
 | MG                           | 2,149.00 | 788,027,833.00 |
 | BA                           |   988.00 | 736,138,042.61 |
-| MA                           |   546.00 | 590,084,511.78 |
-| SP                           | 1,041.00 | 485,737,435.91 |
+| MA                           |   546.00 | 589,629,203.24 |
 | CE                           |   446.00 | 484,614,265.43 |
+| SP                           | 1,041.00 | 480,904,550.76 |
 | AP                           |   364.00 | 465,445,186.24 |
 | PR                           | 1,177.00 | 465,249,456.00 |
 | PE                           |   522.00 | 414,588,962.36 |
