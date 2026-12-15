@@ -60,7 +60,8 @@ dias = [hoje - datetime.timedelta(days=k) for k in range((hoje - INICIO).days + 
 recentes = set(dias[:7])
 if LOTE:
     a, b = [datetime.date.fromisoformat(x) for x in LOTE.split(":")]
-    fila = [d for d in dias if a <= d <= b and d.strftime("%Y%m%d") not in ja]
+    fila = [a + datetime.timedelta(days=k) for k in range((b - a).days + 1)]
+    fila = [d for d in fila if d.strftime("%Y%m%d") not in ja]
 else:
     fila = [d for d in dias if d in recentes or d.strftime("%Y%m%d") not in ja]
 por_mes, log, falhas = {}, [], []
