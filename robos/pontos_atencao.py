@@ -50,17 +50,19 @@ if os.path.exists("dl/dados-pix/emendas_pix_brasil.csv.gz"):
     pt["fim"] = pd.to_datetime(pt.data_fim_execucao_plano_trabalho, errors="coerce")
     em = em.merge(pt.groupby("id_plano_acao").fim.max().reset_index(), on="id_plano_acao", how="left")
     em["valor"] = pd.to_numeric(em.valor, errors="coerce"); em["executado"] = pd.to_numeric(em.executado, errors="coerce")
+    em["pago_uniao"] = pd.to_numeric(em.get("pago_uniao"), errors="coerce").fillna(0)
+    out.append(f"Emendas PIX com dinheiro efetivamente mandado pela União: {(em.pago_uniao > 0).sum():,} · R$ {em.pago_uniao.sum():,.2f}")
     antigos = set()
     if os.path.exists("dl/dados-pix/relatorios_gestao_antigos.csv.gz"):
         ra = pd.read_csv("dl/dados-pix/relatorios_gestao_antigos.csv.gz", sep=";", dtype=str)
         antigos = set(ra[ra.situacao_relatorio_gestao.astype(str).str.upper().str.contains("DISPONIBILIZADO|APROVADO|ENVIADO|CONCLU")].id_plano_acao)
         out.append(f"(Relatórios no sistema antigo, sem valor, mas preenchidos: {len(antigos):,} planos — ficam fora da pergunta 3)")
-    p3 = em[(em.fim < HOJE - pd.Timedelta(days=60)) & (em.executado.fillna(0) == 0) & (em.valor >= 100_000) & ~em.id_plano_acao.isin(antigos)].copy()
+    p3 = em[(em.fim < HOJE - pd.Timedelta(days=60)) & (em.executado.fillna(0) == 0) & (em.pago_uniao >= 100_000) & ~em.id_plano_acao.isin(antigos)].copy()
     p3["pergunta"] = "A emenda PIX " + p3.numero_emenda_parlamentar_plano_acao.astype(str) + " (" + p3.nome_parlamentar_emenda_plano_acao.astype(str) + ") mandou R$ " + p3.valor.map(lambda v: f"{v:,.2f}") + " para " + p3.nome_beneficiario_plano_acao.astype(str) + "/" + p3.uf_beneficiario_plano_acao.astype(str) + " para: " + p3.objeto.astype(str).str.slice(0, 120) + ". O prazo terminou em " + p3.fim.dt.strftime("%d/%m/%Y") + " e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?"
-    p3.sort_values("valor", ascending=False).to_csv("site_dados/pontos/p3_prazo_vencido_nada_executado.csv.gz", sep=";", index=False)
-    out.append(f"\n## P3 — emenda PIX com prazo vencido e R$ 0 declarado executado: {len(p3):,} casos · R$ {p3.valor.sum():,.2f}\n")
-    out.append(p3.groupby("uf_beneficiario_plano_acao").valor.agg(["count", "sum"]).sort_values("sum", ascending=False).head(10).to_markdown(floatfmt=",.2f"))
-    out += ["- " + q for q in p3.sort_values("valor", ascending=False).pergunta.head(8)]
+    p3.sort_values("pago_uniao", ascending=False).to_csv("site_dados/pontos/p3_prazo_vencido_nada_executado.csv.gz", sep=";", index=False)
+    out.append(f"\n## P3 — emenda PIX paga pela União, com prazo vencido e R$ 0 declarado executado: {len(p3):,} casos · R$ {p3.pago_uniao.sum():,.2f}\n")
+    out.append(p3.groupby("uf_beneficiario_plano_acao").pago_uniao.agg(["count", "sum"]).sort_values("sum", ascending=False).head(10).to_markdown(floatfmt=",.2f"))
+    out += ["- " + q for q in p3.sort_values("pago_uniao", ascending=False).pergunta.head(8)]
 # P4 — prefeitura recebeu emenda PIX e não registrou nenhum pagamento com a fonte de emenda no ano seguinte
 p4l = []
 for f in glob.glob("site_dados/*_pix_recebido_x_pago.csv.gz"):
