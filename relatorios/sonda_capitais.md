@@ -1,0 +1,337 @@
+# Capitais SP e RJ — fontes de gastos
+
+
+## https://dados.prefeitura.sp.gov.br · “empenho” → 6 conjuntos
+- **relatorio-de-empenho-anual-caf-cof-smads** — Relatório de empenho anual (12 arquivos)
+  - SOF empenhado detalhado 2026 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/166268d7-fe43-4c4f-8803-ff912d08a03d/download/relatorio-empenhado-detalhado-2026.ods
+  - SOF Empenho detalhado 2025 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/0ca25de4-546e-4e53-9d11-1634afdf70f2/download/relatorio-de-empenho-detalhado-2025.ods
+  - SOF Empenho detalhado 2024 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/f5f62375-b6e1-446a-96af-c7656a0c67e5/download/sof-empenho-detalhado-2024.ods
+  - SOF Empenho detalhado 2023 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/6da1b005-fba8-48df-bb04-feb58b3a93f3/download/sof-empenho-detalhado-2023.ods
+  - SOF Empenho detalhado 2022 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/59de021c-a7ee-4109-bc92-5203d4d9c0bd/download/sof-empenho-detalhado-2022.ods
+  - SOF Empenho detalhado 2021 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/adef5d3f-7554-4a98-aa78-dae71d1aa4dc/download/sof-empenho-detalhado-2021.ods
+- **empenhos** — Empenhos: Liquidados, Pagos e Cancelados (8 arquivos)
+  - Dicionário de Dados - Empenhos Pagos e Cancelados.xlsx · XLSX · https://dados.prefeitura.sp.gov.br/dataset/cf81f58d-cfad-4ace-bc16-80c93b298851/resource/3164fe5c-511c-4fb0-9a90-84f2f5cba64f/download/dicionarios-de-dados-empenhos-pagos-e-cancelados.xlsx
+  - Dicionário de Dados - Empenhos Pagos e Cancelados.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/cf81f58d-cfad-4ace-bc16-80c93b298851/resource/f54ba0c4-b367-4da2-a60e-73355af5f814/download/dicionarios-de-dados-empenhos-pagos-e-cancelados.csv
+  - empenhos  2º sem. 2025 empenhado, liquidado, pago e cancelado.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/cf81f58d-cfad-4ace-bc16-80c93b298851/resource/0fda610b-2d47-4294-9e62-512df78dc270/download/empenhos-2-sem.-empenhado-liquidado-pago-e-cancelado.csv
+  - empenhos  2º sem. 2025 empenhado, liquidado, pago e cancelado.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/cf81f58d-cfad-4ace-bc16-80c93b298851/resource/8a94dd97-031d-43fe-b366-906ce18c4465/download/empenhos-2-sem.-empenhado-liquidado-pago-e-cancelado.pdf
+  - empenhos  2º sem. 2025 empenhado, liquidado, pago e cancelado.xlsx · XLSX · https://dados.prefeitura.sp.gov.br/dataset/cf81f58d-cfad-4ace-bc16-80c93b298851/resource/5f6fd07b-b8f9-49a5-98ef-d2ebb1dccdb0/download/empenhos-2-sem.-empenhado-liquidado-pago-e-cancelado.xlsx
+  - empenhos 1º sem.2026 empenhado, liquidado, pago e cancelado.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/cf81f58d-cfad-4ace-bc16-80c93b298851/resource/c74ac533-456c-4d37-8025-34c11c6bcd3b/download/empenhos-1-sem.2026-empenhado-liquidado-pago-e-cancelado.csv
+- **empenhos-orcamentarios-covid-19** — Execução Orçamentária - COVID-19 (4 arquivos)
+  - Lista de empenhos: COVID-I e COVID-P · XLSX · https://dados.prefeitura.sp.gov.br/dataset/eeff0fc2-3a14-4891-b292-b44390bd0625/resource/caad826b-a63a-4f82-acd6-7ebd69a5b667/download/a001-pasta-covidi-covidp-dicionario.xlsx
+  - Dicionário de Dados · CSV · https://dados.prefeitura.sp.gov.br/dataset/eeff0fc2-3a14-4891-b292-b44390bd0625/resource/92d399ce-cb72-4469-8b01-b0bddfce4cdc/download/z005-glossario.csv
+  - Lista de empenhos: COVID-I · CSV · https://dados.prefeitura.sp.gov.br/dataset/eeff0fc2-3a14-4891-b292-b44390bd0625/resource/1b7257d5-ccd4-4ddf-8f96-3ce542cf466c/download/z001-covid-i.csv
+  - Lista de empenhos: COVID-P · CSV · https://dados.prefeitura.sp.gov.br/dataset/eeff0fc2-3a14-4891-b292-b44390bd0625/resource/af6b8b8c-d3ba-438b-93ca-64738f21d4eb/download/z003-covid-p.csv
+- **controle-gesconfi** — Controle Gesconfi (4 arquivos)
+  - Dados Gesconfi SIURB 06/2026 - Dados Abertos.ods · pdf, csv, xls, xlsx, odt, ods · https://dados.prefeitura.sp.gov.br/dataset/9f34616a-8560-495d-89d0-3c60b6fe87d0/resource/50b7c64f-7f41-45ed-9b58-785e4e0ff6d4/download/dados-gesconfi-siurb-dados-abertos.ods
+  - Dados Gesconfi SIURB 06/2026 - Dados Abertos.xlsx · .xlsx · https://dados.prefeitura.sp.gov.br/dataset/9f34616a-8560-495d-89d0-3c60b6fe87d0/resource/58191825-f019-4d5b-ae64-2e583f9f15a2/download/dados-gesconfi-siurb-dados-abertos.xlsx
+  - Dicionario Dados Gesconfi SIURB 06/2026 - Dados Abertos.ods · pdf, csv, xls, xlsx, odt, ods · https://dados.prefeitura.sp.gov.br/dataset/9f34616a-8560-495d-89d0-3c60b6fe87d0/resource/d361ef0c-c26f-4820-ab21-213aee31f00b/download/dicionario-dados-gesconfi-siurb-dados-abertos.ods
+  - Dicionario Dados Gesconfi SIURB 06/2026 - Dados Abertos.xlsx · .xlsx · https://dados.prefeitura.sp.gov.br/dataset/9f34616a-8560-495d-89d0-3c60b6fe87d0/resource/c90542c3-c3c5-46d7-8f9c-de6c21016ac9/download/dicionario-dados-gesconfi-siurb-dados-abertos.xlsx
+- **contratos-administrativos-subprefeitura-se-novembro** — Contratos Administrativos - Subprefeitura Sé - Novembro (2 arquivos)
+  - contratos_subprefeitura_se_2026.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/1904119b-f5cb-4a41-b280-e3e085bd9d95/resource/164dad2f-b5e2-4a46-9f09-3d2f01facc1e/download/contratos_subprefeitura_se_2026.csv
+  - contratos_subprefeitura_se_2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/1904119b-f5cb-4a41-b280-e3e085bd9d95/resource/2c95f7b2-cc54-4da2-9333-aabee68f6528/download/contratos_subprefeitura_se_2026.pdf
+- **auditorias-e-notas-tecnicas-cgm** — Auditorias e Notas Técnicas - CGM (404 arquivos)
+  - Tabela Relatórios 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ecbe39ef-25a3-43de-b4bd-f765fd10b31d/resource/1649f984-0e23-4f2a-a0e9-59279c1eb2d8/download/tabela-relatorios-2026.csv
+  - Tabela Relatórios 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ecbe39ef-25a3-43de-b4bd-f765fd10b31d/resource/115cddb9-5d00-4de9-9ab1-69624088c8bf/download/tabela-relatorios-2025.csv
+  - Tabela Relatórios 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ecbe39ef-25a3-43de-b4bd-f765fd10b31d/resource/7ae1cee3-8b20-46ee-b4c3-ae180d44081d/download/tabela-relatorios-2024.csv
+  - Tabela Relatórios 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ecbe39ef-25a3-43de-b4bd-f765fd10b31d/resource/d8b0f898-7823-4010-9734-2d984f177ea1/download/tabela-relatorios-2023-1.csv
+  - Tabela Relatórios 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ecbe39ef-25a3-43de-b4bd-f765fd10b31d/resource/1dc5f741-3e56-4d97-805d-713d342fbe25/download/tabela-relatorios-2022.csv
+  - Tabela Relatórios 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ecbe39ef-25a3-43de-b4bd-f765fd10b31d/resource/191d4914-ac1c-44d8-898d-4072a8efad52/download/audi.csv
+
+## https://dados.prefeitura.sp.gov.br · “execucao orcamentaria” → 20 conjuntos
+- **base-dados-execucao** — Execução Orçamentária (42 arquivos)
+  - Metadados Base Dados Execução · XML · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/a72b5378-d1b0-431b-89ab-5684530cca8f/download/metadados-base-dados-execucao.xml
+  - Dicionário de Dados - Base Dados Execução · XML · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/1ce69392-2cfa-4bd9-a9c8-84414d8d02ca/download/metadados-campos-base-dados-execucao.xml
+  - Base de dados da Execução Orçamentária - 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/70a5da16-ca30-4ea4-9fc8-379d5edc2364/download/basedadosexecucao_0426.xlsx
+  - Base de dados da Execução Orçamentária - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/1f92af40-0372-4622-88d8-d6e527f08ad5/download/basedadosexecucao_0426.csv
+  - Base de dados da Execução Orçamentária - 2025 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/74322ce5-616c-4cbe-bc9f-f35287558e62/download/basedadosexecucao_1225.xlsx
+  - Base de dados da Execução Orçamentária - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/399a4bee-8610-4815-a875-1fdf271fe27c/download/basedadosexecucao_1225.csv
+- **execucao-orcamentaria** — Execução Orçamentária (9 arquivos)
+  - Execução Orçamentária - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/a529dcb1-49a2-4211-b7b3-d50c8324c864/download/basedadosexecucao_2026.csv
+  - Execução Orçamentária - 2026 · .xlsx · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/7284123a-959e-46f8-8ce1-276aab01ce84/download/basedadosexecucao_2026.xlsx
+  - Execução Orçamentária - 2026 · ODS · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/701359e4-38a7-46f2-8682-6ee70b6a4caa/download/basedadosexecucao_2026.ods
+  - Execução Orçamentária - 2026 · JSON · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/c8b060b6-821b-49fe-ba2b-705150353eeb/download/basedadosexecucao_2026.json
+  - Execução Orçamentária - 2003 a 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/566aeeb9-294d-45c3-8a87-d638fbb69bf7/download/basedadosexecucaoconsolidados_2026.csv
+  - Execução Orçamentária - 2003 a 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/8ce9eed1-6fc1-4bc8-849d-915cc7280023/download/basedadosexecucaoconsolidados_2026.xlsx
+- **empenhos-orcamentarios-covid-19** — Execução Orçamentária - COVID-19 (4 arquivos)
+  - Lista de empenhos: COVID-I e COVID-P · XLSX · https://dados.prefeitura.sp.gov.br/dataset/eeff0fc2-3a14-4891-b292-b44390bd0625/resource/caad826b-a63a-4f82-acd6-7ebd69a5b667/download/a001-pasta-covidi-covidp-dicionario.xlsx
+  - Dicionário de Dados · CSV · https://dados.prefeitura.sp.gov.br/dataset/eeff0fc2-3a14-4891-b292-b44390bd0625/resource/92d399ce-cb72-4469-8b01-b0bddfce4cdc/download/z005-glossario.csv
+  - Lista de empenhos: COVID-I · CSV · https://dados.prefeitura.sp.gov.br/dataset/eeff0fc2-3a14-4891-b292-b44390bd0625/resource/1b7257d5-ccd4-4ddf-8f96-3ce542cf466c/download/z001-covid-i.csv
+  - Lista de empenhos: COVID-P · CSV · https://dados.prefeitura.sp.gov.br/dataset/eeff0fc2-3a14-4891-b292-b44390bd0625/resource/af6b8b8c-d3ba-438b-93ca-64738f21d4eb/download/z003-covid-p.csv
+- **execucao-orcamentaria-subprefeitura-parelheiros-2026** — Execução Orçamentária Subprefeitura Parelheiros 2026 (11 arquivos)
+  - 01 - janeiro 2026.pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/d0d1863c-dc2d-4288-94c5-f31823daccb5/resource/7c3c1a97-7d08-40b3-922c-525e830c02a5/download/01-janeiro-2026.pdf
+  - 02 - fevereiro 2026.pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/d0d1863c-dc2d-4288-94c5-f31823daccb5/resource/cb696c1f-def2-4eb5-8b43-501fed772e00/download/02-fevereiro-2026.pdf
+  - 03 - março 2026.pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/d0d1863c-dc2d-4288-94c5-f31823daccb5/resource/bdc19eaf-ab6a-4f5f-b8ed-c8af09488513/download/03-marco-2026.pdf
+  - 04 - abril 2026.pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/d0d1863c-dc2d-4288-94c5-f31823daccb5/resource/b5bc1889-9965-40a7-935b-275355909d10/download/04-abril-2026.pdf
+  - 05 - maio 2026 (2).pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/d0d1863c-dc2d-4288-94c5-f31823daccb5/resource/497b37f0-f6b6-41cd-8898-52ed8a21db4e/download/05-maio-2026-2.pdf
+  - 06 - junho 2026 (5).pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/d0d1863c-dc2d-4288-94c5-f31823daccb5/resource/de20d55e-0a04-4309-82b9-522fa65baba4/download/06-junho-2026-5.pdf
+- **execucao-orcamentaria-subprefeituraparelheiros** — Execução Orçamentária Subprefeitura Parelheiros 2025 (14 arquivos)
+  - 01 - janeiro 2025.pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/f8ba5fcb-f786-4aaa-b781-afba6953d9f6/resource/5994c203-0fb8-4b84-9a49-c923557b2227/download/01-janeiro-2025.pdf
+  - 02 - fevereiro 2025 (1).pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/f8ba5fcb-f786-4aaa-b781-afba6953d9f6/resource/9869665a-a3c4-4916-b0aa-7e14da0b9c67/download/02-fevereiro-2025-1.pdf
+  - 03 - março 2025 (1).pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/f8ba5fcb-f786-4aaa-b781-afba6953d9f6/resource/4ccff86c-74a7-4604-bd75-e45062ccdfa2/download/03-marco-2025-1.pdf
+  - 04 - abril 2025 (1).pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/f8ba5fcb-f786-4aaa-b781-afba6953d9f6/resource/091942e5-acc1-4caf-bede-8ee44749b8e4/download/04-abril-2025-1.pdf
+  - 05 - maio 2025 (1).pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/f8ba5fcb-f786-4aaa-b781-afba6953d9f6/resource/61e40b05-e80a-40ea-bfd3-2792185d5e50/download/05-maio-2025-1.pdf
+  - 06 - junho 2025 (1).pdf · .pdf · https://dados.prefeitura.sp.gov.br/dataset/f8ba5fcb-f786-4aaa-b781-afba6953d9f6/resource/5abc5ea9-b0b6-42f4-9180-9ae8759717d3/download/06-junho-2025-1.pdf
+- **execucao-orcamentaria-sao-miguel-paulista-2026** — Execução Orçamentária São Miguel Paulista 2026 (10 arquivos)
+  - Orçamento - janeiro 2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/35161ee7-7fe3-4c8e-8be1-7c963c34e2c9/download/orcamento-janeiro-2026.pdf
+  - Orçamento ref. fev..pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/c0c6a41e-bc7a-4bec-b829-f28a553ae400/download/orcamento-ref.-fev..pdf
+  - Orçamento - março-2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/11e03e8e-4af7-4264-82d6-596b0a7725c4/download/orcamento-marco-2026.pdf
+  - Orçamento - abril 2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/03b5d4aa-ecc9-48c8-adc6-6566ea2a0218/download/orcamento-abril-2026.pdf
+  - Relatório Projeto Atividade Maio.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/ae70b825-8b16-433f-bcb4-072c3b4e2132/download/relatorio-projeto-atividade-maio.pdf
+  - Execução Orçamentária - Junho 2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/8f2ca16a-9606-469a-9c69-a7448f768e2b/download/execucao-orcamentaria-junho-2026.pdf
+- **ldo-lei-de-diretrizes-orcamentarias** — Lei de Diretrizes Orçamentárias (LDO) (4 arquivos)
+  - Lei de Diretrizes Orçamentárias 2027 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/43ba71a9-3c51-454d-926e-d175906d13dc/resource/0d135563-e984-4977-9cad-bc5aae392071/download/ldo2027.zip
+  - Lei de Diretrizes Orçamentárias 2026 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/43ba71a9-3c51-454d-926e-d175906d13dc/resource/44900112-4276-4992-8f43-518c3c1d64a8/download/ldo2026.zip
+  - Lei de Diretrizes Orçamentárias 2025 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/43ba71a9-3c51-454d-926e-d175906d13dc/resource/0daf3f13-6dfd-4fed-9f4b-ac20a141f3bf/download/ldo-2025.zip
+  - Dicionário de Dados · CSV · https://dados.prefeitura.sp.gov.br/dataset/43ba71a9-3c51-454d-926e-d175906d13dc/resource/bc20dcdd-fcb1-461c-9c5c-dc98518b3fd2/download/dicionario-ldo.csv
+- **compras-publicas-2026** — Compras Públicas (1 arquivos)
+  - compras-publicas-2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/f0731fea-f45f-4d71-b149-b52bba3cae3f/resource/3b3dce57-c606-4ffc-8bfa-aa64ffcc538b/download/planilha2.xlsx
+- **termos-de-contratos-2026-subprefeitura-mooca** — CONTRATOS ADMINISTRATIVOS 2026 - SUBPREFEITURA MOOCA (3 arquivos)
+  - CONTRATOS ADMINISTRATIVOS 2026 · PDF · https://dados.prefeitura.sp.gov.br/dataset/631b6028-de99-4fcb-bddb-9f84789d5cfd/resource/2cf82f4e-ad2b-499d-9910-b97cc85df9ca/download/contratos-subprefeitura-mooca-2026.pdf
+  - CONTRATOS ADMINISTRATIVOS - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/631b6028-de99-4fcb-bddb-9f84789d5cfd/resource/c7529849-1c94-439f-98fc-3031fbc0678d/download/contratos-subprefeitura-mooca-2026.csv
+  - Dicionário de Dados · CSV · https://dados.prefeitura.sp.gov.br/dataset/631b6028-de99-4fcb-bddb-9f84789d5cfd/resource/af72e6d0-f90c-4e8a-8714-27dd9ebd522d/download/dicionario-de-dados.csv
+- **compras-publicas-2025** — Compras Publicas - 2025 (3 arquivos)
+  - Compras Publicas - 2025.xlsx · XLSX · https://dados.prefeitura.sp.gov.br/dataset/5e013af4-713f-4324-be33-9eaa44ee46eb/resource/3af0677b-d8ae-4dc0-8028-25789c0117da/download/compras-publicas-2025.xlsx
+  - Compras Públicas 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/5e013af4-713f-4324-be33-9eaa44ee46eb/resource/e2390c3f-2fd2-4f6b-b2ce-00a0a643ba58/download/dicionario_compras_publicas_2025.csv
+  - Compras Públicas 2025 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/5e013af4-713f-4324-be33-9eaa44ee46eb/resource/fcba7bd8-b2cc-4b6a-8e3a-b13f54d6ad03/download/dicionario_compras_publicas_2025.xlsx
+- **contratos-administrativos-subprefeitura-itaim-paulista-2026** — Contratos Administrativos — Subprefeitura Itaim Paulista — 2026 (1 arquivos)
+  - CONTROLE DE CONTRATOS (3).xlsx · XLS · https://dados.prefeitura.sp.gov.br/dataset/b2c6c892-4231-4383-b71e-0e88194efb62/resource/eebf5752-08e5-48f4-96d5-64978428c9bc/download/controle-de-contratos-3.xlsx
+- **cafse** — Dicionário de Dados de CAF – Serviços e Atribuições da Coordenadoria de Administração e Finanças (Subprefeitura Sé) (2 arquivos)
+  - dicionario_dados_caf_subprefeitura_se.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/f0db93d3-6be9-4f04-9a75-a6b98c736360/resource/7d5e7317-e58b-4cd3-b2b5-ce3860332e1f/download/dicionario_dados_caf_subprefeitura_se.csv
+  - dicionario_dados_caf_subprefeitura_se.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/f0db93d3-6be9-4f04-9a75-a6b98c736360/resource/42bb8cea-8f93-402b-879c-49d771c330d1/download/dicionario_dados_caf_subprefeitura_se.pdf
+- **relatorio-de-empenho-anual-caf-cof-smads** — Relatório de empenho anual (12 arquivos)
+  - SOF empenhado detalhado 2026 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/166268d7-fe43-4c4f-8803-ff912d08a03d/download/relatorio-empenhado-detalhado-2026.ods
+  - SOF Empenho detalhado 2025 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/0ca25de4-546e-4e53-9d11-1634afdf70f2/download/relatorio-de-empenho-detalhado-2025.ods
+  - SOF Empenho detalhado 2024 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/f5f62375-b6e1-446a-96af-c7656a0c67e5/download/sof-empenho-detalhado-2024.ods
+  - SOF Empenho detalhado 2023 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/6da1b005-fba8-48df-bb04-feb58b3a93f3/download/sof-empenho-detalhado-2023.ods
+  - SOF Empenho detalhado 2022 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/59de021c-a7ee-4109-bc92-5203d4d9c0bd/download/sof-empenho-detalhado-2022.ods
+  - SOF Empenho detalhado 2021 · ODS · https://dados.prefeitura.sp.gov.br/dataset/713d3f3e-f9cf-4807-8561-f4b0a409048d/resource/adef5d3f-7554-4a98-aa78-dae71d1aa4dc/download/sof-empenho-detalhado-2021.ods
+- **contratos-administrativos-subprefeitura-se-novembro** — Contratos Administrativos - Subprefeitura Sé - Novembro (2 arquivos)
+  - contratos_subprefeitura_se_2026.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/1904119b-f5cb-4a41-b280-e3e085bd9d95/resource/164dad2f-b5e2-4a46-9f09-3d2f01facc1e/download/contratos_subprefeitura_se_2026.csv
+  - contratos_subprefeitura_se_2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/1904119b-f5cb-4a41-b280-e3e085bd9d95/resource/2c95f7b2-cc54-4da2-9333-aabee68f6528/download/contratos_subprefeitura_se_2026.pdf
+- **programa-de-transferencia-de-recursos-financeiros-ptrf** — Programa de Transferência de Recursos Financeiros - PTRF (22 arquivos)
+  - Dicionário · XLS · https://dados.prefeitura.sp.gov.br/dataset/da1cba4b-e183-4626-8d12-b5d664498093/resource/627a197b-d5db-4250-98bb-8bc248e36254/download/ptrfdicionario.xls
+  - Dicionário · CSV · https://dados.prefeitura.sp.gov.br/dataset/da1cba4b-e183-4626-8d12-b5d664498093/resource/d302543e-87dc-4e42-8035-2037868628a3/download/ptrfdicionario.csv
+  - PTRF- Repasses 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/da1cba4b-e183-4626-8d12-b5d664498093/resource/93f1cf03-9887-4635-9023-0553d0ef9ad8/download/dados-abertos-ptrf-2026-detalhado-em-25.08.2026.xlsx
+  - PTRF- Repasses 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/da1cba4b-e183-4626-8d12-b5d664498093/resource/9d0fd40b-bc52-4ca1-8176-7538bbf086ce/download/dados-abertos-ptrf-2026-detalhado-em-25.08.2026.csv
+  - PTRF- Repasses 2025 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/da1cba4b-e183-4626-8d12-b5d664498093/resource/aba33afb-a12c-471f-9002-697fe514f45e/download/dados-abertos-ptrf-2025-detalhado-em-11.02.2026.xlsx
+  - PTRF- Repasses 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/da1cba4b-e183-4626-8d12-b5d664498093/resource/cb817c34-5dc2-4ea4-ad7c-fdb0d7030dd4/download/dados-abertos-ptrf-2025-detalhado-em-11.02.2026.csv
+
+## https://dados.prefeitura.sp.gov.br · “despesa” → 28 conjuntos
+- **despesas-com-publicidade-serie-historica** — Despesas com Publicidade - Série Histórica - SPDA (4 arquivos)
+  - Despesas com Publicidade - Série Histórica - SPDA · .csv · https://dados.prefeitura.sp.gov.br/dataset/ea20937b-3178-47b6-98bc-7057aefe2188/resource/6bc5b21d-c90a-492f-b5f5-d69d36dd57cc/download/spda_publicidade_legal_2022_2026_dados_atualizada.csv
+  - Despesas com Publicidade – Série Histórica - SPDA · .xlsx · https://dados.prefeitura.sp.gov.br/dataset/ea20937b-3178-47b6-98bc-7057aefe2188/resource/aa3bcede-5f63-4725-addf-46c44a5b6500/download/spda_publicidade_legal_2022_2026_dados_atualizada.xlsx
+  - Dicionário de Dados - Despesas com Publicidade - Série Histórica · .csv · https://dados.prefeitura.sp.gov.br/dataset/ea20937b-3178-47b6-98bc-7057aefe2188/resource/4b88cdf4-18c8-4872-9af9-0747cabb68ef/download/spda_publicidade_legal_2022_2026_dicionario_atualizado.csv
+  - Dicionário de Dados - Despesas com Publicidade - Série Histórica · .xlsx · https://dados.prefeitura.sp.gov.br/dataset/ea20937b-3178-47b6-98bc-7057aefe2188/resource/fc71876a-7c5f-4c3f-aee8-4560fb42a9bc/download/spda_publicidade_legal_2022_2026_dicionario_atualizado.xlsx
+- **lei-orcamentaria-anual-loa** — Lei Orçamentária Anual (LOA) (23 arquivos)
+  - Base de Dados da LOA 2025 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/0a1b5911-f40d-4404-80c7-bd0ea25fa77c/resource/675f654b-835b-4839-90e7-e15d2e9a8726/download/loa-2025.zip
+  - Base de Dados da LOA 2024 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/0a1b5911-f40d-4404-80c7-bd0ea25fa77c/resource/419cf02d-beaa-40b0-b508-f78b2061eb3b/download/loa-2024.zip
+  - Base de Dados da LOA 2023 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/0a1b5911-f40d-4404-80c7-bd0ea25fa77c/resource/1786ec5f-32a0-4106-9331-363ed90cfc68/download/loa-2023.zip
+  - Base de Dados da LOA 2022 ·  · https://dados.prefeitura.sp.gov.br/dataset/0a1b5911-f40d-4404-80c7-bd0ea25fa77c/resource/c2a267b4-9070-49b1-87b1-7e6fa826b14c/download/loa-2022.zip
+  - Base de Dados da LOA 2021 ·  · https://dados.prefeitura.sp.gov.br/dataset/0a1b5911-f40d-4404-80c7-bd0ea25fa77c/resource/86211f9c-3cdf-4e35-be68-7cbe0a6f36ee/download/2021.rar
+  - Base de Dados da LOA 2020 ·  · https://dados.prefeitura.sp.gov.br/dataset/0a1b5911-f40d-4404-80c7-bd0ea25fa77c/resource/9f959083-8098-4148-9615-8bb3002fee0a/download/2020.rar
+- **execucao-orcamentaria-sao-miguel-paulista-2026** — Execução Orçamentária São Miguel Paulista 2026 (10 arquivos)
+  - Orçamento - janeiro 2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/35161ee7-7fe3-4c8e-8be1-7c963c34e2c9/download/orcamento-janeiro-2026.pdf
+  - Orçamento ref. fev..pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/c0c6a41e-bc7a-4bec-b829-f28a553ae400/download/orcamento-ref.-fev..pdf
+  - Orçamento - março-2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/11e03e8e-4af7-4264-82d6-596b0a7725c4/download/orcamento-marco-2026.pdf
+  - Orçamento - abril 2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/03b5d4aa-ecc9-48c8-adc6-6566ea2a0218/download/orcamento-abril-2026.pdf
+  - Relatório Projeto Atividade Maio.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/ae70b825-8b16-433f-bcb4-072c3b4e2132/download/relatorio-projeto-atividade-maio.pdf
+  - Execução Orçamentária - Junho 2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/7ba199cc-918e-4659-8ae1-5b6a7162a5b3/resource/8f2ca16a-9606-469a-9c69-a7448f768e2b/download/execucao-orcamentaria-junho-2026.pdf
+- **ldo-lei-de-diretrizes-orcamentarias** — Lei de Diretrizes Orçamentárias (LDO) (4 arquivos)
+  - Lei de Diretrizes Orçamentárias 2027 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/43ba71a9-3c51-454d-926e-d175906d13dc/resource/0d135563-e984-4977-9cad-bc5aae392071/download/ldo2027.zip
+  - Lei de Diretrizes Orçamentárias 2026 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/43ba71a9-3c51-454d-926e-d175906d13dc/resource/44900112-4276-4992-8f43-518c3c1d64a8/download/ldo2026.zip
+  - Lei de Diretrizes Orçamentárias 2025 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/43ba71a9-3c51-454d-926e-d175906d13dc/resource/0daf3f13-6dfd-4fed-9f4b-ac20a141f3bf/download/ldo-2025.zip
+  - Dicionário de Dados · CSV · https://dados.prefeitura.sp.gov.br/dataset/43ba71a9-3c51-454d-926e-d175906d13dc/resource/bc20dcdd-fcb1-461c-9c5c-dc98518b3fd2/download/dicionario-ldo.csv
+- **base-dados-execucao** — Execução Orçamentária (42 arquivos)
+  - Metadados Base Dados Execução · XML · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/a72b5378-d1b0-431b-89ab-5684530cca8f/download/metadados-base-dados-execucao.xml
+  - Dicionário de Dados - Base Dados Execução · XML · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/1ce69392-2cfa-4bd9-a9c8-84414d8d02ca/download/metadados-campos-base-dados-execucao.xml
+  - Base de dados da Execução Orçamentária - 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/70a5da16-ca30-4ea4-9fc8-379d5edc2364/download/basedadosexecucao_0426.xlsx
+  - Base de dados da Execução Orçamentária - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/1f92af40-0372-4622-88d8-d6e527f08ad5/download/basedadosexecucao_0426.csv
+  - Base de dados da Execução Orçamentária - 2025 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/74322ce5-616c-4cbe-bc9f-f35287558e62/download/basedadosexecucao_1225.xlsx
+  - Base de dados da Execução Orçamentária - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7c34e3cc-e978-4810-a834-f8172c6ef81d/resource/399a4bee-8610-4815-a875-1fdf271fe27c/download/basedadosexecucao_1225.csv
+- **proposta-de-lei-orcamentaria-anual-ploa** — Proposta de Lei Orçamentária Anual (PLOA) (73 arquivos)
+  - Projeto de Lei 695/2013 · PDF · https://dados.prefeitura.sp.gov.br/dataset/cf9fce1c-efad-488c-86a2-71c47b8fdb4f/resource/8c2d8141-6f14-4c4f-a6ba-833cc45ad7b4/download/projetodelei6952013.pdf
+  - Base de dados da PLOA 2014 · ODS · https://dados.prefeitura.sp.gov.br/dataset/cf9fce1c-efad-488c-86a2-71c47b8fdb4f/resource/83bf1756-d6e1-49ae-9d2d-7da878653d66/download/ploa695basedados.ods
+  - Base de dados da PLOA 2014 · XLS · https://dados.prefeitura.sp.gov.br/dataset/cf9fce1c-efad-488c-86a2-71c47b8fdb4f/resource/abc9ac6d-496f-42ea-b3c4-c296faa7d8cf/download/ploa695basedados.xls
+  - Projeto de Lei 467/2014. · PDF · https://dados.prefeitura.sp.gov.br/dataset/cf9fce1c-efad-488c-86a2-71c47b8fdb4f/resource/94e7c6ef-3921-491c-b602-4f7506cd89b5/download/projetodelei4672014.pdf
+  - Quadro Detalhado da Ação - 2015 · ODS · https://dados.prefeitura.sp.gov.br/dataset/cf9fce1c-efad-488c-86a2-71c47b8fdb4f/resource/4e882fc8-a464-4b92-a934-9178e2698abb/download/ploa467basedadosquadrodetalhadodaacao.ods
+  - Quadro Detalhado da Ação - 2015 · XLS · https://dados.prefeitura.sp.gov.br/dataset/cf9fce1c-efad-488c-86a2-71c47b8fdb4f/resource/98ff16fe-bccb-49c4-802d-100d10fe269b/download/ploa467basedadosquadrodetalhadodaacao.xls
+- **execucao-orcamentaria** — Execução Orçamentária (9 arquivos)
+  - Execução Orçamentária - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/a529dcb1-49a2-4211-b7b3-d50c8324c864/download/basedadosexecucao_2026.csv
+  - Execução Orçamentária - 2026 · .xlsx · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/7284123a-959e-46f8-8ce1-276aab01ce84/download/basedadosexecucao_2026.xlsx
+  - Execução Orçamentária - 2026 · ODS · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/701359e4-38a7-46f2-8682-6ee70b6a4caa/download/basedadosexecucao_2026.ods
+  - Execução Orçamentária - 2026 · JSON · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/c8b060b6-821b-49fe-ba2b-705150353eeb/download/basedadosexecucao_2026.json
+  - Execução Orçamentária - 2003 a 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/566aeeb9-294d-45c3-8a87-d638fbb69bf7/download/basedadosexecucaoconsolidados_2026.csv
+  - Execução Orçamentária - 2003 a 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/3802f545-5c09-47a2-920e-daed9ffa2461/resource/8ce9eed1-6fc1-4bc8-849d-915cc7280023/download/basedadosexecucaoconsolidados_2026.xlsx
+- **fluxo-de-caixa-spurbanismo** — Fluxo de Caixa - SPURBANISMO (35 arquivos)
+  - Dicionário de Dados Fluxo de Caixa · CSV · https://dados.prefeitura.sp.gov.br/dataset/f1eddf19-c5a7-459d-b975-e50b29bc967f/resource/1bce57c3-0c90-411b-a727-352c5fff3729/download/dicionario-de-dados-fluxocaixa.csv
+  - (2026) Fluxo de Caixa - SP URBANISMO · CSV · https://dados.prefeitura.sp.gov.br/dataset/f1eddf19-c5a7-459d-b975-e50b29bc967f/resource/4883e4be-ee75-4525-9d87-dee26b52859c/download/spurbanismo-1.csv
+  - (2025) Fluxo de Caixa - SPURBANISMO · CSV · https://dados.prefeitura.sp.gov.br/dataset/f1eddf19-c5a7-459d-b975-e50b29bc967f/resource/4d048d31-7d32-439d-8c68-155f0047da08/download/spurbanismo_fluxocaixa_out_25.csv
+  - (2025) Fluxo de Caixa - SPURBANISMO · CSV · https://dados.prefeitura.sp.gov.br/dataset/f1eddf19-c5a7-459d-b975-e50b29bc967f/resource/f876c810-8aee-4701-98df-ad534ba93547/download/spurbanismo.csv
+  - (2024) Fluxo de Caixa - SPURBANISMO · CSV · https://dados.prefeitura.sp.gov.br/dataset/f1eddf19-c5a7-459d-b975-e50b29bc967f/resource/f25262f6-dc5f-4d77-9982-d890f4b5b73c/download/spurbanismo.csv
+  - (2023) Fluxo de Caixa - SPURBANISMO · CSV · https://dados.prefeitura.sp.gov.br/dataset/f1eddf19-c5a7-459d-b975-e50b29bc967f/resource/2fac1393-518f-4e7b-9ef0-9ac07b601838/download/spurbanismo.csv
+- **fluxo-de-caixa-adesampa** — Fluxo de Caixa - ADESAMPA (18 arquivos)
+  - (2026) Fluxo de Caixa - ADESAMPA · CSV · https://dados.prefeitura.sp.gov.br/dataset/43c29c50-d891-4fb5-8409-51b33ea35785/resource/139b89a9-62dc-45c8-bf37-ab1afa061125/download/base-de-dados_portal-prefeitura-base-de-dados.csv
+  - (2025) Fluxo de Caixa - ADESAMPA · CSV · https://dados.prefeitura.sp.gov.br/dataset/43c29c50-d891-4fb5-8409-51b33ea35785/resource/f05d8ed1-3f2f-485c-9998-ec4346c5573d/download/base-de-dados_portal-prefeitura-pagina1.csv
+  - (2025) Fluxo de Caixa - ADE SAMPA · XLSX · https://dados.prefeitura.sp.gov.br/dataset/43c29c50-d891-4fb5-8409-51b33ea35785/resource/b6ac550e-fce0-4dea-bb25-c85354ee07a5/download/fluxo_caixa-2.xlsx
+  - (2024) Fluxo de Caixa - ADESAMPA · CSV · https://dados.prefeitura.sp.gov.br/dataset/43c29c50-d891-4fb5-8409-51b33ea35785/resource/3c9fb5b5-ae2c-423d-a688-f26aedb6e7e2/download/adesampa.csv
+  - (2023) Fluxo de Caixa - ADESAMPA · CSV · https://dados.prefeitura.sp.gov.br/dataset/43c29c50-d891-4fb5-8409-51b33ea35785/resource/52daf649-96e7-4359-b250-a0fb798454c8/download/adesampa.csv
+  - (2022) Fluxo de Caixa - ADESAMPA · CSV · https://dados.prefeitura.sp.gov.br/dataset/43c29c50-d891-4fb5-8409-51b33ea35785/resource/16bb7a6c-423b-42b3-86f5-66f6cf26f241/download/adesampa.csv
+- **folha-de-pagamento-sp-negocios** — Folha de pagamento - São Paulo Negócios (13 arquivos)
+  - SP Negócios - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/37cae0bb-a702-48ce-9acc-bf56e1e28c86/resource/67729dc9-8c28-454b-9b13-e28025e1f8f8/download/folha-de-pagamento_spn.csv
+  - SP Negócios - Folha de Pagamento - 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/37cae0bb-a702-48ce-9acc-bf56e1e28c86/resource/b7e3b7b2-cc5f-4241-bfdf-93c3f597879c/download/folha-de-pagamento_spn.xlsx
+  - SP Negócios - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/37cae0bb-a702-48ce-9acc-bf56e1e28c86/resource/8f3c54b2-cea6-4d39-b6c8-415b4b549a2a/download/spin.csv
+  - SP Negócios - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/37cae0bb-a702-48ce-9acc-bf56e1e28c86/resource/3a429908-9ae6-41e3-8bb6-54b5dc6b767b/download/spin.csv
+  - SP Negócios - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/37cae0bb-a702-48ce-9acc-bf56e1e28c86/resource/bd6b1b5c-1549-46d8-8e86-c95d46491265/download/spnegocios.csv
+  - SP Negócios - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/37cae0bb-a702-48ce-9acc-bf56e1e28c86/resource/afc26cfc-4610-4c1c-b81d-1b4211b029f1/download/spnegocios.csv
+- **loa-lei-orcamentaria-anual** — Lei Orçamentária Anual (LOA) (13 arquivos)
+  - Orçamento Aprovado 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/02f26c44-e411-4cd1-85f6-2f89762a57ea/resource/aebcbdd2-e1fe-4ed5-8742-621263ca695d/download/loa_versionamentodespesav4.csv
+  - Orçamento Aprovado 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/02f26c44-e411-4cd1-85f6-2f89762a57ea/resource/0bdab402-8bb9-40f2-a9b8-e966b22173e5/download/loa_versionamentodespesav4.xlsx
+  - Detalhamento da Regionalização 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/02f26c44-e411-4cd1-85f6-2f89762a57ea/resource/ad652910-2f32-46c3-9fa0-383d3cbce052/download/loa_versionamentodetalhamentoacaov4.csv
+  - Detalhamento da Regionalização 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/02f26c44-e411-4cd1-85f6-2f89762a57ea/resource/adf501f7-41ed-429a-992f-42459ac32e6b/download/loa_versionamentodetalhamentoacaov4.xlsx
+  - Receita 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/02f26c44-e411-4cd1-85f6-2f89762a57ea/resource/846dce4f-43bb-4741-8d3e-63b62711dc34/download/loa_versionamentoreceita.csv
+  - Receita 2026 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/02f26c44-e411-4cd1-85f6-2f89762a57ea/resource/72bd9a69-e11e-44e3-b3a6-83e2c7933a1d/download/loa_versionamentoreceita.xlsx
+- **contratos-administrativos-subprefeitura-se-novembro** — Contratos Administrativos - Subprefeitura Sé - Novembro (2 arquivos)
+  - contratos_subprefeitura_se_2026.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/1904119b-f5cb-4a41-b280-e3e085bd9d95/resource/164dad2f-b5e2-4a46-9f09-3d2f01facc1e/download/contratos_subprefeitura_se_2026.csv
+  - contratos_subprefeitura_se_2026.pdf · PDF · https://dados.prefeitura.sp.gov.br/dataset/1904119b-f5cb-4a41-b280-e3e085bd9d95/resource/2c95f7b2-cc54-4da2-9333-aabee68f6528/download/contratos_subprefeitura_se_2026.pdf
+- **plano-plurianual-2026-2029** — Plano Plurianual (PPA) (3 arquivos)
+  - PPA 2026-2029 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/be002f36-bd19-4921-921d-287d9911ef29/resource/7a0acb10-3268-4b45-ad65-7ef24b4a6e0a/download/2026-2029.zip
+  - PPA 2022-2025 · ZIP · https://dados.prefeitura.sp.gov.br/dataset/be002f36-bd19-4921-921d-287d9911ef29/resource/8994907a-dba1-4a81-9f1e-4712e55b0495/download/ppa-2022-2025.zip
+  - Dicionário de Dados · CSV · https://dados.prefeitura.sp.gov.br/dataset/be002f36-bd19-4921-921d-287d9911ef29/resource/64ef1df4-310f-4e5e-8fc4-3281a21e180b/download/dicionario-unificado-ppa.csv
+- **fluxo-de-caixa-sp-negocios** — Fluxo de Caixa - SP NEGÓCIOS (18 arquivos)
+  - Fluxo de Caixa - SP Negócios (2026)  · CSV · https://dados.prefeitura.sp.gov.br/dataset/97e300ca-db49-4f7c-9bed-8c0c325abaa3/resource/82bc7d13-fd85-4247-9999-3a2a104816dc/download/fluxo-de-caixa-_-sp-negocios-jan-a-out-2026.csv
+  - Fluxo de Caixa - SP Negócios (2026) · XLSX · https://dados.prefeitura.sp.gov.br/dataset/97e300ca-db49-4f7c-9bed-8c0c325abaa3/resource/a3918fc3-78f4-4ee7-9250-90032872c4f7/download/fluxo-de-caixa-_-sp-negocios-jan-a-out-2026.xlsx
+  - Fluxo de Caixa - SP Negócios (2025)  · CSV · https://dados.prefeitura.sp.gov.br/dataset/97e300ca-db49-4f7c-9bed-8c0c325abaa3/resource/f54e0b7c-12f8-43e3-a7aa-ede519eeea47/download/spin.csv
+  - Fluxo de Caixa - SP Negócios (2024)  · CSV · https://dados.prefeitura.sp.gov.br/dataset/97e300ca-db49-4f7c-9bed-8c0c325abaa3/resource/db404b7a-503b-4938-839f-ca423780709f/download/spin.csv
+  - Fluxo de Caixa - SP Negócios (2023)  · CSV · https://dados.prefeitura.sp.gov.br/dataset/97e300ca-db49-4f7c-9bed-8c0c325abaa3/resource/79c93a85-81c2-4354-86a5-7d4a6c157fff/download/spnegocios.csv
+  - Fluxo de Caixa - SP Negócios (2022) · CSV · https://dados.prefeitura.sp.gov.br/dataset/97e300ca-db49-4f7c-9bed-8c0c325abaa3/resource/08a25c8c-c438-4e94-a9be-a5d071cb1d06/download/spnegocios.csv
+- **atendimentos-provisorios-auxilio-aluguel-em-andamento** — Atendimento Habitacional Provisório (Auxílio Aluguel) (4 arquivos)
+  - Atendimento habitacional Provisório em Andamento · URL · https://habitasampa.prefeitura.sp.gov.br/atendimento-habitacional
+  - Dicionário de dados - Atendimento Habitacional Provisório em Andamento · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d03415c-e30e-4784-8189-fd125976ab00/resource/88e6f07f-468d-43ad-a9f5-28e77928b67a/download/dicionario-de-dados-atendimento-habitacional-provisorio-em-andamento.csv
+  - Dicionário de dados - Atendimento Habitacional Provisório Bloqueado.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d03415c-e30e-4784-8189-fd125976ab00/resource/198e8aad-07aa-4149-ade0-a18107ae5db1/download/dicionario-de-dados-atendimento-habitacional-provisorio-bloqueado.csv
+  - Dicionário de Dados - Atendimento Habitacional Provisório Encerrado.csv · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d03415c-e30e-4784-8189-fd125976ab00/resource/be70b129-384f-4a8d-98c1-a7fc11a13a92/download/dicionario-de-dados-atendimento-habitacional-provisorio-encerrado.csv
+
+## https://dados.prefeitura.sp.gov.br · “pagamento” → 34 conjuntos
+- **folha-de-pagamento-sptrans** — Folha de Pagamento - SPTRANS (19 arquivos)
+  - Dicionário de Dados  · XLSX · https://dados.prefeitura.sp.gov.br/dataset/bdad18eb-019e-4cc1-a6ce-667bfdd7ae9c/resource/85612e69-59d2-423f-b22b-cd339acb3e73/download/dicionario-de-dados-rh-sptrans.xlsx
+  - SPTrans - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/bdad18eb-019e-4cc1-a6ce-667bfdd7ae9c/resource/de1ad23b-eb02-4d25-bb93-c5a7a2e4e85f/download/sptrans.csv
+  - SPTrans - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/bdad18eb-019e-4cc1-a6ce-667bfdd7ae9c/resource/bceeb307-c5be-46b4-99bc-80f41264e8c5/download/sptrans.csv
+  - SPTrans - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/bdad18eb-019e-4cc1-a6ce-667bfdd7ae9c/resource/1eaf7d03-ff9e-48a4-a366-f87562cf0baa/download/sptrans.csv
+  - SPTrans - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/bdad18eb-019e-4cc1-a6ce-667bfdd7ae9c/resource/87422dd6-6a44-4bc0-bad0-d63b2281f0db/download/sptrans.csv
+  - SPTrans - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/bdad18eb-019e-4cc1-a6ce-667bfdd7ae9c/resource/0f7930b9-6eba-41bc-bf77-c6ccd01cd54d/download/sptrans.csv
+- **folha-de-pagamento-spobras** — Folha de Pagamento - SPOBRAS (18 arquivos)
+  - SPOBRAS - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3edd72cc-2f79-4c95-88e7-55744881b0a6/resource/f315e686-9b93-4b88-b5d2-31eb7272995b/download/spobras.csv
+  - SPOBRAS - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3edd72cc-2f79-4c95-88e7-55744881b0a6/resource/e1b8b7f4-aa88-468f-b5de-aeb228091fab/download/spobras.csv
+  - SPOBRAS - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3edd72cc-2f79-4c95-88e7-55744881b0a6/resource/6e203e91-6848-4647-aafe-68265716b9c5/download/spobras.csv
+  - SPOBRAS - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3edd72cc-2f79-4c95-88e7-55744881b0a6/resource/dee275a7-0c02-4c86-82c9-6bc29549de33/download/spobras.csv
+  - SPOBRAS - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3edd72cc-2f79-4c95-88e7-55744881b0a6/resource/f1cb3f50-0218-41e2-be0a-8aead9003128/download/spobras.csv
+  - SPOBRAS - Folha de Pagamento - 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/3edd72cc-2f79-4c95-88e7-55744881b0a6/resource/6308bb3c-1120-4b55-8dca-263ac80a1d4c/download/spobras.csv
+- **folha-de-pagamento-hspm** — Folha de Pagamento - HSPM (18 arquivos)
+  - HSPM - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/562ba4c5-3a8b-426f-be8a-6faf7c53eb14/resource/a47189da-995e-4d7b-a9e4-7a92ad0d14e4/download/hspm.csv
+  - HSPM - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/562ba4c5-3a8b-426f-be8a-6faf7c53eb14/resource/d0cf0466-e05e-4d51-a9d7-8f81e7dffcef/download/hspm.csv
+  - HSPM - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/562ba4c5-3a8b-426f-be8a-6faf7c53eb14/resource/7423b26a-c709-4580-ad91-bd2fd1e33b46/download/hspm.csv
+  - HSPM - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/562ba4c5-3a8b-426f-be8a-6faf7c53eb14/resource/9352055b-8070-4f3e-907f-a45f147ba322/download/hspm.csv
+  - HSPM - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/562ba4c5-3a8b-426f-be8a-6faf7c53eb14/resource/0f6c4824-9781-4336-8d4d-f87554782b44/download/hspm.csv
+  - HSPM - Folha de Pagamento - 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/562ba4c5-3a8b-426f-be8a-6faf7c53eb14/resource/3e5375fd-7cd9-4593-b264-3270fbf072d7/download/hspm.csv
+- **folha-de-pagamento-cohab-sp** — Folha de Pagamento - COHAB (18 arquivos)
+  - COHAB - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/40c75dae-a557-431d-a1cb-283a46cba516/resource/95d2e408-5cb9-457a-98bd-b837c8cdf143/download/cohab.csv
+  - COHAB - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/40c75dae-a557-431d-a1cb-283a46cba516/resource/edb4e213-5e14-40ad-8c11-b8b98bc9c9f9/download/cohab.csv
+  - COHAB - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/40c75dae-a557-431d-a1cb-283a46cba516/resource/8051fa48-f9e6-401d-b230-abc6df3aefdc/download/cohab.csv
+  - COHAB - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/40c75dae-a557-431d-a1cb-283a46cba516/resource/84b92fc7-f35c-4864-bd82-345288773d4e/download/cohab.csv
+  - COHAB - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/40c75dae-a557-431d-a1cb-283a46cba516/resource/16ecfcd5-3395-4863-928b-543439b444de/download/cohab.csv
+  - COHAB - Folha de Pagamento - 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/40c75dae-a557-431d-a1cb-283a46cba516/resource/563fdd5c-3418-4762-ada5-253b3ff7cf8b/download/cohab.csv
+- **folha-de-pagamento-spcine** — Folha de Pagamento - SPCINE (16 arquivos)
+  - SPCINE - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ada574e0-09f8-4a53-971a-ad6324a4cdd1/resource/0530b0a5-c250-4c17-9e78-8bac06714874/download/spcine.csv
+  - SPCINE - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ada574e0-09f8-4a53-971a-ad6324a4cdd1/resource/39886774-1aae-4725-9d2f-bd1d30a92549/download/spcine.csv
+  - SPCINE - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ada574e0-09f8-4a53-971a-ad6324a4cdd1/resource/46c7cd9a-95e3-45fa-9ed5-793eba80e24d/download/spcine.csv
+  - SPCINE - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ada574e0-09f8-4a53-971a-ad6324a4cdd1/resource/ed74edbc-218f-4741-b536-4012252c843b/download/spcine.csv
+  - SPCINE - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ada574e0-09f8-4a53-971a-ad6324a4cdd1/resource/303a643b-312c-4f82-b75b-cd768210ecc0/download/spcine.csv
+  - SPCINE - Folha de Pagamento - 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/ada574e0-09f8-4a53-971a-ad6324a4cdd1/resource/66486cb0-eb01-4e8a-953b-57b205b836a2/download/spcine.csv
+- **folha-de-pagamento-sfmsp** — Folha de Pagamento - SFMSP (15 arquivos)
+  - SFMSP - Folha de Pagamento - 2023 · CSV · http://dados.prefeitura.sp.gov.br/pt_PT/dataset/2262e62a-eb7e-4284-ba86-55c7ab5a782e/resource/8bfc3911-390e-495d-b9e1-0b2dd7470708/download/sfmsp.csv
+  - SFMSP - Folha de Pagamento - 2022 · CSV · http://dados.prefeitura.sp.gov.br/pt_PT/dataset/2262e62a-eb7e-4284-ba86-55c7ab5a782e/resource/c9000c37-b05a-447f-bfd8-6bf506e523f8/download/sfmsp.csv
+  - SFMSP - Folha de Pagamento - 2021 · CSV · http://dados.prefeitura.sp.gov.br/pt_PT/dataset/2262e62a-eb7e-4284-ba86-55c7ab5a782e/resource/c5c0d2fb-fa81-4a87-86c9-54bc1cb2b2ad/download/sfmsp.csv
+  - SFMSP - Folha de Pagamento - 2020 · CSV · http://dados.prefeitura.sp.gov.br/pt_PT/dataset/2262e62a-eb7e-4284-ba86-55c7ab5a782e/resource/5375ba0d-8fc4-4e4b-ab25-d3e158d906ca/download/sfmsp.csv
+  - SFMSP - Folha de Pagamento - 2019 · CSV · http://dados.prefeitura.sp.gov.br/pt_PT/dataset/2262e62a-eb7e-4284-ba86-55c7ab5a782e/resource/cd145811-7640-446b-95b4-caf4f9ae484b/download/sfmsp.csv
+  - SFMSP - Folha de Pagamento - 2018 · CSV · http://dados.prefeitura.sp.gov.br/pt_PT/dataset/2262e62a-eb7e-4284-ba86-55c7ab5a782e/resource/b441540e-886b-4979-9a46-23ef4cf2fa55/download/folhasfmsp2018.csv
+- **folha-de-pagamento-spsec** — Folha de Pagamento - SPSEC (14 arquivos)
+  - SPSEC - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2e9520e2-bb99-4c14-a027-9f150a3fb051/resource/4830d572-9109-4fd2-8f70-56e5362fe57b/download/spsec.csv
+  - SPSEC - Folha de Pagamento - 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2e9520e2-bb99-4c14-a027-9f150a3fb051/resource/06e72bb4-af41-4406-9c5d-b70fb57dcd7e/download/spsec.csv
+  - SPSEC - Folha de Pagamento - 2020 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2e9520e2-bb99-4c14-a027-9f150a3fb051/resource/b3165e75-4cfe-4a42-81ad-cc1d2d623d9a/download/spsec.csv
+  - SPSEC - Folha de Pagamento - 2019 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2e9520e2-bb99-4c14-a027-9f150a3fb051/resource/626e6c38-dad3-411f-b431-5df1f0cbd993/download/spsec.csv
+  - SPSEC - Folha de Pagamento - 2018 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2e9520e2-bb99-4c14-a027-9f150a3fb051/resource/7a79da39-d4b0-44c0-b96a-8e126ef3529b/download/folhaspsec2018.csv
+  - SPSEC - Folha de Pagamento - 2018 · XLSX · https://dados.prefeitura.sp.gov.br/dataset/2e9520e2-bb99-4c14-a027-9f150a3fb051/resource/956c0b86-b54c-4763-8819-fb7145be9624/download/folhaspsec2018.xlsx
+- **folha-de-pagamento-amlurb** — Folha de Pagamento - AMLURB (14 arquivos)
+  - AMLURB - Folha de Pagamento - 2022 · CSV · http://dados.prefeitura.sp.gov.br/dataset/c89c5997-2ca2-4960-9fed-06e8d843ef76/resource/71226271-f7a0-4bcb-8d0c-58cfe9e9b680/download/amlurb.csv
+  - AMLURB - Folha de Pagamento - 2021 · CSV · http://dados.prefeitura.sp.gov.br/dataset/c89c5997-2ca2-4960-9fed-06e8d843ef76/resource/16d4862f-2018-481a-a4cf-1f6970e26dc0/download/amlurb.csv
+  - AMLURB - Folha de Pagamento - 2020 · CSV · http://dados.prefeitura.sp.gov.br/dataset/c89c5997-2ca2-4960-9fed-06e8d843ef76/resource/77d75577-0515-4d2c-95ad-6f34cd9fbb5b/download/amlurb.csv
+  - AMLURB - Folha de Pagamento - 2019 · CSV · http://dados.prefeitura.sp.gov.br/dataset/c89c5997-2ca2-4960-9fed-06e8d843ef76/resource/79558c0c-60f9-4a93-af11-020cf30e07cc/download/amlurb.csv
+  - AMLURB - Folha de Pagamento - 2018 · CSV · http://dados.prefeitura.sp.gov.br/dataset/c89c5997-2ca2-4960-9fed-06e8d843ef76/resource/a9b28357-4182-4194-9d7a-425f98874b3e/download/folhaamlurb2018.csv
+  - AMLURB - Folha de Pagamento - 2018 · XLSX · http://dados.prefeitura.sp.gov.br/dataset/c89c5997-2ca2-4960-9fed-06e8d843ef76/resource/158f2c03-e685-494f-8617-967fcebf1362/download/folhaamlurb2018.xlsx
+- **folha-de-pagamento-ahmsp** — Folha de Pagamento - AHMSP (13 arquivos)
+  - AHMSP - Folha de Pagamento - 2021 · CSV · http://dados.prefeitura.sp.gov.br/dataset/63e9ac3b-aa6a-4563-bd6a-d8b044ab0abc/resource/bbf89d9b-df56-4236-8001-0cb3e8ff922b/download/ahm-agosto2021.csv
+  - AHMSP- Folha de Pagamento - 2020 · CSV · http://dados.prefeitura.sp.gov.br/dataset/63e9ac3b-aa6a-4563-bd6a-d8b044ab0abc/resource/588c5525-2aa7-418f-8729-c27beeab59cd/download/ahm.csv
+  - AHMSP- Folha de Pagamento - 2019 · CSV · http://dados.prefeitura.sp.gov.br/dataset/63e9ac3b-aa6a-4563-bd6a-d8b044ab0abc/resource/0a5322df-7031-44ec-a4d9-5d714fed7d47/download/ahm.csv
+  - AHMSP- Folha de Pagamento - 2018 · CSV · http://dados.prefeitura.sp.gov.br/dataset/63e9ac3b-aa6a-4563-bd6a-d8b044ab0abc/resource/1a51ba13-2d95-431e-bcc0-7135541d3f9f/download/folhaahm2018.csv
+  - AHMSP- Folha de Pagamento - 2018 · XLSX · http://dados.prefeitura.sp.gov.br/dataset/63e9ac3b-aa6a-4563-bd6a-d8b044ab0abc/resource/9c0a5e24-ce0a-4e7d-bfc5-5b1f04068e7b/download/folhaahm2018.xlsx
+  - AHMSP- Folha de Pagamento - 2017 · CSV · http://dados.prefeitura.sp.gov.br/dataset/63e9ac3b-aa6a-4563-bd6a-d8b044ab0abc/resource/8bc2dd0b-a261-43d0-8e4a-0b992fcdbaa7/download/folhaahm2017.csv
+- **folha-de-pagamento-spda** — Folha de Pagamento - SPDA (20 arquivos)
+  - Dicionario de Dados - Folha de Pagamento.xlsx · .xlsx · https://dados.prefeitura.sp.gov.br/dataset/4bc321b9-1780-4ae9-9c66-89f38a06e69a/resource/729a4012-8d6e-4e63-9c2b-cef58c532721/download/dicionario-folha-de-pagamento.xlsx
+  - Dicionario de Dados - Folha de Pagamento.csv · .csv · https://dados.prefeitura.sp.gov.br/dataset/4bc321b9-1780-4ae9-9c66-89f38a06e69a/resource/565cda0e-1b6f-4c15-9faf-da2f2e6f3967/download/dicionario-folha-de-pagamento.csv
+  - SPDA - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/4bc321b9-1780-4ae9-9c66-89f38a06e69a/resource/2d23a1f3-f8b4-4fe3-8122-09a727d5037d/download/spda.csv
+  - SPDA - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/4bc321b9-1780-4ae9-9c66-89f38a06e69a/resource/7d72d450-a6ba-496b-a81d-ad0757b12765/download/spda.csv
+  - SPDA - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/4bc321b9-1780-4ae9-9c66-89f38a06e69a/resource/26d9111d-673e-47f7-884c-79a64a8f0de3/download/spda.csv
+  - SPDA - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/4bc321b9-1780-4ae9-9c66-89f38a06e69a/resource/aadef2e4-d7b0-4f72-a1da-4a38549157bb/download/spda.csv
+- **folha-de-pagamento-cet** — Folha de Pagamento - CET (21 arquivos)
+  - CET - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d5f6208-aaf6-47d6-8a9a-9c7375b99cfd/resource/a2e9417a-8eb4-4a4c-ac75-9e17224672cd/download/cet.csv
+  - CET - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d5f6208-aaf6-47d6-8a9a-9c7375b99cfd/resource/3c866a6e-360e-41ba-a2ea-1c7852481f4f/download/cet.csv
+  - CET - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d5f6208-aaf6-47d6-8a9a-9c7375b99cfd/resource/8beebb4f-0c0a-4ccf-a659-5d655527143a/download/cet.csv
+  - CET - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d5f6208-aaf6-47d6-8a9a-9c7375b99cfd/resource/94e5bce9-9767-4d65-b745-2cb5804349ef/download/cet.csv
+  - CET - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d5f6208-aaf6-47d6-8a9a-9c7375b99cfd/resource/491d95fe-9b2f-4116-beeb-3d1002ab6663/download/cet.csv
+  - CET - Folha de Pagamento - 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/6d5f6208-aaf6-47d6-8a9a-9c7375b99cfd/resource/ab8d1329-e67a-4c5c-a06a-ba7339c9a05a/download/cet.csv
+- **folha-de-pagamento-spturis** — Folha de Pagamento - SPTURIS (19 arquivos)
+  - SPTuris - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7df3ab11-07ac-40c3-82b0-2eb58bcc6fa6/resource/ed0b6469-9847-40fa-90a5-e6136f1b2bdc/download/spturis.csv
+  - SPTuris - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7df3ab11-07ac-40c3-82b0-2eb58bcc6fa6/resource/5b951982-16a7-41e8-ac17-fd430ed000ab/download/spturis.csv
+  - SPTuris - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7df3ab11-07ac-40c3-82b0-2eb58bcc6fa6/resource/a3cf34c1-c489-46ce-99d1-b2a54bf67bd0/download/spturis.csv
+  - SPTuris - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7df3ab11-07ac-40c3-82b0-2eb58bcc6fa6/resource/cc3839ad-99eb-4885-bdac-d50f68a8bbd0/download/spturis.csv
+  - SPTuris - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7df3ab11-07ac-40c3-82b0-2eb58bcc6fa6/resource/968e08a6-2d98-485d-be4d-a6e937b35447/download/spturis.csv
+  - SPTuris - Folha de Pagamento - 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/7df3ab11-07ac-40c3-82b0-2eb58bcc6fa6/resource/e7d320d3-ef35-4230-8c0e-592d44c92848/download/spturis.csv
+- **folha-de-pagamento-iprem** — Folha de Pagamento - IPREM (20 arquivos)
+  - Dicionário IPREM Ativos.xlsx · XLSX · https://dados.prefeitura.sp.gov.br/dataset/2f2e8772-2ea8-4e5c-9898-9c32fc4cfc30/resource/432f1d45-b460-4015-b1b2-e50bef6420e3/download/dicionario-iprem-ativos.xlsx
+  - Dicionário IPREM Ativos.csv · .csv · https://dados.prefeitura.sp.gov.br/dataset/2f2e8772-2ea8-4e5c-9898-9c32fc4cfc30/resource/e56e9759-6ca6-4c4a-8f43-557e79fe3222/download/dicionario-iprem-ativos.csv
+  - IPREM - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2f2e8772-2ea8-4e5c-9898-9c32fc4cfc30/resource/100b1027-8cf3-4aa1-b320-d01f954e350c/download/folha-de-pagamento-2026.csv
+  - IPREM - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2f2e8772-2ea8-4e5c-9898-9c32fc4cfc30/resource/2a328416-3897-4ec7-b268-b269dcd6a8e0/download/iprem.csv
+  - IPREM - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2f2e8772-2ea8-4e5c-9898-9c32fc4cfc30/resource/db301f23-2c00-4950-8c29-60066e513914/download/iprem.csv
+  - IPREM - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/2f2e8772-2ea8-4e5c-9898-9c32fc4cfc30/resource/a10f77ed-034f-4c71-9a96-ee71808c5a92/download/iprem.csv
+- **folha-de-pagamento-prodam** — Folha de Pagamento - PRODAM (18 arquivos)
+  - PRODAM - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0d387267-5263-4cec-9a12-4a71cd79a1d2/resource/d44d3bc4-fdd1-4e33-b938-b5da13f4f04e/download/prodam.csv
+  - PRODAM - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0d387267-5263-4cec-9a12-4a71cd79a1d2/resource/5a91f938-03bb-4555-809a-efff1238f832/download/prodam.csv
+  - PRODAM - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0d387267-5263-4cec-9a12-4a71cd79a1d2/resource/314a6beb-2bcb-42ac-837c-0f3b5e7c0515/download/prodam.csv
+  - PRODAM - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0d387267-5263-4cec-9a12-4a71cd79a1d2/resource/1386be0f-95ce-4184-beba-ef6a4a3b5d4e/download/prodam.csv
+  - PRODAM - Folha de Pagamento - 2022 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0d387267-5263-4cec-9a12-4a71cd79a1d2/resource/2af6df3b-d0ac-4d03-ab7e-dcf22d86abfb/download/prodam.csv
+  - PRODAM - Folha de Pagamento - 2021 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0d387267-5263-4cec-9a12-4a71cd79a1d2/resource/8b38bc13-d17d-4b68-a404-ada9e78924d5/download/prodam.csv
+- **folha-de-pagamento-spurbanismo** — Folha de Pagamento - SPURBANISMO (20 arquivos)
+  - Dicionário de Dados Folha de Pagamento · CSV · https://dados.prefeitura.sp.gov.br/dataset/0ac6df79-178a-4b3a-b440-93f519d7412a/resource/21815642-029f-4f4b-9c66-0fa4559c9e08/download/dicionario-de-dados-folhapagamento.csv
+  - SPUrbanismo - Folha de Pagamento - 2026 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0ac6df79-178a-4b3a-b440-93f519d7412a/resource/bbe8c19b-0523-4e91-9806-f27901252ee4/download/spurbanismo.csv
+  - SPUrbanismo - Folha de Pagamento · CSV · https://dados.prefeitura.sp.gov.br/dataset/0ac6df79-178a-4b3a-b440-93f519d7412a/resource/f6eba9f6-48b3-4b2b-afad-f497c4076d7b/download/spurbanismo-1.csv
+  - SPUrbanismo - Folha de Pagamento - 2025 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0ac6df79-178a-4b3a-b440-93f519d7412a/resource/874a0223-67fc-46d3-901f-0fb738b4de28/download/spurbanismo.csv
+  - SPUrbanismo - Folha de Pagamento - 2024 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0ac6df79-178a-4b3a-b440-93f519d7412a/resource/ade5fc2a-fb4f-4962-b8c6-cfc32b652328/download/spurbanismo.csv
+  - SPUrbanismo - Folha de Pagamento - 2023 · CSV · https://dados.prefeitura.sp.gov.br/dataset/0ac6df79-178a-4b3a-b440-93f519d7412a/resource/e4a17371-75ff-446d-b3b4-7f5873c653d6/download/spurbanismo.csv
+
+## https://www.data.rio · empenho ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+
+## https://www.data.rio · execucao orcamentaria ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+
+## https://www.data.rio · despesa ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+
+## https://www.data.rio · pagamento ERRO JSONDecodeError Expecting value: line 1 column 1 (char 0)
+
+## https://contasrio.rio.rj.gov.br/ContasRio/ → 200
+
+
+## https://www.rio.rj.gov.br/web/contasrio/dados-abertos → 200
+
+
+## https://orcamento.sf.prefeitura.sp.gov.br/orcamento/uploads/ → 404
+
+
+## https://transparencia.prefeitura.sp.gov.br/ → 200
