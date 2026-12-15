@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install pandas tabulate
+      - run: pip install pandas tabulate requests
       - run: mkdir -p dl/dados-pix && gh release download dados-pix -D dl/dados-pix -p "*.csv.gz"
       - run: mkdir -p dl/dados-pontos && gh release download dados-pontos -D dl/dados-pontos -p "*.csv.gz" || true
       - run: python robos/${{ inputs.script }}  # p1_datas
