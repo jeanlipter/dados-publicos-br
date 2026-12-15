@@ -18,8 +18,13 @@ pu = pd.read_csv("site_dados/punicoes.csv.gz", sep=";", dtype=str)
 pu["id"] = pu.id.map(dig); pu["fim_d"] = pd.to_datetime(pu.fim, dayfirst=True, errors="coerce"); pu["ini_d"] = pd.to_datetime(pu.inicio, dayfirst=True, errors="coerce")
 puv = pu[(pu.fim_d.isna() | (pu.fim_d >= "2023-01-01")) & (pu.ini_d <= "2025-12-31") & pu.categoria.str.contains(r"Inidoneidade|Impedimento|Suspens|Proibi", case=False, na=False)]
 puv = puv.sort_values("ini_d").drop_duplicates("id")
-p1 = pares.merge(puv[["id", "cadastro", "categoria", "inicio", "fim", "orgao"]], left_on="cnpj", right_on="id")
-p1 = p1.assign(pergunta=lambda x: "A empresa " + x.empresa.astype(str) + " recebeu R$ " + x.pago.map(lambda v: f"{v:,.2f}") + " de dinheiro de emenda da prefeitura de " + x.mun.astype(str) + "/" + x.uf + ", e consta no cadastro de punidos (" + x.cadastro + ": " + x.categoria.astype(str) + ", desde " + x.inicio.astype(str) + "). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?")
+pa = pares.dropna(subset=["ano"]) if "ano" in pares.columns else pares.assign(ano=None)
+p1 = pa.merge(puv[["id", "cadastro", "categoria", "inicio", "fim", "orgao", "ini_d", "fim_d"]], left_on="cnpj", right_on="id")
+p1["ano"] = pd.to_numeric(p1.ano, errors="coerce")
+# a punição estava em vigor em algum momento do ano do pagamento
+p1 = p1[(p1.ini_d <= pd.to_datetime(p1.ano.astype("Int64").astype(str) + "-12-31", errors="coerce")) & (p1.fim_d.isna() | (p1.fim_d >= pd.to_datetime(p1.ano.astype("Int64").astype(str) + "-01-01", errors="coerce")))]
+p1 = p1.groupby(["uf", "mun", "cnpj", "empresa", "cadastro", "categoria", "inicio", "fim"], dropna=False).agg(pago=("pago", "sum"), anos=("ano", lambda s: ", ".join(str(int(a)) for a in sorted(set(s))))).reset_index()
+p1 = p1.assign(pergunta=lambda x: "A empresa " + x.empresa.astype(str) + " recebeu R$ " + x.pago.map(lambda v: f"{v:,.2f}") + " de dinheiro de emenda da prefeitura de " + x.mun.astype(str) + "/" + x.uf + " em " + x.anos + ", ano(s) em que constava no cadastro de punidos (" + x.cadastro + ": " + x.categoria.astype(str) + ", desde " + x.inicio.astype(str) + "). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?")
 p1.to_csv("site_dados/pontos/p1_empresa_punida.csv.gz", sep=";", index=False)
 out.append(f"## P1 — empresa com punição recebendo dinheiro de emenda: {len(p1):,} casos · R$ {p1.pago.sum():,.2f}\n")
 out += ["- " + q for q in p1.sort_values("pago", ascending=False).pergunta.head(8)]
