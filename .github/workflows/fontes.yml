@@ -1,5 +1,7 @@
 name: fontes
 on:
+  schedule:
+    - cron: '0 7 * * 1'
   workflow_dispatch:
     inputs:
       scripts: {default: '["parlamentares.py", "siconfi_emendas.py"]'}
@@ -10,7 +12,7 @@ jobs:
     timeout-minutes: 240
     strategy:
       fail-fast: false
-      matrix: {script: "${{ fromJSON(inputs.scripts) }}"}
+      matrix: {script: "${{ fromJSON(inputs.scripts || '["parlamentares.py", "siconfi_emendas.py"]') }}"}
     env: {GH_TOKEN: "${{ github.token }}"}
     steps:
       - uses: actions/checkout@v4
