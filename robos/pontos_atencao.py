@@ -28,7 +28,8 @@ ob["cnpj"] = ob.cnpj.map(dig).str.zfill(14)
 tem = set(zip(ob.uf, ob.mun, ob.cnpj))
 if os.path.exists("site_dados/es_pix_obras.csv.gz"):
     eo = pd.read_csv("site_dados/es_pix_obras.csv.gz", sep=";", dtype={"cnpj": str}).dropna(subset=["controle"]); tem |= {("ES", m, dig(c).zfill(14)) for m, c in zip(eo.mun, eo.cnpj)}
-p2 = pares[[(u, m, c) not in tem for u, m, c in zip(pares.uf, pares.mun, pares.cnpj)] & (pares.pago >= 500_000)].copy()
+sem = pd.Series([(u, m, c) not in tem for u, m, c in zip(pares.uf, pares.mun, pares.cnpj)], index=pares.index)
+p2 = pares[sem & (pares.pago >= 500_000)].copy()
 p2["pergunta"] = "A prefeitura de " + p2.mun.astype(str) + "/" + p2.uf + " pagou R$ " + p2.pago.map(lambda v: f"{v:,.2f}") + " de dinheiro de emenda à empresa " + p2.empresa.astype(str) + ", mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?"
 p2.sort_values("pago", ascending=False).to_csv("site_dados/pontos/p2_pago_sem_contrato_pncp.csv.gz", sep=";", index=False)
 out.append(f"\n## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: {len(p2):,} casos · R$ {p2.pago.sum():,.2f}\n")
