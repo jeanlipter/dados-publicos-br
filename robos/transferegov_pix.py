@@ -1,22 +1,23 @@
 """Emendas PIX (Transferências Especiais) de todo o Brasil pelo Transferegov: deputado → cidade → objeto/metas → executado."""
-import requests, time, os
+import requests, time, os, re
 import pandas as pd
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
 B = "https://api.transferegov.gestao.gov.br/transferenciasespeciais"
 os.makedirs("site_dados/pix", exist_ok=True)
 def tudo(t, sel=None):
-    lin, off, N = [], 0, 5000
+    lin, off, N = [], 0, 1000
     while True:
         for k in range(5):
             try:
                 p = {"limit": N, "offset": off}
-                if sel: p["select"] = sel
                 r = requests.get(f"{B}/{t}", params=p, headers=UA, timeout=300); r.raise_for_status(); js = r.json(); break
             except Exception as e:
-                time.sleep(10 * (k + 1)); js = None
+                print(t, off, e); time.sleep(10 * (k + 1)); js = None
         if js is None: raise RuntimeError(f"{t} offset {off}")
         lin += js
-        if len(js) < N: return pd.DataFrame(lin)
+        if len(js) < N:
+            d = pd.DataFrame(lin)
+            return d[[c for c in d.columns if not re.search(r"banco|agencia|conta|bancari", c)]]
         off += N
 pa = tudo("plano_acao_especial", "id_plano_acao,codigo_plano_acao,ano_plano_acao,situacao_plano_acao,cnpj_beneficiario_plano_acao,nome_beneficiario_plano_acao,uf_beneficiario_plano_acao,nome_parlamentar_emenda_plano_acao,numero_emenda_parlamentar_plano_acao,codigo_descricao_areas_politicas_publicas_plano_acao,valor_custeio_plano_acao,valor_investimento_plano_acao")
 ex = tudo("executor_especial", "id_plano_acao,id_executor,cnpj_executor,nome_executor,objeto_executor,vl_custeio_executor,vl_investimento_executor")
