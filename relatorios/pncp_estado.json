@@ -9,16 +9,16 @@
 "baixados": 212
 },
 "20261211": {
-"registros_api": 6801,
-"baixados": 6801
+"registros_api": 6787,
+"baixados": 6787
 },
 "20261210": {
-"registros_api": 8306,
-"baixados": 8306
+"registros_api": 8304,
+"baixados": 8304
 },
 "20261209": {
-"registros_api": 9024,
-"baixados": 9024
+"registros_api": 9020,
+"baixados": 9020
 },
 "20261208": {
 "registros_api": 8277,
@@ -2333,8 +2333,8 @@
 "baixados": 6840
 },
 "20261214": {
-"registros_api": 2,
-"baixados": 2
+"registros_api": 7458,
+"baixados": 7458
 },
 "20250625": {
 "registros_api": 9114,
@@ -3219,6 +3219,10 @@
 "20240701": {
 "registros_api": 3264,
 "baixados": 3264
+},
+"20261215": {
+"registros_api": 462,
+"baixados": 462
 }
 }
 }
