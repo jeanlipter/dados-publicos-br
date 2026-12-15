@@ -12,7 +12,8 @@ jobs:
     timeout-minutes: 240
     strategy:
       fail-fast: false
-      matrix: {script: "${{ fromJSON(inputs.scripts || '["parlamentares.py", "siconfi_emendas.py"]') }}"}
+      matrix:
+        script: ${{ fromJSON(inputs.scripts || '["parlamentares.py", "siconfi_emendas.py"]') }}
     env: {GH_TOKEN: "${{ github.token }}"}
     steps:
       - uses: actions/checkout@v4
