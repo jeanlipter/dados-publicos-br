@@ -1,79 +1,77 @@
-# Portais estaduais — links de dados de emendas
+# Portais de dados abertos dos estados — emendas parlamentares estaduais
 
 
-## GO — https://transparencia.go.gov.br/emendas-parlamentares-de-goias/ → 200, 113,361 caracteres
-- /origem-dos-dados/
-- /wp-content/uploads/sites/2/painel/emendasParlamentares.php
-- https://dadosabertos.go.gov.br
-- https://sislog.go.gov.br/EmendasParlamentares/RelatorioIndicacaoAlteracao
-- https://transparencia.go.gov.br/api-de-dados-abertos/
-- https://transparencia.go.gov.br/emendas-parlamentares-de-goias/
-- https://transparencia.go.gov.br/emendas-parlamentares-de-goias/feed/
-- https://transparencia.go.gov.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftransparencia.go.gov.br%2Femendas-parlamentares-de-goias%2F
-- https://transparencia.go.gov.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftransparencia.go.gov.br%2Femendas-parlamentares-de-goias%2F&#038;format=xml
+## BA https://dados.ba.gov.br · emendas parlamentares ERRO ConnectTimeout
 
-## TO — https://www.al.to.leg.br/transparencia → 200, 26,750 caracteres
-- https://aletocantins.shinyapps.io/emendasimpositivas/
+## BA https://dados.ba.gov.br · emenda ERRO ConnectTimeout
 
-## DF — https://www.cl.df.gov.br/web/portal-transparencia → 200, 276,173 caracteres
-- #emendas-parlamentares
-- /documents/22775942/22776111/painel_emenda_parlamentar.png/70ab014f-ee43-9d26-112e-2732bbbbe3f5?t=1657285078408
-- /documents/22775942/25484495/emendas-parlamentares-icon.png/73fa8e94-770e-e8d1-05ae-211d18e38b3d?t=1657228658932
-- http://dadosabertos.cl.df.gov.br
-- https://app.powerbi.com/view?r=eyJrIjoiMGY4NDQ0MTEtNjJlMi00ODJlLWE0OTYtOGJjZjQ5YTJlNDFjIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiMTE5OTNlZDYtOTFlMC00NTAxLThiYjQtZTRmYWM5YWY4N2Q0IiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiMTFlYWIzNGYtZDlmZC00MWE1LTgzN2QtNjg3NzlhZjI5OWUzIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiMjUyMDk1NWMtOWFmZi00YzY4LTg3YTctOTBiMDMyYzAzY2ZkIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiMjZmMGRlYjEtYmVjMy00MDI4LWE5ODgtNTE0M2E2MzYwYTk0IiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiODhlNmU2MjMtNWZmYS00MzRiLTkxMjYtNDY3OWEwZGI3MDIxIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiOWJjMjBlZGMtMTUxMS00OWY4LTgwY2YtOGNjMjliMTdjNjVlIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiOWM0MzZkODQtY2I5Zi00MTIwLWFlODYtOTBkYTY1MGE5MDUzIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiYjE1M2VmM2UtMjc1OS00ZjgxLTk5OWItNGQ1NGUwMjE2YzcxIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiYjMzMTVjMjctNTk0Mi00NjJlLWFjYWYtYzJkODEwYjQ5M2EyIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://app.powerbi.com/view?r=eyJrIjoiZTc4YmIzYmQtM2E0ZS00NWRjLTk3MTMtYTBkYzNjMWQxZjlkIiwidCI6IjZmYWEyNzNjLTJhYTctNGVjMS04ZDZiLWI2OWE5ZWE3Yjk0NyJ9
-- https://dados.cl.df.gov.br/
-- https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,700;1,400&display=swap
+## GO https://dadosabertos.go.gov.br · emendas parlamentares ERRO JSONDecodeError
 
-## AC — https://transparencia.ac.gov.br/conteudo/emendas-parlamentares-estaduais/ → 200, 102,948 caracteres
-- /conteudo/emendas-parlamentares-da-uniao-3
-- /conteudo/emendas-parlamentares-estaduais
-- /conteudo/emendas-parlamentares-federais
-- /conteudo/lei-geral-de-protecao-de-dados
-- https://seplan.ac.gov.br/gestao-de-recursos/convenios/emendas-parlamentares-estaduais/
-- https://transparencia.ac.gov.br/conteudo/emendas-parlamentares-estaduais/proxy
+## GO https://dadosabertos.go.gov.br · emenda ERRO JSONDecodeError
 
-## SC — https://www.sef.sc.gov.br/transparencias/emendas-parlamentares-estaduais → 200, 166,114 caracteres
-- https://app.powerbi.com/view?r=eyJrIjoiM2I1NzU5MjctM2FmOS00ZmUwLThlMWMtNWVjNGRjYmRhYzQzIiwidCI6ImVjNjNiYzNkLWU2ZDAtNDg2OC1hNjI1LTI3MDFlMTY4MmYwYSJ9
-- https://app.powerbi.com/view?r=eyJrIjoiNjJiYjBhMjItN2YwYi00OGM0LTk0ODYtYTlhMzg5M2MyOWYwIiwidCI6ImVjNjNiYzNkLWU2ZDAtNDg2OC1hNjI1LTI3MDFlMTY4MmYwYSJ9
-- https://app.powerbi.com/view?r=eyJrIjoiY2QxNTM1MDctMzIxNi00NzIxLTljNDItYjkwMGE5NTUwN2Q5IiwidCI6ImVjNjNiYzNkLWU2ZDAtNDg2OC1hNjI1LTI3MDFlMTY4MmYwYSJ9
-- https://app.powerbi.com/view?r=eyJrIjoiYTM3M2QzMGQtODcxMi00MWYyLWJkN2ItMmVjN2Y1ODJkNjY2IiwidCI6ImVjNjNiYzNkLWU2ZDAtNDg2OC1hNjI1LTI3MDFlMTY4MmYwYSJ9
-- https://app.powerbi.com/view?r=eyJrIjoiZWQ4MmNlOTMtZDk5MC00MmYwLWE2ZjYtM2VkNGJiMmE5NGI3IiwidCI6ImVjNjNiYzNkLWU2ZDAtNDg2OC1hNjI1LTI3MDFlMTY4MmYwYSJ9
-- https://app.powerbi.com/view?r=eyJrIjoiZmQ2ZjYyNWItYTU2NS00ODlmLTliNjctZjFjZWQ5NmMyOGM5IiwidCI6ImVjNjNiYzNkLWU2ZDAtNDg2OC1hNjI1LTI3MDFlMTY4MmYwYSJ9
-- https://fonts.googleapis.com
-- https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap
+## AL https://dados.al.gov.br · emendas parlamentares ERRO ConnectionError
 
-## BA: ConnectTimeout: HTTPSConnectionPool(host='www.transparencia.ba.gov.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.transparencia.ba.gov.br', port=443) at 0x73da3efc4d40>, 'Connection to www.transparencia.ba.gov.br timed out. (connect timeout=60)'))
+## AL https://dados.al.gov.br · emenda ERRO ConnectionError
 
-## PR — https://www.fazenda.pr.gov.br/Pagina/Consulta-de-Emendas-Parlamentares → 200, 169,519 caracteres
-- /servicos/Economia-e-Financas/Municipios/Acessar-o-acompanhamento-dos-dados-e-a-apuracao-do-IPM-lerQn0oj
-- /servicos/Empresa/Cadastro-de-Contribuintes-do-ICMS/Fazer-download-do-Cadastro-de-Contribuintes-do-ICMS-pAopwGrz
-- /servicos/Empresa/Cadastro-de-Contribuintes-do-ICMS/Fazer-download-do-Cadastro-de-Produtores-Rurais-6K3W1xom
-- /servicos/Empresa/Fornecedores-e-usuarios/Conhecer-o-cadastro-de-sistemas-de-processamento-de-dados-da-Receita-Estadual-UPD-ZW3m2Zre
-- /servicos/Empresa/Processamento-de-dados/Consultar-arquivos-magneticos-enviados-a-Receita-Estadual-JVN6npNP
-- /servicos/Empresa/Processamento-de-dados/Obter-informacoes-sobre-arquivos-magneticos-e-programa-validador-da-Sefa-GPoy19oQ
-- /servicos/Mais-buscados/Consultas-rapidas/Consultar-servicos-da-Receita-Estadual-ybrzYg34
-- http://www.fazenda.pr.gov.br/Pagina/Canais-de-Comunicacao-Protecao-de-Dados
-- http://www.fazenda.pr.gov.br/Pagina/Encarregados-pelo-Tratamento-de-Dados-Pessoais
-- http://www.fazenda.pr.gov.br/Pagina/Politica-de-Privacidade-de-Dados-Pessoais
-- https://app.powerbi.com/view?r=eyJrIjoiN2E1YzRmN2EtOGMwMi00NDM0LWFhMWEtOWYzNzNjMjZmZWEwIiwidCI6ImU2MmE4YWQ4LTU0MzYtNDkzMy1iZTMyLTVjOWNmMTcxYTQ2ZiJ9
-- https://www.cge.pr.gov.br/Pagina/Cartilhas-da-Lei-Geral-de-Protecao-de-Dados-LGPD
-- https://www.fazenda.pr.gov.br/Pagina/Consulta-de-Emendas-Parlamentares
+## SC https://dados.sc.gov.br · “emendas parlamentares” → 1
+- **covid-19-portarias-estaduais** — COVID-19 - Portarias Estaduais
+  - Portaria DPG nº 26 de 17.03.2020.pdf · PDF · https://dados.sc.gov.br/dataset/0a43e611-003a-48c8-a9d4-882abcde8caa/resource/cb67a156-acfa-4d42-be9d-10b3651a1a40/download/portaria-dpg-n-26-de-17.03.2020.pdf
+  - Portaria SDE nº 105 de 17.03.2020.pdf · PDF · https://dados.sc.gov.br/dataset/0a43e611-003a-48c8-a9d4-882abcde8caa/resource/8c871ece-133f-498f-970e-6cd463fcd965/download/portaria-n-105-sde-de-17.03.2020.pdf
+  - Portarias SAP nºs 191 a 198 de 17.03.2020.pdf · PDF · https://dados.sc.gov.br/dataset/0a43e611-003a-48c8-a9d4-882abcde8caa/resource/a15619e8-9c29-4b5e-98ed-da4b1aa0edd0/download/portarias-sap-ns-191-a-198-de-17.03.2020.pdf
+  - Portaria IMA nº 068 de 18.03.2020.pdf · PDF · https://dados.sc.gov.br/dataset/0a43e611-003a-48c8-a9d4-882abcde8caa/resource/dab3fff4-28d6-4877-a690-a059a517b652/download/portaria-n-068-ima-de-18.03.2020.pdf
 
-## MT — https://www.transparencia.mt.gov.br/ → 200, 88,898 caracteres
-- https://www.google.com/recaptcha/api.js?render=6LfN05wpAAAAALFIGFsKOBu-crPmqfUjzfjj3c-Y
-- https://www.transparencia.mt.gov.br/atualizacao-dos-dados
-- https://www.transparencia.mt.gov.br/downloads-de-bases
+## PA https://dados.pa.gov.br · emendas parlamentares ERRO ConnectTimeout
 
-## CE — https://transparencia.ce.gov.br/ → 200, 40,383 caracteres
-- /portal-da-transparencia/dados-abertos/conjuntos-de-dados?locale=pt-BR
-- /portal-da-transparencia/despesas/emendas-parlamentares
+## PA https://dados.pa.gov.br · emenda ERRO ConnectTimeout
+
+## MT https://dados.mt.gov.br · emendas parlamentares ERRO JSONDecodeError
+
+## MT https://dados.mt.gov.br · emenda ERRO JSONDecodeError
+
+## SE https://dados.se.gov.br · emendas parlamentares ERRO ConnectionError
+
+## SE https://dados.se.gov.br · emenda ERRO ConnectionError
+
+## PI https://dados.pi.gov.br · emendas parlamentares ERRO ConnectTimeout
+
+## PI https://dados.pi.gov.br · emenda ERRO ConnectTimeout
+
+## RN https://dados.rn.gov.br · emendas parlamentares ERRO ConnectionError
+
+## RN https://dados.rn.gov.br · “emenda” → 0
+
+## RO https://dados.ro.gov.br · emendas parlamentares ERRO JSONDecodeError
+
+## RO https://dados.ro.gov.br · emenda ERRO JSONDecodeError
+
+## TO https://dados.to.gov.br · emendas parlamentares ERRO ConnectionError
+
+## TO https://dados.to.gov.br · emenda ERRO ConnectionError
+
+## AC https://dados.ac.gov.br · “emendas parlamentares” → 0
+
+## MA https://dados.ma.gov.br · emendas parlamentares ERRO SSLError
+
+## MA https://dados.ma.gov.br · emenda ERRO SSLError
+
+## AP https://dados.ap.gov.br · emendas parlamentares ERRO ConnectionError
+
+## AP https://dados.ap.gov.br · emenda ERRO ConnectionError
+
+## RR https://dados.rr.gov.br · emendas parlamentares ERRO ConnectionError
+
+## RR https://dados.rr.gov.br · emenda ERRO ConnectionError
+
+## MG https://dados.mg.gov.br · “emendas parlamentares” → 2
+- **portal_emendas_estaduais** — Emendas Parlamentares Estaduais
+  - Emendas Estaduais - Execução · CSV · https://dados.mg.gov.br/dataset/715a1617-078b-4c07-8657-fe16894b62c2/resource/55a1c9a5-2647-4c6f-a4e8-e98249009e13/download/vw_sg_v2_ep_ce_indicacao_tw.csv
+  - Emendas Estaduais - Indicações · CSV · https://dados.mg.gov.br/dataset/715a1617-078b-4c07-8657-fe16894b62c2/resource/d85d9a92-dd8e-473d-bcb4-a4f3d13309b1/download/vw_sg_v2_ep_indic_recursos_tw.csv
+  - Execução 2022 · CSV · https://dados.mg.gov.br/dataset/715a1617-078b-4c07-8657-fe16894b62c2/resource/9e277aa5-2c8e-42ce-a256-ab9285775107/download/execucao2022.csv
+  - Execução 2023 · CSV · https://dados.mg.gov.br/dataset/715a1617-078b-4c07-8657-fe16894b62c2/resource/e5a8ea02-10a6-4252-93cf-b387c159166f/download/execucao2023.csv
+- **portal_emendas_federais** — Emendas Parlamentares Federais
+  - Emendas Dados Gerais · CSV · https://dados.mg.gov.br/dataset/9e3deefc-d3ef-440e-837b-d1dbcbefb104/resource/a99d1542-a3fc-4ab3-9d95-838ea771a734/download/dados_gerais_emendas.csv
+  - Execução Transferências Especiais PIX · CSV · https://dados.mg.gov.br/dataset/9e3deefc-d3ef-440e-837b-d1dbcbefb104/resource/e3e8eba5-f9d7-44ea-8b9a-857bee6883e6/download/execucao_transferencias_especiais_pix.csv
+  - Plano de Execução Transferências PIX · CSV · https://dados.mg.gov.br/dataset/9e3deefc-d3ef-440e-837b-d1dbcbefb104/resource/51112731-0135-4191-9fd3-9aa511e0a386/download/plano_execucao_emendas_pix.csv
+  - Pagamentos · CSV · https://dados.mg.gov.br/dataset/9e3deefc-d3ef-440e-837b-d1dbcbefb104/resource/f6e520ae-4b12-4dcb-bf13-cb93a126ae45/download/pagamentos.csv
+
+## RS https://dados.rs.gov.br · “emendas parlamentares” → 0
