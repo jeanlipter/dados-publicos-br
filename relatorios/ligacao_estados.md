@@ -7,7 +7,7 @@
   - codFonteRecurso: 119 valores; exemplos ['1500', '1501', '1600', '1540', '1660']; com emenda/706: {'1706': np.int64(233), '2706': np.int64(12)}
   - complementoFonteRecurso: 196 valores; exemplos ['(não informado)', '0.0', '500.0', '100.0', '1500.0']; com emenda/706: {'706.0': np.int64(20)}
 
-## CE — 15 arquivos
+## CE — 16 arquivos
 - pagamentos_2023_p0.csv.gz · colunas: ['municipio', 'credor_id', 'credor', 'codigo_fonte', 'codigo_funcao', 'empenhado', 'pago'] · fonte: ['codigo_fonte']
   - codigo_fonte: 76 valores; exemplos ['500000000', '500100200', '500100100', '600000000', '660000000']; com emenda/706: {'706000000': np.int64(130)}
 
@@ -267,7 +267,7 @@ Fonte usada: “^\s*706”
 |   ano |   cidades_receberam |   cidades_pagaram |       recebido |           pago |
 |------:|--------------------:|------------------:|---------------:|---------------:|
 |  2023 |              149.00 |             52.00 | 392,026,263.50 |  83,253,459.61 |
-|  2024 |              138.00 |             63.00 | 348,559,485.00 | 225,960,496.59 |
+|  2024 |              138.00 |             85.00 | 348,559,485.00 | 296,419,300.03 |
 |  2025 |              113.00 |             82.00 | 262,147,571.73 | 187,359,835.09 |
 |  2026 |              104.00 |             92.00 | 245,985,311.92 | 180,099,055.42 |
 
@@ -280,27 +280,27 @@ Maior dinheiro de emenda PIX ainda não pago:
 | PARAMBU         | 51,666,512.08 |          0.00 |    51,666,512.08 |
 | QUITERIANOPOLIS | 29,710,418.00 |          0.00 |    29,710,418.00 |
 | ASSARE          | 27,291,182.50 |    369,742.54 |    26,921,439.96 |
-| PARAIPABA       | 26,648,725.00 |    362,133.29 |    26,286,591.71 |
-| GRANJA          | 41,483,651.00 | 17,338,932.23 |    24,144,718.77 |
 | PACAJUS         | 22,684,860.00 |  1,645,814.48 |    21,039,045.52 |
 | NOVO ORIENTE    | 46,714,924.00 | 26,188,008.67 |    20,526,915.33 |
 | CARIDADE        | 13,651,875.00 |          0.00 |    13,651,875.00 |
 | JAGUARIBE       | 14,057,762.00 |    438,477.99 |    13,619,284.01 |
-| VARJOTA         | 22,070,474.50 |  9,760,511.01 |    12,309,963.49 |
+| ARATUBA         | 12,224,335.15 |          0.00 |    12,224,335.15 |
+| ITATIRA         | 11,307,672.00 |          0.00 |    11,307,672.00 |
+| PARAIPABA       | 26,648,725.00 | 15,342,669.23 |    11,306,055.77 |
 
 Quem mais recebeu dinheiro de emenda das prefeituras:
 
 |                                                                                    |          pago |   cidades |
 |:-----------------------------------------------------------------------------------|--------------:|----------:|
 | ('08562903000178', 'INSTITUTO EXCELENCIA DE GESTAO E OPERACIONALIZACAO-IE')        | 30,824,327.00 |      1.00 |
+| ('05085438000133', 'K C EMPREENDIMENTOS IMOBILIARIOS LTDA')                        | 22,304,984.15 |      2.00 |
 | ('04776677000177', 'Instituto Para Gestão em Saúde de Sobral-IGS')                 | 17,951,995.67 |      1.00 |
-| ('05085438000133', 'K C EMPREENDIMENTOS IMOBILIARIOS LTDA')                        | 15,138,778.77 |      2.00 |
 | ('29782496000184', 'INSTITUTO DE GERENCIAMENTO MEDICO IGM')                        | 10,821,462.38 |      1.00 |
 | ('48204138000139', 'WHIPEC EMPRENDIMENTOS LTDA')                                   | 10,695,897.42 |      3.00 |
 | ('13259179000148', 'URBANA LIMPEZA E MANUTENCAO VIARIA EIRELI')                    | 10,392,925.38 |      1.00 |
 | ('07609365000167', 'ASSOCIACAO DE PROTECAO E ASSISTENCIA A MATERNIDADE E INFANCI') | 10,091,657.53 |      1.00 |
+| ('72432727000159', 'CONSTRAM - CONSTRUÇÕES E ALUGUEL DE MAQUINAS LTDA')            |  9,580,490.44 |      2.00 |
 | ('07818313000109', 'SANTA CASA MISERICORDIA DE SOBRAL')                            |  8,421,212.00 |      1.00 |
 | ('14026525000100', 'J L EMPREENDIMENTOS E CONSTRUCOES LTDA')                       |  7,779,941.76 |      1.00 |
 | ('72432727000159', 'CONSTRAM - CONSTRUÇÕES E ALUGUEL DE MÁQUINAS LTDA.')           |  7,314,961.25 |      1.00 |
-| ('72432727000159', 'CONSTRAM - CONSTRUÇÕES E ALUGUEL DE MAQUINAS LTDA')            |  6,405,736.51 |      1.00 |
-| ('00611868000128', 'CONSTRUTORA IMPACTO COMERCIO E SERVICOS LTDA')                 |  6,385,504.84 |      1.00 |
+| ('42340181000145', 'GTM ENGENHARIA LTDA')                                          |  6,943,745.50 |      4.00 |
