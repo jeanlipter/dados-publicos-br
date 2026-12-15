@@ -4,9 +4,9 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 
 | UF | Pares cidade×empresa | Pago a empresas com emenda PIX | Com contrato no PNCP | % do dinheiro |
 |---|---|---|---|---|
-| AM | 656 | R$ 424,872,485.13 | R$ 116,027,002.41 | 27% |
+| AM | 649 | R$ 424,872,485.13 | R$ 142,711,832.00 | 34% |
 | CE | 1,722 | R$ 713,910,645.07 | R$ 312,466,716.79 | 44% |
-| PB | 3,884 | R$ 522,913,704.47 | R$ 217,968,607.68 | 42% |
+| PB | 3,884 | R$ 522,913,704.47 | R$ 217,991,768.32 | 42% |
 | PE | 2,057 | R$ 378,476,275.47 | R$ 103,526,138.65 | 27% |
 | PR | 10,942 | R$ 854,931,562.50 | R$ 378,077,966.47 | 44% |
 | SP | 28,444 | R$ 1,874,179,627.56 | R$ 435,823,548.27 | 23% |
@@ -16,8 +16,8 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | Cidade | Empresa | Pago com emenda | Contrato no PNCP |
 |---|---|---|---|
 | TEFE | CONSTRUTORA ETAM LTDA | R$ 25,457,444.77 | Contratação de empresa especializada para execução da Construção da Ponte do Abial. (R$ 125,324,960) |
-| OLIVENCA | LUC SERVICOS DE CONSTRUCAO LTDA | R$ 23,288,618.66 | — sem contrato no PNCP |
-| INFRAESTRUTURA SEMINF | NALE CONSTRUTORA LTDA | R$ 18,342,219.94 | — sem contrato no PNCP |
+| MANAUS | LUC SERVICOS DE CONSTRUCAO LTDA | R$ 23,288,618.66 | — sem contrato no PNCP |
+| MANAUS | NALE CONSTRUTORA LTDA | R$ 18,342,219.94 | Contratação de Empresa Especializada em Obras e Serviços de Engenharia para Executar a Pavimentação de Vias Públicas Urb (R$ 18,585,000) |
 | MAUES | FKR MEDICOS ASSOCIADOS | R$ 11,030,065.74 | Contratação de pessoa jurídica, com critério de julgamento menor preço por item, para prestação dos serviços de fornecim (R$ 963,600) |
 | ALVARAES | INPAS - INSTITUTO DOS PROFISSIONAIS DA A | R$ 10,067,725.00 | — sem contrato no PNCP |
 | MANACAPURU | HBT CONSTRUÇÕES LTDA- ME | R$ 6,613,022.36 | [LICITANET] - [LICITANET] - CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA EM OBRAS E SERVIÇOS DE ENGENHARIA, PARA RECONST (R$ 33,266,450) |
