@@ -23,8 +23,9 @@ pa = tudo("plano_acao_especial", "id_plano_acao,codigo_plano_acao,ano_plano_acao
 ex = tudo("executor_especial", "id_plano_acao,id_executor,cnpj_executor,nome_executor,objeto_executor,vl_custeio_executor,vl_investimento_executor")
 me = tudo("meta_especial", "id_executor,id_meta,sequencial_meta,desc_meta,un_medida_meta,qt_uniade_meta,vl_custeio_emenda_especial_meta,vl_investimento_emenda_especial_meta,qt_meses_meta")
 rg = tudo("relatorio_gestao_novo_especial")
+rga = tudo("relatorio_gestao_especial")
 pt = tudo("plano_trabalho_especial", "id_plano_acao,situacao_plano_trabalho,data_inicio_execucao_plano_trabalho,data_fim_execucao_plano_trabalho,prazo_execucao_meses_plano_trabalho")
-for nome, d in [("planos", pa), ("executores", ex), ("metas", me), ("relatorios_gestao", rg), ("planos_trabalho", pt)]:
+for nome, d in [("planos", pa), ("executores", ex), ("metas", me), ("relatorios_gestao", rg), ("relatorios_gestao_antigos", rga), ("planos_trabalho", pt)]:
     d.to_csv(f"site_dados/pix/{nome}.csv.gz", sep=";", index=False)
 pa["valor"] = pd.to_numeric(pa.valor_custeio_plano_acao, errors="coerce").fillna(0) + pd.to_numeric(pa.valor_investimento_plano_acao, errors="coerce").fillna(0)
 rg["dt"] = pd.to_datetime(rg.data_e_hora_relatorio_gestao_novo, errors="coerce")
