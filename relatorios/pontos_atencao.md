@@ -2,27 +2,27 @@
 
 Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explicações legítimas possíveis para todos.
 
-## P1 — empresa com punição recebendo dinheiro de emenda: 11,533 casos · R$ 452,222,179.47
+## P1 — empresa com punição recebendo dinheiro de emenda: 2,191 casos · R$ 60,861,916.30
 
-- A empresa PMG CONSTRUCAO E LOCACAO LTDA recebeu R$ 6,176,980.34 de dinheiro de emenda da prefeitura de BOA VIAGEM/CE, e consta no cadastro de punidos (CEIS: Suspensão, desde 28/09/2026). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
-- A empresa PMG CONSTRUCAO E LOCACAO LTDA recebeu R$ 6,176,980.34 de dinheiro de emenda da prefeitura de BOA VIAGEM/CE, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 02/10/2026). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
-- A empresa PMG CONSTRUCAO E LOCACAO LTDA recebeu R$ 6,176,980.34 de dinheiro de emenda da prefeitura de BOA VIAGEM/CE, e consta no cadastro de punidos (CEIS: Declaração de Inidoneidade com prazo determinado, desde 10/06/2025). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
-- A empresa PMG CONSTRUCAO E LOCACAO LTDA recebeu R$ 6,176,980.34 de dinheiro de emenda da prefeitura de BOA VIAGEM/CE, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 12/01/2026). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
-- A empresa PMG CONSTRUCAO E LOCACAO LTDA recebeu R$ 6,176,980.34 de dinheiro de emenda da prefeitura de BOA VIAGEM/CE, e consta no cadastro de punidos (CEIS: Declaração de Inidoneidade com prazo determinado, desde 12/01/2026). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
-- A empresa PMG CONSTRUCAO E LOCACAO LTDA recebeu R$ 6,176,980.34 de dinheiro de emenda da prefeitura de BOA VIAGEM/CE, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 28/09/2026). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
 - A empresa PMG CONSTRUCAO E LOCACAO LTDA recebeu R$ 6,176,980.34 de dinheiro de emenda da prefeitura de BOA VIAGEM/CE, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 31/05/2025). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
-- A empresa IRMANDADE DA ST   CASA DE MISERICORDIA BIRIGUI recebeu R$ 4,593,942.62 de dinheiro de emenda da prefeitura de BIRIGUI/SP, e consta no cadastro de punidos (CNEP: Publicação extraordinária da decisão condenatória, desde 29/09/2026). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
+- A empresa PMG CONSTRUÇÃO E LOCAÇÃO LTDA recebeu R$ 4,294,175.36 de dinheiro de emenda da prefeitura de ACARAU/CE, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 31/05/2025). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
+- A empresa SUPERAR LTDA. recebeu R$ 1,735,573.04 de dinheiro de emenda da prefeitura de CAMPINAS/SP, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 12/03/2025). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
+- A empresa MARIA GABRIELA PEREIRA SANTOS - ME recebeu R$ 1,310,894.49 de dinheiro de emenda da prefeitura de RIBEIRAO CLARO/PR, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 24/10/2025). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
+- A empresa T4 ENGENHARIA E SERVICOS LTDA recebeu R$ 1,150,690.10 de dinheiro de emenda da prefeitura de PIRPIRITUBA/PB, e consta no cadastro de punidos (CEIS: Suspensão, desde 02/12/2025). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
+- A empresa J. S. TORQUATO ENGENHARIA LTDA recebeu R$ 1,106,096.68 de dinheiro de emenda da prefeitura de JERONIMO MONTEIRO/ES, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 14/01/2025). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
+- A empresa INSTITUTO DE ATENCAO A SAUDE E EDUCACAO recebeu R$ 985,546.20 de dinheiro de emenda da prefeitura de PRAIA GRANDE/SP, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar sem prazo determinado, desde 28/02/2025). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
+- A empresa ALFA EXCELENCIA DIAGNOSTICA LTDA recebeu R$ 938,787.40 de dinheiro de emenda da prefeitura de SUZANO/SP, e consta no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 18/07/2024). O pagamento foi feito durante a punição? A punição impedia contratar com prefeituras?
 
-## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,354 casos · R$ 1,957,541,736.23
+## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,010 casos · R$ 1,305,958,389.72
 
-- A prefeitura de TAUA/CE pagou R$ 30,824,327.00 de dinheiro de emenda à empresa INSTITUTO EXCELENCIA DE GESTAO E OPERACIONALIZACAO-IE, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
-- A prefeitura de CAPIVARI/SP pagou R$ 25,951,143.85 de dinheiro de emenda à empresa SANTA CASA MISERIC CAPIVARI, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MANAUS/AM pagou R$ 23,288,618.66 de dinheiro de emenda à empresa LUC SERVICOS DE CONSTRUCAO LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
-- A prefeitura de SOBRAL/CE pagou R$ 17,951,995.67 de dinheiro de emenda à empresa Instituto Para Gestão em Saúde de Sobral-IGS, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
-- A prefeitura de CAMPINAS/SP pagou R$ 17,791,111.00 de dinheiro de emenda à empresa REAL SOCIEDADE PORTUGUESA DE BENEFICENCIA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
-- A prefeitura de CAMPINAS/SP pagou R$ 13,387,941.67 de dinheiro de emenda à empresa IRMANDADE DE MISERICÓRDIA DE CAMPINAS, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
-- A prefeitura de CARIACICA/ES pagou R$ 11,375,516.20 de dinheiro de emenda à empresa CONSORCIO CINCO SERPENGE, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
-- A prefeitura de CASCAVEL/CE pagou R$ 10,821,462.38 de dinheiro de emenda à empresa INSTITUTO DE GERENCIAMENTO MEDICO IGM, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de CHORO/CE pagou R$ 10,662,219.33 de dinheiro de emenda à empresa WHIPEC EMPRENDIMENTOS LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de BREJINHO/PE pagou R$ 10,531,112.00 de dinheiro de emenda à empresa CSR - CONSTRUCOES E SERVICOS RODOVIARIOS LTDA EM, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de TAUA/CE pagou R$ 10,392,925.38 de dinheiro de emenda à empresa URBANA LIMPEZA E MANUTENCAO VIARIA EIRELI, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de CAMPINAS/SP pagou R$ 8,932,255.28 de dinheiro de emenda à empresa MATERNIDADE DE CAMPINAS EM RECUPERACAO JUDICIAL, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de TAUA/CE pagou R$ 7,779,941.76 de dinheiro de emenda à empresa J L EMPREENDIMENTOS E CONSTRUCOES LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de CRUZ/CE pagou R$ 7,314,961.25 de dinheiro de emenda à empresa CONSTRAM - CONSTRUÇÕES E ALUGUEL DE MÁQUINAS LTDA., mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de SOROCABA/SP pagou R$ 7,021,134.34 de dinheiro de emenda à empresa ADES-AGENCIA DE DESENV.ECONOMICO SOCIAL-SOROC, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 
 ## P3 — emenda PIX com prazo vencido e R$ 0 declarado executado: 15,439 casos · R$ 9,000,100,159.06
 
@@ -38,9 +38,9 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 | PE                           |   537.00 | 434,847,962.36 |
 | PA                           |   479.00 | 417,214,883.60 |
 | RS                           | 1,480.00 | 382,969,825.01 |
-- A emenda PIX 202340790003 (Lucas Barreto) mandou R$ 19,418,649.00 para MUNICIPIO DE MACAPA/AP para: Construção de Passarelas em Madeira e mistas em áreas vulneráveis em Macapá. Requalificação de estrutura física da Refor. O prazo terminou em 30/08/2026 e a prefeitura não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
-- A emenda PIX 202339340001 (Celina Leão) mandou R$ 16,051,700.00 para DISTRITO FEDERAL/DF para: Execução de projetos voltados para a MODERNIZAÇÃO E AMPLIAÇÃO DO MONITORAMENTO AMBIENTAL DO DISTRITO FEDERAL.. O prazo terminou em 30/08/2025 e a prefeitura não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
-- A emenda PIX 202323700001 (Edio Lopes) mandou R$ 16,051,699.00 para MUNICIPIO DE MUCAJAI/RR para: EXECUÇÃO DE CUSTEIO E INVESTIMENTO. O prazo terminou em 30/08/2024 e a prefeitura não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
+- A emenda PIX 202340790003 (Lucas Barreto) mandou R$ 19,418,649.00 para MUNICIPIO DE MACAPA/AP para: Construção de Passarelas em Madeira e mistas em áreas vulneráveis em Macapá. Requalificação de estrutura física da Refor. O prazo terminou em 30/08/2026 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
+- A emenda PIX 202339340001 (Celina Leão) mandou R$ 16,051,700.00 para DISTRITO FEDERAL/DF para: Execução de projetos voltados para a MODERNIZAÇÃO E AMPLIAÇÃO DO MONITORAMENTO AMBIENTAL DO DISTRITO FEDERAL.. O prazo terminou em 30/08/2025 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
+- A emenda PIX 202323700001 (Edio Lopes) mandou R$ 16,051,699.00 para MUNICIPIO DE MUCAJAI/RR para: EXECUÇÃO DE CUSTEIO E INVESTIMENTO. O prazo terminou em 30/08/2024 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 - A emenda PIX 202441110004 (Junior Lourenço) mandou R$ 16,049,159.00 para MUNICIPIO DE MIRANDA DO NORTE/MA para: Custeio 
 
 Limpeza
@@ -53,24 +53,24 @@ Investimento
 Asfalto
 Roço
 Reforma
-Construção de praças. O prazo terminou em 03/07/2025 e a prefeitura não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
-- A emenda PIX 202339470002 (Cristiano Vale) mandou R$ 14,666,872.00 para MUNICIPIO DE VISEU/PA para: AQUISIÇÃO DE VEÍCULOS AUTOMOTORES, AMBULÂNCIAS TIPO A; TIPO CAMINHONETE; AQUISIÇÃO DE MÁQUINAS PESADAS - CAMINHÃO CAÇAMB. O prazo terminou em 30/08/2025 e a prefeitura não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
-- A emenda PIX 202340780001 (Marcio Bittar) mandou R$ 14,000,000.00 para MUNICIPIO DE SENA MADUREIRA/AC para: RECUPERAÇÃO DE VIAS E PREDIOS PUBLICOS. O prazo terminou em 30/08/2026 e a prefeitura não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
+Construção de praças. O prazo terminou em 03/07/2025 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
+- A emenda PIX 202339470002 (Cristiano Vale) mandou R$ 14,666,872.00 para MUNICIPIO DE VISEU/PA para: AQUISIÇÃO DE VEÍCULOS AUTOMOTORES, AMBULÂNCIAS TIPO A; TIPO CAMINHONETE; AQUISIÇÃO DE MÁQUINAS PESADAS - CAMINHÃO CAÇAMB. O prazo terminou em 30/08/2025 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
+- A emenda PIX 202340780001 (Marcio Bittar) mandou R$ 14,000,000.00 para MUNICIPIO DE SENA MADUREIRA/AC para: RECUPERAÇÃO DE VIAS E PREDIOS PUBLICOS. O prazo terminou em 30/08/2026 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 - A emenda PIX 202340190004 (Jesus Sérgio) mandou R$ 13,037,094.00 para MUNICIPIO DE TARAUACA/AC para: Material de consumo; 
 Manutenção de vias;
 Ampliação da rede eléctrica do Município;
 Manutenção de Poços;
-Implantação de . O prazo terminou em 30/08/2026 e a prefeitura não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
+Implantação de . O prazo terminou em 30/08/2026 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 - A emenda PIX 202341460003 (Haroldo Cathedral) mandou R$ 12,789,292.00 para MUNICIPIO DE ALTO ALEGRE/RR para: CONTRATAÇÃO DE EMPRESAS MEDIANTE REGIME DE EMPREITADA POR PREÇO GLOBAL, PARA
-CONSTRUÇÃO DE UMA CRECHE NO MUNICÍPIO DE AL. O prazo terminou em 30/08/2026 e a prefeitura não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
+CONSTRUÇÃO DE UMA CRECHE NO MUNICÍPIO DE AL. O prazo terminou em 30/08/2026 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 
-## P4 — recebeu ≥ R$ 1 mi em emenda PIX (2023–2025) e não registrou pagamento com essa fonte: 338 cidades · R$ 1,671,877,802.00
+## P4 — recebeu ≥ R$ 1 mi em emenda PIX (2023–2025) e não registrou pagamento com essa fonte: 337 cidades · R$ 1,611,735,098.87
 
 - A prefeitura de CARAPICUIBA/SP recebeu R$ 121,327,492.50 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
-- A prefeitura de SAO PAULO/SP recebeu R$ 60,142,703.13 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
 - A prefeitura de COARI/AM recebeu R$ 57,146,881.00 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
 - A prefeitura de COTIA/SP recebeu R$ 54,380,243.00 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
 - A prefeitura de PARAMBU/CE recebeu R$ 37,611,142.08 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
 - A prefeitura de EMBU DAS ARTES/SP recebeu R$ 30,339,514.15 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
 - A prefeitura de ITAPEVI/SP recebeu R$ 28,008,155.00 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
 - A prefeitura de QUITERIANOPOLIS/CE recebeu R$ 25,730,418.00 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
+- A prefeitura de HORTOLANDIA/SP recebeu R$ 23,126,467.00 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
