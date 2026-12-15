@@ -6,7 +6,8 @@ out = ["# Do pagamento à obra — empresas pagas com emenda PIX × contratos no
 # PNCP municipal
 pn = []
 for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
-    d = pd.read_csv(f, sep=";", dtype=str, usecols=lambda c: c in ["controle", "assinatura", "esfera", "orgao", "municipio", "uf", "fornecedor_id", "fornecedor", "tipo", "categoria", "objeto", "valor_global", "emenda"])
+    try: d = pd.read_csv(f, sep=";", dtype=str, usecols=lambda c: c in ["controle", "assinatura", "esfera", "orgao", "municipio", "uf", "fornecedor_id", "fornecedor", "tipo", "categoria", "objeto", "valor_global", "emenda"])
+    except Exception: continue
     pn.append(d[d.esfera == "M"])
 pn = pd.concat(pn).drop_duplicates("controle")
 pn["cnpj"] = pn.fornecedor_id.map(dig); pn["mun"] = pn.municipio.map(norm); pn["v"] = pd.to_numeric(pn.valor_global, errors="coerce")

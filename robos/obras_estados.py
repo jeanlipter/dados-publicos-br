@@ -4,7 +4,8 @@ def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).en
 def dig(s): return re.sub(r"\D", "", str(s))
 pn = []
 for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
-    d = pd.read_csv(f, sep=";", dtype=str, usecols=lambda c: c in ["controle", "assinatura", "esfera", "municipio", "uf", "fornecedor_id", "objeto", "valor_global", "categoria"])
+    try: d = pd.read_csv(f, sep=";", dtype=str, usecols=lambda c: c in ["controle", "assinatura", "esfera", "municipio", "uf", "fornecedor_id", "objeto", "valor_global", "categoria"])
+    except Exception: continue
     pn.append(d[d.esfera == "M"])
 pn = pd.concat(pn).drop_duplicates("controle")
 pn["cnpj"] = pn.fornecedor_id.map(dig); pn["mun"] = pn.municipio.map(norm); pn["v"] = pd.to_numeric(pn.valor_global, errors="coerce")
