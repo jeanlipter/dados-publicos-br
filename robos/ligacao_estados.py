@@ -91,5 +91,8 @@ for uf, r in REGRAS.items():
     _d = p[r["cred"]].astype(str).str.replace(r"\D", "", regex=True)
     emp = p[(p[r["cred"]] != "CPF oculto") & (_d.str.len() > 11)].groupby([r["cred"], r["nome"]]).agg(pago=("pago_v", "sum"), cidades=("mun", "nunique")).sort_values("pago", ascending=False)
     emp.reset_index().to_csv(f"site_dados/{uf.lower()}_pix_empresas.csv.gz", index=False, sep=";", compression="gzip")
+    _ok = (p[r["cred"]] != "CPF oculto") & (_d.str.len() > 11)
+    p[_ok].assign(cnpj=_d[_ok]).groupby(["mun", "cnpj", r["nome"]]).pago_v.sum().rename("pago").reset_index().rename(columns={r["nome"]: "empresa"}) \
+        .to_csv(f"site_dados/{uf.lower()}_pix_pares.csv.gz", index=False, sep=";", compression="gzip")
     out.append("\nQuem mais recebeu dinheiro de emenda das prefeituras:\n\n" + emp.head(12).to_markdown(floatfmt=",.2f"))
 open("relatorios/ligacao_estados.md", "w").write("\n".join(out) + "\n")
