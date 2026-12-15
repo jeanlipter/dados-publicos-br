@@ -221,12 +221,12 @@ No Amazonas o Tribunal publica só o valor empenhado (reservado), não o pago.
 
 |   ano |   cidades_receberam |   cidades_pagaram |       recebido |           pago |
 |------:|--------------------:|------------------:|---------------:|---------------:|
-|  2023 |               50.00 |             19.00 | 141,356,360.00 |  58,098,787.58 |
-|  2024 |               50.00 |             36.00 | 156,960,730.00 | 134,992,595.58 |
-|  2025 |               40.00 |             35.00 |  82,198,492.20 |  74,906,120.29 |
-|  2026 |               26.00 |             27.00 |  60,381,776.99 | 158,473,316.32 |
+|  2023 |               50.00 |             14.00 | 141,356,360.00 |  58,098,787.58 |
+|  2024 |               50.00 |             28.00 | 156,960,730.00 | 134,992,595.58 |
+|  2025 |               40.00 |             29.00 |  82,198,492.20 |  74,906,120.29 |
+|  2026 |               26.00 |             20.00 |  60,381,776.99 | 158,473,316.32 |
 
-Nomes que não casaram (pagaram mas não aparecem recebendo): 12 → ['CACHOEIRA', 'EDUCACAO SEMED', 'EVA', 'FUNDACAO MUNICIPAL DE CULTURA, TURISMO E EVENTOS MANAUSCULT', 'INFRAESTRUTURA SEMINF', 'MULHER, ASSISTENCIA SOCIAL E CIDADANIA SEMASC', 'NORTE', 'OLIVENCA', 'RAMOS', 'SAUDE FMS', 'UATUMA', 'VARZEA']
+Nomes que não casaram (pagaram mas não aparecem recebendo): 0 → []
 
 Maior dinheiro de emenda PIX ainda não pago:
 
@@ -234,7 +234,6 @@ Maior dinheiro de emenda PIX ainda não pago:
 |:----------------------|--------------:|-------------:|-----------------:|
 | COARI                 | 77,450,455.99 |         0.00 |    77,450,455.99 |
 | PARINTINS             | 34,004,830.00 | 6,459,580.35 |    27,545,249.65 |
-| MANAUS                | 25,395,750.00 |         0.00 |    25,395,750.00 |
 | NHAMUNDA              | 14,339,682.00 |         0.00 |    14,339,682.00 |
 | RIO PRETO DA EVA      | 11,526,325.00 |         0.00 |    11,526,325.00 |
 | AUTAZES               | 13,387,512.08 | 1,938,098.85 |    11,449,413.23 |
@@ -242,6 +241,7 @@ Maior dinheiro de emenda PIX ainda não pago:
 | TONANTINS             | 12,381,000.00 | 4,774,859.58 |     7,606,140.42 |
 | LABREA                |  8,400,000.00 | 1,547,482.00 |     6,852,518.00 |
 | SAO PAULO DE OLIVENCA |  6,423,500.00 |         0.00 |     6,423,500.00 |
+| IPIXUNA               |  6,976,000.00 |   999,991.72 |     5,976,008.28 |
 
 Quem mais recebeu dinheiro de emenda das prefeituras:
 
