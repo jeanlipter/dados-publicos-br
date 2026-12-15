@@ -1,5 +1,8 @@
 name: pncp_lotes
-on: {workflow_dispatch: {}}
+on:
+  workflow_dispatch:
+    inputs:
+      lotes: {default: '["2023-01-01:2023-06-30"]'}
 permissions: {contents: write}
 jobs:
   lote:
@@ -8,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        lote: ["2023-01-01:2023-06-30", "2023-07-01:2023-12-31", "2024-01-01:2024-06-30", "2024-07-01:2024-12-31"]
+        lote: ${{ fromJSON(inputs.lotes) }}
     env:
       GH_TOKEN: ${{ github.token }}
       LOTE: ${{ matrix.lote }}
