@@ -1,5 +1,7 @@
 name: pontos
 on:
+  schedule:
+    - cron: '0 9 * * *'
   workflow_dispatch:
     inputs:
       script: {default: 'pontos_atencao.py'}
@@ -16,7 +18,7 @@ jobs:
       - run: pip install pandas tabulate requests
       - run: mkdir -p dl/dados-pix && gh release download dados-pix -D dl/dados-pix -p "*.csv.gz"
       - run: mkdir -p dl/dados-pontos && gh release download dados-pontos -D dl/dados-pontos -p "*.csv.gz" || true
-      - run: python robos/${{ inputs.script }}  # p1_datas
+      - run: python robos/${{ inputs.script || 'pontos_atencao.py' }}  # p1_datas
       - run: |
           gh release view dados-pontos >/dev/null 2>&1 || gh release create dados-pontos --title dados-pontos --notes "Rascunho Etapa 2"
           gh release upload dados-pontos site_dados/pontos/*.csv.gz --clobber || true
