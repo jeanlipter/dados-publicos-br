@@ -8,21 +8,23 @@ for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
     ALVO |= {re.sub(r"\D", "", x).zfill(14) for x in d.cnpj.dropna() if len(re.sub(r"\D", "", x)) > 11}
 RAIZ = {c[:8] for c in ALVO}
 print("CNPJs alvo:", len(ALVO))
-base = None
-for u in ["https://arquivos.receitafederal.gov.br/dados/cnpj/dados_abertos_cnpj/", "https://dadosabertos.rfb.gov.br/CNPJ/dados_abertos_cnpj/"]:
-    try:
-        r = requests.get(u, headers=UA, timeout=120); meses = sorted(re.findall(r'href="(\d{4}-\d{2})/"', r.text))
-        if meses: base = u + meses[-1] + "/"; break
-    except Exception as e: print("falhou", u, e)
-print("base:", base)
-if not base: sys.exit(1)
-lst = requests.get(base, headers=UA, timeout=120).text
-arqs = sorted(set(re.findall(r'href="((?:Empresas|Estabelecimentos)\d+\.zip)"', lst)))
+SH = "gn672Ad4CF8N6TK"; DAV = "https://arquivos.receitafederal.gov.br/public.php/webdav/Dados/Cadastros/CNPJ/"
+def lista(u):
+    r = requests.request("PROPFIND", u, auth=(SH, ""), headers={**UA, "Depth": "1"}, timeout=120)
+    return re.findall(r"<d:href>([^<]+)</d:href>", r.text)
+meses = sorted({m for h in lista(DAV) for m in re.findall(r"/(\d{4}-\d{2})/?$", h)})
+print("meses:", meses[-3:])
+if not meses: sys.exit(1)
+base = DAV + meses[-1] + "/"
+arqs = sorted({h.rstrip("/").split("/")[-1] for h in lista(base) if re.search(r"(Empresas|Estabelecimentos)\d+\.zip$", h)})
+print(arqs)
+def baixa(a):
+    return requests.get(base + a, auth=(SH, ""), headers=UA, timeout=3600).content
 EMP, EST = [], []
 for a in arqs:
     c = None
     for k in range(3):
-        try: c = requests.get(base + a, headers=UA, timeout=3600).content; break
+        try: c = baixa(a); break
         except Exception as e: print("de novo", a, e)
     z = zipfile.ZipFile(io.BytesIO(c)); nome = z.namelist()[0]
     for ch in pd.read_csv(z.open(nome), sep=";", header=None, dtype=str, encoding="latin-1", chunksize=1_000_000):
