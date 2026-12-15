@@ -23,21 +23,22 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 - A prefeitura de ITAREMA/CE pagou R$ 6,339,548.94 de dinheiro de emenda à empresa PRIME CONSTRUCOES  LOCACAO LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de GOIANA/PE pagou R$ 6,085,760.00 de dinheiro de emenda à empresa INCA ESTRUTURAS METALICAS CONSTRUCAO E URBANIZAC, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de TAUA/CE pagou R$ 5,858,298.50 de dinheiro de emenda à empresa URBANA LIMPEZA E MANUTENCAO VIARIA EIRELI, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+(Relatórios no sistema antigo, sem valor, mas preenchidos: 3,335 planos — ficam fora da pergunta 3)
 
-## P3 — emenda PIX com prazo vencido e R$ 0 declarado executado: 15,439 casos · R$ 9,000,100,159.06
+## P3 — emenda PIX com prazo vencido e R$ 0 declarado executado: 14,456 casos · R$ 8,495,539,833.06
 
 | uf_beneficiario_plano_acao   |    count |            sum |
 |:-----------------------------|---------:|---------------:|
-| MG                           | 2,225.00 | 811,256,821.00 |
-| BA                           | 1,047.00 | 799,410,965.61 |
-| MA                           |   552.00 | 593,269,511.78 |
-| SP                           | 1,211.00 | 544,214,171.91 |
-| PR                           | 1,299.00 | 502,702,482.00 |
-| CE                           |   452.00 | 499,203,044.43 |
+| MG                           | 2,149.00 | 788,027,833.00 |
+| BA                           |   988.00 | 736,138,042.61 |
+| MA                           |   546.00 | 590,084,511.78 |
+| SP                           | 1,041.00 | 485,737,435.91 |
+| CE                           |   446.00 | 484,614,265.43 |
 | AP                           |   364.00 | 465,445,186.24 |
-| PE                           |   537.00 | 434,847,962.36 |
-| PA                           |   479.00 | 417,214,883.60 |
-| RS                           | 1,480.00 | 382,969,825.01 |
+| PR                           | 1,177.00 | 465,249,456.00 |
+| PE                           |   522.00 | 414,588,962.36 |
+| PA                           |   449.00 | 395,618,458.60 |
+| PB                           |   602.00 | 352,909,869.00 |
 - A emenda PIX 202340790003 (Lucas Barreto) mandou R$ 19,418,649.00 para MUNICIPIO DE MACAPA/AP para: Construção de Passarelas em Madeira e mistas em áreas vulneráveis em Macapá. Requalificação de estrutura física da Refor. O prazo terminou em 30/08/2026 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 - A emenda PIX 202339340001 (Celina Leão) mandou R$ 16,051,700.00 para DISTRITO FEDERAL/DF para: Execução de projetos voltados para a MODERNIZAÇÃO E AMPLIAÇÃO DO MONITORAMENTO AMBIENTAL DO DISTRITO FEDERAL.. O prazo terminou em 30/08/2025 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 - A emenda PIX 202323700001 (Edio Lopes) mandou R$ 16,051,699.00 para MUNICIPIO DE MUCAJAI/RR para: EXECUÇÃO DE CUSTEIO E INVESTIMENTO. O prazo terminou em 30/08/2024 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
