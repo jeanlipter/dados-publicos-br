@@ -3,8 +3,8 @@
   "url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
   "final": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip",
   "status": 200,
-  "tipo": "binary/octet-stream",
-  "tamanho": "47462000"
+  "tipo": "application/x-zip-compressed",
+  "tamanho": "47624251"
  },
  "arrecadacao_receita_estado": {
   "url": "https://www.gov.br/receitafederal/dados/arrecadacao-estado.csv",
@@ -17,7 +17,7 @@
   "url": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao/202610",
   "final": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202610_Despesas.zip",
   "status": 200,
-  "tipo": "application/x-zip-compressed",
+  "tipo": "binary/octet-stream",
   "tamanho": "7237854"
  },
  "transferencias_202610": {
@@ -25,7 +25,7 @@
   "final": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/transferencias/202610_Transferencias.zip",
   "status": 200,
   "tipo": "application/x-zip-compressed",
-  "tamanho": "5339237"
+  "tamanho": "5339232"
  },
  "transferegov_dados_abertos": {
   "url": "https://repositorio.dados.gov.br/seges/detru/",
