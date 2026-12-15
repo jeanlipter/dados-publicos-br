@@ -77,6 +77,9 @@ for uf, r in REGRAS.items():
     if not pags:
         out.append(f"\n## {uf}: sem arquivos"); continue
     p = pd.concat(pags)
+    if uf == "AM":  # órgãos da Prefeitura de Manaus vêm com o nome da secretaria (ex.: SECRETARIA MUNICIPAL DE INFRAESTRUTURA - SEMINF)
+        conhecidas = set(rec[rec.uf == uf].mun)
+        p.loc[~p.mun.isin(conhecidas), "mun"] = "MANAUS"
     porcid = p.groupby(["ano", "mun"]).pago_v.sum().rename("pago").reset_index()
     rr = rec[rec.uf == uf][["ano", "mun", "valor"]].rename(columns={"valor": "recebido"})
     m = rr.merge(porcid, on=["ano", "mun"], how="outer").fillna({"recebido": 0, "pago": 0})
