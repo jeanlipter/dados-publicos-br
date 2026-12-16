@@ -1,5 +1,32 @@
 # TCE-MG — dados abertos
 
-https://dadosabertos.tce.mg.gov.br/: HTTPSConnectionPool(host='dadosabertos.tce.mg.gov.br', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(524297, '[X509] PEM lib (_ssl.c:4162)')))
-https://dadosabertos.tce.mg.gov.br/api/3/action/package_list: HTTPSConnectionPool(host='dadosabertos.tce.mg.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_list (Caused by SSLError(SSLError(524297, '[X509] PEM lib (_ssl.c:4162)')))
-https://dadosabertos.tce.mg.gov.br/api/3/action/package_search?rows=50: HTTPSConnectionPool(host='dadosabertos.tce.mg.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_search?rows=50 (Caused by SSLError(SSLError(524297, '[X509] PEM lib (_ssl.c:4162)')))
+
+## https://dadosabertos.tce.mg.gov.br/ -> 200 text/html 69307 chars
+- /
+- assets/fonts/Roboto-web/Roboto.css
+- assets/icon/fonts/dadosabertos.css
+- assets/img/favicon.png
+- https://fonts.googleapis.com
+- https://fonts.gstatic.com
+- https://www.tce.mg.gov.br/Content/css/cookieconsent.css
+- styles.01e35bddbc91efe5.css
+
+## https://dadosabertos.tce.mg.gov.br/api/3/action/package_list -> 200 text/html 69307 chars
+- /
+- assets/fonts/Roboto-web/Roboto.css
+- assets/icon/fonts/dadosabertos.css
+- assets/img/favicon.png
+- https://fonts.googleapis.com
+- https://fonts.gstatic.com
+- https://www.tce.mg.gov.br/Content/css/cookieconsent.css
+- styles.01e35bddbc91efe5.css
+
+## https://dadosabertos.tce.mg.gov.br/api/3/action/package_search?rows=50 -> 200 text/html 69307 chars
+- /
+- assets/fonts/Roboto-web/Roboto.css
+- assets/icon/fonts/dadosabertos.css
+- assets/img/favicon.png
+- https://fonts.googleapis.com
+- https://fonts.gstatic.com
+- https://www.tce.mg.gov.br/Content/css/cookieconsent.css
+- styles.01e35bddbc91efe5.css
