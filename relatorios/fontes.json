@@ -17,8 +17,8 @@
   "url": "https://portaldatransparencia.gov.br/download-de-dados/despesas-execucao/202610",
   "final": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/despesas-execucao/202610_Despesas.zip",
   "status": 200,
-  "tipo": "binary/octet-stream",
-  "tamanho": "7237854"
+  "tipo": "application/x-zip-compressed",
+  "tamanho": "7470578"
  },
  "transferencias_202610": {
   "url": "https://portaldatransparencia.gov.br/download-de-dados/transferencias/202610",
