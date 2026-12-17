@@ -4,12 +4,13 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 
 | UF | Pares cidade×empresa | Pago a empresas com emenda PIX | Com contrato no PNCP | % do dinheiro |
 |---|---|---|---|---|
-| AM | 772 | R$ 424,872,485.13 | R$ 142,711,832.00 | 34% |
+| AM | 772 | R$ 424,872,485.13 | R$ 143,166,797.63 | 34% |
 | CE | 2,148 | R$ 713,910,645.07 | R$ 312,466,716.79 | 44% |
+| MG | 5,862 | R$ 752,301,660.86 | R$ 241,177,039.03 | 32% |
 | PB | 4,655 | R$ 522,913,704.47 | R$ 218,209,624.39 | 42% |
-| PE | 2,290 | R$ 378,476,275.47 | R$ 83,288,362.85 | 22% |
-| PR | 12,833 | R$ 854,931,562.50 | R$ 378,082,670.46 | 44% |
-| SP | 35,090 | R$ 1,874,179,627.56 | R$ 435,977,954.31 | 23% |
+| PE | 2,290 | R$ 378,476,275.47 | R$ 103,526,138.65 | 27% |
+| PR | 12,833 | R$ 854,931,562.50 | R$ 379,077,611.07 | 44% |
+| SP | 35,090 | R$ 1,874,179,627.56 | R$ 436,971,542.62 | 23% |
 
 ### AM — maiores pagamentos
 
@@ -37,6 +38,19 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | TAUA | INSTITUTO EXCELENCIA DE GESTAO E OPERACI | R$ 6,568,276.13 | — sem contrato no PNCP |
 | SOBRAL | SANTA CASA MISERICORDIA DE SOBRAL | R$ 6,409,212.00 | [LICITANET] - Prestação de serviços hospitalares e ambulatoriais de média e alta complexidade em caráter complementar ao (R$ 100,000,000) |
 
+### MG — maiores pagamentos
+
+| Cidade | Empresa | Pago com emenda | Contrato no PNCP |
+|---|---|---|---|
+| IBIRITE | INSTITUIÇÃO DE COOPERAÇÃO INTERMUNICIPAL | R$ 7,500,000.00 | Contratação de instituição/empresa para execução indireta de serviço de apoio técnico, operacional e de serviços gerais, (R$ 5,459,935) |
+| IBIRITE | INSTITUTO DE GESTAO INTEGRADA - IGI | R$ 5,146,826.78 | — sem contrato no PNCP |
+| SACRAMENTO | SANTO PIO SERVICOS LTDA. | R$ 4,905,647.69 | Contratação de empresa especializada para a execução de obras de drenagem pluvial profunda na Rua Padre Victor Coelho, B (R$ 833,840) |
+| VARGINHA | HOSP.REGIONAL DO SUL DE MINAS | R$ 3,402,470.00 | — sem contrato no PNCP |
+| VICOSA | CONSORCIO INTERMUNICIPAL MULTISSETORIAL  | R$ 3,112,044.48 | Contratação junto ao Consórcio Municipal do Vale do Piranga - CIMVALPI em razão da necessidade da utilização do serviço  (R$ 4,145,023) |
+| ENTRE FOLHAS | M & P PAVIMENTACAO LTDA | R$ 3,091,101.94 | — sem contrato no PNCP |
+| ITUIUTABA | EMMAG EMPRESA MUNICIPAL DE MECANIZACAO A | R$ 3,049,744.41 | — sem contrato no PNCP |
+| PECANHA | L.M. EMPREENDIMENTOS E CONSULTORIA LTDA | R$ 2,926,420.74 | Contratação de empresa especializada para execução de recapeamento asfáltico em Concreto Betuminoso Usinado a Quente (CB (R$ 993,999) |
+
 ### PB — maiores pagamentos
 
 | Cidade | Empresa | Pago com emenda | Contrato no PNCP |
@@ -56,12 +70,13 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 |---|---|---|---|
 | BREJINHO | CSR - CONSTRUCOES E SERVICOS RODOVIARIOS | R$ 8,571,479.36 | — sem contrato no PNCP |
 | BARREIROS | ASSOCIAÇÃO BENEFICENTE JOÃO PAULO II | R$ 8,001,978.43 | — sem contrato no PNCP |
-| AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA DO RECIFE | CONSTRUTORA FJ LTDA | R$ 7,640,007.55 | — sem contrato no PNCP |
+| RECIFE | CONSTRUTORA FJ LTDA | R$ 7,640,007.55 | CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA COMPLEMENTAÇÃO DA INFRAESTRUTURA
+URBANÍSTICA E PAISAGÍSTICA DO PARQUE DA TAMA (R$ 18,800,970) |
 | CAPOEIRAS | WORK MED SERVICOS MEDICO HOSPITALAR LTDA | R$ 6,166,658.74 | — sem contrato no PNCP |
 | GOIANA | INCA ESTRUTURAS METALICAS CONSTRUCAO E U | R$ 6,085,760.00 | — sem contrato no PNCP |
 | INAJA | FUNDACAO VIDA | R$ 5,819,977.65 | — sem contrato no PNCP |
 | CASINHAS | CONSTRUTORA ANCAR LTDA | R$ 4,420,358.12 | Contratação de empresa do ramo de engenharia especializada para prestação dos serviços de pavimentação asfáltica da estr (R$ 3,328,167) |
-| UNA | CPM CONSTRUTORA LTDA EPP | R$ 4,000,000.00 | — sem contrato no PNCP |
+| SAO BENTO DO UNA | CPM CONSTRUTORA LTDA EPP | R$ 4,000,000.00 | — sem contrato no PNCP |
 
 ### PR — maiores pagamentos
 
