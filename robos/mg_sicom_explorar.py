@@ -4,7 +4,7 @@ import os, glob, io, zipfile, subprocess, sys
 import pandas as pd
 PASTA = "https://drive.google.com/drive/folders/1MPr-GzhEA0iERXq0TEgTq53DrG_6ZP10"
 D = os.path.expanduser("~/mg_sicom"); os.makedirs(D, exist_ok=True)
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--user", "--break-system-packages", "gdown"], check=False)
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--user", "gdown"], check=False)
 subprocess.run([sys.executable, "-m", "gdown", "--folder", PASTA, "-O", D, "--remaining-ok"], check=False)
 out = ["# MG — pacote SICOM (TCE-MG) recebido pelo Drive\n"]
 for f in sorted(glob.glob(f"{D}/**/*", recursive=True)):
