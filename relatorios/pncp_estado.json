@@ -3221,12 +3221,16 @@
 "baixados": 3264
 },
 "20261215": {
-"registros_api": 8966,
-"baixados": 8966
+"registros_api": 8959,
+"baixados": 8959
 },
 "20261216": {
-"registros_api": 5088,
-"baixados": 5089
+"registros_api": 8854,
+"baixados": 8855
+},
+"20261217": {
+"registros_api": 0,
+"baixados": 0
 }
 }
 }
