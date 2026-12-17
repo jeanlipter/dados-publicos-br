@@ -1,0 +1,67 @@
+"""MG: pagamentos das 853 prefeituras (SICOM/TCE-MG, pacote de Empenhos que o Jean baixa no site e sobe no Drive).
+Liga empenho -> fonte do dinheiro -> credor (CNPJ). Guarda:
+  site_dados/mg_pix_pares.csv.gz   (ano, mun, cnpj, empresa, pago) so com fonte de emenda PIX (Transferencia Especial)
+  site_dados/mg_fontes_resumo.csv.gz (ano, fonte, pago, cidades) para conferir os codigos de fonte
+  relatorios/mg_prefeituras.md
+Nunca guarda CPF: credor com 11 digitos vira 'Pessoa fisica' e fica fora dos pares."""
+import os, io, re, glob, zipfile, subprocess, sys, unicodedata, requests
+import pandas as pd
+PASTA = "https://drive.google.com/drive/folders/1MPr-GzhEA0iERXq0TEgTq53DrG_6ZP10"
+D = os.path.expanduser("~/mg_sicom"); os.makedirs(D, exist_ok=True)
+subprocess.run([sys.executable, "-m", "gdown", "--folder", PASTA, "-O", D], check=False)
+def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper().replace("-", " ").replace("'", " ")).strip()
+try:
+    ib = requests.get("https://servicodados.ibge.gov.br/api/v1/localidades/estados/31/municipios", timeout=60).json()
+    NOMES = {str(m["id"]): norm(m["nome"]) for m in ib}
+except Exception:
+    NOMES = {}
+def ler(Z, nome):
+    for enc in ("utf-8-sig", "latin-1"):
+        try:
+            return pd.read_csv(io.BytesIO(Z.read(nome)), sep=";", dtype=str, encoding=enc, on_bad_lines="skip")
+        except UnicodeDecodeError:
+            continue
+    return pd.DataFrame()
+def num(s): return pd.to_numeric(s.astype(str).str.replace(",", ".", regex=False), errors="coerce").fillna(0)
+EMENDA = r"TRANSF\w* ESPECIA|EMENDA|^ ?706|\b1706\b|\b2706\b"
+pares, fontes, out = [], [], ["# Minas Gerais — pagamentos das prefeituras (SICOM / TCE-MG)\n"]
+for pacote in sorted(glob.glob(f"{D}/**/*empenho*.zip", recursive=True)):
+    ano = int(re.search(r"(20\d\d)", os.path.basename(pacote)).group(1))
+    if ano < 2023: continue
+    Z = zipfile.ZipFile(pacote); n_cid = 0
+    for interno in Z.namelist():
+        if not interno.endswith(".zip"): continue
+        try:
+            Z2 = zipfile.ZipFile(io.BytesIO(Z.read(interno)))
+            nomes = {n.split(".")[-2]: n for n in Z2.namelist()}
+            e = ler(Z2, nomes["empenho"]); f = ler(Z2, nomes["empenhoFonte"]); c = ler(Z2, nomes["credorEmpenho"])
+        except Exception as ex:
+            print("falhou", interno, ex); continue
+        if f.empty: continue
+        cod = re.search(r"\.(\d{7})\.", interno).group(1)
+        f["pago"] = num(f["vlr_pagamento"]) - num(f["vlr_anu_pagamento"])
+        f["fonte"] = f["dsc_fonte_recurso"].astype(str).str.strip()
+        fontes.append(f.groupby("fonte").pago.sum().reset_index().assign(ano=ano, cod=cod))
+        fe = f[f.fonte.map(norm).str.contains(EMENDA, regex=True, na=False)]
+        if not fe.empty and not c.empty:
+            c = c.drop_duplicates("seq_empenho")[["seq_empenho", "num_doc_credor", "nom_credor"]]
+            m = fe.merge(c, on="seq_empenho", how="left")
+            doc = m["num_doc_credor"].astype(str).str.replace(r"\D", "", regex=True)
+            m = m[doc.str.len() > 11].assign(cnpj=doc[doc.str.len() > 11].str.zfill(14))
+            m["empresa"] = m["nom_credor"].astype(str).str.replace(r"\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b", "", regex=True).str.strip()
+            pares.append(m.groupby(["cnpj", "empresa"]).pago.sum().reset_index().assign(ano=ano, mun=NOMES.get(cod, cod)))
+        n_cid += 1
+    out.append(f"\n{ano}: {n_cid} prefeituras lidas")
+fo = pd.concat(fontes) if fontes else pd.DataFrame(columns=["fonte", "pago", "ano", "cod"])
+res = fo.groupby(["ano", "fonte"]).agg(pago=("pago", "sum"), cidades=("cod", "nunique")).reset_index().sort_values("pago", ascending=False)
+res.to_csv("site_dados/mg_fontes_resumo.csv.gz", index=False, sep=";", compression="gzip")
+out.append("\n## Fontes com 'emenda' / 'transferência especial' no nome\n\n" + res[res.fonte.map(norm).str.contains(EMENDA, regex=True)].head(25).to_markdown(index=False, floatfmt=",.2f"))
+out.append("\n## Maiores fontes (para conferir os códigos)\n\n" + res.head(25).to_markdown(index=False, floatfmt=",.2f"))
+if pares:
+    p = pd.concat(pares)[["ano", "mun", "cnpj", "empresa", "pago"]]
+    p = p[p.pago > 0]
+    p.to_csv("site_dados/mg_pix_pares.csv.gz", index=False, sep=";", compression="gzip")
+    out.append(f"\n## Emenda PIX paga pelas prefeituras a empresas\n\nTotal: R$ {p.pago.sum():,.2f} · cidades: {p.mun.nunique()} · empresas: {p.cnpj.nunique()}")
+    out.append("\n" + p.groupby(["cnpj", "empresa"]).agg(pago=("pago", "sum"), cidades=("mun", "nunique")).sort_values("pago", ascending=False).head(12).to_markdown(floatfmt=",.2f"))
+open("relatorios/mg_prefeituras.md", "w").write("\n".join(out) + "\n")
+print("\n".join(out)[:8000])
