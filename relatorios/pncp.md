@@ -1,23 +1,23 @@
 # Parte 1.8 — contratos publicados no PNCP
 
 Dias baixados: 2,087 de 1,447 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
-Conferência — contratos que a API diz ter = contratos baixados: confere em 2,086 dias; não confere em 1
+Conferência — contratos que a API diz ter = contratos baixados: confere em 2,087 dias; não confere em 0
 
-Contratos guardados: 5,375,183 · valor R$ 46,117,325,067,752.76 · com campo de emenda parlamentar preenchido: 884
+Contratos guardados: 5,375,385 · valor R$ 46,117,521,663,798.37 · com campo de emenda parlamentar preenchido: 886
 
 Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):
 
 | esfera   |         size |                   sum |
 |:---------|-------------:|----------------------:|
 | D        |     4,473.00 |  4,048,164,473,110.29 |
-| E        |   780,274.00 |  2,850,201,168,680.09 |
-| F        |   700,037.00 | 15,036,075,364,039.58 |
-| M        | 3,783,480.00 | 21,340,046,479,011.58 |
-| N        |   106,919.00 |  2,842,837,582,911.22 |
+| E        |   780,301.00 |  2,850,227,058,655.40 |
+| F        |   700,086.00 | 15,036,113,768,123.97 |
+| M        | 3,783,596.00 | 21,340,081,838,768.95 |
+| N        |   106,929.00 |  2,842,934,525,139.76 |
 
 Cidades com pelo menos um contrato no PNCP: 4,739 de 5.570 · órgãos municipais diferentes: 11,831
 
-Valores suspeitos de erro de digitação: 175 contratos somando R$ 42,271,298,607,269.35. Sem eles, o total fica R$ 3,846,026,460,483.41.
+Valores suspeitos de erro de digitação: 175 contratos somando R$ 42,271,298,607,269.35. Sem eles, o total fica R$ 3,846,223,056,529.02.
 
 Os 15 maiores (para conferência):
 
@@ -37,7 +37,7 @@ Os 15 maiores (para conferência):
 | 202504 | MA   | Tuntum               | MUNICIPIO DE TUNTUM                                                       | R. MACEDO SOARES                                     | [LICITANET] - Registro de Preço para contratação de empresa  | 1,120,234,527,795.00 |
 | 202511 | ES   | Vitória              | POLICIA PENAL DO ESPIRITO SANTO                                           | COMPANHIA BRASILEIRA DE CARTUCHOS                    | Espingarda calibre 12, tipo repetição (pump-action), cano de | 1,034,440,001,034.44 |
 | 202607 | MA   | Zé Doca              | MUNICIPIO DE ZE DOCA                                                      | P R C DUARTE                                         | Eventuais aquisições de equipamentos e materiais permanentes | 1,000,000,000,000.00 |
-| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | CENTRO OFTALMOLOGICO DE BELEM LTDA                   | PRESTAÇÃO DE SERVIÇOS DE OFTALMOLOGICO                       |   640,000,000,000.00 |
+| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | DIAGNOSTICO POR IMAGENS LTDA                         | PRESTAÇÃO DE SERVIÇOS DIAGNOSTICO POR IMAGEM                 |   640,000,000,000.00 |
 
 Por mês (sem os suspeitos):
 
@@ -106,7 +106,7 @@ Por mês (sem os suspeitos):
 | 202609 | 175,417.00 |  70,433,833,196.97 |
 | 202610 | 174,766.00 |  58,541,528,728.21 |
 | 202611 | 167,495.00 |  49,031,195,455.43 |
-| 202612 | 105,826.00 |  37,491,817,699.26 |
+| 202612 | 106,028.00 |  37,688,413,744.87 |
 
 Por mês:
 
@@ -175,12 +175,12 @@ Por mês:
 | 202609 | 175,421.00 |  1,205,702,043,274.97 |
 | 202610 | 174,771.00 |    321,312,014,718.62 |
 | 202611 | 167,500.00 |  1,620,634,982,780.43 |
-| 202612 | 105,831.00 |     44,659,285,151.26 |
+| 202612 | 106,033.00 |     44,855,881,196.87 |
 
 ## Esta rodada
 
-20261217: 0 de 0
-20261216: 8,855 de 8,854
+20261217: 187 de 187
+20261216: 8,870 de 8,870
 20261215: 8,959 de 8,959
 20261214: 7,455 de 7,455
 20261213: 83 de 83
