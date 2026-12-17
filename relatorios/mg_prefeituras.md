@@ -44,21 +44,29 @@
 |  2024 | 1.700.000 - OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS OU INSTRUMENTOS CONGÊNERES DA UNIÃO                                                                              |    440,545,589.79 |       639 |
 |  2024 | 2.571.000 - TRANSFERÊNCIAS DO ESTADO REFERENTES A CONVÊNIOS E INSTRUMENTOS CONGÊNERES VINCULADOS À EDUCAÇÃO                                                     |    387,517,701.82 |       538 |
 
-## Emenda PIX paga pelas prefeituras a empresas
+## Por origem do dinheiro (pago a empresas)
 
-Total: R$ 1,883,816,652.28 · cidades: 840 · empresas: 7998
+|                             |           pago |   cidades |   empresas |
+|:----------------------------|---------------:|----------:|-----------:|
+| (2024, 'acordo_brumadinho') | 329,861,015.46 |    499.00 |   1,156.00 |
+| (2024, 'emenda_estadual')   | 801,653,975.96 |    793.00 |   5,109.00 |
+| (2024, 'emenda_federal')    | 752,301,660.86 |    744.00 |   4,380.00 |
 
-|                                                                                   |          pago |   cidades |
-|:----------------------------------------------------------------------------------|--------------:|----------:|
-| ('20558479000193', 'SUPERAGE ENGENHARIA S/A')                                     | 16,868,090.98 |      2.00 |
-| ('23762552000302', 'DEVA VEICULOS LTDA')                                          | 13,116,573.61 |     28.00 |
-| ('18322925000114', 'CONSTRUTORA E DRAGAGEM PARAOPEBA LTDA')                       | 12,238,265.15 |      4.00 |
-| ('34038516000147', 'CONSTRUTORA CTC LTDA')                                        | 11,800,799.57 |      8.00 |
-| ('32109890000160', 'L.M. EMPREENDIMENTOS E CONSULTORIA LTDA')                     | 10,522,237.08 |      4.00 |
-| ('11308355000169', 'MONVEP CAMINHOES E ONIBUS LTDA')                              |  9,633,000.00 |      1.00 |
-| ('03532190000186', 'SANTO PIO SERVICOS LTDA.')                                    |  9,450,348.69 |      4.00 |
-| ('44706212000164', 'CONSORCIO 3T - SOLOCAP - CONE PP - PAVOTEC')                  |  9,434,835.27 |      1.00 |
-| ('17783044000219', 'EMPRESA MUNICIPAL DE PAVIMENTACAO E URBANIDADES - EMPAV')     |  8,801,875.97 |      1.00 |
-| ('11263180000110', 'CONSTRUTORA R & G LTDA')                                      |  8,620,704.85 |      7.00 |
-| ('03103468000108', 'UNICAPA - UNIAO DOS APLICADORES DE PAVIMENTO ASFALTICO LTDA') |  8,180,794.79 |      5.00 |
-| ('49942500000131', 'M & P PAVIMENTACAO LTDA')                                     |  7,992,227.18 |      6.00 |
+## Emenda PIX federal paga pelas prefeituras a empresas
+
+Total: R$ 752,301,660.86 · cidades: 744 · empresas: 4380
+
+|                                                                                   |         pago |   cidades |
+|:----------------------------------------------------------------------------------|-------------:|----------:|
+| ('05802877000110', 'INSTITUIÇÃO DE COOPERAÇÃO INTERMUNICIPAL DO MEDIO PARAOPEBA') | 7,500,000.00 |      1.00 |
+| ('32109890000160', 'L.M. EMPREENDIMENTOS E CONSULTORIA LTDA')                     | 5,218,442.76 |      4.00 |
+| ('19622700000146', 'INSTITUTO DE GESTAO INTEGRADA - IGI')                         | 5,146,826.78 |      1.00 |
+| ('23762552000302', 'DEVA VEICULOS LTDA')                                          | 5,010,868.34 |     13.00 |
+| ('03532190000186', 'SANTO PIO SERVICOS LTDA.')                                    | 4,905,647.69 |      1.00 |
+| ('34038516000147', 'CONSTRUTORA CTC LTDA')                                        | 4,297,833.76 |      3.00 |
+| ('49942500000131', 'M & P PAVIMENTACAO LTDA')                                     | 4,253,055.16 |      4.00 |
+| ('11263180000110', 'CONSTRUTORA R & G LTDA')                                      | 3,755,697.10 |      4.00 |
+| ('05598350000115', 'INSTITUTO EDUCACIONAL ALFAUNIPAC LTDA')                       | 3,616,291.22 |      8.00 |
+| ('52393387000197', 'GMN PAVIMENTACOES LTDA')                                      | 3,593,593.62 |      4.00 |
+| ('25863390000154', 'HOSP.REGIONAL DO SUL DE MINAS')                               | 3,402,470.00 |      1.00 |
+| ('86496478000170', 'CONSTRUTORA NOVAIS LTDA')                                     | 3,373,765.93 |      2.00 |
