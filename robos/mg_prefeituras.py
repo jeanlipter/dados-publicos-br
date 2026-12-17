@@ -49,7 +49,12 @@ for pacote in sorted(glob.glob(f"{D}/**/*empenho*.zip", recursive=True)):
             doc = m["num_doc_credor"].astype(str).str.replace(r"\D", "", regex=True)
             m = m[doc.str.len() > 11].assign(cnpj=doc[doc.str.len() > 11].str.zfill(14))
             m["empresa"] = m["nom_credor"].astype(str).str.replace(r"\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b", "", regex=True).str.strip()
-            pares.append(m.groupby(["cnpj", "empresa"]).pago.sum().reset_index().assign(ano=ano, mun=NOMES.get(cod, cod)))
+            fn = m["fonte"].map(norm)
+            m["origem"] = "outra"
+            m.loc[fn.str.contains(r"\b706\b|TRANSF\w* ESPECIA\w* DA UNIAO"), "origem"] = "emenda_federal"
+            m.loc[fn.str.contains(r"710\.000|TRANSF\w* ESPECIA\w* DOS ESTADOS$"), "origem"] = "emenda_estadual"
+            m.loc[fn.str.contains(r"BRUMADINHO|ACORDO JUDICIAL"), "origem"] = "acordo_brumadinho"
+            pares.append(m.groupby(["origem", "cnpj", "empresa"]).pago.sum().reset_index().assign(ano=ano, mun=NOMES.get(cod, cod)))
         n_cid += 1
     out.append(f"\n{ano}: {n_cid} prefeituras lidas")
 fo = pd.concat(fontes) if fontes else pd.DataFrame(columns=["fonte", "pago", "ano", "cod"])
@@ -58,10 +63,12 @@ res.to_csv("site_dados/mg_fontes_resumo.csv.gz", index=False, sep=";", compressi
 out.append("\n## Fontes com 'emenda' / 'transferência especial' no nome\n\n" + res[res.fonte.map(norm).str.contains(EMENDA, regex=True)].head(25).to_markdown(index=False, floatfmt=",.2f"))
 out.append("\n## Maiores fontes (para conferir os códigos)\n\n" + res.head(25).to_markdown(index=False, floatfmt=",.2f"))
 if pares:
-    p = pd.concat(pares)[["ano", "mun", "cnpj", "empresa", "pago"]]
-    p = p[p.pago > 0]
+    todos = pd.concat(pares); todos = todos[todos.pago > 0]
+    todos.to_csv("site_dados/mg_transf_especiais_pares.csv.gz", index=False, sep=";", compression="gzip")
+    out.append("\n## Por origem do dinheiro (pago a empresas)\n\n" + todos.groupby(["ano", "origem"]).agg(pago=("pago", "sum"), cidades=("mun", "nunique"), empresas=("cnpj", "nunique")).to_markdown(floatfmt=",.2f"))
+    p = todos[todos.origem == "emenda_federal"][["ano", "mun", "cnpj", "empresa", "pago"]]
     p.to_csv("site_dados/mg_pix_pares.csv.gz", index=False, sep=";", compression="gzip")
-    out.append(f"\n## Emenda PIX paga pelas prefeituras a empresas\n\nTotal: R$ {p.pago.sum():,.2f} · cidades: {p.mun.nunique()} · empresas: {p.cnpj.nunique()}")
+    out.append(f"\n## Emenda PIX federal paga pelas prefeituras a empresas\n\nTotal: R$ {p.pago.sum():,.2f} · cidades: {p.mun.nunique()} · empresas: {p.cnpj.nunique()}")
     out.append("\n" + p.groupby(["cnpj", "empresa"]).agg(pago=("pago", "sum"), cidades=("mun", "nunique")).sort_values("pago", ascending=False).head(12).to_markdown(floatfmt=",.2f"))
 open("relatorios/mg_prefeituras.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out)[:8000])
