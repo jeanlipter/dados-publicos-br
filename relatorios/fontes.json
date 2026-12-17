@@ -4,7 +4,7 @@
   "final": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip",
   "status": 200,
   "tipo": "application/x-zip-compressed",
-  "tamanho": "47624251"
+  "tamanho": "47778954"
  },
  "arrecadacao_receita_estado": {
   "url": "https://www.gov.br/receitafederal/dados/arrecadacao-estado.csv",
@@ -25,7 +25,7 @@
   "final": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/transferencias/202610_Transferencias.zip",
   "status": 200,
   "tipo": "application/x-zip-compressed",
-  "tamanho": "5339232"
+  "tamanho": "5339195"
  },
  "transferegov_dados_abertos": {
   "url": "https://repositorio.dados.gov.br/seges/detru/",
