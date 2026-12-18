@@ -4,7 +4,7 @@
   "final": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip",
   "status": 200,
   "tipo": "application/x-zip-compressed",
-  "tamanho": "47778954"
+  "tamanho": "47811596"
  },
  "arrecadacao_receita_estado": {
   "url": "https://www.gov.br/receitafederal/dados/arrecadacao-estado.csv",
