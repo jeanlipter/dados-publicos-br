@@ -3,15 +3,12 @@
 import re, requests, time
 from urllib.parse import urljoin
 SITES = {
-    "Governo Transparente Macapa": "https://www.governotransparente.com.br/03769490",
-    "Macapa despesas": "https://macapa.ap.gov.br/portaldatransparencia/despesas-empenhos-liquidacoes-e-pagamentos/",
-    "Macapa emendas": "https://macapa.ap.gov.br/portaldatransparencia/emendas-parlamentares/",
-    "Macapa dados abertos": "https://macapa.ap.gov.br/portaldatransparencia/dados-abertos/",
-    "TCE-TO portal do cidadao": "https://portaldocidadao.tceto.tc.br/",
-    "TCE-MA dashboard cidadao": "https://dashboard-municipal.apps.tcema.tc.br/cidadao",
+    "GT dados abertos Macapa": "https://www.governotransparente.com.br/dadosabertos/03769490?clean=false",
+    "GT emendas Macapa": "https://www.governotransparente.com.br/acessoinfo/03769490/consultaremendas?clean=false",
+    "GT empenhos Macapa": "https://governotransparente.com.br/transparencia/03769490/consulta/consolidada/empenho?clean=false",
 }
 H = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia publica)"}
-CHAVE = re.compile(r"dados|abert|transpar|despes|empenh|pagament|download|api|sicap|sicom|munic", re.I)
+CHAVE = re.compile(r"csv|json|xls|xml|export|baix|dados|abert|transpar|despes|empenh|pagament|download|api|sicap|sicom|munic", re.I)
 out = ["# Links de dados abertos nos portais\n"]
 for nome, url in SITES.items():
     try:
@@ -21,9 +18,9 @@ for nome, url in SITES.items():
             t = re.sub(r"<[^>]+>|\s+", " ", txt).strip()
             if CHAVE.search(href) or CHAVE.search(t):
                 links.add(f"- {t[:60]} → {urljoin(url, href)}")
-        out.append(f"\n## {nome} ({url}) → HTTP {r.status_code}, {len(links)} links\n" + "\n".join(sorted(links)[:40]))
+        out.append(f"\n## {nome} ({url}) → HTTP {r.status_code}, {len(links)} links\n" + "\n".join(sorted(links)[:60]) + "\n\nTrecho: " + re.sub(r"<[^>]+>|\s+", " ", r.text)[:1500])
     except Exception as e:
         out.append(f"\n## {nome}: erro {type(e).__name__}: {str(e)[:150]}")
     time.sleep(2)
-open("relatorios/sondar_portais2.md", "w").write("\n".join(out) + "\n")
+open("relatorios/sondar_portais3.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out)[:9000])
