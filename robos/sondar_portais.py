@@ -3,13 +3,12 @@
 import re, requests, time
 from urllib.parse import urljoin
 SITES = {
-    "TCE-AP": "https://www.tce.ap.gov.br/",
-    "Macapa": "https://macapa.ap.gov.br/",
-    "Macapa transparencia": "https://transparencia.macapa.ap.gov.br/",
-    "TCE-TO": "https://www.tceto.tc.br/",
-    "TCM-GO": "https://www.tcmgo.tc.br/",
-    "TCE-MA": "https://www.tcema.tc.br/",
-    "SC dados": "https://dados.sc.gov.br/dataset",
+    "Governo Transparente Macapa": "https://www.governotransparente.com.br/03769490",
+    "Macapa despesas": "https://macapa.ap.gov.br/portaldatransparencia/despesas-empenhos-liquidacoes-e-pagamentos/",
+    "Macapa emendas": "https://macapa.ap.gov.br/portaldatransparencia/emendas-parlamentares/",
+    "Macapa dados abertos": "https://macapa.ap.gov.br/portaldatransparencia/dados-abertos/",
+    "TCE-TO portal do cidadao": "https://portaldocidadao.tceto.tc.br/",
+    "TCE-MA dashboard cidadao": "https://dashboard-municipal.apps.tcema.tc.br/cidadao",
 }
 H = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia publica)"}
 CHAVE = re.compile(r"dados|abert|transpar|despes|empenh|pagament|download|api|sicap|sicom|munic", re.I)
@@ -26,5 +25,5 @@ for nome, url in SITES.items():
     except Exception as e:
         out.append(f"\n## {nome}: erro {type(e).__name__}: {str(e)[:150]}")
     time.sleep(2)
-open("relatorios/sondar_portais.md", "w").write("\n".join(out) + "\n")
+open("relatorios/sondar_portais2.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out)[:9000])
