@@ -26,7 +26,7 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 Emendas PIX com dinheiro efetivamente mandado pela União: 50,641 · R$ 32,164,048,556.58
 (Relatórios no sistema antigo, sem valor, mas preenchidos: 3,335 planos — ficam fora da pergunta 3)
 
-## P3 — emenda PIX paga pela União, com prazo vencido e R$ 0 declarado executado: 14,456 casos · R$ 8,490,251,639.37
+## P3 — emenda PIX paga pela União, com prazo vencido e R$ 0 declarado executado: 14,457 casos · R$ 8,493,221,639.37
 
 | uf_beneficiario_plano_acao   |    count |            sum |
 |:-----------------------------|---------:|---------------:|
