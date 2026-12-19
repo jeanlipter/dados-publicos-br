@@ -1,6 +1,6 @@
 # Parte 1.8 — contratos publicados no PNCP
 
-Dias baixados: 2,089 de 1,449 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
+Dias baixados: 2,089 de 1,449 (desde 01/01/2023) · faltam 0 · nesta rodada: 0 dias · falhas: 7
 Conferência — contratos que a API diz ter = contratos baixados: confere em 2,089 dias; não confere em 0
 
 Contratos guardados: 5,393,904 · valor R$ 46,141,348,615,019.80 · com campo de emenda parlamentar preenchido: 944
@@ -37,7 +37,7 @@ Os 15 maiores (para conferência):
 | 202504 | MA   | Tuntum               | MUNICIPIO DE TUNTUM                                                       | R. MACEDO SOARES                                     | [LICITANET] - Registro de Preço para contratação de empresa  | 1,120,234,527,795.00 |
 | 202511 | ES   | Vitória              | POLICIA PENAL DO ESPIRITO SANTO                                           | COMPANHIA BRASILEIRA DE CARTUCHOS                    | Espingarda calibre 12, tipo repetição (pump-action), cano de | 1,034,440,001,034.44 |
 | 202607 | MA   | Zé Doca              | MUNICIPIO DE ZE DOCA                                                      | P R C DUARTE                                         | Eventuais aquisições de equipamentos e materiais permanentes | 1,000,000,000,000.00 |
-| 202510 | PA   | Belém                | COMANDO DO EXERCITO                                                       | ASSOCIACAO HOSPITAL MODELO DE ANANINDEUA             | A FINALIDADE DESTE CONTRATO É GARANTIR A PRESTAÇÃO DE SERVIÇ |   640,000,000,000.00 |
+| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | DIAGNOSTICO POR IMAGENS LTDA                         | PRESTAÇÃO DE SERVIÇOS DIAGNOSTICO POR IMAGEM                 |   640,000,000,000.00 |
 
 Por mês (sem os suspeitos):
 
@@ -179,10 +179,14 @@ Por mês:
 
 ## Esta rodada
 
-20261219: 61 de 61
-20261218: 8,633 de 8,633
-20261217: 10,094 de 10,094
-20261216: 8,852 de 8,852
-20261215: 8,899 de 8,899
-20261214: 7,452 de 7,452
-20261213: 83 de 83
+
+
+## Falhas
+
+2026-12-19: PNCP não respondeu: 20261219 página 1
+2026-12-18: PNCP não respondeu: 20261218 página 1
+2026-12-17: PNCP não respondeu: 20261217 página 1
+2026-12-16: PNCP não respondeu: 20261216 página 1
+2026-12-15: PNCP não respondeu: 20261215 página 1
+2026-12-14: PNCP não respondeu: 20261214 página 1
+2026-12-13: PNCP não respondeu: 20261213 página 1
