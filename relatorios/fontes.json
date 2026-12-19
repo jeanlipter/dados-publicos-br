@@ -29,10 +29,7 @@
  },
  "transferegov_dados_abertos": {
   "url": "https://repositorio.dados.gov.br/seges/detru/",
-  "final": "https://repositorio.dados.gov.br/seges/detru/",
-  "status": 404,
-  "tipo": "text/html; charset=UTF-8",
-  "tamanho": "153"
+  "erro": "HTTPSConnectionPool(host='repositorio.dados.gov.br', port=443): Max retries exceeded with url: /seges/detru/ (Caused by NewConnectionError(\"HTTPSConnection(host='repositorio.dados.gov.br', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
  },
  "ibge_municipios": {
   "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
