@@ -5,7 +5,7 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | UF | Pares cidade×empresa | Pago a empresas com emenda PIX | Com contrato no PNCP | % do dinheiro |
 |---|---|---|---|---|
 | AM | 772 | R$ 424,872,485.13 | R$ 143,462,558.33 | 34% |
-| CE | 2,148 | R$ 713,910,645.07 | R$ 312,735,786.32 | 44% |
+| CE | 2,148 | R$ 713,980,064.30 | R$ 312,805,184.05 | 44% |
 | MG | 5,862 | R$ 752,301,660.86 | R$ 241,177,039.03 | 32% |
 | PB | 4,655 | R$ 522,913,704.47 | R$ 218,682,162.30 | 42% |
 | PE | 2,290 | R$ 378,476,275.47 | R$ 83,288,362.85 | 22% |
