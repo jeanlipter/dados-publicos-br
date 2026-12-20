@@ -2,7 +2,7 @@
 
 Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explicações legítimas possíveis para todos.
 
-## P1 — empresa com punição recebendo dinheiro de emenda: 1,034 casos · R$ 22,542,151.85
+## P1 — empresa com punição recebendo dinheiro de emenda: 1,028 casos · R$ 22,460,173.88
 
 - A empresa T4 ENGENHARIA E SERVICOS LTDA recebeu R$ 1,150,690.10 de dinheiro de emenda da prefeitura de PIRPIRITUBA/PB em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Suspensão, desde 02/12/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa ALFA EXCELENCIA DIAGNOSTICA LTDA recebeu R$ 938,787.40 de dinheiro de emenda da prefeitura de SUZANO/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 18/07/2024). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
