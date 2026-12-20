@@ -1,23 +1,23 @@
 # Parte 1.8 — contratos publicados no PNCP
 
-Dias baixados: 2,089 de 1,450 (desde 01/01/2023) · faltam 1 · nesta rodada: 0 dias · falhas: 7
-Conferência — contratos que a API diz ter = contratos baixados: confere em 2,089 dias; não confere em 0
+Dias baixados: 2,090 de 1,450 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
+Conferência — contratos que a API diz ter = contratos baixados: confere em 2,090 dias; não confere em 0
 
-Contratos guardados: 5,393,904 · valor R$ 46,141,348,615,019.80 · com campo de emenda parlamentar preenchido: 944
+Contratos guardados: 5,394,345 · valor R$ 46,141,519,209,882.84 · com campo de emenda parlamentar preenchido: 944
 
 Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):
 
 | esfera   |         size |                   sum |
 |:---------|-------------:|----------------------:|
-| D        |     4,503.00 |  4,048,167,393,740.47 |
-| E        |   782,750.00 |  2,852,986,100,884.44 |
-| F        |   703,086.00 | 15,037,886,636,027.89 |
-| M        | 3,796,348.00 | 21,358,630,583,263.23 |
-| N        |   107,217.00 |  2,843,677,901,103.75 |
+| D        |     4,504.00 |  4,048,198,792,641.99 |
+| E        |   782,861.00 |  2,853,113,225,584.48 |
+| F        |   703,165.00 | 15,037,895,530,846.28 |
+| M        | 3,796,597.00 | 21,358,633,759,509.08 |
+| N        |   107,218.00 |  2,843,677,901,301.03 |
 
 Cidades com pelo menos um contrato no PNCP: 4,749 de 5.570 · órgãos municipais diferentes: 11,857
 
-Valores suspeitos de erro de digitação: 177 contratos somando R$ 42,285,350,688,627.35. Sem eles, o total fica R$ 3,855,997,926,392.43.
+Valores suspeitos de erro de digitação: 177 contratos somando R$ 42,285,350,688,627.35. Sem eles, o total fica R$ 3,856,168,521,255.50.
 
 Os 15 maiores (para conferência):
 
@@ -37,7 +37,7 @@ Os 15 maiores (para conferência):
 | 202504 | MA   | Tuntum               | MUNICIPIO DE TUNTUM                                                       | R. MACEDO SOARES                                     | [LICITANET] - Registro de Preço para contratação de empresa  | 1,120,234,527,795.00 |
 | 202511 | ES   | Vitória              | POLICIA PENAL DO ESPIRITO SANTO                                           | COMPANHIA BRASILEIRA DE CARTUCHOS                    | Espingarda calibre 12, tipo repetição (pump-action), cano de | 1,034,440,001,034.44 |
 | 202607 | MA   | Zé Doca              | MUNICIPIO DE ZE DOCA                                                      | P R C DUARTE                                         | Eventuais aquisições de equipamentos e materiais permanentes | 1,000,000,000,000.00 |
-| 202510 | PA   | Belém                | COMANDO DO EXERCITO                                                       | ASSOCIACAO HOSPITAL MODELO DE ANANINDEUA             | A FINALIDADE DESTE CONTRATO É GARANTIR A PRESTAÇÃO DE SERVIÇ |   640,000,000,000.00 |
+| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | DIAGNOSTICO POR IMAGENS LTDA                         | PRESTAÇÃO DE SERVIÇOS DIAGNOSTICO POR IMAGEM                 |   640,000,000,000.00 |
 
 Por mês (sem os suspeitos):
 
@@ -106,7 +106,7 @@ Por mês (sem os suspeitos):
 | 202609 | 175,417.00 |  70,433,833,196.97 |
 | 202610 | 174,766.00 |  58,541,528,728.21 |
 | 202611 | 167,495.00 |  49,031,195,455.43 |
-| 202612 | 124,545.00 |  47,463,283,608.29 |
+| 202612 | 124,986.00 |  47,633,878,471.36 |
 
 Por mês:
 
@@ -175,18 +175,14 @@ Por mês:
 | 202609 | 175,421.00 |  1,205,702,043,274.97 |
 | 202610 | 174,771.00 |    321,312,014,718.62 |
 | 202611 | 167,500.00 |  1,620,634,982,780.43 |
-| 202612 | 124,552.00 |     68,682,832,418.29 |
+| 202612 | 124,993.00 |     68,853,427,281.36 |
 
 ## Esta rodada
 
-
-
-## Falhas
-
-2026-12-20: PNCP não respondeu: 20261220 página 1
-2026-12-19: PNCP não respondeu: 20261219 página 1
-2026-12-18: PNCP não respondeu: 20261218 página 1
-2026-12-17: PNCP não respondeu: 20261217 página 1
-2026-12-16: PNCP não respondeu: 20261216 página 1
-2026-12-15: PNCP não respondeu: 20261215 página 1
-2026-12-14: PNCP não respondeu: 20261214 página 1
+20261220: 233 de 233
+20261219: 270 de 270
+20261218: 8,633 de 8,633
+20261217: 10,093 de 10,093
+20261216: 8,852 de 8,852
+20261215: 8,899 de 8,899
+20261214: 7,452 de 7,452

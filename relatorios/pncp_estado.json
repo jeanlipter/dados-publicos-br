@@ -3229,16 +3229,20 @@
 "baixados": 8852
 },
 "20261217": {
-"registros_api": 10094,
-"baixados": 10094
+"registros_api": 10093,
+"baixados": 10093
 },
 "20261218": {
 "registros_api": 8633,
 "baixados": 8633
 },
 "20261219": {
-"registros_api": 61,
-"baixados": 61
+"registros_api": 270,
+"baixados": 270
+},
+"20261220": {
+"registros_api": 233,
+"baixados": 233
 }
 }
 }
