@@ -11,14 +11,15 @@ def num(s):
     if "," in s: s = s.replace(".", "").replace(",", ".")
     try: return float(s)
     except ValueError: return 0.0
-def pega(base, ano, mes, emp):
+def pega(base, ano, mes, emp, mes_fim=None):
+    mes_fim = mes_fim or mes
     u = (f"{base}/VersaoJson/Despesas/?ConectarExercicio={ano}&Listagem=DespesasGerais&DiaInicioPeriodo=01&MesInicialPeriodo={mes:02d}"
-         f"&DiaFinalPeriodo=31&MesFinalPeriodo={mes:02d}&Ano={ano}&Empresa={emp}&MostrarFornecedor=True&MostraDadosConsolidado=True"
+         f"&DiaFinalPeriodo=31&MesFinalPeriodo={mes_fim:02d}&Ano={ano}&Empresa={emp}&MostrarFornecedor=True&MostraDadosConsolidado=True"
          f"&UFParaFiltroCOVID=&MostrarCNPJFornecedor=True&ApenasIDEmpenho=False")
     for t in (0, 10, 30):
         time.sleep(t)
         try:
-            r = requests.get(u, headers=H, timeout=180)
+            r = requests.get(u, headers=H, timeout=900)
             if r.ok and r.text.strip()[:1] == "[": return r.json()
         except Exception: pass
     return None
@@ -34,16 +35,16 @@ for cid, slug in CIDADES.items():
         out.append(f"\n{cid}: portal não respondeu aos dados abertos"); print(out[-1], flush=True); continue
     linhas = []
     for ano in (2023, 2024, 2025, 2026):
-        for mes in range(1, 13):
-            j = pega(base, ano, mes, emp)
-            if not j: continue
+        j = pega(base, ano, 1, emp, 12)  # o ano inteiro numa consulta: valores do periodo, sem repetir empenho mes a mes
+        if j:
             for x in j:
                 chaves.update(x.keys())
                 linhas.append({"ano": ano, "fonte": str(x.get("FONTE_STN", "")), "fonte_desc": x.get("FONCODIGODESC", ""),
-                               "doc": dig(x.get("CNPJFORNECEDOR") or x.get("CNPJ") or x.get("CPFCNPJ") or x.get("CGCCPF") or ""),
+                               "doc": dig(x.get("CPFFORMATADO") or x.get("CNPJFORNECEDOR") or x.get("CNPJ") or ""), "emp": f'{x.get("EMPRESA")}-{x.get("CODIGO")}-{x.get("TPEM")}',
                                "nome": x.get("NOMEFOR", ""), "pago": num(x.get("PAGO") or x.get("VALORPAGO") or 0),
                                "empenhado": num(x.get("EMPENHADO") or x.get("VALOREMPENHADO") or 0)})
     d = pd.DataFrame(linhas)
+    if not d.empty: d = d.drop_duplicates(["ano", "emp", "fonte"])
     if d.empty:
         out.append(f"\n{cid}: sem registros"); continue
     fontes.append(d.groupby(["ano", "fonte", "fonte_desc"]).agg(pago=("pago", "sum"), empenhado=("empenhado", "sum")).reset_index().assign(mun=cid))
