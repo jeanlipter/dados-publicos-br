@@ -33,8 +33,11 @@ def ler(Z, nome):
 def num(s): return pd.to_numeric(s.astype(str).str.replace(",", ".", regex=False), errors="coerce").fillna(0)
 EMENDA = r"TRANSF\w* ESPECIA|EMENDA|^ ?706|\b1706\b|\b2706\b"
 pares, fontes, out = [], [], ["# Minas Gerais — pagamentos das prefeituras (SICOM / TCE-MG)\n"]
-for pacote in sorted(glob.glob(f"{D}/**/*empenho*.zip", recursive=True)):
-    ano = int(re.search(r"(20\d\d)", os.path.basename(pacote)).group(1))
+POR_ANO = {}
+for pacote in glob.glob(f"{D}/**/*empenho*.zip", recursive=True):  # um arquivo por ano (o maior), ignora copias
+    a = int(re.search(r"(20\d\d)", os.path.basename(pacote)).group(1))
+    if a not in POR_ANO or os.path.getsize(pacote) > os.path.getsize(POR_ANO[a]): POR_ANO[a] = pacote
+for ano, pacote in sorted(POR_ANO.items()):
     if ano < 2023: continue
     try:
         Z = zipfile.ZipFile(pacote); n_cid = 0
