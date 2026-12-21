@@ -5,6 +5,7 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | UF | Pares cidade×empresa | Pago a empresas com emenda PIX | Com contrato no PNCP | % do dinheiro |
 |---|---|---|---|---|
 | AM | 772 | R$ 424,872,485.13 | R$ 143,462,558.33 | 34% |
+| AP | 74 | R$ 150,521,857.74 | R$ 5,514,204.96 | 4% |
 | CE | 2,148 | R$ 713,980,064.30 | R$ 312,805,184.05 | 44% |
 | MG | 17,401 | R$ 1,991,643,138.94 | R$ 690,023,618.62 | 35% |
 | PB | 4,655 | R$ 522,913,704.47 | R$ 218,682,162.30 | 42% |
@@ -24,6 +25,19 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | ALVARAES | INPAS - INSTITUTO DOS PROFISSIONAIS DA A | R$ 6,422,575.00 | — sem contrato no PNCP |
 | ALVARAES | RENATO LEITE DA SILVA LTDA | R$ 5,647,218.31 | — sem contrato no PNCP |
 | JURUA | BARRETO ICF CONSTRUCOES LTDA | R$ 4,858,691.60 | — sem contrato no PNCP |
+
+### AP — maiores pagamentos
+
+| Cidade | Empresa | Pago com emenda | Contrato no PNCP |
+|---|---|---|---|
+| MACAPA | SANTA RITA ENGENHARIA LTDA | R$ 28,339,019.77 | — sem contrato no PNCP |
+| MACAPA | ALIANÇA CONST. COMER. E PREST. DE SERVIÇ | R$ 19,713,967.67 | — sem contrato no PNCP |
+| MACAPA | CONSORCIO CIDADE DE MACAPA | R$ 16,446,495.02 | — sem contrato no PNCP |
+| MACAPA | ALIANÇA CONST. COMER. E PREST. DE SERVIÇ | R$ 14,889,718.16 | — sem contrato no PNCP |
+| MACAPA | SANTA RITA ENGENHARIA LTDA | R$ 11,624,800.46 | — sem contrato no PNCP |
+| MACAPA | BAUHAUS, FORTE, GEPLAN | R$ 5,421,900.31 | — sem contrato no PNCP |
+| MACAPA | GAMA ENGENHARIA LTDA | R$ 5,264,204.96 | CONSTRUÇÃO DE UNIDADE ESPECIALIZADA EM SAÚDE, POLICLINICA - NOVO PAC (R$ 15,000,000) |
+| MACAPA | ALIANÇA CONST. COMER. E PREST. DE SERVIÇ | R$ 5,094,715.04 | — sem contrato no PNCP |
 
 ### CE — maiores pagamentos
 
