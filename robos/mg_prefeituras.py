@@ -8,6 +8,8 @@ import os, io, re, glob, zipfile, subprocess, sys, unicodedata, requests
 import pandas as pd
 PASTA = "https://drive.google.com/drive/folders/1MPr-GzhEA0iERXq0TEgTq53DrG_6ZP10"
 D = os.path.expanduser("~/mg_sicom"); os.makedirs(D, exist_ok=True)
+for velho in glob.glob(f"{D}/**/*empenho*.zip", recursive=True):
+    if os.path.getsize(velho) < 300e6: os.remove(velho)  # download incompleto de rodada anterior
 subprocess.run([sys.executable, "-m", "gdown", "--folder", PASTA, "-O", D], check=False)
 def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper().replace("-", " ").replace("'", " ")).strip()
 try:
@@ -18,7 +20,13 @@ except Exception:
 def ler(Z, nome):
     for enc in ("utf-8-sig", "latin-1"):
         try:
-            return pd.read_csv(io.BytesIO(Z.read(nome)), sep=";", dtype=str, encoding=enc, on_bad_lines="skip")
+            b = Z.read(nome)
+            try:
+                return pd.read_csv(io.BytesIO(b), sep=";", dtype=str, encoding=enc, on_bad_lines="skip")
+            except pd.errors.ParserError:
+                d = pd.read_csv(io.BytesIO(b), sep=";", dtype=str, encoding=enc, on_bad_lines="skip", quoting=3)
+                d.columns = [c.strip('"') for c in d.columns]
+                return d.apply(lambda col: col.str.strip('"'))
         except UnicodeDecodeError:
             continue
     return pd.DataFrame()
@@ -28,7 +36,10 @@ pares, fontes, out = [], [], ["# Minas Gerais — pagamentos das prefeituras (SI
 for pacote in sorted(glob.glob(f"{D}/**/*empenho*.zip", recursive=True)):
     ano = int(re.search(r"(20\d\d)", os.path.basename(pacote)).group(1))
     if ano < 2023: continue
-    Z = zipfile.ZipFile(pacote); n_cid = 0
+    try:
+        Z = zipfile.ZipFile(pacote); n_cid = 0
+    except zipfile.BadZipFile:
+        out.append(f"\n{ano}: ARQUIVO INCOMPLETO no Drive ({os.path.getsize(pacote)/1e6:.0f} MB) — subir de novo"); continue
     for interno in Z.namelist():
         if not interno.endswith(".zip"): continue
         try:
