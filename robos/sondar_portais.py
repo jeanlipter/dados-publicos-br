@@ -3,8 +3,10 @@
 import re, requests, time
 from urllib.parse import urljoin
 SITES = {
-    "GT export movimentos empenho": "https://www.governotransparente.com.br/transparencia/03769490/dadosabertos/consultarmovimentosdoempenho?datainfo=MTIwMjYxMjE4MTQxN1BQUA==&clean=false",
-    "GT export pagamentos": "https://www.governotransparente.com.br/transparencia/03769490/dadosabertos/consultarpagdesporc?datainfo=MTIwMjYxMjE4MTQxN1BQUA==&clean=false",
+    "Santana SIAFIC": "http://contabil.siaficsantana.net/transparencia",
+    "Amapa(cidade) SIAFIC": "http://contabil.siaficamapa.net/transparencia",
+    "Oiapoque portaldatransparencia": "http://ap.portaldatransparencia.com.br/prefeitura/oiapoque/",
+    "Laranjal transparencia.net": "https://www.transparencia.net.br/portal/1582/credores/cronologia",
 }
 H = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia publica)"}
 CHAVE = re.compile(r"csv|json|xls|xml|export|baix|dados|abert|transpar|despes|empenh|pagament|download|api|sicap|sicom|munic", re.I)
@@ -22,5 +24,5 @@ for nome, url in SITES.items():
     except Exception as e:
         out.append(f"\n## {nome}: erro {type(e).__name__}: {str(e)[:150]}")
     time.sleep(2)
-open("relatorios/sondar_portais4.md", "w").write("\n".join(out) + "\n")
+open("relatorios/sondar_portais5.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out)[:9000])
