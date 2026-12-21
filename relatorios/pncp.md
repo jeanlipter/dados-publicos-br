@@ -1,23 +1,23 @@
 # Parte 1.8 — contratos publicados no PNCP
 
 Dias baixados: 2,091 de 1,451 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
-Conferência — contratos que a API diz ter = contratos baixados: confere em 2,091 dias; não confere em 0
+Conferência — contratos que a API diz ter = contratos baixados: confere em 2,089 dias; não confere em 2
 
-Contratos guardados: 5,394,355 · valor R$ 46,141,522,297,247.38 · com campo de emenda parlamentar preenchido: 945
+Contratos guardados: 5,398,830 · valor R$ 46,143,547,128,344.27 · com campo de emenda parlamentar preenchido: 955
 
 Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):
 
 | esfera   |         size |                   sum |
 |:---------|-------------:|----------------------:|
 | D        |     4,504.00 |  4,048,198,792,641.99 |
-| E        |   782,862.00 |  2,853,113,227,672.78 |
-| F        |   703,169.00 | 15,037,895,568,546.28 |
-| M        | 3,796,602.00 | 21,358,636,807,085.31 |
-| N        |   107,218.00 |  2,843,677,901,301.03 |
+| E        |   783,551.00 |  2,853,687,012,891.61 |
+| F        |   703,943.00 | 15,038,066,928,492.47 |
+| M        | 3,799,498.00 | 21,359,696,623,349.81 |
+| N        |   107,334.00 |  2,843,897,770,968.38 |
 
-Cidades com pelo menos um contrato no PNCP: 4,749 de 5.570 · órgãos municipais diferentes: 11,857
+Cidades com pelo menos um contrato no PNCP: 4,749 de 5.570 · órgãos municipais diferentes: 11,859
 
-Valores suspeitos de erro de digitação: 177 contratos somando R$ 42,285,350,688,627.35. Sem eles, o total fica R$ 3,856,171,608,620.03.
+Valores suspeitos de erro de digitação: 177 contratos somando R$ 42,285,350,688,627.35. Sem eles, o total fica R$ 3,858,196,439,716.92.
 
 Os 15 maiores (para conferência):
 
@@ -106,7 +106,7 @@ Por mês (sem os suspeitos):
 | 202609 | 175,417.00 |  70,433,833,196.97 |
 | 202610 | 174,766.00 |  58,541,528,728.21 |
 | 202611 | 167,495.00 |  49,031,195,455.43 |
-| 202612 | 124,996.00 |  47,636,965,835.89 |
+| 202612 | 129,471.00 |  49,661,796,932.77 |
 
 Por mês:
 
@@ -175,14 +175,14 @@ Por mês:
 | 202609 | 175,421.00 |  1,205,702,043,274.97 |
 | 202610 | 174,771.00 |    321,312,014,718.62 |
 | 202611 | 167,500.00 |  1,620,634,982,780.43 |
-| 202612 | 125,003.00 |     68,856,514,645.89 |
+| 202612 | 129,478.00 |     70,881,345,742.77 |
 
 ## Esta rodada
 
-20261221: 5 de 5
+20261221: 4,500 de 4,491
 20261220: 238 de 238
 20261219: 270 de 270
-20261218: 8,633 de 8,633
-20261217: 10,093 de 10,093
-20261216: 8,852 de 8,852
-20261215: 8,899 de 8,899
+20261218: 8,627 de 8,627
+20261217: 10,082 de 10,083
+20261216: 8,850 de 8,850
+20261215: 8,898 de 8,898
