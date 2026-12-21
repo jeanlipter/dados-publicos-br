@@ -6,9 +6,9 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 |---|---|---|---|---|
 | AM | 772 | R$ 424,872,485.13 | R$ 143,462,558.33 | 34% |
 | CE | 2,148 | R$ 713,980,064.30 | R$ 312,805,184.05 | 44% |
-| MG | 5,862 | R$ 752,301,660.86 | R$ 241,177,039.03 | 32% |
+| MG | 17,401 | R$ 1,991,643,138.94 | R$ 690,023,618.62 | 35% |
 | PB | 4,655 | R$ 522,913,704.47 | R$ 218,682,162.30 | 42% |
-| PE | 2,290 | R$ 378,476,275.47 | R$ 83,288,362.85 | 22% |
+| PE | 2,290 | R$ 378,476,275.47 | R$ 103,526,138.65 | 27% |
 | PR | 12,833 | R$ 854,931,562.50 | R$ 379,127,146.93 | 44% |
 | SP | 35,090 | R$ 1,874,179,627.56 | R$ 437,628,131.24 | 23% |
 
@@ -42,14 +42,14 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 
 | Cidade | Empresa | Pago com emenda | Contrato no PNCP |
 |---|---|---|---|
+| SETE LAGOAS | IRMANDADE DE NOSSA SENHORA DAS GRACAS | R$ 13,664,719.78 | — sem contrato no PNCP |
 | IBIRITE | INSTITUIÇÃO DE COOPERAÇÃO INTERMUNICIPAL | R$ 7,500,000.00 | Contratação de instituição/empresa para execução indireta de serviço de apoio técnico, operacional e de serviços gerais, (R$ 5,459,935) |
+| DIVINOPOLIS | ECR EMPRESA DE CONSTRUCAO E CONSERVACAO  | R$ 6,073,515.25 | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DE OBRAS DE PAVIMENTAÇÃO E DRENAGEM PLUVIAL EM DIVERSAS VIAS DO MUN (R$ 8,467,145) |
+| POCOS DE CALDAS | IRMANDADE DO HOSPITAL DA SANTA CASA DE P | R$ 5,950,000.00 | — sem contrato no PNCP |
 | IBIRITE | INSTITUTO DE GESTAO INTEGRADA - IGI | R$ 5,146,826.78 | — sem contrato no PNCP |
 | SACRAMENTO | SANTO PIO SERVICOS LTDA. | R$ 4,905,647.69 | Contratação de empresa especializada para a execução de obras de drenagem pluvial profunda na Rua Padre Victor Coelho, B (R$ 833,840) |
-| VARGINHA | HOSP.REGIONAL DO SUL DE MINAS | R$ 3,402,470.00 | — sem contrato no PNCP |
-| VICOSA | CONSORCIO INTERMUNICIPAL MULTISSETORIAL  | R$ 3,112,044.48 | Contratação junto ao Consórcio Municipal do Vale do Piranga - CIMVALPI em razão da necessidade da utilização do serviço  (R$ 4,145,023) |
-| ENTRE FOLHAS | M & P PAVIMENTACAO LTDA | R$ 3,091,101.94 | — sem contrato no PNCP |
-| ITUIUTABA | EMMAG EMPRESA MUNICIPAL DE MECANIZACAO A | R$ 3,049,744.41 | — sem contrato no PNCP |
-| PECANHA | L.M. EMPREENDIMENTOS E CONSULTORIA LTDA | R$ 2,926,420.74 | Contratação de empresa especializada para execução de recapeamento asfáltico em Concreto Betuminoso Usinado a Quente (CB (R$ 993,999) |
+| IBIRITE | BENEFICENCIA SOCIAL BOM SAMARITANO | R$ 4,515,648.20 | Contratação de entidade de direito privado sem fins lucrativos, qualificada como Organização Social na área de atuação d (R$ 28,887,159) |
+| CAMPO BELO | SANTA CASA DE MISERICORDIA SAO VICENTE D | R$ 4,188,661.45 | — sem contrato no PNCP |
 
 ### PB — maiores pagamentos
 
@@ -70,12 +70,13 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 |---|---|---|---|
 | BREJINHO | CSR - CONSTRUCOES E SERVICOS RODOVIARIOS | R$ 8,571,479.36 | — sem contrato no PNCP |
 | BARREIROS | ASSOCIAÇÃO BENEFICENTE JOÃO PAULO II | R$ 8,001,978.43 | — sem contrato no PNCP |
-| AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA DO RECIFE | CONSTRUTORA FJ LTDA | R$ 7,640,007.55 | — sem contrato no PNCP |
+| RECIFE | CONSTRUTORA FJ LTDA | R$ 7,640,007.55 | CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA COMPLEMENTAÇÃO DA INFRAESTRUTURA
+URBANÍSTICA E PAISAGÍSTICA DO PARQUE DA TAMA (R$ 18,800,970) |
 | CAPOEIRAS | WORK MED SERVICOS MEDICO HOSPITALAR LTDA | R$ 6,166,658.74 | — sem contrato no PNCP |
 | GOIANA | INCA ESTRUTURAS METALICAS CONSTRUCAO E U | R$ 6,085,760.00 | — sem contrato no PNCP |
 | INAJA | FUNDACAO VIDA | R$ 5,819,977.65 | — sem contrato no PNCP |
 | CASINHAS | CONSTRUTORA ANCAR LTDA | R$ 4,420,358.12 | Contratação de empresa do ramo de engenharia especializada para prestação dos serviços de pavimentação asfáltica da estr (R$ 3,328,167) |
-| UNA | CPM CONSTRUTORA LTDA EPP | R$ 4,000,000.00 | — sem contrato no PNCP |
+| SAO BENTO DO UNA | CPM CONSTRUTORA LTDA EPP | R$ 4,000,000.00 | — sem contrato no PNCP |
 
 ### PR — maiores pagamentos
 
