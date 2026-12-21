@@ -51,8 +51,8 @@ Cidades que mais receberam emenda:
 | SP|ITAPEVI            | ITAPEVI            | SP   |   234,701,813.75 |     93,304,641.06 | 12,000,000.00 |           0.13 |      2.00 |
 | RJ|NOVA FRIBURGO      | NOVA FRIBURGO      | RJ   |   300,518,722.61 |    129,291,813.32 | 11,937,274.00 |           0.09 |      4.00 |
 | RJ|CABO FRIO          | CABO FRIO          | RJ   |   752,699,736.64 |    238,327,443.28 | 10,001,400.00 |           0.04 |      3.00 |
-| RJ|DUQUE DE CAXIAS    | DUQUE DE CAXIAS    | RJ   | 1,095,389,637.04 |    732,783,135.62 | 10,000,000.00 |           0.01 |      1.00 |
 | SP|CAJAMAR            | CAJAMAR            | SP   |   155,180,729.97 |     64,581,477.64 | 10,000,000.00 |           0.15 |      1.00 |
+| RJ|DUQUE DE CAXIAS    | DUQUE DE CAXIAS    | RJ   | 1,095,389,637.04 |    732,783,135.62 | 10,000,000.00 |           0.01 |      1.00 |
 | CE|CAUCAIA            | CAUCAIA            | CE   |   892,216,917.56 |    266,344,352.69 |  9,213,976.00 |           0.03 |      1.00 |
 | SP|CARAPICUIBA        | CARAPICUIBA        | SP   |   252,653,399.19 |     97,856,759.16 |  8,316,000.00 |           0.08 |      1.00 |
 | RJ|RIO DE JANEIRO     | RIO DE JANEIRO     | RJ   | 7,962,612,397.90 |  6,140,481,472.79 |  8,299,792.00 |           0.00 |      5.00 |
