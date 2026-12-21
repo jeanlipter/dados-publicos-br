@@ -1,15 +1,15 @@
 # Amapá — prefeituras no portal Fiorilli (dados abertos JSON)
 
 
-SANTANA (entidade 2): 276,633 registros; pago total R$ 6,706,759,056.70; emenda PIX (1.706) pago R$ 26,897,808.99, empenhado R$ 52,286,626.56
+SANTANA (entidade 2): 63,160 registros; pago total R$ 1,575,450,707.91; emenda PIX (1.706) pago R$ 12,087,854.87, empenhado R$ 22,066,783.45
 
 AMAPA: portal não respondeu aos dados abertos
 
-CUTIAS (entidade 2): 37,815 registros; pago total R$ 310,289,336.39; emenda PIX (1.706) pago R$ 30,117,797.44, empenhado R$ 40,244,865.12
+CUTIAS (entidade 2): 10,600 registros; pago total R$ 85,715,515.96; emenda PIX (1.706) pago R$ 11,965,629.94, empenhado R$ 17,600,830.92
 
-MAZAGAO (entidade 2): 347,721 registros; pago total R$ 2,314,069,519.23; emenda PIX (1.706) pago R$ 47,948,885.14, empenhado R$ 54,176,028.80
+MAZAGAO (entidade 2): 97,110 registros; pago total R$ 630,288,746.46; emenda PIX (1.706) pago R$ 18,257,880.83, empenhado R$ 20,390,824.39
 
-PRACUUBA (entidade 2): 71,514 registros; pago total R$ 463,549,268.65; emenda PIX (1.706) pago R$ 15,636,228.10, empenhado R$ 19,594,380.40
+PRACUUBA (entidade 2): 18,869 registros; pago total R$ 121,343,639.19; emenda PIX (1.706) pago R$ 4,895,894.06, empenhado R$ 6,355,509.97
 
 SERRA DO NAVIO: portal não respondeu aos dados abertos
 
@@ -17,5 +17,18 @@ Campos vistos: ALTDO, ANULADO, CATEC, CATEGORIA, CFPRO, CODIF, CODIGO, CODLO, CP
 
 ## Emenda PIX paga a empresas
 
-| mun   | ano   | pago   |
-|-------|-------|--------|
+| mun      |   ano |          pago |
+|:---------|------:|--------------:|
+| CUTIAS   |  2025 |  2,462,941.17 |
+| CUTIAS   |  2026 |  9,474,959.87 |
+| MAZAGAO  |  2023 |  2,523,113.14 |
+| MAZAGAO  |  2025 |    310,450.00 |
+| MAZAGAO  |  2026 | 15,331,676.63 |
+| PRACUUBA |  2023 |  2,062,709.64 |
+| PRACUUBA |  2024 |    485,363.87 |
+| PRACUUBA |  2025 |  1,569,445.97 |
+| PRACUUBA |  2026 |    759,189.95 |
+| SANTANA  |  2023 |  2,960,242.17 |
+| SANTANA  |  2024 |  5,645,585.55 |
+| SANTANA  |  2025 |    603,151.04 |
+| SANTANA  |  2026 |    218,876.11 |
