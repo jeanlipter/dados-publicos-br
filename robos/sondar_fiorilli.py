@@ -7,7 +7,7 @@ for cid, b in BASES.items():
     r = requests.get(b + "/", headers=H, timeout=40)
     ents = re.findall(r'<option[^>]*value="([^"]+)"[^>]*>([^<]+)</option>', r.text)
     out.append(f"\n## {cid}\nEntidades no seletor: {ents[:15]}")
-    for emp in sorted({e[0] for e in ents if e[0].isdigit()})[:6]:
+    for emp in ["1", "2", "3", "4"]:
         for lst, extra in [("EmendasImpositivasArt166A", ""), ("DespesasGerais", "&DiaInicioPeriodo=01&MesInicialPeriodo=01&DiaFinalPeriodo=31&MesFinalPeriodo=01&Ano=2025&MostrarFornecedor=True&UFParaFiltroCOVID=&MostrarCNPJFornecedor=True&ApenasIDEmpenho=False")]:
             pasta = "Transferencias" if "Emendas" in lst else "Despesas"
             u = f"{b}/VersaoJson/{pasta}/?ConectarExercicio=2025&Listagem={lst}&Empresa={emp}&MostraDadosConsolidado=False{extra}"
