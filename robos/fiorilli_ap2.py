@@ -11,10 +11,12 @@ def num(s):
     if "," in s: s = s.replace(".", "").replace(",", ".")
     try: return float(s)
     except ValueError: return 0.0
+CONS = "True"
 def pega(base, ano, mes, emp, mes_fim=None):
+    global CONS
     mes_fim = mes_fim or mes
     u = (f"{base}/VersaoJson/Despesas/?ConectarExercicio={ano}&Listagem=DespesasGerais&DiaInicioPeriodo=01&MesInicialPeriodo={mes:02d}"
-         f"&DiaFinalPeriodo=31&MesFinalPeriodo={mes_fim:02d}&Ano={ano}&Empresa={emp}&MostrarFornecedor=True&MostraDadosConsolidado=True"
+         f"&DiaFinalPeriodo=31&MesFinalPeriodo={mes_fim:02d}&Ano={ano}&Empresa={emp}&MostrarFornecedor=True&MostraDadosConsolidado={CONS}"
          f"&UFParaFiltroCOVID=&MostrarCNPJFornecedor=True&ApenasIDEmpenho=False")
     for t in (0, 10, 30):
         time.sleep(t)
@@ -28,9 +30,12 @@ pares, fontes, chaves = [], [], set()
 for cid, slug in CIDADES.items():
     base = f"http://contabil.siafic{slug}.net/transparencia"
     emp = None
-    for e in ("2", "1", "3", "4"):  # acha o codigo da entidade que responde
-        j = pega(base, 2025, 1, e)
-        if j is not None: emp = e; break
+    for cons in ("True", "False"):
+        CONS = cons
+        for e in ("2", "1", "3", "4"):  # acha o codigo da entidade que responde
+            j = pega(base, 2025, 1, e)
+            if j is not None: emp = e; break
+        if emp: break
     if emp is None:
         out.append(f"\n{cid}: portal não respondeu aos dados abertos"); print(out[-1], flush=True); continue
     linhas = []
