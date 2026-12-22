@@ -18,7 +18,7 @@ for cid, org in ORGAOS.items():
         c = requests.post(f"{B}/{org}/credores/combosdata", data=str(ano), headers=H, timeout=60)
         txt = c.text
         fontes = sorted(set(re.findall(r"\b(1706\.\d{4}|2706\.\d{4}|1706|2706)\b", txt)))
-        out.append(f"- {cid} {ano}: fontes de emenda PIX no portal: {fontes or 'nenhuma'}")
+        out.append(f"- {cid} {ano}: HTTP {c.status_code}; fontes de emenda PIX: {fontes or 'nenhuma'}; trecho: {txt[:300]!r}")
         for fonte in fontes:
             for tipo in (0, 1):
                 pag = 1
