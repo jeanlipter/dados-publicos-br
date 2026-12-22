@@ -36,7 +36,7 @@ for cid, org in ORGAOS.items():
                     amostra = amostra or {k: ("CPF-oculto" if re.fullmatch(r"\d{3}\.?\d{3}\.?\d{3}-?\d{2}", str(v)) else v) for k, v in regs[0].items()}
                     for x in regs:
                         doc = next((dig(v) for k, v in x.items() if re.search(r"cnpj|cpf|documento", k, re.I) and len(dig(v)) in (11, 14)), "")
-                        nome = next((str(v) for k, v in x.items() if re.search(r"credor|nome|fornecedor", k, re.I) and v and not str(v).isdigit()), "")
+                        nome = str(x.get("fornecedor") or "")
                         valor = next((num(v) for k, v in x.items() if re.search(r"valor|pago", k, re.I)), 0.0)
                         sit = next((str(v) for k, v in x.items() if re.search(r"situa|status", k, re.I)), "")
                         linhas.append({"ano": ano, "mun": cid, "fonte": fonte, "cnpj": doc, "empresa": nome, "valor": valor, "situacao": sit})
@@ -45,7 +45,8 @@ out.append(f"\nAmostra de registro: {json.dumps(amostra, ensure_ascii=False)[:90
 d = pd.DataFrame(linhas)
 if not d.empty:
     d = d[~d.situacao.str.contains("Estorn|Reprov", case=False, na=False)]
-    pj = d[d.cnpj.str.len() == 14]
+    EMP = r"LTDA|EIRELI|\bME\b|\bEPP\b|S/?A\b|ASSOCIA|INSTITUTO|FUNDA|CONSTRU|COMERCI|SERVI|ENGENHARIA|CONSORCIO|COOPERATIVA|EMPREEND|DISTRIBUI|MEDICAMENT|\bLTD"
+    pj = d[(d.cnpj.str.len() == 14) | d.empresa.str.upper().str.contains(EMP, regex=True, na=False)]
     p = pj.groupby(["ano", "mun", "cnpj", "empresa"]).valor.sum().reset_index().rename(columns={"valor": "pago"})
     p.to_csv("site_dados/ap_link3_pix_pares.csv.gz", sep=";", index=False, compression="gzip")
     out.append(f"\nPagamentos com emenda PIX: {len(d)} · total R$ {d.valor.sum():,.2f} · a empresas R$ {pj.valor.sum():,.2f}")
