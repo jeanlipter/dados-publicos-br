@@ -17,7 +17,9 @@ for cid, org in ORGAOS.items():
     for ano in (2023, 2024, 2025, 2026):
         c = requests.post(f"{B}/{org}/credores/combosdata", data=str(ano), headers=H, timeout=60)
         txt = c.text
-        fontes = sorted(set(re.findall(r"\b(1706\.\d{4}|2706\.\d{4}|1706|2706)\b", txt)))
+        try: fr = c.json().get("fonteRecursos", [])
+        except Exception: fr = []
+        fontes = sorted({f["codigo"] for f in fr if re.search(r"emenda|especial", f.get("nome", ""), re.I) or re.match(r"[12]70[6-9]|[12]5\d\d\.31[12]0", f["codigo"])})
         out.append(f"- {cid} {ano}: HTTP {c.status_code}; fontes de emenda PIX: {fontes or 'nenhuma'}; trecho: {txt[:300]!r}")
         for fonte in fontes:
             for tipo in (0, 1):
