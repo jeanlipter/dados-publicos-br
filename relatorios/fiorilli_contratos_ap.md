@@ -1,32 +1,33 @@
 # Amapá — contratos das prefeituras (Fiorilli) × emenda PIX
 
-- SANTANA: 2 contratos com empresa (2023–2026)
-- CUTIAS: portal não devolveu contratos
-- MAZAGAO: portal não devolveu contratos
-- PRACUUBA: portal não devolveu contratos
-- AMAPA: portal não devolveu contratos
-- SERRA DO NAVIO: portal não devolveu contratos
+- SANTANA: 978 contratos com empresa (2023–2026)
+- CUTIAS: 177 contratos com empresa (2023–2026)
+- MAZAGAO: 44 contratos com empresa (2023–2026)
+- PRACUUBA: 84 contratos com empresa (2023–2026)
+- AMAPA: 21 contratos com empresa (2023–2026)
+- SERRA DO NAVIO: 466 contratos com empresa (2023–2026)
 
 Campos vistos: ADITADO, ANO, BALCO_DEBITO, CODIGO, CODLO_GESTOR, CODLO_GESTORNOME, CODTCE, CONTRATONUM, CPFLEG, CPFTRA, DTANULA, DTASSI, DTENCERRAMENTO, DTPUBL, EMPENHADO, EMPENHADOANT, EMPRESA, ENTIDADE, FORNECEDOR, FUNDLEGAL, GARANT, INSMF, LICIT, LIQUIDADO, LIQUIDADOANT, MODALI, MULTA_INADIMPLENCIA, MULTA_RESCISORIA, NPROLI, NUMLIC, NUMLICMOD, NUMOBRA, OBJETO, OBJETO_COMPLETO, PROCLIC, REGEXE, RESPON, RESPON2, RESPON_DOC, SALDOEMPENHAR, SALDOLIQUIDAR, TIPOANU, TIPOCO, TIPOCOOBRA, VALCON, VENCIMENTO_ATUAL, VIGENF, VIGENI
+Campos de valor: VALCON
 
 ## Ligação (cidades com contratos lidos)
 
-Pago com emenda PIX: R$ 9,427,854.87 · com contrato da própria prefeitura: R$ 0.00 (0%)
+Pago com emenda PIX: R$ 44,407,705.11 · com contrato da própria prefeitura: R$ 24,550,285.82 (55%)
 
-| mun     | empresa                                            |         pago | contratos   | valor   | objeto   |
-|:--------|:---------------------------------------------------|-------------:|:------------|:--------|:---------|
-| SANTANA | INSTITUTO DE GESTÃO EM DESENVOLVIMENTO SOCIAL E UR | 2,499,204.60 | —           | —       | —        |
-| SANTANA | F.  B . MOREIRA EIRELI                             | 1,130,280.00 | —           | —       | —        |
-| SANTANA | SANTA RITA ENGENHARIA LTDA                         | 1,115,109.09 | —           | —       | —        |
-| SANTANA | I. DE OLIVEIRA DA SILVA EIRELI                     | 1,069,303.29 | —           | —       | —        |
-| SANTANA | LIGA DOS BLOCOS DE MICARETA E CARNAVAL DO MUNICIPI | 1,000,000.00 | —           | —       | —        |
-| SANTANA | ASSOCIACAO RECREATIVA ESCOLA DE SAMBA IMPERIO DO P |   888,739.20 | —           | —       | —        |
-| SANTANA | INSTITUTO INOVA                                    |   409,635.00 | —           | —       | —        |
-| SANTANA | SAO JOSE COMERCIO E SERVICOS LTDA                  |   306,607.26 | —           | —       | —        |
-| SANTANA | A. N. GOMES EIRELI                                 |   297,041.00 | —           | —       | —        |
-| SANTANA | C. PEREIRA CARDOSO EIRELI                          |   267,919.89 | —           | —       | —        |
-| SANTANA | FEDERAÇÃO DE ATLESTISMO DO AMAPÁ                   |   144,723.60 | —           | —       | —        |
-| SANTANA | ALPHA MALHARIA LTDA                                |    84,000.00 | —           | —       | —        |
-| SANTANA | ECLIPSE EMPREENDIMENTOS LTDA                       |    70,110.00 | —           | —       | —        |
-| SANTANA | B. DE C. FERREIRA - ME                             |    68,316.00 | —           | —       | —        |
-| SANTANA | MEIO DO MUNDO SERVIÇOS, PRODUÇÃO E EVENTOS EIRELI  |    45,717.37 | —           | —       | —        |
+| mun      | empresa                                            |         pago | contratos   | valor   | objeto                                                                                                                                                                                                                                                      |
+|:---------|:---------------------------------------------------|-------------:|:------------|:--------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| CUTIAS   | BRASIL MEDICAMENTOS LTDA                           | 3,600,796.84 | 3.0         | 0.0     | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE MEDICAMENTOS, CORRELATOS E MATERIAS ODONTOLOGICOS PARA ATENDER AS NECESSIDADES DA SECRETARIA DE SAUDE DO MUNICIPIO DE CUTIAS-AP                                                                     |
+| SANTANA  | INSTITUTO DE GESTÃO EM DESENVOLVIMENTO SOCIAL E UR | 2,499,204.60 | 2.0         | 0.0     | TERMO DE COLABORAÇÃO, COM VISTAS À ATUAÇÃO COMO RESPONSÁVEL PELA EXECUÇÃO DO PROJETO VIVA SANTANA 36 ANOS NO MUNICÍPIO DE SANTANA/AP                                                                                                                        |
+| CUTIAS   | V. L. B. DA SILVA LTDA                             | 2,392,251.90 | 1.0         | 0.0     | CONSTRUÇÃO DE PASSARELAS NA ÁREA URBANA E COMUNIDADES RIBEIRINHAS DO MUNICIPIO DE CUTIAS-AP.                                                                                                                                                                |
+| MAZAGAO  | J. R. P LACERDA - ME                               | 2,111,913.69 | 1.0         | 0.0     | CONTRATO EMERGENCIAL N°001/2025 PARA AQUISIÇÃO DE COMBUSTÍVEL PARA ADMINISTRAÇÃO MUNICIPAL, SECRETARIAS E SEUS RESPECTIVOS FUNDOS.PROCESSO DE DISPENSA N°040/2025 NOS TERMOS DA LEI N°14.133/2021.                                                          |
+| MAZAGAO  | BRASIL MEDICAMENTOS LTDA                           | 2,083,031.48 | —           | —       | —                                                                                                                                                                                                                                                           |
+| MAZAGAO  | INSTITUTO BRASIL DE DESENVOLVIMENTO ECONOMICO (IBR | 1,500,000.00 | —           | —       | —                                                                                                                                                                                                                                                           |
+| PRACUUBA | P H GUIMARAES TEIXEIRA EIRELI                      | 1,214,638.42 | —           | —       | —                                                                                                                                                                                                                                                           |
+| MAZAGAO  | COMERCIAL SAO BENEDITO EIRELI                      | 1,193,256.00 | —           | —       | —                                                                                                                                                                                                                                                           |
+| MAZAGAO  | NEW PRINT COMERCIAL E SERVIÇOS EIRELI - ME         | 1,145,209.23 | 1.0         | 0.0     | CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS GRÁFICOS DE IMPRESSÃO, ENCADERNAÇÃO E DIGITALIZAÇÃO.                                                                                                                                                       |
+| SANTANA  | F.  B . MOREIRA EIRELI                             | 1,130,280.00 | 13.0        | 0.0     | AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA MERENDA ESCOLAR                                                                                                                                                                                                      |
+| SANTANA  | SANTA RITA ENGENHARIA LTDA                         | 1,115,109.09 | —           | —       | —                                                                                                                                                                                                                                                           |
+| SANTANA  | I. DE OLIVEIRA DA SILVA EIRELI                     | 1,069,303.29 | —           | —       | —                                                                                                                                                                                                                                                           |
+| SANTANA  | LIGA DOS BLOCOS DE MICARETA E CARNAVAL DO MUNICIPI | 1,000,000.00 | 1.0         | 0.0     | REALIZAÇÃO DO CARNAVAL DE SANTANA 2024 - NAS DATAS 10,11,12,13                                                                                                                                                                                              |
+| MAZAGAO  | INSTITUTO SOCIOEDUCACIONAL ASCENDER PROFISSIONALIZ |   995,000.00 | 1.0         | 0.0     | CHAMAMENTO PUBLICO A SELEÇÃO DE OERGANIZAÇÃO DA SOCIEDADE CIVIL - OSC PARA CELEBRAÇÃO DE TERMO DE COLABORAÇÃO, VISANDO  PLANEJAMENTO, ORGANIZAÇÃO, COORDENAÇÃO, GERENCIAMENTO E EXECUÇÃO DA CIDADE JUNINA MAZAGÃO 2026 - FORROZÃO DA DONA SANTA - ll EDIÇÃO |
+| MAZAGAO  | DISTRIBUIDORA GUIMARAES E CONSTRUTORA LTDA         |   994,524.00 | —           | —       | —                                                                                                                                                                                                                                                           |
