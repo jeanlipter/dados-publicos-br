@@ -2,18 +2,18 @@
 
 Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explicações legítimas possíveis para todos.
 
-## P1 — empresa com punição recebendo dinheiro de emenda: 1,245 casos · R$ 39,882,509.42
+## P1 — empresa com punição recebendo dinheiro de emenda: 1,231 casos · R$ 29,806,017.17
 
-- A empresa LOCADORA TERRAMARES LTDA recebeu R$ 1,942,931.18 de dinheiro de emenda da prefeitura de VISCONDE DO RIO BRANCO/MG em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Suspensão, desde 20/12/2024). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
-- A empresa LOCADORA TERRAMARES LTDA recebeu R$ 1,500,835.91 de dinheiro de emenda da prefeitura de UBA/MG em 2025, 2026, ano(s) em que constava no cadastro de punidos (CEIS: Suspensão, desde 20/12/2024). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa CONSTRUTORA ZAG LTDA recebeu R$ 1,417,071.40 de dinheiro de emenda da prefeitura de RIO ACIMA/MG em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 11/03/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa CONSTRUTORA CARVALHO'S & OLIVEIRA'S LTDA recebeu R$ 1,358,886.22 de dinheiro de emenda da prefeitura de AGUA BOA/MG em 2025, 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 19/09/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
-- A empresa LOCADORA TERRAMARES LTDA recebeu R$ 1,302,832.68 de dinheiro de emenda da prefeitura de GOVERNADOR VALADARES/MG em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Suspensão, desde 20/12/2024). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
-- A empresa LOCADORA TERRAMARES LTDA recebeu R$ 1,294,792.90 de dinheiro de emenda da prefeitura de SENHORA DE OLIVEIRA/MG em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Suspensão, desde 20/12/2024). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa T4 ENGENHARIA E SERVICOS LTDA recebeu R$ 1,150,690.10 de dinheiro de emenda da prefeitura de PIRPIRITUBA/PB em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Suspensão, desde 02/12/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa COOPERATIVA DE TRANSPORTES E SERVICOS URBANOS E RURAIS recebeu R$ 1,005,999.78 de dinheiro de emenda da prefeitura de ITAMBACURI/MG em 2025, 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 29/05/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
+- A empresa ALFA EXCELENCIA DIAGNOSTICA LTDA recebeu R$ 938,787.40 de dinheiro de emenda da prefeitura de SUZANO/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 18/07/2024). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
+- A empresa R. P. CONSTRUBASE MOGI GUACU LTDA recebeu R$ 850,149.65 de dinheiro de emenda da prefeitura de MUNHOZ/MG em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 04/07/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
+- A empresa ORGANIZACAO SOCIAL VITALE SAUDE recebeu R$ 772,000.00 de dinheiro de emenda da prefeitura de BARIRI/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 10/10/2018). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
+- A empresa VANNINI E DELATIM SERVICOS MEDICOS E NUTRICIONAIS recebeu R$ 660,750.00 de dinheiro de emenda da prefeitura de BOTUCATU/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 12/09/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 
-## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,445 casos · R$ 1,691,823,820.03
+## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,485 casos · R$ 1,738,686,836.81
 
 - A prefeitura de MACAPA/AP pagou R$ 28,339,019.77 de dinheiro de emenda à empresa SANTA RITA ENGENHARIA LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MANAUS/AM pagou R$ 23,288,618.66 de dinheiro de emenda à empresa LUC SERVICOS DE CONSTRUCAO LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
@@ -26,20 +26,20 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 Emendas PIX com dinheiro efetivamente mandado pela União: 50,641 · R$ 32,164,048,556.58
 (Relatórios no sistema antigo, sem valor, mas preenchidos: 3,335 planos — ficam fora da pergunta 3)
 
-## P3 — emenda PIX paga pela União, com prazo vencido e R$ 0 declarado executado: 14,523 casos · R$ 8,528,328,380.82
+## P3 — emenda PIX paga pela União, com prazo vencido e R$ 0 declarado executado: 14,679 casos · R$ 8,631,819,557.60
 
 | uf_beneficiario_plano_acao   |    count |            sum |
 |:-----------------------------|---------:|---------------:|
-| MG                           | 2,152.00 | 789,314,833.00 |
-| BA                           |   993.00 | 739,850,542.61 |
-| MA                           |   548.00 | 590,363,184.29 |
-| CE                           |   448.00 | 487,732,765.43 |
-| SP                           | 1,045.00 | 482,142,050.76 |
-| AP                           |   370.00 | 472,028,686.24 |
-| PR                           | 1,183.00 | 468,139,790.70 |
-| PE                           |   524.00 | 414,984,962.36 |
-| PA                           |   452.00 | 397,202,458.60 |
-| PB                           |   609.00 | 355,780,869.00 |
+| MG                           | 2,156.00 | 790,849,333.00 |
+| BA                           | 1,007.00 | 749,653,542.61 |
+| MA                           |   552.00 | 593,379,646.97 |
+| CE                           |   453.00 | 490,653,265.43 |
+| SP                           | 1,053.00 | 485,112,050.76 |
+| AP                           |   381.00 | 480,235,961.47 |
+| PR                           | 1,192.00 | 473,842,190.70 |
+| PE                           |   533.00 | 420,469,562.36 |
+| PA                           |   461.00 | 403,264,220.68 |
+| PB                           |   611.00 | 356,863,969.59 |
 - A emenda PIX 202340790003 (Lucas Barreto) mandou R$ 19,418,649.00 para MUNICIPIO DE MACAPA/AP para: Construção de Passarelas em Madeira e mistas em áreas vulneráveis em Macapá. Requalificação de estrutura física da Refor. O prazo terminou em 30/08/2026 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 - A emenda PIX 202339340001 (Celina Leão) mandou R$ 16,051,700.00 para DISTRITO FEDERAL/DF para: Execução de projetos voltados para a MODERNIZAÇÃO E AMPLIAÇÃO DO MONITORAMENTO AMBIENTAL DO DISTRITO FEDERAL.. O prazo terminou em 30/08/2025 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 - A emenda PIX 202323700001 (Edio Lopes) mandou R$ 16,051,699.00 para MUNICIPIO DE MUCAJAI/RR para: EXECUÇÃO DE CUSTEIO E INVESTIMENTO. O prazo terminou em 30/08/2024 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
