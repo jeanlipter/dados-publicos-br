@@ -23,21 +23,25 @@ for cid, slug in CIDADES.items():
     b = f"http://contabil.siafic{slug}.net/transparencia"
     n = 0
     for ano in (2023, 2024, 2025, 2026):
-        j = pega(f"{b}/VersaoJson/LicitacoesEContratos/?ConectarExercicio={ano}&Listagem=Contratos&Ano={ano}&Empresa=2&MostraDadosConsolidado=True&ContratosApenasPublicados=False")
-        for x in j or []:
+        j = []
+        for emp, cons in (("2", "True"), ("1", "True"), ("2", "False"), ("1", "False")):
+            j = pega(f"{b}/VersaoJson/LicitacoesEContratos/?ConectarExercicio={ano}&Listagem=Contratos&Ano={ano}&Empresa={emp}&MostraDadosConsolidado={cons}&ContratosApenasPublicados=False") or []
+            if j: break
+        for x in j:
             chaves.update(x.keys())
-            doc = ""
-            for k, v in x.items():
-                if re.search(r"CNPJ|CPF|CGC", k, re.I) and len(dig(v)) in (11, 14): doc = dig(v); break
-            valor = next((num(v) for k, v in x.items() if re.search(r"^VALOR|VALORCONTRATO|VLR", k, re.I)), 0.0)
-            objeto = next((str(v) for k, v in x.items() if re.search(r"OBJETO|DESCR|HISTOR", k, re.I) and v), "")
-            nome = next((str(v) for k, v in x.items() if re.search(r"NOMEFOR|FORNEC|CONTRATADO|NOME", k, re.I) and v), "")
-            numero = next((str(v) for k, v in x.items() if re.search(r"NUMERO|NUMCONT|CONTRATO$", k, re.I) and v), "")
+            doc = dig(x.get("INSMF"))
+            if len(doc) not in (11, 14):
+                doc = next((dig(v) for k, v in x.items() if re.search(r"CNPJ|CGC", k, re.I) and len(dig(v)) == 14), "")
+            valor = next((num(v) for k, v in x.items() if re.search(r"VALOR|VLR", k, re.I) and num(v) > 0), 0.0)
+            objeto = str(x.get("OBJETO_COMPLETO") or x.get("OBJETO") or "")
+            nome = str(x.get("FORNECEDOR") or "")
+            numero = str(x.get("CONTRATONUM") or x.get("CODIGO") or "")
             if len(doc) == 14:
                 linhas.append({"mun": cid, "ano": ano, "cnpj": doc, "empresa": nome, "numero": numero, "objeto": objeto[:300], "valor": valor}); n += 1
     out.append(f"- {cid}: {n} contratos com empresa (2023–2026)" if n else f"- {cid}: portal não devolveu contratos")
     print(out[-1], flush=True)
 out.append("\nCampos vistos: " + ", ".join(sorted(chaves)))
+vk = sorted(k for k in chaves if "VAL" in k.upper()); out.append("Campos de valor: " + ", ".join(vk))
 c = pd.DataFrame(linhas)
 if not c.empty:
     c.to_csv("site_dados/ap_contratos_fiorilli.csv.gz", sep=";", index=False, compression="gzip")
