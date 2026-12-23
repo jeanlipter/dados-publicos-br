@@ -23,15 +23,30 @@ for ano in ANOS:
                     for b in r.iter_content(1 << 22): f.write(b)
             os.replace(p + ".part", p)
         z = zipfile.ZipFile(p); info = next(i for i in z.infolist() if i.filename.lower().endswith(".csv"))
-        rec = []
-        for ch in pd.read_csv(z.open(info), sep=",", dtype=str, usecols=USAR, chunksize=1_000_000, on_bad_lines="skip", encoding_errors="replace"):
+        rec, chave = [], ["cd_orgao", "ano_empenho", "nr_empenho"]
+        cols = USAR + ["ano_empenho", "nr_empenho"]
+        def ler():
+            return pd.read_csv(z.open(info), sep=",", dtype=str, usecols=cols, chunksize=1_000_000, on_bad_lines="skip", encoding_errors="replace")
+        # 1a passada: empenhos (linhas E) da fonte 706 — so elas trazem fonte, credor e CNPJ
+        emp = []
+        for ch in ler():
+            ch = ch[(ch.tipo_operacao == "E")]
+            fontes.append(ch.groupby(["cd_fonte_recurso"]).size().reset_index(name="v").assign(ano=ano))
+            emp.append(ch[ch.cd_fonte_recurso.fillna("").str.strip().isin(["706", "1706", "2706"])])
+        emp = pd.concat(emp).drop_duplicates(chave)
+        alvo = set(map(tuple, emp[chave].values))
+        # 2a passada: pagamentos (linhas P) desses empenhos
+        pag = []
+        for ch in ler():
+            ch = ch[ch.tipo_operacao == "P"]
+            k = list(map(tuple, ch[chave].values))
+            ch = ch[[x in alvo for x in k]]
             t = ch.vl_pagamento.astype(str).str.strip()
             t = t.where(~t.str.contains(","), t.str.replace(".", "", regex=False).str.replace(",", ".", regex=False))
-            ch["v"] = pd.to_numeric(t, errors="coerce").fillna(0)
-            ch = ch[ch.v != 0]
-            fontes.append(ch.groupby(["cd_fonte_recurso", "cd_recurso", "nm_recurso"]).v.sum().reset_index().assign(ano=ano))
-            e = ch[ch.cd_fonte_recurso.fillna("").str.strip().isin(["706", "1706", "2706"])]  # fonte STN 706 = transferencia especial da Uniao (emenda PIX)
-            rec.append(e)
+            ch = ch.assign(v=pd.to_numeric(t, errors="coerce").fillna(0))
+            pag.append(ch.groupby(chave + ["ano_operacao"]).v.sum().reset_index())
+        pag = pd.concat(pag)
+        rec = [pag.merge(emp.drop(columns=["vl_pagamento", "ano_operacao", "tipo_operacao"]), on=chave, how="left")]
         e = pd.concat(rec)
         e["doc"] = e.cnpj_cpf.fillna("").str.replace(r"\D", "", regex=True)
         pj = e[(e.doc.str.len() == 14) | (e.tp_pessoa == "PJ")]
@@ -42,8 +57,8 @@ for ano in ANOS:
         out.append(f"\n## {ano}: erro {type(ex).__name__}: {str(ex)[:300]}")
     print(out[-1], flush=True)
 if fontes:
-    f = pd.concat(fontes).groupby(["cd_fonte_recurso", "cd_recurso", "nm_recurso"]).v.sum().reset_index().sort_values("v", ascending=False)
-    out.append("\n## Fontes STN mais usadas (conferencia)\n\n" + f.groupby("cd_fonte_recurso").v.sum().sort_values(ascending=False).head(15).reset_index().to_markdown(index=False, floatfmt=",.2f"))
+    f = pd.concat(fontes)
+    out.append("\n## Fontes STN mais usadas nos empenhos (n. de empenhos)\n\n" + f.groupby("cd_fonte_recurso").v.sum().sort_values(ascending=False).head(15).reset_index().to_markdown(index=False, floatfmt=",.2f"))
 if pares:
     g = pd.concat(pares)
     g.to_csv("site_dados/rs_emendas_pares.csv.gz", sep=";", index=False, compression="gzip")
