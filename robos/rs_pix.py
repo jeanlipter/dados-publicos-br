@@ -44,13 +44,13 @@ for ano in ANOS:
             t = ch.vl_pagamento.astype(str).str.strip()
             t = t.where(~t.str.contains(","), t.str.replace(".", "", regex=False).str.replace(",", ".", regex=False))
             ch = ch.assign(v=pd.to_numeric(t, errors="coerce").fillna(0))
-            pag.append(ch.groupby(chave + ["ano_operacao"]).v.sum().reset_index())
+            pag.append(ch.groupby(chave + ["ano_operacao"], dropna=False).v.sum().reset_index())
         pag = pd.concat(pag)
         rec = [pag.merge(emp.drop(columns=["vl_pagamento", "ano_operacao", "tipo_operacao"]), on=chave, how="left")]
         e = pd.concat(rec)
         e["doc"] = e.cnpj_cpf.fillna("").str.replace(r"\D", "", regex=True)
         pj = e[(e.doc.str.len() == 14) | (e.tp_pessoa == "PJ")]
-        g = pj.groupby(["ano_operacao", "nome_orgao", "doc", "nm_credor", "nm_recurso"]).v.sum().reset_index()
+        g = pj.groupby(["ano_operacao", "nome_orgao", "doc", "nm_credor", "nm_recurso"], dropna=False).v.sum().reset_index()
         pares.append(g)
         out.append(f"\n## {ano}: zip {os.path.getsize(p)/1e6:,.0f} MB · pago com emenda R$ {e.v.sum():,.2f} (a empresas R$ {pj.v.sum():,.2f}) · órgãos {e.nome_orgao.nunique()}")
     except Exception as ex:
