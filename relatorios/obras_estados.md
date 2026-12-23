@@ -6,12 +6,14 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 |---|---|---|---|---|
 | AM | 772 | R$ 424,872,485.13 | R$ 143,462,558.33 | 34% |
 | AP | 119 | R$ 44,407,705.11 | R$ 2,775,879.40 | 6% |
-| AP | 193 | R$ 194,929,562.85 | R$ 8,290,084.36 | 4% |
+| AP | 5 | R$ 5,830,760.64 | R$ 0.00 | 0% |
+| AP | 198 | R$ 200,760,323.49 | R$ 8,290,084.36 | 4% |
 | CE | 2,148 | R$ 713,980,064.30 | R$ 312,805,184.05 | 44% |
 | MG | 17,401 | R$ 1,991,643,138.94 | R$ 690,455,324.12 | 35% |
 | PB | 4,655 | R$ 522,913,704.47 | R$ 218,682,162.30 | 42% |
-| PE | 2,290 | R$ 378,476,275.47 | R$ 103,536,327.61 | 27% |
+| PE | 2,290 | R$ 378,476,275.47 | R$ 83,298,551.81 | 22% |
 | PR | 12,833 | R$ 854,931,562.50 | R$ 379,127,146.93 | 44% |
+| RS | 11,938 | R$ 1,234,003,346.64 | R$ 667,918,852.83 | 54% |
 | SP | 35,090 | R$ 1,874,179,627.56 | R$ 437,647,547.83 | 23% |
 
 ### AM — maiores pagamentos
@@ -39,6 +41,16 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | SANTANA | INSTITUTO DE GESTÃO EM DESENVOLVIMENTO S | R$ 1,450,401.00 | — sem contrato no PNCP |
 | MAZAGAO | COMERCIAL SAO BENEDITO EIRELI | R$ 1,193,256.00 | — sem contrato no PNCP |
 | MAZAGAO | NEW PRINT COMERCIAL E SERVIÇOS EIRELI -  | R$ 1,145,209.23 | — sem contrato no PNCP |
+
+### AP — maiores pagamentos
+
+| Cidade | Empresa | Pago com emenda | Contrato no PNCP |
+|---|---|---|---|
+| LARANJAL DO JARI | EQUINORTE SERVICOS E LOCACAO LTDA | R$ 3,127,685.98 | — sem contrato no PNCP |
+| LARANJAL DO JARI | AMAZON NORTE CONSTRUÇÕES E SERVIÇOS LTDA | R$ 1,210,583.78 | — sem contrato no PNCP |
+| LARANJAL DO JARI | EQUINORTE SERVICOS E LOCACAO LTDA | R$ 914,490.88 | — sem contrato no PNCP |
+| LARANJAL DO JARI | CONSTRUTORA GARRA EIRELI (VARELA E CIA L | R$ 322,000.00 | — sem contrato no PNCP |
+| LARANJAL DO JARI | AMAUTO AMAPÁ AUTOMÓVEIS LTDA | R$ 256,000.00 | — sem contrato no PNCP |
 
 ### AP — maiores pagamentos
 
@@ -98,13 +110,12 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 |---|---|---|---|
 | BREJINHO | CSR - CONSTRUCOES E SERVICOS RODOVIARIOS | R$ 8,571,479.36 | — sem contrato no PNCP |
 | BARREIROS | ASSOCIAÇÃO BENEFICENTE JOÃO PAULO II | R$ 8,001,978.43 | — sem contrato no PNCP |
-| RECIFE | CONSTRUTORA FJ LTDA | R$ 7,640,007.55 | CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA COMPLEMENTAÇÃO DA INFRAESTRUTURA
-URBANÍSTICA E PAISAGÍSTICA DO PARQUE DA TAMA (R$ 18,800,970) |
+| AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA DO RECIFE | CONSTRUTORA FJ LTDA | R$ 7,640,007.55 | — sem contrato no PNCP |
 | CAPOEIRAS | WORK MED SERVICOS MEDICO HOSPITALAR LTDA | R$ 6,166,658.74 | — sem contrato no PNCP |
 | GOIANA | INCA ESTRUTURAS METALICAS CONSTRUCAO E U | R$ 6,085,760.00 | — sem contrato no PNCP |
 | INAJA | FUNDACAO VIDA | R$ 5,819,977.65 | — sem contrato no PNCP |
 | CASINHAS | CONSTRUTORA ANCAR LTDA | R$ 4,420,358.12 | Contratação de empresa do ramo de engenharia especializada para prestação dos serviços de pavimentação asfáltica da estr (R$ 3,328,167) |
-| SAO BENTO DO UNA | CPM CONSTRUTORA LTDA EPP | R$ 4,000,000.00 | — sem contrato no PNCP |
+| UNA | CPM CONSTRUTORA LTDA EPP | R$ 4,000,000.00 | — sem contrato no PNCP |
 
 ### PR — maiores pagamentos
 
@@ -118,6 +129,20 @@ URBANÍSTICA E PAISAGÍSTICA DO PARQUE DA TAMA (R$ 18,800,970) |
 | ESPIGAO ALTO DO IGUACU | V ALBIERO E CIA LTDA - EPP | R$ 3,656,090.54 | O objeto do presente Contrato consiste na CONTRATACAO DE EMPRESA ESPECIALIZADA PARA EXECUCAO DE REVESTIMENTO ASFALTICO S (R$ 3,807,000) |
 | LARANJEIRAS DO SUL | ASSOCIACAO INTERMUNICIPAL DE SAUDE DO CE | R$ 3,562,506.40 | — sem contrato no PNCP |
 | PATO BRANCO | VMT CONSTRUTORA E TERRAPLENAGEM LTDA | R$ 3,348,232.18 | — sem contrato no PNCP |
+
+### RS — maiores pagamentos
+
+| Cidade | Empresa | Pago com emenda | Contrato no PNCP |
+|---|---|---|---|
+| CAMPINAS DO SUL | TRACADO CONSTRUCOES E SERVICOS LTDA | R$ 7,004,619.91 | Contratação de empresa especializada para a execução de projeto de Pavimentação Asfáltica em CBUQ, através de recursos o (R$ 823,328) |
+| SAO JERONIMO | CONPASUL CONSTRUCAO E SERVICOS LTDA | R$ 5,958,636.03 | Contratação de pessoa jurídica para a prestação de serviços de mão-de-obra com fornecimento de material, em regime de ex (R$ 5,869,026) |
+| PELOTAS | MAK MAQUINAS LTDA | R$ 4,865,921.94 | Constitui objeto da presente Licitação o REGISTRO DE PREÇOS PARA PRESTAÇÃO DE
+SERVIÇO DE HORA MÁQUINA, cuja especificaç (R$ 764,045) |
+| PINHAL | GILBERTO IVANOR ZANATTA LTDA | R$ 4,785,891.00 | — sem contrato no PNCP |
+| SAO JERONIMO | CONPASUL CONSTRUCAO E SERVICOS LTDA | R$ 4,648,769.02 | Contratação de pessoa jurídica para a prestação de serviços de mão-de-obra com fornecimento de material, em regime de ex (R$ 5,869,026) |
+| ALVORADA | PAVING BETON TECH LTDA | R$ 3,634,436.94 | Contratação de empresa visando prestação de serviço de manutenção viária em vias públicas não pavimentadas do município. (R$ 6,321,000) |
+| ENCANTADO | MATT CONSTRUTORA LTDA | R$ 3,231,002.87 | Construção de uma PONTE EM CONCRETO ARMADO com longarinas pré-moldadas, medindo 440,00 m² de área, medindo 80 metros de  (R$ 3,033,617) |
+| PORTAO | TONIOLO BUSNELLO S/A TUNEIS,TER. E PAVIM | R$ 2,715,089.64 | Contratação dos serviços de pavimentação asfáltica (CBUQ), drenagem pluvial e sinalização viária, na Estrada Sertão Capi (R$ 3,508,913) |
 
 ### SP — maiores pagamentos
 
