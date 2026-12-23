@@ -1,28 +1,20 @@
-# Sonda 3 TCE-CE SIM: lê o openapi e lista, por rota, os campos de resposta (procura valor e fonte de recurso)
-import requests, yaml, json
+# Sonda 4 TCE-CE SIM: empenhos completos de um município pequeno; tabela de fontes
+import requests, collections, json
 B = "https://api-dados-abertos.tce.ce.gov.br/sim"
-d = yaml.safe_load(requests.get(f"{B}/openapi_prod.yaml", timeout=120).text)
-sch = d.get("components", {}).get("schemas", {}) or d.get("definitions", {})
-def props(ref):
-    if not isinstance(ref, dict): return []
-    if "$ref" in ref: return props(sch.get(ref["$ref"].split("/")[-1], {}))
-    if "properties" in ref:
-        out = list(ref["properties"].keys())
-        for v in ref["properties"].values():
-            if isinstance(v, dict) and (v.get("type") == "array" or "$ref" in v):
-                inner = props(v.get("items", v))
-                if inner: out.append(inner)
-        return out
-    if "items" in ref: return props(ref["items"])
-    for k in ("allOf", "oneOf", "anyOf"):
-        if k in ref: return sum((props(x) for x in ref[k]), [])
-    return []
-out = ["# TCE-CE SIM — campos de resposta por rota\n"]
-for path, ops in d.get("paths", {}).items():
-    g = ops.get("get", {})
-    r = g.get("responses", {}).get("200", {})
-    c = r.get("content", {}) or {"x": {"schema": r.get("schema", {})}}
-    sc = next(iter(c.values())).get("schema", {})
-    f = json.dumps(props(sc), ensure_ascii=False)
-    out.append(f"- {path}: {f[:900]}")
-open("relatorios/sondar_ce_sim3.md", "w").write("\n".join(out))
+out = ["# TCE-CE SIM — sonda 4 (fontes nos empenhos)\n"]
+def pega(path, **p):
+    p.update({"$format": "json"}); p.setdefault("$count", 1000)
+    r = requests.get(f"{B}/{path}", params=p, timeout=300); return r.status_code, r.json() if r.ok else r.text[:500]
+for ref in ["202503", "202506"]:
+    s, d = pega("notas_empenhos", codigo_municipio="002", exercicio_orcamento="202500", data_referencia_doc=ref)
+    out.append(f"## Abaiara notas_empenhos ref {ref} → {s}")
+    if s != 200: out.append(str(d)); continue
+    el = d["elements"]; out.append(f"{len(el)} empenhos; exemplo:\n```\n{json.dumps(el[0], ensure_ascii=False)[:1500]}\n```")
+    c = collections.Counter(); v = collections.Counter()
+    for e in el:
+        k = (e.get("tipo_fonte"), e.get("codigo_fonte"), e.get("cd_complem_fonte"), e.get("cd_transferencia_tf"))
+        c[k] += 1; v[k] += float(e.get("valor_empenhado") or 0)
+    for k, n in c.most_common(40): out.append(f"- {k}: {n} empenhos, R$ {v[k]:,.0f}")
+    hist = [e.get("descricao_historico_empenho","")[:150] for e in el if "EMENDA" in str(e.get("descricao_historico_empenho","")).upper()]
+    out.append("Históricos com EMENDA:\n" + "\n".join("- " + h for h in hist[:15]))
+open("relatorios/sondar_ce_sim4.md", "w").write("\n".join(out))
