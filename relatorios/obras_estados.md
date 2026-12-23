@@ -8,7 +8,7 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | AP | 119 | R$ 44,407,705.11 | R$ 2,775,879.40 | 6% |
 | AP | 5 | R$ 5,830,760.64 | R$ 0.00 | 0% |
 | AP | 198 | R$ 200,760,323.49 | R$ 8,290,084.36 | 4% |
-| CE | 2,148 | R$ 713,980,064.30 | R$ 312,805,184.05 | 44% |
+| CE | 1,845 | R$ 698,230,724.95 | R$ 309,913,854.35 | 44% |
 | MG | 17,401 | R$ 1,991,643,138.94 | R$ 690,455,324.12 | 35% |
 | PB | 4,655 | R$ 522,913,704.47 | R$ 218,682,162.30 | 42% |
 | PE | 2,290 | R$ 378,476,275.47 | R$ 103,536,327.61 | 27% |
@@ -72,9 +72,9 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | SOBRAL | Instituto Para Gestão em Saúde de Sobral | R$ 16,430,560.41 | — sem contrato no PNCP |
 | TAUA | INSTITUTO EXCELENCIA DE GESTAO E OPERACI | R$ 12,392,352.60 | — sem contrato no PNCP |
 | TAUA | INSTITUTO EXCELENCIA DE GESTAO E OPERACI | R$ 11,863,698.27 | — sem contrato no PNCP |
-| CHORO | WHIPEC EMPRENDIMENTOS LTDA | R$ 10,662,219.33 | — sem contrato no PNCP |
 | GRANJA | K C EMPREENDIMENTOS IMOBILIARIOS LTDA | R$ 7,166,205.38 | REGISTRO DE PREÇOS PARA CONTRATAÇÃO PARA PRESTAÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PEDRA TOSCA COM REJUTAMENTO EM DIVERS (R$ 25,590,967) |
 | IGUATU | ASSOCIACAO DE PROTECAO E ASSISTENCIA A M | R$ 6,903,702.61 | O presente EDITAL tem por objeto a seleção de entidade de direito privado sem fins lucrativos, qualificada como Organiza (R$ 71,977,448) |
+| CHORO | WHIPEC EMPRENDIMENTOS LTDA | R$ 6,832,500.47 | — sem contrato no PNCP |
 | TAUA | INSTITUTO EXCELENCIA DE GESTAO E OPERACI | R$ 6,568,276.13 | — sem contrato no PNCP |
 | SOBRAL | SANTA CASA MISERICORDIA DE SOBRAL | R$ 6,409,212.00 | [LICITANET] - Prestação de serviços hospitalares e ambulatoriais de média e alta complexidade em caráter complementar ao (R$ 100,000,000) |
 
