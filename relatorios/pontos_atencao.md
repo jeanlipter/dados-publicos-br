@@ -2,18 +2,18 @@
 
 Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explicações legítimas possíveis para todos.
 
-## P1 — empresa com punição recebendo dinheiro de emenda: 1,231 casos · R$ 29,806,017.17
+## P1 — empresa com punição recebendo dinheiro de emenda: 1,484 casos · R$ 38,296,767.53
 
 - A empresa CONSTRUTORA ZAG LTDA recebeu R$ 1,417,071.40 de dinheiro de emenda da prefeitura de RIO ACIMA/MG em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 11/03/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa CONSTRUTORA CARVALHO'S & OLIVEIRA'S LTDA recebeu R$ 1,358,886.22 de dinheiro de emenda da prefeitura de AGUA BOA/MG em 2025, 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 19/09/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa T4 ENGENHARIA E SERVICOS LTDA recebeu R$ 1,150,690.10 de dinheiro de emenda da prefeitura de PIRPIRITUBA/PB em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Suspensão, desde 02/12/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa COOPERATIVA DE TRANSPORTES E SERVICOS URBANOS E RURAIS recebeu R$ 1,005,999.78 de dinheiro de emenda da prefeitura de ITAMBACURI/MG em 2025, 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 29/05/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa ALFA EXCELENCIA DIAGNOSTICA LTDA recebeu R$ 938,787.40 de dinheiro de emenda da prefeitura de SUZANO/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 18/07/2024). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
+- A empresa SINARA ALBUQUERQUE CONSTRUCOES LTDA recebeu R$ 904,420.03 de dinheiro de emenda da prefeitura de SAO VALERIO DO SUL/RS em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade com prazo determinado, desde 23/07/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa R. P. CONSTRUBASE MOGI GUACU LTDA recebeu R$ 850,149.65 de dinheiro de emenda da prefeitura de MUNHOZ/MG em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 04/07/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa ORGANIZACAO SOCIAL VITALE SAUDE recebeu R$ 772,000.00 de dinheiro de emenda da prefeitura de BARIRI/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 10/10/2018). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
-- A empresa VANNINI E DELATIM SERVICOS MEDICOS E NUTRICIONAIS recebeu R$ 660,750.00 de dinheiro de emenda da prefeitura de BOTUCATU/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 12/09/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 
-## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,485 casos · R$ 1,738,686,836.81
+## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,670 casos · R$ 1,894,633,422.24
 
 - A prefeitura de MACAPA/AP pagou R$ 28,339,019.77 de dinheiro de emenda à empresa SANTA RITA ENGENHARIA LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MANAUS/AM pagou R$ 23,288,618.66 de dinheiro de emenda à empresa LUC SERVICOS DE CONSTRUCAO LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
@@ -26,12 +26,12 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 Emendas PIX com dinheiro efetivamente mandado pela União: 50,641 · R$ 32,164,048,556.58
 (Relatórios no sistema antigo, sem valor, mas preenchidos: 3,335 planos — ficam fora da pergunta 3)
 
-## P3 — emenda PIX paga pela União, com prazo vencido e R$ 0 declarado executado: 14,679 casos · R$ 8,631,819,557.60
+## P3 — emenda PIX paga pela União, com prazo vencido e R$ 0 declarado executado: 14,684 casos · R$ 8,639,219,557.60
 
 | uf_beneficiario_plano_acao   |    count |            sum |
 |:-----------------------------|---------:|---------------:|
 | MG                           | 2,156.00 | 790,849,333.00 |
-| BA                           | 1,007.00 | 749,653,542.61 |
+| BA                           | 1,009.00 | 752,053,542.61 |
 | MA                           |   552.00 | 593,379,646.97 |
 | CE                           |   453.00 | 490,653,265.43 |
 | SP                           | 1,053.00 | 485,112,050.76 |
