@@ -25,9 +25,10 @@ def baixa(j, ano):
 with ThreadPoolExecutor(6) as ex:
     partes = list(ex.map(lambda a: baixa(*a), [(j, a) for j in pref for a in (2023, 2024, 2025, 2026)]))
 D = pd.DataFrame([x for p in partes for x in p])
-EM = re.compile(r"EMENDA|TRANSFER[EÊ]NCIA ESPECIAL|TRANSF\.? ESPECIAL|\b1?706\b", re.I)
+EM = re.compile(r"EMENDA|TRANSFER[EÊ]NCIA ESPECIAL|TRANSF\.? ESPECIAL", re.I)
+FORA = re.compile(r"EMENDA (COMPLEMENTAR|CONSTITUCIONAL|IMPOSITIVA)|EMENDA \d+/\d+ ?(DA|À) CONSTITUI|EMENDAS? (À|A) LEI|CONTA EMENDA|VEREADOR", re.I)  # fora: leis e emendas da Câmara
 D["just"] = D.justificativa.fillna("")
-E = D[D.just.str.contains(EM)].copy()
+E = D[D.just.str.contains(EM) & ~D.just.str.contains(FORA)].copy()
 E["doc"] = E.documentoCredor.fillna("").str.replace(r"\D", "", regex=True)
 pj = E[E.doc.str.len() == 14]
 rel = [f"# Rio Grande do Norte — empenhos das prefeituras com emenda (TCE-RN)\n",
@@ -35,7 +36,7 @@ rel = [f"# Rio Grande do Norte — empenhos das prefeituras com emenda (TCE-RN)\
        "\nAtenção: o TCE-RN não informa a fonte do recurso; a emenda foi achada pelo texto do empenho, então o valor é um piso (empenhado, não pago).",
        "\nPor ano: " + ", ".join(f"{k}: R$ {v/1e6:,.1f} mi" for k, v in E.groupby('ano').valorEmpenhado.sum().items()),
        "\n## Cidades\n" + E.groupby("mun").valorEmpenhado.sum().sort_values(ascending=False).head(15).map(lambda x: f"R$ {x:,.0f}").to_string(),
-       "\n## Exemplos de texto\n" + "\n".join("- " + s[:160] for s in E.just.sample(min(15, len(E)), random_state=1))]
+       "\n## Exemplos de texto (só empenhos a empresas; números de documento apagados)\n" + "\n".join("- " + re.sub(r"\d[\d.\-/]{6,}\d", "[nº]", s)[:160] for s in E[E.documentoCredor.fillna("").str.replace(r"\D", "", regex=True).str.len() == 14].just.sample(min(15, len(E)), random_state=1))]
 pd.DataFrame({"ano": pj.ano, "mun": pj.mun, "cnpj": pj.doc, "empresa": "", "pago": pj.valorEmpenhado}).groupby(["ano", "mun", "cnpj", "empresa"]).pago.sum().reset_index() \
     .to_csv("site_dados/rn_emendas_empenhado_pares.csv.gz", sep=";", index=False, compression="gzip")
 open("relatorios/rn_emendas.md", "w").write("\n".join(rel))
