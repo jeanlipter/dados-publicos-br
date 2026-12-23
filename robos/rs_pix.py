@@ -25,10 +25,12 @@ for ano in ANOS:
         z = zipfile.ZipFile(p); info = next(i for i in z.infolist() if i.filename.lower().endswith(".csv"))
         rec = []
         for ch in pd.read_csv(z.open(info), sep=",", dtype=str, usecols=USAR, chunksize=1_000_000, on_bad_lines="skip", encoding_errors="replace"):
-            ch["v"] = pd.to_numeric(ch.vl_pagamento, errors="coerce").fillna(0)
+            t = ch.vl_pagamento.astype(str).str.strip()
+            t = t.where(~t.str.contains(","), t.str.replace(".", "", regex=False).str.replace(",", ".", regex=False))
+            ch["v"] = pd.to_numeric(t, errors="coerce").fillna(0)
             ch = ch[ch.v != 0]
             fontes.append(ch.groupby(["cd_fonte_recurso", "cd_recurso", "nm_recurso"]).v.sum().reset_index().assign(ano=ano))
-            e = ch[ch.nm_recurso.fillna("").str.contains(EMENDA) | ch.cd_recurso.fillna("").str.fullmatch(r"0?706|1706")]
+            e = ch[ch.cd_fonte_recurso.fillna("").str.strip().isin(["706", "1706", "2706"])]  # fonte STN 706 = transferencia especial da Uniao (emenda PIX)
             rec.append(e)
         e = pd.concat(rec)
         e["doc"] = e.cnpj_cpf.fillna("").str.replace(r"\D", "", regex=True)
@@ -41,7 +43,7 @@ for ano in ANOS:
     print(out[-1], flush=True)
 if fontes:
     f = pd.concat(fontes).groupby(["cd_fonte_recurso", "cd_recurso", "nm_recurso"]).v.sum().reset_index().sort_values("v", ascending=False)
-    out.append("\n## Recursos com 'emenda' / 'especial' no nome\n\n" + f[f.nm_recurso.fillna("").str.contains(EMENDA)].head(30).to_markdown(index=False, floatfmt=",.2f"))
+    out.append("\n## Fontes STN mais usadas (conferencia)\n\n" + f.groupby("cd_fonte_recurso").v.sum().sort_values(ascending=False).head(15).reset_index().to_markdown(index=False, floatfmt=",.2f"))
 if pares:
     g = pd.concat(pares)
     g.to_csv("site_dados/rs_emendas_pares.csv.gz", sep=";", index=False, compression="gzip")
