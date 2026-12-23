@@ -95,6 +95,7 @@ if len(E):
         f = out[out.fonte3 == "706"]
         pd.DataFrame({"ano": f.ano, "mun": f.mun_nome, "cnpj": f.doc, "empresa": f.empresa, "pago": f.v}).to_csv(
             "site_dados/ce_pix_pares.csv.gz", sep=";", index=False, compression="gzip")
+        open("site_dados/ce_pix_pares.tce", "w").write("pares do CE vêm do TCE-CE (robos/ce_pix.py)\n")
         rel.append("\n## Empresas que mais receberam (706)\n" + f.groupby("empresa").v.sum().sort_values(ascending=False).head(15).map(lambda x: f"R$ {x:,.0f}").to_string())
         rel.append("\n## Municípios que mais pagaram (706)\n" + f.groupby("mun_nome").v.sum().sort_values(ascending=False).head(15).map(lambda x: f"R$ {x:,.0f}").to_string())
 rel.append("\n## Erros\n" + "\n".join(erros[:30]))
