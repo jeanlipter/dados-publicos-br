@@ -31,17 +31,17 @@
 
 ## Maiores recebedores
 
-| nm_credor                                       |            v |
-|:------------------------------------------------|-------------:|
-| ELENILTO TARIGA EIRELI                          | 2,747,600.17 |
-| VIACAO HAMBURGUESA LTDA                         | 1,740,816.14 |
-| M A SCHWINGEL                                   |   956,040.80 |
-| PAVING BETON TECH LTDA                          |   950,000.00 |
-| MULLER INDUSTRIA DE MAQUINAS DE CONSTRUCAO LTDA |   897,991.80 |
-| VIACAO FUTURA LTDA                              |   861,647.46 |
-| KATIA ALINE HOSSA E CIA LTDA                    |   837,546.99 |
-| MATTANA VEICULOS LTDA                           |   820,000.00 |
-| PEDRAS BASALTO TRES DE MAIO LTDA                |   774,019.85 |
-| MARION & CIA LTDA.                              |   749,058.40 |
-| SCHULZ INDUSTRIA DE ARTEFATOS DE CIMENTO EIRELI |   716,462.00 |
-| SOUZA ARTEFATOS DE CIMENTO E CONSTRUTORA EIRELI |   699,468.94 |
+| nm_credor                                |             v |
+|:-----------------------------------------|--------------:|
+| TRACADO CONSTRUCOES E SERVICOS LTDA      | 23,427,782.59 |
+| MATT CONSTRUTORA LTDA                    | 19,404,214.98 |
+| COMPACTA SUL PAVIMENTACAO LTDA           | 19,256,062.90 |
+| CONPASUL CONSTRUCAO E SERVICOS LTDA      | 14,978,517.88 |
+| CONSTRUTORA E PAVIMENTADORA PAVICON LTDA | 13,126,795.71 |
+| CONSTRUTORA GIOVANELLA LTDA              | 11,533,090.43 |
+| CONCRESUL ENGENHARIA LTDA                |  8,974,843.99 |
+| M. CORNELLI BERTINATTO                   |  8,834,997.06 |
+| GLX COMERCIO DE MAQUINAS LTDA            |  7,746,737.87 |
+| ENPHASE PAVIMENTACOES LTDA               |  7,371,906.65 |
+| SULPASSO COMERCIO DE CAMINHOES LTDA      |  6,894,519.32 |
+| PAVING BETON TECH LTDA                   |  6,692,386.73 |
