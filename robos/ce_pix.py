@@ -25,51 +25,53 @@ def pagina(path, **p):
         if len(el) < 1000: return
         i += len(el)
 FONTES = ("706", "710")
-def emp(mun, ano):
-    f = f"{C}/e_{mun}_{ano}.json.gz"
+def emp(mun, ano, mes):
+    f = f"{C}/e2_{mun}_{ano}_{mes:02d}.json.gz"
     if os.path.exists(f): return
     if time.time() - T0 > LIM: return "tempo"
     rows = []
-    for e in pagina("notas_empenhos", codigo_municipio=mun, exercicio_orcamento=f"{ano}00"):
+    for e in pagina("notas_empenhos", codigo_municipio=mun, exercicio_orcamento=f"{ano}00", data_referencia_doc=f"{ano}{mes:02d}"):
         cf = (e.get("codigo_fonte") or "").strip()
         if cf[:3] in FONTES:
             rows.append({k: e.get(k) for k in ["codigo_orgao", "codigo_unidade_orcamentaria", "data_emissao_empenho", "numero_empenho",
                 "codigo_fonte", "valor_empenhado", "numero_documento_negociante", "codigo_tipo_negociante", "nome_negociante",
                 "descricao_historico_empenho", "codigo_elemento_despesa", "tipo_processo_licitatorio", "estado_empenho"]})
     json.dump(rows, gzip.open(f, "wt"))
-def pag(mun, ano):
-    f = f"{C}/p_{mun}_{ano}.json.gz"
+def pag(mun, ano, mes):
+    f = f"{C}/p2_{mun}_{ano}_{mes:02d}.json.gz"
     if os.path.exists(f): return
     if time.time() - T0 > LIM: return "tempo"
     rows = [{k: e.get(k) for k in ["codigo_orgao", "codigo_unidade_orcamentaria", "data_emissao_empenho", "numero_empenho",
              "numero_nota_pagamento", "data_nota_pagamento", "valor_nota_pagamento", "estado_de_estornado"]}
-            for e in pagina("notas_pagamentos", codigo_municipio=mun, exercicio_orcamento=f"{ano}00")]
+            for e in pagina("notas_pagamentos", codigo_municipio=mun, exercicio_orcamento=f"{ano}00", data_referencia_doc=f"{ano}{mes:02d}")]
     json.dump(rows, gzip.open(f, "wt"))
 muns = [m for m in pagina("municipios") if m["codigo_municipio"] != "001"]
 nome = {m["codigo_municipio"]: m["nome_municipio"] for m in muns}
 ANOS = [2023, 2024, 2025, 2026]
-tarefas = [(fn, m, a) for fn in (emp, pag) for a in ANOS[::-1] for m in nome]
+# sem data_referencia_doc a API devolve os registros sem valor e sem fonte: consulta mês a mês
+MESES = [(a, ms) for a in ANOS[::-1] for ms in range(12, 0, -1) if (a, ms) <= (2026, 12)]
+tarefas = [(fn, m, a, ms) for fn in (emp, pag) for a, ms in MESES for m in nome]
 erros = []
 with ThreadPoolExecutor(6) as ex:
-    fut = {ex.submit(fn, m, a): (fn.__name__, m, a) for fn, m, a in tarefas}
+    fut = {ex.submit(fn, m, a, ms): (fn.__name__, m, a, ms) for fn, m, a, ms in tarefas}
     for x in as_completed(fut):
         try: x.result()
         except Exception as e: erros.append(f"{fut[x]}: {str(e)[:150]}")
-feitos_e = [(m, a) for m in nome for a in ANOS if os.path.exists(f"{C}/e_{m}_{a}.json.gz")]
-feitos_p = [(m, a) for m in nome for a in ANOS if os.path.exists(f"{C}/p_{m}_{a}.json.gz")]
+feitos_e = [(m, a, ms) for m in nome for a, ms in MESES if os.path.exists(f"{C}/e2_{m}_{a}_{ms:02d}.json.gz")]
+feitos_p = [(m, a, ms) for m in nome for a, ms in MESES if os.path.exists(f"{C}/p2_{m}_{a}_{ms:02d}.json.gz")]
 # junta
 E = []
-for m, a in feitos_e:
-    for r in json.load(gzip.open(f"{C}/e_{m}_{a}.json.gz", "rt")): r["mun"] = m; r["ano_emp"] = a; E.append(r)
+for m, a, ms in feitos_e:
+    for r in json.load(gzip.open(f"{C}/e2_{m}_{a}_{ms:02d}.json.gz", "rt")): r["mun"] = m; r["ano_emp"] = a; E.append(r)
 E = pd.DataFrame(E)
 rel = [f"# Ceará — emenda PIX paga pelas prefeituras (TCE-CE SIM)\n",
-       f"Municípios: {len(nome)} · empenhos baixados {len(feitos_e)}/{len(nome)*4} · pagamentos {len(feitos_p)}/{len(nome)*4} · erros {len(erros)}\n"]
+       f"Municípios: {len(nome)} · empenhos baixados {len(feitos_e)}/{len(nome)*len(MESES)} · pagamentos {len(feitos_p)}/{len(nome)*len(MESES)} · erros {len(erros)}\n"]
 if len(E):
     E["chave"] = E.mun + "|" + E.codigo_orgao.str.strip() + "|" + E.codigo_unidade_orcamentaria.str.strip() + "|" + E.data_emissao_empenho.str[:10] + "|" + E.numero_empenho.str.strip()
     E = E.drop_duplicates("chave"); E["fonte3"] = E.codigo_fonte.str.strip().str[:3]
     ks = set(E.chave); P = []; est = collections.Counter()
-    for m, a in feitos_p:
-        for r in json.load(gzip.open(f"{C}/p_{m}_{a}.json.gz", "rt")):
+    for m, a, ms in feitos_p:
+        for r in json.load(gzip.open(f"{C}/p2_{m}_{a}_{ms:02d}.json.gz", "rt")):
             k = m + "|" + (r["codigo_orgao"] or "").strip() + "|" + (r["codigo_unidade_orcamentaria"] or "").strip() + "|" + (r["data_emissao_empenho"] or "")[:10] + "|" + (r["numero_empenho"] or "").strip()
             if k in ks:
                 est[r.get("estado_de_estornado")] += 1
