@@ -2,7 +2,7 @@
 
 Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explicações legítimas possíveis para todos.
 
-## P1 — empresa com punição recebendo dinheiro de emenda: 1,484 casos · R$ 38,296,767.53
+## P1 — empresa com punição recebendo dinheiro de emenda: 1,480 casos · R$ 38,285,007.53
 
 - A empresa CONSTRUTORA ZAG LTDA recebeu R$ 1,417,071.40 de dinheiro de emenda da prefeitura de RIO ACIMA/MG em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 11/03/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa CONSTRUTORA CARVALHO'S & OLIVEIRA'S LTDA recebeu R$ 1,358,886.22 de dinheiro de emenda da prefeitura de AGUA BOA/MG em 2025, 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 19/09/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
@@ -13,16 +13,16 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 - A empresa R. P. CONSTRUBASE MOGI GUACU LTDA recebeu R$ 850,149.65 de dinheiro de emenda da prefeitura de MUNHOZ/MG em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 04/07/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa ORGANIZACAO SOCIAL VITALE SAUDE recebeu R$ 772,000.00 de dinheiro de emenda da prefeitura de BARIRI/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 10/10/2018). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 
-## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,670 casos · R$ 1,894,633,422.24
+## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,664 casos · R$ 1,885,718,973.60
 
 - A prefeitura de MACAPA/AP pagou R$ 28,339,019.77 de dinheiro de emenda à empresa SANTA RITA ENGENHARIA LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MANAUS/AM pagou R$ 23,288,618.66 de dinheiro de emenda à empresa LUC SERVICOS DE CONSTRUCAO LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MACAPA/AP pagou R$ 19,713,967.67 de dinheiro de emenda à empresa ALIANÇA CONST. COMER. E PREST. DE SERVIÇ, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MACAPA/AP pagou R$ 14,889,718.16 de dinheiro de emenda à empresa ALIANÇA CONST. COMER. E PREST. DE SERVIÇ, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MACAPA/AP pagou R$ 11,624,800.46 de dinheiro de emenda à empresa SANTA RITA ENGENHARIA LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
-- A prefeitura de CHORO/CE pagou R$ 10,662,219.33 de dinheiro de emenda à empresa WHIPEC EMPRENDIMENTOS LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de BREJINHO/PE pagou R$ 8,571,479.36 de dinheiro de emenda à empresa CSR - CONSTRUCOES E SERVICOS RODOVIARIOS LTDA EM, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de SAO MATEUS/ES pagou R$ 6,999,999.95 de dinheiro de emenda à empresa BELA VISTA INDUSTRIA E COM. DE PRE-MOLDADOS LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de CHORO/CE pagou R$ 6,832,500.47 de dinheiro de emenda à empresa WHIPEC EMPRENDIMENTOS LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 Emendas PIX com dinheiro efetivamente mandado pela União: 50,641 · R$ 32,164,048,556.58
 (Relatórios no sistema antigo, sem valor, mas preenchidos: 3,335 planos — ficam fora da pergunta 3)
 
