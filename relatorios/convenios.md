@@ -4,10 +4,10 @@ Fonte: Transferegov, arquivos completos (siconv_*). Valores em reais. Nada é ap
 
 ## Convênios
 
-Total: 290,573 convênios · valor global R$ 366,063,052,903.79 · federal R$ 337,618,843,223.15 · contrapartida R$ 26,514,314,266.38 · sem proposta ligada: 0 · números de convênio repetidos: 0
+Total: 290,755 convênios · valor global R$ 366,279,998,642.73 · federal R$ 337,827,026,320.44 · contrapartida R$ 26,520,624,907.11 · sem proposta ligada: 0 · números de convênio repetidos: 0
 
-Conferência 1 — valor global = federal + contrapartida: fecha em 281,442; não fecha em 9,131 (diferença somada R$ 1,929,975,414.26)
-Conferência 2 — soma dos desembolsos = desembolsado do convênio: fecha em 290,573; não fecha em 0 (diferença R$ 0.00)
+Conferência 1 — valor global = federal + contrapartida: fecha em 281,613; não fecha em 9,142 (diferença somada R$ 1,932,427,415.18)
+Conferência 2 — soma dos desembolsos = desembolsado do convênio: fecha em 290,755; não fecha em 0 (diferença R$ 0.00)
 
 Dinheiro federal que entrou nas contas dos convênios, por ano:
 
@@ -22,30 +22,30 @@ Dinheiro federal que entrou nas contas dos convênios, por ano:
 |             2023 | 12,463,450,056.96 |
 |             2024 | 13,885,625,631.55 |
 |             2025 | 18,381,182,387.46 |
-|             2026 | 20,965,114,666.78 |
+|             2026 | 21,372,537,978.98 |
 
-Conferência 3 — contrapartida depositada (arquivo) = campo do convênio: fecha em 290,573; não fecha em 0
+Conferência 3 — contrapartida depositada (arquivo) = campo do convênio: fecha em 290,755; não fecha em 0
 
 ## Pagamentos feitos com o dinheiro dos convênios
 
-Total pago: R$ 142,324,885,909.39 · fornecedores diferentes: 315,917
+Total pago: R$ 142,480,907,719.14 · fornecedores diferentes: 316,085
 
 Por tipo de movimento:
 
 |                                 |                 R$ |
 |:--------------------------------|-------------------:|
-| PAGAMENTO A FAVORECIDO COM OBTV | 114,666,838,353.92 |
-| PAGAMENTO A FAVORECIDO          |  27,658,047,555.47 |
+| PAGAMENTO A FAVORECIDO COM OBTV | 114,822,126,692.37 |
+| PAGAMENTO A FAVORECIDO          |  27,658,781,026.77 |
 
-Conferência 4 — pago às empresas ≤ dinheiro que entrou (federal + contrapartida + rendimentos): fecha em 288,001; pagou mais do que entrou em 2,572 convênios (excesso R$ 422,538,694.65) — conta a explicar
-Dinheiro federal na conta e nenhum pagamento a fornecedor, com convênio em execução: 6,527 convênios (R$ 4,732,830,713.72) — ponto de atenção
+Conferência 4 — pago às empresas ≤ dinheiro que entrou (federal + contrapartida + rendimentos): fecha em 288,183; pagou mais do que entrou em 2,572 convênios (excesso R$ 422,537,775.61) — conta a explicar
+Dinheiro federal na conta e nenhum pagamento a fornecedor, com convênio em execução: 6,600 convênios (R$ 4,820,548,301.07) — ponto de atenção
 
 Fornecedores que mais receberam (todos os anos):
 
 |                                                                                                              |              v |   convenios |
 |:-------------------------------------------------------------------------------------------------------------|---------------:|------------:|
 | ('04236920000164', 'COEMA CONSTRUTORA LTDA')                                                                 | 743,166,200.93 |      101.00 |
-| ('14707364000110', 'XCMG BRASIL INDUSTRIA LTDA')                                                             | 664,979,472.61 |      337.00 |
+| ('14707364000110', 'XCMG BRASIL INDUSTRIA LTDA')                                                             | 665,489,280.61 |      338.00 |
 | ('05802590000190', 'CONSTRUTORA JUREMA LTDA')                                                                | 455,043,414.77 |       14.00 |
 | ('03992929000132', 'LUCENA INFRAESTRUTURA LTDA')                                                             | 359,928,472.85 |        9.00 |
 | ('04120719000117', 'DALKA DO BRASIL LTDA.')                                                                  | 337,232,640.62 |        6.00 |
@@ -61,7 +61,7 @@ Fornecedores que mais receberam (todos os anos):
 | ('00338885000133', 'NOVATEC CONSTRUCOES E EMPREENDIMENTOS LTDA')                                             | 224,224,618.58 |       49.00 |
 | ('08059768000142', 'CINZEL ENGENHARIA LTDA - EM RECUPERACAO JUDICIAL')                                       | 223,453,477.31 |        9.00 |
 | ('39904147000141', 'CONSORCIO JOTA ELE / MBM')                                                               | 221,465,256.01 |        1.00 |
-| ('10558895000138', 'NOROMIX CONCRETO S/A')                                                                   | 220,160,001.18 |      557.00 |
+| ('10558895000138', 'NOROMIX CONCRETO S/A')                                                                   | 220,961,409.48 |      558.00 |
 | ('01449930000602', 'SIEMENS HEALTHCARE DIAGNOSTICOS S.A.')                                                   | 218,249,525.32 |      287.00 |
 | ('00029372000221', 'GE HEALTHCARE DO BRASIL COMERCIO E SERVICOS PARA EQUIPAMENTOS MEDICO-HOSPITALARES LTDA') | 217,544,102.32 |      397.00 |
 | ('58295213002111', 'PHILIPS MEDICAL SYSTEMS LTDA')                                                           | 211,900,316.14 |      785.00 |
@@ -72,30 +72,30 @@ Fornecedores que mais receberam (todos os anos):
 
 ## Licitações e contratos
 
-Licitações: 1,008,432 · com valor absurdo (mais de 100 vezes o valor do convênio, provável erro de digitação): 637 — somam R$ 1,476,250,665,337,089.75 e ficam fora das somas
-Contratos: 771,663 · valor R$ 215,527,062,929.06 · sem licitação ligada: 0
+Licitações: 1,009,043 · com valor absurdo (mais de 100 vezes o valor do convênio, provável erro de digitação): 638 — somam R$ 1,476,251,875,324,966.00 e ficam fora das somas
+Contratos: 772,135 · valor R$ 215,640,206,861.68 · sem licitação ligada: 0
 
 Contratos por tipo:
 
 | TIPO_AQUISICAO_CONTRATO   |               sum |       size |
 |:--------------------------|------------------:|-----------:|
-| Material                  | 48,527,353,175.99 | 277,853.00 |
-| Serviço                   | 41,830,482,557.72 | 359,235.00 |
+| Material                  | 48,552,869,544.23 | 277,932.00 |
+| Serviço                   | 41,852,060,883.56 | 359,566.00 |
 | Obras                     | 25,456,392,915.78 |  30,077.00 |
-| Material e Serviço        | 20,015,936,245.59 |  64,227.00 |
+| Material e Serviço        | 20,018,961,633.21 |  64,252.00 |
 | Serviço de Engenharia     |  4,701,115,864.73 |   5,051.00 |
 
 ## Emendas dentro dos convênios
 
-Linhas emenda x convênio: 149,661 · convênios com emenda: 144,586 de 290,573 · valor das emendas R$ 94,241,504,068.39
+Linhas emenda x convênio: 149,801 · convênios com emenda: 144,724 de 290,755 · valor das emendas R$ 94,381,540,459.80
 
 Por tipo, convênios assinados de 2023 em diante:
 
 | TIPO_PARLAMENTAR   |               sum |      size |
 |:-------------------|------------------:|----------:|
-| BANCADA            |  7,946,748,139.05 |  2,353.00 |
-| COMISSAO           | 15,839,572,883.23 | 14,033.00 |
-| INDIVIDUAL         |  9,189,471,714.37 | 17,195.00 |
+| BANCADA            |  7,949,999,177.22 |  2,361.00 |
+| COMISSAO           | 15,876,269,414.91 | 14,080.00 |
+| INDIVIDUAL         |  9,231,125,297.27 | 17,279.00 |
 | RELATOR GERAL      |     10,458,459.00 |     13.00 |
 
 Cidades com convênio desde 2019: 5,557
@@ -104,12 +104,12 @@ Cidades com convênio desde 2019: 5,557
 
 | NR_CONVENIO   |   ANO | SIT_CONVENIO                              | OBJETO_PROPOSTA                                              |   VL_GLOBAL_CONV |   VL_REPASSE_CONV |   VL_CONTRAPARTIDA_CONV |   VL_DESEMBOLSADO_CONV |   pago_fornecedores |   contratado |
 |:--------------|------:|:------------------------------------------|:-------------------------------------------------------------|-----------------:|------------------:|------------------------:|-----------------------:|--------------------:|-------------:|
-| 7AAADN        |  2026 | Prestação de Contas enviada para Análise  | Realização do tradicional Juninão 2026.                      |       200,500.00 |        200,000.00 |                  500.00 |             200,000.00 |          180,851.00 |   200,500.00 |
 | 997172        |  2026 | Prestação de Contas enviada para Análise  | Realização de evento em comemoração ao Dia das Mães 2026.    |       260,500.00 |        260,000.00 |                  500.00 |             260,000.00 |          240,915.90 |   260,500.00 |
-| 982026        |  2025 | Prestação de Contas enviada para Análise  | 79º ANIVERSÁRIO DE MACEDONIA/SP                              |       221,000.00 |        220,000.00 |                1,000.00 |             220,000.00 |          206,165.00 |   220,000.00 |
+| 7AAADN        |  2026 | Prestação de Contas enviada para Análise  | Realização do tradicional Juninão 2026.                      |       200,500.00 |        200,000.00 |                  500.00 |             200,000.00 |          180,851.00 |   200,500.00 |
 | 981393        |  2025 | Em execução                               | Construção de quadras de areia e estação de apoio para cicli |       515,000.00 |        474,253.00 |               40,747.00 |                   0.00 |                0.00 |   515,000.00 |
+| 982026        |  2025 | Prestação de Contas enviada para Análise  | 79º ANIVERSÁRIO DE MACEDONIA/SP                              |       221,000.00 |        220,000.00 |                1,000.00 |             220,000.00 |          206,165.00 |   220,000.00 |
 | 990590        |  2025 | Em execução                               | Aquisição de máquinas e equipamentos agrícolas para o municí |       480,000.00 |        477,500.00 |                2,500.00 |             457,604.17 |          454,480.00 |   460,000.00 |
-| 990499        |  2025 | Em execução                               | Provisão de Unidades Habitacionais no município de Macedônia |     2,992,047.53 |      2,800,000.00 |              192,047.53 |           1,915,177.60 |          385,064.79 | 2,349,953.24 |
+| 990499        |  2025 | Em execução                               | Provisão de Unidades Habitacionais no município de Macedônia |     2,992,047.53 |      2,800,000.00 |              192,047.53 |           2,180,624.32 |          385,064.79 | 2,349,953.24 |
 | 952687        |  2023 | Em execução                               | Reforma e adaptação de praça e mini campo no município de Ma |       322,796.32 |        287,306.00 |               35,490.32 |             287,306.00 |           82,252.58 |   317,990.35 |
 | 939346        |  2022 | Prestação de Contas enviada para Análise  | Adequação de estrada vicinal                                 |     4,779,779.78 |      4,775,000.00 |                4,779.78 |           4,775,000.00 |        4,404,385.75 | 4,669,269.03 |
 | 921158        |  2021 | Prestação de Contas Concluída             | Recapeamento Asfáltico.                                      |       304,813.01 |        287,306.00 |               17,507.01 |             287,306.00 |          285,325.31 |   304,813.01 |
@@ -118,8 +118,8 @@ Cidades com convênio desde 2019: 5,557
 | 900519        |  2020 | Convênio Anulado                          | Pavimentação de estradas vicinais no municipio de Macedonia  |       384,605.00 |        384,205.00 |                  400.00 |                   0.00 |                0.00 |         0.00 |
 | 896710        |  2019 | Prestação de Contas Concluída             | Pavimento e Recapeamento em vias do Municipio de Macedonia.  |       254,489.66 |        248,300.00 |                6,189.66 |             248,300.00 |          214,068.53 |   218,870.60 |
 | 883104        |  2019 | Prestação de Contas Concluída             | 29º Festa Junina de Macedônia                                |       175,000.00 |        150,000.00 |               25,000.00 |             150,000.00 |          166,250.00 |   175,000.00 |
-| 879970        |  2018 | Prestação de Contas Concluída             | Festa de Fim de Ano de 2018 em Macedonia                     |       270,000.00 |        268,140.00 |                1,860.00 |             268,140.00 |          256,500.00 |   270,000.00 |
+| 869382        |  2018 | Prestação de Contas Concluída             | 28� Festa Junina de Macedonia-SP                             |       132,000.00 |        131,860.00 |                  140.00 |             131,860.00 |          128,040.00 |   132,000.00 |
 
 Convênio 981393 (quadras de areia): NR_CONVENIO=981393; ANO=2025; SIT_CONVENIO=Em execução; OBJETO_PROPOSTA=Construção de quadras de areia e estação de apoio para ciclistas, no Município de Macedônia/SP.; VL_GLOBAL_CONV=515000.0; VL_REPASSE_CONV=474253.0; VL_CONTRAPARTIDA_CONV=40747.0; VL_DESEMBOLSADO_CONV=0.0; pago_fornecedores=0.0; contratado=515000.0
 
-Arquivos para o site: convênios desde 2015 (151,710), fornecedores por convênio, contratos, emendas por convênio e resumo por cidade.
+Arquivos para o site: convênios desde 2015 (151,889), fornecedores por convênio, contratos, emendas por convênio e resumo por cidade.
