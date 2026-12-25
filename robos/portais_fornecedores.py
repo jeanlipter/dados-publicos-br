@@ -19,8 +19,12 @@ nome = next(n for n in Z.namelist() if re.search(r"avaliacoes_pntp_\d+\.xlsx$", 
 A = pd.read_excel(io.BytesIO(Z.read(nome)))
 rel = [f"# Portais das prefeituras e seus fornecedores (PNTP 2026)\n", f"Arquivo: {nome} · {len(A):,} linhas · colunas: {', '.join(map(str, A.columns))}\n"]
 low = {c: str(c).lower() for c in A.columns}
+if not any(re.search(r"link|url|endere|site|portal", low[c]) for c in A.columns):
+    rel.append("Sem coluna de link. Arquivos do pacote:\n" + "\n".join(Z.namelist()[:60]))
+    rel.append("\nPrimeiras linhas:\n" + A.head(3).T.to_string()[:3000])
+    open("relatorios/portais_fornecedores.md", "w").write("\n".join(rel)); raise SystemExit(0)
 c_uf = next(c for c in A.columns if low[c] in ("uf", "sigla_uf", "estado") or "uf" == low[c][-2:])
-c_url = next(c for c in A.columns if re.search(r"link|url|endere", low[c]))
+c_url = next(c for c in A.columns if re.search(r"link|url|endere|site|portal", low[c]))
 c_ent = next(c for c in A.columns if re.search(r"entidade|nome|orgao|órgão", low[c]))
 cand = [c for c in A.columns if re.search(r"poder|esfera|tipo", low[c])]
 B = A[A[c_uf].astype(str).str.upper().isin(UFS)].copy()
