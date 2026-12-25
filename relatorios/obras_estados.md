@@ -11,9 +11,9 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | CE | 1,845 | R$ 698,230,724.95 | R$ 310,363,853.76 | 44% |
 | MG | 17,401 | R$ 1,991,643,138.94 | R$ 690,885,636.63 | 35% |
 | PB | 4,655 | R$ 522,913,704.47 | R$ 218,682,162.30 | 42% |
-| PE | 2,290 | R$ 378,476,275.47 | R$ 104,541,943.54 | 28% |
+| PE | 2,290 | R$ 378,476,275.47 | R$ 84,304,167.74 | 22% |
 | PR | 12,833 | R$ 854,931,562.50 | R$ 379,127,146.93 | 44% |
-| RS | 11,938 | R$ 1,234,003,346.64 | R$ 668,471,342.80 | 54% |
+| RS | 11,938 | R$ 1,234,003,346.64 | R$ 668,473,161.80 | 54% |
 | SP | 35,090 | R$ 1,874,179,627.56 | R$ 437,993,303.37 | 23% |
 
 ### AM — maiores pagamentos
@@ -110,13 +110,12 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 |---|---|---|---|
 | BREJINHO | CSR - CONSTRUCOES E SERVICOS RODOVIARIOS | R$ 8,571,479.36 | — sem contrato no PNCP |
 | BARREIROS | ASSOCIAÇÃO BENEFICENTE JOÃO PAULO II | R$ 8,001,978.43 | — sem contrato no PNCP |
-| RECIFE | CONSTRUTORA FJ LTDA | R$ 7,640,007.55 | CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA COMPLEMENTAÇÃO DA INFRAESTRUTURA
-URBANÍSTICA E PAISAGÍSTICA DO PARQUE DA TAMA (R$ 18,800,970) |
+| AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA DO RECIFE | CONSTRUTORA FJ LTDA | R$ 7,640,007.55 | — sem contrato no PNCP |
 | CAPOEIRAS | WORK MED SERVICOS MEDICO HOSPITALAR LTDA | R$ 6,166,658.74 | — sem contrato no PNCP |
 | GOIANA | INCA ESTRUTURAS METALICAS CONSTRUCAO E U | R$ 6,085,760.00 | — sem contrato no PNCP |
 | INAJA | FUNDACAO VIDA | R$ 5,819,977.65 | — sem contrato no PNCP |
 | CASINHAS | CONSTRUTORA ANCAR LTDA | R$ 4,420,358.12 | Contratação de empresa do ramo de engenharia especializada para prestação dos serviços de pavimentação asfáltica da estr (R$ 3,328,167) |
-| SAO BENTO DO UNA | CPM CONSTRUTORA LTDA EPP | R$ 4,000,000.00 | — sem contrato no PNCP |
+| UNA | CPM CONSTRUTORA LTDA EPP | R$ 4,000,000.00 | — sem contrato no PNCP |
 
 ### PR — maiores pagamentos
 
