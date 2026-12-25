@@ -24,12 +24,12 @@ if not any(re.search(r"link|url|endere|site|portal", low[c]) for c in A.columns)
     rel.append("\nPrimeiras linhas:\n" + A.head(3).T.to_string()[:3000])
     open("relatorios/portais_fornecedores.md", "w").write("\n".join(rel)); raise SystemExit(0)
 c_uf = next(c for c in A.columns if low[c] in ("uf", "sigla_uf", "estado") or "uf" == low[c][-2:])
-c_url = next(c for c in A.columns if re.search(r"link|url|endere|site|portal", low[c]))
-c_ent = next(c for c in A.columns if re.search(r"entidade|nome|orgao|órgão", low[c]))
+c_url = "site"
+c_ent = "nome"
 cand = [c for c in A.columns if re.search(r"poder|esfera|tipo", low[c])]
 B = A[A[c_uf].astype(str).str.upper().isin(UFS)].copy()
 for c in cand: rel.append(f"Valores de {c}: {B[c].astype(str).value_counts().head(8).to_dict()}")
-B = B[B[c_ent].astype(str).str.contains(r"prefeitura|munic[ií]pio de", case=False, regex=True)]
+B = B[(B["poder"].astype(str) == "Executivo") & (B["esfera"].astype(str) == "Municipal")]
 rel.append(f"\nPrefeituras nos 13 estados: {len(B):,} · com link: {B[c_url].notna().sum():,}")
 SINAIS = {"Fiorilli": r"fiorilli|scpi|VersaoJson|siafic", "Betha": r"betha", "IPM": r"ipm\.com\.br|atende\.net", "Elotech": r"elotech|oxy\.elotech",
           "Assessor Público": r"assessorpublico|assessor p[uú]blico", "Portal Fácil": r"portalfacil", "Agili": r"agili", "Megasoft": r"megasoft",
