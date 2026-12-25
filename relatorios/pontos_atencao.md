@@ -2,7 +2,7 @@
 
 Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explicações legítimas possíveis para todos.
 
-## P1 — empresa com punição recebendo dinheiro de emenda: 1,480 casos · R$ 38,285,007.53
+## P1 — empresa com punição recebendo dinheiro de emenda: 1,457 casos · R$ 38,051,831.99
 
 - A empresa CONSTRUTORA ZAG LTDA recebeu R$ 1,417,071.40 de dinheiro de emenda da prefeitura de RIO ACIMA/MG em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 11/03/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa CONSTRUTORA CARVALHO'S & OLIVEIRA'S LTDA recebeu R$ 1,358,886.22 de dinheiro de emenda da prefeitura de AGUA BOA/MG em 2025, 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 19/09/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
@@ -13,7 +13,7 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 - A empresa R. P. CONSTRUBASE MOGI GUACU LTDA recebeu R$ 850,149.65 de dinheiro de emenda da prefeitura de MUNHOZ/MG em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 04/07/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa ORGANIZACAO SOCIAL VITALE SAUDE recebeu R$ 772,000.00 de dinheiro de emenda da prefeitura de BARIRI/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 10/10/2018). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 
-## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,664 casos · R$ 1,885,718,973.60
+## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,672 casos · R$ 1,902,962,516.49
 
 - A prefeitura de MACAPA/AP pagou R$ 28,339,019.77 de dinheiro de emenda à empresa SANTA RITA ENGENHARIA LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MANAUS/AM pagou R$ 23,288,618.66 de dinheiro de emenda à empresa LUC SERVICOS DE CONSTRUCAO LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
@@ -21,8 +21,8 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 - A prefeitura de MACAPA/AP pagou R$ 14,889,718.16 de dinheiro de emenda à empresa ALIANÇA CONST. COMER. E PREST. DE SERVIÇ, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MACAPA/AP pagou R$ 11,624,800.46 de dinheiro de emenda à empresa SANTA RITA ENGENHARIA LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de BREJINHO/PE pagou R$ 8,571,479.36 de dinheiro de emenda à empresa CSR - CONSTRUCOES E SERVICOS RODOVIARIOS LTDA EM, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
+- A prefeitura de AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA DO RECIFE/PE pagou R$ 7,640,007.55 de dinheiro de emenda à empresa CONSTRUTORA FJ LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de SAO MATEUS/ES pagou R$ 6,999,999.95 de dinheiro de emenda à empresa BELA VISTA INDUSTRIA E COM. DE PRE-MOLDADOS LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
-- A prefeitura de CHORO/CE pagou R$ 6,832,500.47 de dinheiro de emenda à empresa WHIPEC EMPRENDIMENTOS LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 Emendas PIX com dinheiro efetivamente mandado pela União: 50,641 · R$ 32,164,048,556.58
 (Relatórios no sistema antigo, sem valor, mas preenchidos: 3,335 planos — ficam fora da pergunta 3)
 
@@ -66,7 +66,7 @@ Implantação de . O prazo terminou em 30/08/2026 e o beneficiário não declaro
 - A emenda PIX 202341460003 (Haroldo Cathedral) mandou R$ 12,789,292.00 para MUNICIPIO DE ALTO ALEGRE/RR para: CONTRATAÇÃO DE EMPRESAS MEDIANTE REGIME DE EMPREITADA POR PREÇO GLOBAL, PARA
 CONSTRUÇÃO DE UMA CRECHE NO MUNICÍPIO DE AL. O prazo terminou em 30/08/2026 e o beneficiário não declarou nada executado no Transferegov. O que foi feito com o dinheiro?
 
-## P4 — recebeu ≥ R$ 1 mi em emenda PIX (2023–2025) e não registrou pagamento com essa fonte: 337 cidades · R$ 1,611,735,098.87
+## P4 — recebeu ≥ R$ 1 mi em emenda PIX (2023–2025) e não registrou pagamento com essa fonte: 354 cidades · R$ 1,690,855,052.48
 
 - A prefeitura de CARAPICUIBA/SP recebeu R$ 121,327,492.50 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
 - A prefeitura de COARI/AM recebeu R$ 57,146,881.00 em emendas PIX entre 2023 e 2025 e não registrou no Tribunal de Contas nenhum pagamento com a fonte de emenda. O dinheiro foi gasto com outro código, está parado na conta, ou o que aconteceu?
