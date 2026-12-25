@@ -1,6 +1,11 @@
 # Lista oficial de portais de transparência (PNTP/Atricon, dados abertos) -> descobre qual fornecedor de sistema cada prefeitura usa
 # nos 13 estados sem dados abertos do Tribunal de Contas. Só lê a página inicial pública de cada portal.
 import requests, zipfile, io, os, re, json, collections
+import subprocess, sys
+try:
+    import openpyxl  # noqa
+except ImportError:
+    subprocess.run([sys.executable, "-m", "pip", "install", "--user", "-q", "openpyxl"], check=True); import site, importlib; importlib.reload(site)
 import pandas as pd
 from concurrent.futures import ThreadPoolExecutor
 UFS = ["AC", "AL", "BA", "GO", "MA", "MT", "PA", "PI", "RO", "RR", "SC", "SE", "TO"]
