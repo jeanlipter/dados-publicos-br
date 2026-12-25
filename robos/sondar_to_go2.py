@@ -1,12 +1,11 @@
-# Sonda 4 TO: o que a página estadomunicipios do portal do cidadão do TCE-TO oferece (formulários, selects, endereços no próprio HTML)
+# Sonda 5 TO: chamadas que a própria página estadomunicipios faz (trechos dos scripts embutidos no HTML) e um teste da primeira
 import requests, re
-r = requests.get("https://portaldocidadao.tceto.tc.br/estadomunicipios/index", timeout=120, headers={"User-Agent": "Mozilla/5.0"})
-t = r.text
-out = ["# Sonda 4 TO — estadomunicipios\n"]
-out.append("## forms\n" + "\n".join(re.findall(r"<form[^>]*>", t)[:20]))
-out.append("## selects\n" + "\n".join(re.findall(r"<select[^>]*>", t)[:20]))
-out.append("## caminhos citados no HTML\n" + "\n".join(sorted(set(re.findall(r"""['"](/[a-zA-Z][\w/\-]{3,80})['"]""", t)))[:80]))
-txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", t, flags=re.S)
-txt = re.sub(r"<[^>]+>", " ", txt); txt = re.sub(r"\s+", " ", txt)
-out.append("## texto (início)\n" + txt[:3000])
-open("relatorios/sondar_to4.md", "w").write("\n".join(out))
+S = requests.Session(); S.headers["User-Agent"] = "Mozilla/5.0"
+r = S.get("https://portaldocidadao.tceto.tc.br/estadomunicipios/index", timeout=120); t = r.text
+out = ["# Sonda 5 TO\n"]
+inl = "\n".join(s for s in re.findall(r"<script(?![^>]*src)[^>]*>(.*?)</script>", t, re.S))
+for m in re.finditer(r"(ajax|\$\.get|\$\.post|url\s*:|fetch\(|action)", inl):
+    out.append("```\n" + inl[max(0, m.start()-200): m.start()+400] + "\n```")
+opts = re.findall(r'<option[^>]*value="([^"]+)"[^>]*>([^<]{2,60})', t)
+out.append("## opções (primeiras)\n" + "\n".join(f"- {v} = {n.strip()}" for v, n in opts[:15]) + f"\n(total {len(opts)})")
+open("relatorios/sondar_to5.md", "w").write("\n".join(out[:40]))
