@@ -1,18 +1,13 @@
-import re, requests
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131 Safari/537.36"}
-js = requests.get("https://dados-abertos.tce.pb.gov.br/assets/index-Cq25HyE6.js", headers=UA, timeout=60).text
-out = ["# TCE-PB — ids dos conjuntos\n"]
-ids = sorted(set(re.findall(r'id:\s*"([a-z0-9_\-]+)"', js)))
-out.append("ids: " + ", ".join(ids[:200]))
-for m in re.finditer(r"dados-consolidados", js):
-    out.append("…" + js[max(0, m.start()-400):m.start()+200].replace("\n", " ") + "…")
-for cand in [i for i in ids if re.search(r"empenh|pagament|despes|liquid", i)][:6]:
-    for ano in ["2025", "2026"]:
-        u = f"https://download.tce.pb.gov.br/dados-abertos/dados-consolidados/{cand}/{cand}-{ano}.zip"
-        try:
-            r = requests.head(u, headers=UA, timeout=60, allow_redirects=True)
-            out.append(f"- {u}: {r.status_code} {r.headers.get('content-length')}")
-        except Exception as e:
-            out.append(f"- {u}: {e}")
-open("relatorios/pb_sonda.md", "w").write("\n".join(out) + "\n")
-print("\n".join(out)[:7000])
+# Sonda PB a partir do Brasil: dados abertos do TCE-PB (Sagres) — lista arquivos de empenho/pagamento municipais
+import requests, re
+S = requests.Session(); S.headers["User-Agent"] = "Mozilla/5.0"
+out = ["# Sonda PB (TCE-PB)\n"]
+for u in ["https://dados.tce.pb.gov.br/", "https://dados.tce.pb.gov.br/TCE-PB-SAGRES-Municipal/", "https://tce.pb.gov.br/servicos/dados-abertos-do-sagres-tce-pb",
+          "https://sagres.tce.pb.gov.br/", "https://dados.tce.pb.gov.br/TCE-PB-SAGRES-Municipal/empenhos/"]:
+    try:
+        r = S.get(u, timeout=90)
+        links = sorted(set(re.findall(r'href="([^"#]{2,250})"', r.text)))
+        out.append(f"## {u} → {r.status_code} {len(r.text):,} final={r.url}\n" + "\n".join("- " + l for l in links if re.search(r"empenh|pagament|despes|zip|csv|munic|sagres|dados", l, re.I))[:4000])
+    except Exception as e:
+        out.append(f"## {u} → ERRO {str(e)[:200]}")
+open("relatorios/sondar_pb.md", "w").write("\n".join(out))
