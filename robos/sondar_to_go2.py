@@ -1,20 +1,12 @@
-# Sonda 3 TO: portal do cidadão do TCE-TO (novo domínio tceto.tc.br) — páginas e links públicos
+# Sonda 4 TO: o que a página estadomunicipios do portal do cidadão do TCE-TO oferece (formulários, selects, endereços no próprio HTML)
 import requests, re
-from urllib.parse import urljoin
-S = requests.Session(); S.headers["User-Agent"] = "Mozilla/5.0"
-out = ["# Sonda 3 TO — portaldocidadao.tceto.tc.br\n"]
-vistos, fila = set(), ["https://portaldocidadao.tceto.tc.br/", "https://observatoriocidadao.tceto.tc.br/"]
-while fila and len(vistos) < 25:
-    u = fila.pop(0)
-    if u in vistos: continue
-    vistos.add(u)
-    try:
-        r = S.get(u, timeout=60); t = r.text
-    except Exception as e:
-        out.append(f"## {u} → ERRO {str(e)[:150]}"); continue
-    links = sorted(set(urljoin(r.url, l) for l in re.findall(r'(?:href|action)="([^"#]{2,250})"', t)))
-    out.append(f"## {u} → {r.status_code} {len(t):,}\n" + "\n".join("- " + l for l in links if "tceto" in l and not re.search(r"\.(css|js|png|jpg|svg|ico|woff2?)(\?|$)", l))[:3000])
-    for l in links:
-        if re.match(r"https://(portaldocidadao|observatoriocidadao)\.tceto\.tc\.br/", l) and not re.search(r"\.(css|js|png|jpg|svg|ico|woff2?|pdf)(\?|$)", l):
-            fila.append(l)
-open("relatorios/sondar_to3.md", "w").write("\n".join(out))
+r = requests.get("https://portaldocidadao.tceto.tc.br/estadomunicipios/index", timeout=120, headers={"User-Agent": "Mozilla/5.0"})
+t = r.text
+out = ["# Sonda 4 TO — estadomunicipios\n"]
+out.append("## forms\n" + "\n".join(re.findall(r"<form[^>]*>", t)[:20]))
+out.append("## selects\n" + "\n".join(re.findall(r"<select[^>]*>", t)[:20]))
+out.append("## caminhos citados no HTML\n" + "\n".join(sorted(set(re.findall(r"""['"](/[a-zA-Z][\w/\-]{3,80})['"]""", t)))[:80]))
+txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", t, flags=re.S)
+txt = re.sub(r"<[^>]+>", " ", txt); txt = re.sub(r"\s+", " ", txt)
+out.append("## texto (início)\n" + txt[:3000])
+open("relatorios/sondar_to4.md", "w").write("\n".join(out))
