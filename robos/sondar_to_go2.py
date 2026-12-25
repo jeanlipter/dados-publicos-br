@@ -1,18 +1,20 @@
-# Sonda 2 TO/GO a partir do Brasil: endereços candidatos de dados abertos dos tribunais de contas
+# Sonda 3 TO: portal do cidadão do TCE-TO (novo domínio tceto.tc.br) — páginas e links públicos
 import requests, re
-URLS = ["https://www.tce.to.gov.br/sistemas", "https://www.tce.to.gov.br/transparencia", "https://app.tce.to.gov.br/",
-        "https://www.tceto.tc.br/", "https://dadosabertos.tce.to.gov.br/", "https://www.tce.to.gov.br/dados-abertos",
-        "https://portaldocidadao.tce.to.gov.br/", "https://cidadao.tce.to.gov.br/",
-        "https://ws.tcm.go.gov.br/", "https://www.tcmgo.tc.br/dadosabertos", "https://dados.tcmgo.tc.br/",
-        "https://www.tcmgo.tc.br/site/dados-abertos/", "https://www.tcmgo.tc.br/pentaho/api/repos/cidadao/app/index.html",
-        "https://www.tcmgo.tc.br/portalcidadao/", "https://www.tcmgo.tc.br/site/portal-do-cidadao/"]
-out = ["# Sonda 2 TO/GO (Brasil)\n"]
-for u in URLS:
+from urllib.parse import urljoin
+S = requests.Session(); S.headers["User-Agent"] = "Mozilla/5.0"
+out = ["# Sonda 3 TO — portaldocidadao.tceto.tc.br\n"]
+vistos, fila = set(), ["https://portaldocidadao.tceto.tc.br/", "https://observatoriocidadao.tceto.tc.br/"]
+while fila and len(vistos) < 25:
+    u = fila.pop(0)
+    if u in vistos: continue
+    vistos.add(u)
     try:
-        r = requests.get(u, timeout=60, headers={"User-Agent": "Mozilla/5.0"})
-        links = sorted(set(re.findall(r'href="([^"#]{4,200})"', r.text)))
-        k = [l for l in links if re.search(r"dado|abert|despes|empenh|api|cidad|transpar|download|csv|json", l, re.I)]
-        out.append(f"## {u} → {r.status_code} {len(r.text):,} final={r.url}\n" + "\n".join("- " + l for l in k[:40]))
+        r = S.get(u, timeout=60); t = r.text
     except Exception as e:
-        out.append(f"## {u} → ERRO {type(e).__name__}: {str(e)[:150]}")
-open("relatorios/sondar_to_go2.md", "w").write("\n".join(out))
+        out.append(f"## {u} → ERRO {str(e)[:150]}"); continue
+    links = sorted(set(urljoin(r.url, l) for l in re.findall(r'(?:href|action)="([^"#]{2,250})"', t)))
+    out.append(f"## {u} → {r.status_code} {len(t):,}\n" + "\n".join("- " + l for l in links if "tceto" in l and not re.search(r"\.(css|js|png|jpg|svg|ico|woff2?)(\?|$)", l))[:3000])
+    for l in links:
+        if re.match(r"https://(portaldocidadao|observatoriocidadao)\.tceto\.tc\.br/", l) and not re.search(r"\.(css|js|png|jpg|svg|ico|woff2?|pdf)(\?|$)", l):
+            fila.append(l)
+open("relatorios/sondar_to3.md", "w").write("\n".join(out))
