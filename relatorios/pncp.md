@@ -1,6 +1,6 @@
 # Parte 1.8 — contratos publicados no PNCP
 
-Dias baixados: 2,096 de 1,456 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
+Dias baixados: 2,096 de 1,456 (desde 01/01/2023) · faltam 0 · nesta rodada: 0 dias · falhas: 7
 Conferência — contratos que a API diz ter = contratos baixados: confere em 2,096 dias; não confere em 0
 
 Contratos guardados: 5,414,943 · valor R$ 46,157,597,326,945.81 · com campo de emenda parlamentar preenchido: 1,005
@@ -179,10 +179,14 @@ Por mês:
 
 ## Esta rodada
 
-20261226: 0 de 0
-20261225: 64 de 64
-20261224: 966 de 966
-20261223: 6,049 de 6,049
-20261222: 7,292 de 7,292
-20261221: 6,248 de 6,248
-20261220: 238 de 238
+
+
+## Falhas
+
+2026-12-26: PNCP não respondeu: 20261226 página 1
+2026-12-25: PNCP não respondeu: 20261225 página 1
+2026-12-24: PNCP não respondeu: 20261224 página 1
+2026-12-23: PNCP não respondeu: 20261223 página 1
+2026-12-22: PNCP não respondeu: 20261222 página 1
+2026-12-21: PNCP não respondeu: 20261221 página 1
+2026-12-20: PNCP não respondeu: 20261220 página 1
