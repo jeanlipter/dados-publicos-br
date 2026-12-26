@@ -1,15 +1,14 @@
-# Fundo a Fundo — gestão financeira (só contagens)
+# Transferegov — gestão financeira das contas (só contagens)
 
-## lançamentos (amostra 1000, status 200)
+## lançamentos: status 206, amostra 1000, total 0-999/1115684
 Origens: [('Transferências Fundo a Fundo', 1000)]
 Programas: [('71', 976), ('115', 8), ('78', 7), ('90', 5), ('77', 4)]
 
-## subtransações (amostra 1000, status 200)
-Tipo de pessoa: [('CPF', 762), ('CNPJ', 232), ('Não Identificado', 6)]
-Ano do pagamento: [('2020', 920), ('2023', 63), ('2021', 7), ('2024', 3), ('2025', 3), ('2022', 3), ('2026', 1)]
-Situação: [('Pago', 859), ('Cancelado', 77), ('Outros', 64)]
+## subtransações (pagamentos): status 206, amostra 1000, total 0-999/377666
+Tipo de pessoa: [('CPF', 501), ('CNPJ', 499)]
+Ano: [('2026', 1000)]
 
-## programas gestão ágil (185)
+## programas de gestão ágil (185)
 - SENASP: FNSP-FAF-INVESTIMENTO
 - SENASP: FNSP-FAF-CUSTEIO
 - SENASP: FNSP-FAF-INVESTIMENTO
@@ -70,3 +69,23 @@ Situação: [('Pago', 859), ('Cancelado', 77), ('Outros', 64)]
 - MinC: SECULT-A BLANC-MUN
 - MinC: MINC-LPG-MUNI-AUD
 - MinC:  MINC-LPG-MUNI-OUTRAS
+- MinC: MINC-LPG-EST-AUD
+- SPPE: QSP_CUSTEIO
+- DIRPP: FUNPEN-OBRAS 2023
+- SPPE: GESTAO REDE SINE RF
+- SPPE: GESTAO REDE SINE RP
+- DIRPP: FUNPEN-CUSTEIO 2023
+- SPPE: Gestão-Estudos-RP
+- SPPE: Gestão-Estudo-RF
+- SPPE: GESTAO REDE SINE RF
+- SPPE: GESTAO REDE SINE RP
+- SPPE: GESTAO REDE SINE RF
+- SPPE: GESTAO REDE SINE RP
+- SPPE: GESTAO REDE SINE RF
+- SPPE: GESTAO REDE SINE RP
+- SPPE: Gestão-Estudos-RP
+- SPPE: Gestão-Estudo-RF
+- DIRPP: FUNPEN-CUSTEIO 2023
+- MinC: MINC-LPG-EST-OUTRAS
+- MinC: MINC_PNAB2025_ESTADO
+- MinC: MINC-PNAB-2023
