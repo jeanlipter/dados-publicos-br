@@ -5,8 +5,6 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | UF | Pares cidade×empresa | Pago a empresas com emenda PIX | Com contrato no PNCP | % do dinheiro |
 |---|---|---|---|---|
 | AM | 772 | R$ 424,872,485.13 | R$ 143,920,114.71 | 34% |
-| AP | 119 | R$ 44,407,705.11 | R$ 2,775,879.40 | 6% |
-| AP | 5 | R$ 5,830,760.64 | R$ 0.00 | 0% |
 | AP | 198 | R$ 200,760,323.49 | R$ 8,290,084.36 | 4% |
 | CE | 1,845 | R$ 698,230,724.95 | R$ 310,363,853.76 | 44% |
 | MG | 17,401 | R$ 1,991,643,138.94 | R$ 690,885,636.63 | 35% |
@@ -28,29 +26,6 @@ Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura t
 | ALVARAES | INPAS - INSTITUTO DOS PROFISSIONAIS DA A | R$ 6,422,575.00 | — sem contrato no PNCP |
 | ALVARAES | RENATO LEITE DA SILVA LTDA | R$ 5,647,218.31 | — sem contrato no PNCP |
 | JURUA | BARRETO ICF CONSTRUCOES LTDA | R$ 4,858,691.60 | — sem contrato no PNCP |
-
-### AP — maiores pagamentos
-
-| Cidade | Empresa | Pago com emenda | Contrato no PNCP |
-|---|---|---|---|
-| CUTIAS | BRASIL MEDICAMENTOS LTDA | R$ 2,704,232.92 | — sem contrato no PNCP |
-| CUTIAS | V. L. B. DA SILVA LTDA | R$ 2,392,251.90 | — sem contrato no PNCP |
-| MAZAGAO | J. R. P LACERDA - ME | R$ 2,111,913.69 | — sem contrato no PNCP |
-| MAZAGAO | BRASIL MEDICAMENTOS LTDA | R$ 2,083,031.48 | — sem contrato no PNCP |
-| MAZAGAO | INSTITUTO BRASIL DE DESENVOLVIMENTO ECON | R$ 1,500,000.00 | — sem contrato no PNCP |
-| SANTANA | INSTITUTO DE GESTÃO EM DESENVOLVIMENTO S | R$ 1,450,401.00 | — sem contrato no PNCP |
-| MAZAGAO | COMERCIAL SAO BENEDITO EIRELI | R$ 1,193,256.00 | — sem contrato no PNCP |
-| MAZAGAO | NEW PRINT COMERCIAL E SERVIÇOS EIRELI -  | R$ 1,145,209.23 | — sem contrato no PNCP |
-
-### AP — maiores pagamentos
-
-| Cidade | Empresa | Pago com emenda | Contrato no PNCP |
-|---|---|---|---|
-| LARANJAL DO JARI | EQUINORTE SERVICOS E LOCACAO LTDA | R$ 3,127,685.98 | — sem contrato no PNCP |
-| LARANJAL DO JARI | AMAZON NORTE CONSTRUÇÕES E SERVIÇOS LTDA | R$ 1,210,583.78 | — sem contrato no PNCP |
-| LARANJAL DO JARI | EQUINORTE SERVICOS E LOCACAO LTDA | R$ 914,490.88 | — sem contrato no PNCP |
-| LARANJAL DO JARI | CONSTRUTORA GARRA EIRELI (VARELA E CIA L | R$ 322,000.00 | — sem contrato no PNCP |
-| LARANJAL DO JARI | AMAUTO AMAPÁ AUTOMÓVEIS LTDA | R$ 256,000.00 | — sem contrato no PNCP |
 
 ### AP — maiores pagamentos
 
