@@ -19,14 +19,14 @@ def get(url, **p):
         time.sleep(4 * (t + 1))
     raise RuntimeError("falhou")
 # lista de planos de ação (API de dados abertos)
-fp = f"{C}/planos.json.gz"
+fp = f"{C}/planos2.json.gz"
 if not os.path.exists(fp):
     P, off = [], 0
     while True:
-        lote = get(D, select="id_plano_acao,ano_plano_acao,cnpj_beneficiario_plano_acao,nome_beneficiario_plano_acao,uf_beneficiario_plano_acao,codigo_parlamentar_emenda_plano_acao,nome_parlamentar_emenda_plano_acao", limit=10000, offset=off, order="id_plano_acao")
+        lote = get(D, select="id_plano_acao,ano_plano_acao,cnpj_beneficiario_plano_acao,nome_beneficiario_plano_acao,uf_beneficiario_plano_acao,codigo_parlamentar_emenda_plano_acao,nome_parlamentar_emenda_plano_acao", limit=1000, offset=off, order="id_plano_acao")
         if not lote: break
         P += lote; off += len(lote)
-        if len(lote) < 10000: break
+        if len(lote) < 1000: break
     json.dump(P, gzip.open(fp, "wt"))
 P = json.load(gzip.open(fp, "rt"))
 def um(pid):
@@ -73,7 +73,7 @@ rel = [f"# Extratos das contas da emenda PIX (Transferegov) — saídas\n", f"Pl
 if len(X):
     X["valor"] = pd.to_numeric(X.valor, errors="coerce").abs()
     X["ano"] = X.data.astype(str).str[:4]
-    pag = X[~X.op.str.contains(r"APLIC|Aplica|Resgate|RENDE", case=False, na=False)]
+    pag = X[~X.op.str.contains(r"APLIC|Aplica|Resgate|RENDE|Provis|Movimento do Dia", case=False, na=False)]
     X.to_csv("site_dados/pix_extratos_saidas.csv.gz", sep=";", index=False, compression="gzip")
     rel.append(f"Saídas: {len(X):,} · R$ {X.valor.sum()/1e9:,.2f} bi · sem aplicação/resgate: R$ {pag.valor.sum()/1e9:,.2f} bi")
     rel.append("Por tipo de pessoa (sem aplicações): " + ", ".join(f"{ {'2':'empresa','1':'pessoa física','0':'não informado'}.get(k,k)}: R$ {v/1e6:,.0f} mi" for k, v in pag.groupby('tp').valor.sum().items()))
