@@ -9,6 +9,10 @@ def dig(s): return re.sub(r"\D", "", str(s))
 X = pd.read_csv("site_dados/pix_extratos_saidas.csv.gz", sep=";", dtype={"cnpj8": str, "tp": str, "ente_cnpj": str})
 X = X[~X.op.fillna("").str.contains(r"APLIC|Aplica|Resgate|RENDE|Provis|Movimento do Dia", case=False)]
 E = X[X.cnpj8.fillna("").str.len() == 8].copy()
+# saída para outra conta da própria prefeitura (mesmo CNPJ): o TCU aponta isso como perda de rastro — não é empresa
+E["ente14"] = E.ente_cnpj.map(dig).str.zfill(14)
+propria = E.cnpj8 == E.ente14.str[3:11]
+PROP = E[propria].copy(); E = E[~propria].copy()
 E["mun"] = E.ente.map(lambda s: norm(re.sub(r"^(MUNIC[IÍ]PIO|PREFEITURA MUNICIPAL) D[EOA]S? ", "", str(s), flags=re.I)))
 K = set(E.cnpj8)
 print("pagamentos a empresa:", len(E), "chaves:", len(K), flush=True)
@@ -64,9 +68,11 @@ R = cand.groupby(["cnpj8", "uf", "mun"]).apply(escolhe).reset_index()
 E = E.merge(R, on=["cnpj8", "uf", "mun"], how="left")
 E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
 E["status"] = E.apply(lambda r: "confirmado pelo Tribunal de Contas" if r.tce else ("provável" if pd.notna(r.cnpj) else r.como), axis=1)
+PROP.groupby(["uf", "ente", "ano"]).valor.agg(["count", "sum"]).reset_index().to_csv("site_dados/pix_saida_conta_propria.csv.gz", sep=";", index=False, compression="gzip")
 E.drop(columns=["cnpj8"]).to_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", index=False, compression="gzip")
 v = E.valor.sum()
 out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × Tribunais de Contas\n",
+       f"Saídas para outra conta da própria prefeitura (perda de rastro, vira pergunta): {len(PROP):,} · R$ {PROP.valor.sum()/1e9:,.2f} bi em {PROP.ente.nunique():,} entes",
        f"Pagamentos a empresas (extrato): {len(E):,} · R$ {v/1e9:,.2f} bi",
        "\n## Identificação\n" + E.groupby("como").valor.agg(["count", "sum"]).assign(pct=lambda d: (d["sum"] / v * 100).round(1)).sort_values("sum", ascending=False).to_string(),
        f"\nIdentificados (uma única empresa): R$ {E[E.cnpj.notna()].valor.sum()/1e9:,.2f} bi ({E[E.cnpj.notna()].valor.sum()/v:.0%})"]
