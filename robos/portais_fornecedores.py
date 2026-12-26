@@ -34,7 +34,7 @@ rel.append(f"\nPrefeituras nos 13 estados: {len(B):,} · com link: {B[c_url].not
 SINAIS = {"Fiorilli": r"fiorilli|scpi|VersaoJson|siafic", "Betha": r"betha", "IPM": r"ipm\.com\.br|atende\.net", "Elotech": r"elotech|oxy\.elotech",
           "Assessor Público": r"assessorpublico|assessor p[uú]blico", "Portal Fácil": r"portalfacil", "Agili": r"agili", "Megasoft": r"megasoft",
           "Publicsoft": r"publicsoft", "Govbr/Ágil": r"agilblu|govbr", "Esportal": r"esportal", "ABASE": r"abase", "Sonner": r"sonner",
-          "Thema": r"thema", "Equiplano": r"equiplano", "Tinus": r"tinus", "Prodata": r"prodata", "IGM": r"igm\b", "Aspec": r"aspec",
+          "Thema": r"thema", "Equiplano": r"equiplano", "Tinus": r"tinus", "Prodata": r"prodata", "IGM": r"igm\b", "Aspec": r"aspec\.com|aspecinformatica|governotransparente|aspec inform",
           "Link3": r"transparencia\.net\.br|link3", "Cr2": r"cr2\.com|portalcr2", "Futura": r"futurasistemas|futura", "Nucleo": r"nucleogov|núcleo",
           "Sistemas Siga": r"sigaweb", "Inovar": r"inovarsistemas", "Template": r"municipioonline|munic[ií]pio online", "Governa": r"governa"}
 def olha(x):
