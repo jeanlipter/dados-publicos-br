@@ -9,38 +9,38 @@ Prefeituras nos 13 estados: 1,963 · com link: 1,938
 
 ## Fornecedor mais comum (todos os 13 estados)
 forn1
-não identificado    668
-Aspec               388
+não identificado    835
 Megasoft            194
-Fiorilli            167
+Fiorilli            166
+Nucleo              110
 Agili               101
+Cr2                  88
 IPM                  83
 ABASE                66
-Futura               65
+Futura               64
+Governa              59
+Template             50
 Betha                48
-Template             42
-Governa              35
-Cr2                  32
-Nucleo               20
+Aspec                43
 Prodata              13
 Elotech              12
+Link3                 9
 IGM                   8
-Link3                 7
 Govbr/Ágil            6
 Portal Fácil          5
 Thema                 3
 
 ## Por estado (3 mais comuns)
-- AC: não identificado 10, IGM 7, Aspec 4, Betha 1
-- AL: não identificado 44, Aspec 18, Template 7, Fiorilli 7
-- BA: não identificado 171, Aspec 79, ABASE 28, Template 18
-- GO: Megasoft 118, Aspec 75, Nucleo 15, não identificado 12
-- MA: Agili 38, Fiorilli 37, Aspec 35, Futura 34
-- MT: não identificado 40, Agili 36, Fiorilli 26, Aspec 10
-- PA: Aspec 81, Cr2 31, não identificado 10, Fiorilli 5
-- PI: não identificado 112, Aspec 52, Fiorilli 36, ABASE 12
-- RO: Fiorilli 14, Elotech 10, não identificado 8, Betha 7
-- RR: Aspec 10, não identificado 2, Fiorilli 2, Portal Fácil 1
-- SC: não identificado 160, IPM 83, Betha 24, Aspec 2
-- SE: não identificado 27, Fiorilli 21, Template 17, Agili 5
-- TO: Megasoft 72, não identificado 40, Aspec 15, Govbr/Ágil 2
+- AC: não identificado 14, IGM 7, Betha 1
+- AL: não identificado 58, Governa 10, Template 7, Fiorilli 7
+- BA: não identificado 221, ABASE 28, Template 26, Governa 16
+- GO: Megasoft 118, Nucleo 82, não identificado 16, Prodata 11
+- MA: não identificado 53, Agili 38, Fiorilli 37, Futura 26
+- MT: não identificado 46, Agili 36, Fiorilli 26, Betha 10
+- PA: Cr2 73, não identificado 26, Aspec 22, Fiorilli 5
+- PI: não identificado 147, Fiorilli 36, ABASE 12, Cr2 10
+- RO: Fiorilli 14, não identificado 13, Elotech 10, Betha 7
+- RR: não identificado 10, Fiorilli 2, Governa 2, Portal Fácil 1
+- SC: não identificado 162, IPM 83, Betha 24, Fiorilli 1
+- SE: não identificado 29, Fiorilli 20, Template 17, Agili 5
+- TO: Megasoft 72, não identificado 40, Nucleo 16, Governa 3
