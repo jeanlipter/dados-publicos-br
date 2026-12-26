@@ -13,7 +13,7 @@ out = ["# Do pagamento à obra — emenda PIX → empresa → contrato no PNCP, 
        "Um par cidade×empresa conta como “com contrato” quando a mesma prefeitura tem contrato no PNCP com o mesmo CNPJ (2023–2026).\n",
        "| UF | Pares cidade×empresa | Pago a empresas com emenda PIX | Com contrato no PNCP | % do dinheiro |", "|---|---|---|---|---|"]
 det = []
-for f in sorted(glob.glob("site_dados/*_pix_pares.csv.gz")):
+for f in sorted(f for f in glob.glob("site_dados/*_pix_pares.csv.gz") if re.fullmatch(r"[a-z]{2}_pix_pares\.csv\.gz", os.path.basename(f))):
     uf = os.path.basename(f)[:2].upper()
     pr = pd.read_csv(f, sep=";", dtype={"cnpj": str}); pr["cnpj"] = pr.cnpj.map(dig).str.zfill(14)
     pu = pn[pn.uf == uf]
