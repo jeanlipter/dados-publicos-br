@@ -27,7 +27,7 @@ def baixa(a):
         try: return zipfile.ZipFile(io.BytesIO(requests.get(base + a, auth=(SH, ""), headers=UA, timeout=3600).content))
         except Exception as e: print("de novo", a, e, flush=True)
     raise SystemExit("falhou " + a)
-CACHE = "site_dados/cnpj8_candidatos.csv.gz"
+CACHE = "cache/cnpj8_candidatos.csv.gz"
 if os.path.exists(CACHE):
     C = pd.read_csv(CACHE, sep=";", dtype=str); print("candidatos do cache:", len(C), flush=True)
 else:
@@ -42,7 +42,7 @@ else:
         if len(ch): EST.append(pd.DataFrame({"cnpj": ch[0] + ch[1] + ch[2], "cnpj8": ch[0].str[3:8] + ch[1].str[:3], "situacao": ch[5], "uf": ch[19], "mun": ch[20].map(MUN)}))
     print("ok", a, flush=True)
   C = pd.concat(EST).drop_duplicates("cnpj")
-  C.to_csv(CACHE, sep=";", index=False, compression="gzip")
+  os.makedirs("cache", exist_ok=True); C.to_csv("cache/cnpj8_candidatos.csv.gz", sep=";", index=False, compression="gzip")
 # PNCP: quem tem contrato com a prefeitura
 pn = []
 for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
@@ -59,10 +59,13 @@ for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
     TCE |= set(zip(pd.Series(uf, index=d.index).str.upper(), d.mun.map(norm), d.cnpj.map(dig).str.zfill(14)))
 UFS_TCE = {u for u, _, _ in TCE}
 cand = E[["cnpj8", "uf", "mun"]].drop_duplicates().merge(C, on="cnpj8", how="left", suffixes=("", "_c"))
-def escolhe(g):
+def escolhe(g, usa_tce=True):
     g = g.dropna(subset=["cnpj"])
     g = g.assign(mun=g["mun_e"], uf=g["uf_e"])
     if not len(g): return pd.Series({"cnpj": None, "como": "não achado", "n": 0})
+    if usa_tce:
+        t = g[[(u, m, c) in TCE for u, m, c in zip(g.uf, g.mun, g.cnpj)]]
+        if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo Tribunal de Contas", "n": len(g)})
     temc = pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
     for nome, f in [("mesma cidade + contrato", (g.mun_c == g.mun) & temc),
                     ("contrato com a prefeitura", temc),
@@ -73,9 +76,13 @@ def escolhe(g):
     return pd.Series({"cnpj": None, "como": "fora do estado", "n": len(g)})
 cand = cand.rename(columns={"uf": "uf_e", "mun": "mun_e"})
 linhas = []
+teste = []
 for (k8, uf, mun), g in cand.groupby(["cnpj8", "uf_e", "mun_e"], dropna=False):
     r = escolhe(g); linhas.append({"cnpj8": k8, "uf": uf, "mun": mun, **r.to_dict()})
-R = pd.DataFrame(linhas)
+    if r["como"].startswith("confirmado"):
+        s = escolhe(g, usa_tce=False)
+        teste.append({"cnpj8": k8, "uf": uf, "mun": mun, "como_sem": s["como"], "acertou": s["cnpj"] == r["cnpj"], "decidiu": pd.notna(s["cnpj"])})
+R = pd.DataFrame(linhas); TT = pd.DataFrame(teste)
 E = E.merge(R, on=["cnpj8", "uf", "mun"], how="left")
 E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
 E["status"] = E.apply(lambda r: "confirmado pelo Tribunal de Contas" if r.tce else ("provável" if pd.notna(r.cnpj) else r.como), axis=1)
@@ -87,8 +94,9 @@ out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × T
        f"Pagamentos a empresas (extrato): {len(E):,} · R$ {v/1e9:,.2f} bi",
        "\n## Identificação\n" + E.groupby("como").valor.agg(["count", "sum"]).assign(pct=lambda d: (d["sum"] / v * 100).round(1)).sort_values("sum", ascending=False).to_string(),
        f"\nIdentificados (uma única empresa): R$ {E[E.cnpj.notna()].valor.sum()/1e9:,.2f} bi ({E[E.cnpj.notna()].valor.sum()/v:.0%})"]
-T = E[E.uf.isin(UFS_TCE) & E.cnpj.notna()]
-if len(T):
-    out.append(f"\n## Teste de acerto nos estados com dado exato do Tribunal ({', '.join(sorted(UFS_TCE))})\nIdentificados: R$ {T.valor.sum()/1e6:,.1f} mi · a mesma empresa aparece no Tribunal: {T.tce.mean():.0%} dos pagamentos, {T[T.tce].valor.sum()/T.valor.sum():.0%} do dinheiro")
+if len(TT):
+    d = TT[TT.decidiu]
+    out.append(f"\n## Teste de acerto (onde o Tribunal sabe a resposta, o método SEM o Tribunal escolheu a mesma empresa?)\nCasos com resposta do Tribunal: {len(TT):,} · o método sem Tribunal decidiu em {len(d):,} · acertou {d.acertou.mean():.0%}")
+    out.append("Acerto por regra: " + ", ".join(f"{k}: {v:.0%} ({n})" for (k, v), n in zip(d.groupby('como_sem').acertou.mean().items(), d.groupby('como_sem').size())))
 out.append("\n## Por estado (identificados / total, R$ mi)\n" + E.assign(idv=E.valor.where(E.cnpj.notna(), 0)).groupby("uf")[["idv", "valor"]].sum().div(1e6).round(1).to_string())
 open("relatorios/identifica_extratos.md", "w").write("\n".join(out) + "\n"); print("\n".join(out))
