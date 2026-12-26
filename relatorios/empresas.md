@@ -27,9 +27,9 @@ Por alcance da punição:
 
 | abrangencia                                        |   contratos |
 |:---------------------------------------------------|------------:|
-| Em todos os Poderes da Esfera do órgão sancionador |         429 |
-| Na Esfera e no Poder do órgão sancionador          |          47 |
-| No órgão sancionador                               |         215 |
+| Em todos os Poderes da Esfera do órgão sancionador |         425 |
+| Na Esfera e no Poder do órgão sancionador          |          46 |
+| No órgão sancionador                               |         220 |
 | Sem Informação                                     |          73 |
 | Todas as Esferas em todos os Poderes               |          23 |
 
@@ -37,10 +37,10 @@ Por tipo de punição:
 
 |                                                                       |   contratos |
 |:----------------------------------------------------------------------|------------:|
-| ('CEIS', 'Impedimento/proibição de contratar com prazo determinado')  |         561 |
-| ('CEIS', 'Suspensão')                                                 |         135 |
+| ('CEIS', 'Impedimento/proibição de contratar com prazo determinado')  |         558 |
+| ('CEIS', 'Suspensão')                                                 |         139 |
 | ('CEIS', 'Declaração de Inidoneidade sem prazo determinado')          |          52 |
-| ('CEIS', 'Declaração de Inidoneidade com prazo determinado')          |          38 |
+| ('CEIS', 'Declaração de Inidoneidade com prazo determinado')          |          37 |
 | ('CEIS', 'Suspensão/Interdição das atividades com prazo determinado') |           1 |
 
 Obs.: algumas punições valem só para o órgão que puniu ou só para um estado. O site precisa mostrar o alcance de cada punição antes de qualquer alerta.
