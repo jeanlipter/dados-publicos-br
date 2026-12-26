@@ -51,6 +51,7 @@ for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
     pn.append(d[d.esfera == "M"])
 pn = pd.concat(pn) if pn else pd.DataFrame(columns=["municipio", "uf", "fornecedor_id"])
 PN = set(zip(pn.uf, pn.municipio.map(norm), pn.fornecedor_id.map(dig)))
+PNUF = set(zip(pn.uf, pn.fornecedor_id.map(dig)))  # empresa com contrato com alguma prefeitura do mesmo estado
 # pagamentos confirmados pelos Tribunais de Contas
 TCE = set()
 for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
@@ -67,12 +68,23 @@ def escolhe(g, usa_tce=True):
         t = g[[(u, m, c) in TCE for u, m, c in zip(g.uf, g.mun, g.cnpj)]]
         if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo Tribunal de Contas", "n": len(g)})
     temc = pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
-    for nome, f in [("mesma cidade + contrato", (g.mun_c == g.mun) & temc),
-                    ("contrato com a prefeitura", temc),
-                    ("mesma cidade", g.mun_c == g.mun), ("mesmo estado", g.uf_c == g.uf)]:
+    ativa = g.situacao == "02"
+    cid = g.mun_c == g.mun
+    est = g.uf_c == g.uf
+    cuf = pd.Series([(u, c) in PNUF for u, c in zip(g.uf, g.cnpj)], index=g.index, dtype=bool) & est
+    # cada nível: regra principal e, se der mais de uma, desempate só dentro dela; nunca sobe de nível depois de um empate
+    for nome, f, desempates in [("mesma cidade + contrato", cid & temc, [("ativa", ativa)]),
+                                 ("contrato com a prefeitura", temc, [("ativa", ativa)]),
+                                 ("mesma cidade", cid, [("empresa ativa", ativa), ("com contrato no estado", cuf)]),
+                                 ("contrato com outra prefeitura do estado", cuf, [("empresa ativa", ativa)]),
+                                 ("mesmo estado", est, [("empresa ativa", ativa), ("com contrato no estado", cuf)])]:
         h = g[f]
         if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": nome, "n": len(g)})
-        if len(h) > 1: return pd.Series({"cnpj": None, "como": f"ambíguo ({nome})", "n": len(h)})
+        if len(h) > 1:
+            for dn, df in desempates:
+                hh = h[df.loc[h.index]]
+                if len(hh) == 1: return pd.Series({"cnpj": hh.cnpj.iloc[0], "como": f"{nome}, {dn}", "n": len(g)})
+            return pd.Series({"cnpj": None, "como": f"ambíguo ({nome})", "n": len(h)})
     return pd.Series({"cnpj": None, "como": "fora do estado", "n": len(g)})
 cand = cand.rename(columns={"uf": "uf_e", "mun": "mun_e"})
 linhas = []
