@@ -27,17 +27,22 @@ def baixa(a):
         try: return zipfile.ZipFile(io.BytesIO(requests.get(base + a, auth=(SH, ""), headers=UA, timeout=3600).content))
         except Exception as e: print("de novo", a, e, flush=True)
     raise SystemExit("falhou " + a)
-z = baixa("Municipios.zip"); M = pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1"); M.columns = ["cod", "nome"]
-MUN = dict(zip(M.cod, M.nome.map(norm)))
-EST = []
-for a in [x for x in arqs if x.startswith("Estabelecimentos")]:
+CACHE = "site_dados/cnpj8_candidatos.csv.gz"
+if os.path.exists(CACHE):
+    C = pd.read_csv(CACHE, sep=";", dtype=str); print("candidatos do cache:", len(C), flush=True)
+else:
+  z = baixa("Municipios.zip");   M = pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1"); M.columns = ["cod", "nome"]
+  MUN = dict(zip(M.cod, M.nome.map(norm)))
+  EST = []
+  for a in [x for x in arqs if x.startswith("Estabelecimentos")]:
     z = baixa(a)
     for ch in pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1", chunksize=2_000_000, usecols=[0, 1, 2, 5, 19, 20]):
         k = ch[0].str[3:8] + ch[1].str[:3]
         ch = ch[k.isin(K)]
         if len(ch): EST.append(pd.DataFrame({"cnpj": ch[0] + ch[1] + ch[2], "cnpj8": ch[0].str[3:8] + ch[1].str[:3], "situacao": ch[5], "uf": ch[19], "mun": ch[20].map(MUN)}))
     print("ok", a, flush=True)
-C = pd.concat(EST).drop_duplicates("cnpj")
+  C = pd.concat(EST).drop_duplicates("cnpj")
+  C.to_csv(CACHE, sep=";", index=False, compression="gzip")
 # PNCP: quem tem contrato com a prefeitura
 pn = []
 for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
@@ -56,15 +61,21 @@ UFS_TCE = {u for u, _, _ in TCE}
 cand = E[["cnpj8", "uf", "mun"]].drop_duplicates().merge(C, on="cnpj8", how="left", suffixes=("", "_c"))
 def escolhe(g):
     g = g.dropna(subset=["cnpj"])
+    g = g.assign(mun=g["mun_e"], uf=g["uf_e"])
     if not len(g): return pd.Series({"cnpj": None, "como": "não achado", "n": 0})
-    for nome, f in [("mesma cidade + contrato", (g.mun_c == g.mun) & [(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)]),
-                    ("contrato com a prefeitura", pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index)),
+    temc = pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
+    for nome, f in [("mesma cidade + contrato", (g.mun_c == g.mun) & temc),
+                    ("contrato com a prefeitura", temc),
                     ("mesma cidade", g.mun_c == g.mun), ("mesmo estado", g.uf_c == g.uf)]:
         h = g[f]
         if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": nome, "n": len(g)})
         if len(h) > 1: return pd.Series({"cnpj": None, "como": f"ambíguo ({nome})", "n": len(h)})
     return pd.Series({"cnpj": None, "como": "fora do estado", "n": len(g)})
-R = cand.groupby(["cnpj8", "uf", "mun"]).apply(escolhe).reset_index()
+cand = cand.rename(columns={"uf": "uf_e", "mun": "mun_e"})
+linhas = []
+for (k8, uf, mun), g in cand.groupby(["cnpj8", "uf_e", "mun_e"], dropna=False):
+    r = escolhe(g); linhas.append({"cnpj8": k8, "uf": uf, "mun": mun, **r.to_dict()})
+R = pd.DataFrame(linhas)
 E = E.merge(R, on=["cnpj8", "uf", "mun"], how="left")
 E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
 E["status"] = E.apply(lambda r: "confirmado pelo Tribunal de Contas" if r.tce else ("provável" if pd.notna(r.cnpj) else r.como), axis=1)
