@@ -95,6 +95,16 @@ for (k8, uf, mun), g in cand.groupby(["cnpj8", "uf_e", "mun_e"], dropna=False):
         s = escolhe(g, usa_tce=False)
         teste.append({"cnpj8": k8, "uf": uf, "mun": mun, "como_sem": s["como"], "acertou": s["cnpj"] == r["cnpj"], "decidiu": pd.notna(s["cnpj"])})
 R = pd.DataFrame(linhas); TT = pd.DataFrame(teste)
+# regra só vale se, no teste contra os Tribunais, acertou 80% ou mais com pelo menos 20 casos; senão vira 'ambíguo'
+ACC = TT[TT.decidiu].groupby("como_sem").acertou.agg(["mean", "size"]) if len(TT) else pd.DataFrame(columns=["mean", "size"])
+def conf(como):
+    if como.startswith("confirmado"): return "confirmado"
+    if como not in ACC.index or ACC.loc[como, "size"] < 20 or ACC.loc[como, "mean"] < 0.8: return None
+    return "alta" if ACC.loc[como, "mean"] >= 0.95 else "média"
+R["confianca"] = [conf(c) if pd.notna(k) else None for c, k in zip(R.como, R.cnpj)]
+baixa = R.cnpj.notna() & R.confianca.isna()
+R.loc[baixa, "como"] = "ambíguo (regra com acerto abaixo de 80%: " + R.loc[baixa, "como"] + ")"
+R.loc[baixa, "cnpj"] = None
 E = E.merge(R, on=["cnpj8", "uf", "mun"], how="left")
 E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
 E["status"] = E.apply(lambda r: "confirmado pelo Tribunal de Contas" if r.tce else ("provável" if pd.notna(r.cnpj) else r.como), axis=1)
@@ -105,7 +115,8 @@ out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × T
        f"Saídas para outra conta da própria prefeitura (perda de rastro, vira pergunta): {len(PROP):,} · R$ {PROP.valor.sum()/1e9:,.2f} bi em {PROP.ente.nunique():,} entes",
        f"Pagamentos a empresas (extrato): {len(E):,} · R$ {v/1e9:,.2f} bi",
        "\n## Identificação\n" + E.groupby("como").valor.agg(["count", "sum"]).assign(pct=lambda d: (d["sum"] / v * 100).round(1)).sort_values("sum", ascending=False).to_string(),
-       f"\nIdentificados (uma única empresa): R$ {E[E.cnpj.notna()].valor.sum()/1e9:,.2f} bi ({E[E.cnpj.notna()].valor.sum()/v:.0%})"]
+       f"\nIdentificados (uma única empresa): R$ {E[E.cnpj.notna()].valor.sum()/1e9:,.2f} bi ({E[E.cnpj.notna()].valor.sum()/v:.0%})",
+       "Por confiança: " + ", ".join(f"{k}: R$ {x/1e9:,.2f} bi ({x/v:.0%})" for k, x in E.groupby("confianca").valor.sum().items())]
 if len(TT):
     d = TT[TT.decidiu]
     out.append(f"\n## Teste de acerto (onde o Tribunal sabe a resposta, o método SEM o Tribunal escolheu a mesma empresa?)\nCasos com resposta do Tribunal: {len(TT):,} · o método sem Tribunal decidiu em {len(d):,} · acertou {d.acertou.mean():.0%}")
