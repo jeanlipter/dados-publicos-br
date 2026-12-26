@@ -1,0 +1,77 @@
+"""Quem recebeu cada pagamento da emenda PIX (extrato público): o extrato mostra 8 dígitos do CNPJ (posições 4 a 11).
+Cruza com o cadastro de CNPJ da Receita (empresas na mesma cidade/UF da prefeitura), contratos do PNCP e os pagamentos confirmados pelos Tribunais de Contas.
+Só empresas. Pessoa física nunca é identificada. Empresário individual (natureza 2135): só o CNPJ, sem o nome."""
+import requests, re, zipfile, io, os, glob, unicodedata, sys
+import pandas as pd
+UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
+def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper().replace("-", " ").replace("'", " ")).strip()
+def dig(s): return re.sub(r"\D", "", str(s))
+X = pd.read_csv("site_dados/pix_extratos_saidas.csv.gz", sep=";", dtype={"cnpj8": str, "tp": str, "ente_cnpj": str})
+X = X[~X.op.fillna("").str.contains(r"APLIC|Aplica|Resgate|RENDE|Provis|Movimento do Dia", case=False)]
+E = X[X.cnpj8.fillna("").str.len() == 8].copy()
+E["mun"] = E.ente.map(lambda s: norm(re.sub(r"^(MUNIC[IÍ]PIO|PREFEITURA MUNICIPAL) D[EOA]S? ", "", str(s), flags=re.I)))
+K = set(E.cnpj8)
+print("pagamentos a empresa:", len(E), "chaves:", len(K), flush=True)
+SH = "gn672Ad4CF8N6TK"; DAV = "https://arquivos.receitafederal.gov.br/public.php/webdav/Dados/Cadastros/CNPJ/"
+def lista(u):
+    r = requests.request("PROPFIND", u, auth=(SH, ""), headers={**UA, "Depth": "1"}, timeout=120)
+    return re.findall(r"<d:href>([^<]+)</d:href>", r.text)
+meses = sorted({m for h in lista(DAV) for m in re.findall(r"/(\d{4}-\d{2})/?$", h)}); base = DAV + meses[-1] + "/"
+arqs = sorted({h.rstrip("/").split("/")[-1] for h in lista(base) if re.search(r"(Estabelecimentos\d+|Municipios)\.zip$", h)})
+def baixa(a):
+    for k in range(3):
+        try: return zipfile.ZipFile(io.BytesIO(requests.get(base + a, auth=(SH, ""), headers=UA, timeout=3600).content))
+        except Exception as e: print("de novo", a, e, flush=True)
+    raise SystemExit("falhou " + a)
+z = baixa("Municipios.zip"); M = pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1"); M.columns = ["cod", "nome"]
+MUN = dict(zip(M.cod, M.nome.map(norm)))
+EST = []
+for a in [x for x in arqs if x.startswith("Estabelecimentos")]:
+    z = baixa(a)
+    for ch in pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1", chunksize=2_000_000, usecols=[0, 1, 2, 5, 19, 20]):
+        k = ch[0].str[3:8] + ch[1].str[:3]
+        ch = ch[k.isin(K)]
+        if len(ch): EST.append(pd.DataFrame({"cnpj": ch[0] + ch[1] + ch[2], "cnpj8": ch[0].str[3:8] + ch[1].str[:3], "situacao": ch[5], "uf": ch[19], "mun": ch[20].map(MUN)}))
+    print("ok", a, flush=True)
+C = pd.concat(EST).drop_duplicates("cnpj")
+# PNCP: quem tem contrato com a prefeitura
+pn = []
+for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
+    try: d = pd.read_csv(f, sep=";", dtype=str, usecols=lambda c: c in ["esfera", "municipio", "uf", "fornecedor_id"])
+    except Exception: continue
+    pn.append(d[d.esfera == "M"])
+pn = pd.concat(pn) if pn else pd.DataFrame(columns=["municipio", "uf", "fornecedor_id"])
+PN = set(zip(pn.uf, pn.municipio.map(norm), pn.fornecedor_id.map(dig)))
+# pagamentos confirmados pelos Tribunais de Contas
+TCE = set()
+for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
+    d = pd.read_csv(f, sep=";", dtype=str)
+    uf = d.uf if "uf" in d else os.path.basename(f)[:2].upper()
+    TCE |= set(zip(pd.Series(uf, index=d.index).str.upper(), d.mun.map(norm), d.cnpj.map(dig).str.zfill(14)))
+UFS_TCE = {u for u, _, _ in TCE}
+cand = E[["cnpj8", "uf", "mun"]].drop_duplicates().merge(C, on="cnpj8", how="left", suffixes=("", "_c"))
+def escolhe(g):
+    g = g.dropna(subset=["cnpj"])
+    if not len(g): return pd.Series({"cnpj": None, "como": "não achado", "n": 0})
+    for nome, f in [("mesma cidade + contrato", (g.mun_c == g.mun) & [(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)]),
+                    ("contrato com a prefeitura", pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index)),
+                    ("mesma cidade", g.mun_c == g.mun), ("mesmo estado", g.uf_c == g.uf)]:
+        h = g[f]
+        if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": nome, "n": len(g)})
+        if len(h) > 1: return pd.Series({"cnpj": None, "como": f"ambíguo ({nome})", "n": len(h)})
+    return pd.Series({"cnpj": None, "como": "fora do estado", "n": len(g)})
+R = cand.groupby(["cnpj8", "uf", "mun"]).apply(escolhe).reset_index()
+E = E.merge(R, on=["cnpj8", "uf", "mun"], how="left")
+E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
+E["status"] = E.apply(lambda r: "confirmado pelo Tribunal de Contas" if r.tce else ("provável" if pd.notna(r.cnpj) else r.como), axis=1)
+E.drop(columns=["cnpj8"]).to_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", index=False, compression="gzip")
+v = E.valor.sum()
+out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × Tribunais de Contas\n",
+       f"Pagamentos a empresas (extrato): {len(E):,} · R$ {v/1e9:,.2f} bi",
+       "\n## Identificação\n" + E.groupby("como").valor.agg(["count", "sum"]).assign(pct=lambda d: (d["sum"] / v * 100).round(1)).sort_values("sum", ascending=False).to_string(),
+       f"\nIdentificados (uma única empresa): R$ {E[E.cnpj.notna()].valor.sum()/1e9:,.2f} bi ({E[E.cnpj.notna()].valor.sum()/v:.0%})"]
+T = E[E.uf.isin(UFS_TCE) & E.cnpj.notna()]
+if len(T):
+    out.append(f"\n## Teste de acerto nos estados com dado exato do Tribunal ({', '.join(sorted(UFS_TCE))})\nIdentificados: R$ {T.valor.sum()/1e6:,.1f} mi · a mesma empresa aparece no Tribunal: {T.tce.mean():.0%} dos pagamentos, {T[T.tce].valor.sum()/T.valor.sum():.0%} do dinheiro")
+out.append("\n## Por estado (identificados / total, R$ mi)\n" + E.assign(idv=E.valor.where(E.cnpj.notna(), 0)).groupby("uf")[["idv", "valor"]].sum().div(1e6).round(1).to_string())
+open("relatorios/identifica_extratos.md", "w").write("\n".join(out) + "\n"); print("\n".join(out))
