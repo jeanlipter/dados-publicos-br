@@ -59,6 +59,7 @@ for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
     uf = d.uf if "uf" in d else os.path.basename(f)[:2].upper()
     TCE |= set(zip(pd.Series(uf, index=d.index).str.upper(), d.mun.map(norm), d.cnpj.map(dig).str.zfill(14)))
 UFS_TCE = {u for u, _, _ in TCE}
+CONH = {(u, c) for u, _, c in TCE}  # empresa que o Tribunal mostra recebendo emenda PIX de alguma prefeitura do estado
 cand = E[["cnpj8", "uf", "mun"]].drop_duplicates().merge(C, on="cnpj8", how="left", suffixes=("", "_c"))
 def escolhe(g, usa_tce=True):
     g = g.dropna(subset=["cnpj"])
@@ -72,10 +73,15 @@ def escolhe(g, usa_tce=True):
     cid = g.mun_c == g.mun
     est = g.uf_c == g.uf
     cuf = pd.Series([(u, c) in PNUF for u, c in zip(g.uf, g.cnpj)], index=g.index, dtype=bool) & est
+    conh = pd.Series([(u, c) in CONH for u, c in zip(g.uf, g.cnpj)], index=g.index, dtype=bool) & est
+    # no teste sem Tribunal, a própria prefeitura não conta (só outras)
+    if not usa_tce:
+        conh = conh & pd.Series([(u, m, c) not in TCE for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
     # cada nível: regra principal e, se der mais de uma, desempate só dentro dela; nunca sobe de nível depois de um empate
-    for nome, f, desempates in [("mesma cidade + contrato", cid & temc, [("ativa", ativa)]),
-                                 ("contrato com a prefeitura", temc, [("ativa", ativa)]),
-                                 ("mesma cidade", cid, [("empresa ativa", ativa), ("com contrato no estado", cuf)]),
+    for nome, f, desempates in [("mesma cidade + contrato", cid & temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
+                                 ("contrato com a prefeitura", temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
+                                 ("mesma cidade", cid, [("empresa ativa", ativa), ("com contrato no estado", cuf), ("já recebe emenda no estado", conh)]),
+                                 ("já recebe emenda de outra prefeitura do estado", conh, []),
                                  ("contrato com outra prefeitura do estado", cuf, [("empresa ativa", ativa)]),
                                  ("mesmo estado", est, [("empresa ativa", ativa), ("com contrato no estado", cuf)])]:
         h = g[f]
