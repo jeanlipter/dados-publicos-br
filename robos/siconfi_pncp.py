@@ -27,7 +27,8 @@ ob2 = pd.concat([ob, ob.assign(ano=ob.ano + 1)])
 emp = ob2.groupby(["uf", "mun_n", "ano", "cnpj"] + ([nomecol] if nomecol else [])).agg(valor=("v", "sum"), n=("controle", "nunique")).reset_index()
 m = g[g.pago_obras > 0].merge(emp, on=["uf", "mun_n", "ano"], how="left")
 m.to_csv("site_dados/siconfi_pncp_obras.csv.gz", sep=";", index=False, compression="gzip")
-cob = g[g.pago_obras > 0].assign(tem=lambda x: [(a, b, c) in set(zip(emp.uf, emp.mun_n, emp.ano)) for a, b, c in zip(x.uf, x.mun_n, x.ano)])
+CH = set(zip(emp.uf, emp.mun_n, emp.ano))
+cob = g[g.pago_obras > 0].copy(); cob["tem"] = [(a, b, c) in CH for a, b, c in zip(cob.uf, cob.mun_n, cob.ano)]
 out = ["# Emenda PIX (Siconfi) × empresas contratadas para obras (PNCP), Brasil inteiro\n",
        "Atenção: liga a prefeitura e o ano, não o real exato. Onde o Tribunal de Contas ou o portal da prefeitura dá o pagamento, o site usa o pagamento.\n",
        f"Cidades-ano com emenda PIX paga em obras: {len(cob):,} · com pelo menos um contrato de obra no PNCP no mesmo período: {cob.tem.sum():,} ({cob.tem.mean():.0%})",
