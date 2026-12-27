@@ -22,6 +22,7 @@ with sync_playwright() as pw:
         slug = norm(r.mun).lower().replace(" ", "")
         b = f"https://{slug}.scpiweb.com.br/transparencia"
         try:
+            pg.wait_for_timeout(500)
             resp = pg.goto(f"{b}/", wait_until="domcontentloaded", timeout=20000)
             if not resp or resp.status != 200 or "SCPI" not in pg.title():
                 if slug in ("altoalegre", "pacaraima", "bonfim"): DBG.append(f"{slug}: status {resp.status if resp else None} título {pg.title()[:40]}")
@@ -42,8 +43,21 @@ with sync_playwright() as pw:
                 f = d.value.path()
                 txt = open(f, "rb").read().decode("utf-8-sig", "replace")
                 j = json.loads(txt)
-                rows = j if isinstance(j, list) else next((v for v in j.values() if isinstance(v, list)), [])
-                if not rows: DBG.append(f"{slug} {ano}: json vazio"); continue
+                def acha(o, prof=0):
+                    if isinstance(o, list) and o and isinstance(o[0], dict): return o
+                    if prof < 4 and isinstance(o, dict):
+                        for v in o.values():
+                            r_ = acha(v, prof + 1)
+                            if r_: return r_
+                    if prof < 4 and isinstance(o, list):
+                        for v in o[:3]:
+                            r_ = acha(v, prof + 1)
+                            if r_: return r_
+                    return []
+                rows = acha(j)
+                if not rows:
+                    est = type(j).__name__ + (":" + ",".join(list(j)[:8]) if isinstance(j, dict) else f":{len(j)}")
+                    DBG.append(f"{slug} {ano}: json sem linhas · estrutura {est} · {len(txt)} bytes"); continue
                 k = next((c for c in rows[0] if re.search(r"descri|fornec|nome|credor", c, re.I)), None)
                 anos_ok = sum(1 for x in rows if x.get(k))
                 for x in rows:
