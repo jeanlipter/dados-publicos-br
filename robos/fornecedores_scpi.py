@@ -17,7 +17,7 @@ DBG, L = [], []
 with sync_playwright() as pw:
     br = pw.chromium.launch()
     ctx = br.new_context(accept_downloads=True, ignore_https_errors=True, user_agent="Mozilla/5.0 (pesquisa transparencia publica)")
-    pg = ctx.new_page(); pg.set_default_timeout(60000)
+    pg = ctx.new_page(); pg.set_default_timeout(30000)
     for _, r in E.iterrows():
         slug = norm(r.mun).lower().replace(" ", "")
         b = f"https://{slug}.scpiweb.com.br/transparencia"
@@ -33,8 +33,8 @@ with sync_playwright() as pw:
         for ano in range(2020, 2027):
             try:
                 pg.goto(f"{b}/", wait_until="networkidle")
-                inp = pg.locator("#cmbExercicio_I")
-                inp.click(); inp.fill(str(ano)); inp.press("Enter")
+                pg.locator("#cmbExercicio_B-1").click()
+                pg.locator(f"#cmbExercicio_DDD_L td:text-is('{ano}')").first.click(timeout=15000)
                 pg.wait_for_load_state("networkidle"); pg.wait_for_timeout(1500)
                 pg.goto(f"{b}/DespesasPorEntidade.aspx", wait_until="networkidle")
                 with pg.expect_download(timeout=120000) as d:
