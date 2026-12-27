@@ -28,19 +28,23 @@ def baixa(a):
         except Exception as e: print("de novo", a, e, flush=True)
     raise SystemExit("falhou " + a)
 CACHE = "cache/cnpj8_candidatos.csv.gz"
-if os.path.exists(CACHE):
-    C = pd.read_csv(CACHE, sep=";", dtype=str); print("candidatos do cache:", len(C), flush=True)
+C = pd.read_csv(CACHE, sep=";", dtype=str) if os.path.exists(CACHE) else None
+if C is not None and "cnae" in C.columns:
+    print("candidatos do cache:", len(C), flush=True)
 else:
   z = baixa("Municipios.zip");   M = pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1"); M.columns = ["cod", "nome"]
   MUN = dict(zip(M.cod, M.nome.map(norm)))
-  EST = []
-  for a in [x for x in arqs if x.startswith("Estabelecimentos")]:
-    z = baixa(a)
-    for ch in pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1", chunksize=2_000_000, usecols=[0, 1, 2, 5, 19, 20]):
+  from concurrent.futures import ThreadPoolExecutor
+  def um_arquivo(a):
+    z = baixa(a); out = []
+    for ch in pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1", chunksize=2_000_000, usecols=[0, 1, 2, 5, 11, 19, 20]):
         k = ch[0].str[3:8] + ch[1].str[:3]
         ch = ch[k.isin(K)]
-        if len(ch): EST.append(pd.DataFrame({"cnpj": ch[0] + ch[1] + ch[2], "cnpj8": ch[0].str[3:8] + ch[1].str[:3], "situacao": ch[5], "uf": ch[19], "mun": ch[20].map(MUN)}))
+        if len(ch): out.append(pd.DataFrame({"cnpj": ch[0] + ch[1] + ch[2], "cnpj8": ch[0].str[3:8] + ch[1].str[:3], "situacao": ch[5], "cnae": ch[11], "uf": ch[19], "mun": ch[20].map(MUN)}))
     print("ok", a, flush=True)
+    return pd.concat(out) if out else pd.DataFrame()
+  with ThreadPoolExecutor(4) as ex:  # 4 arquivos da Receita ao mesmo tempo
+    EST = list(ex.map(um_arquivo, [x for x in arqs if x.startswith("Estabelecimentos")]))
   C = pd.concat(EST).drop_duplicates("cnpj")
   os.makedirs("cache", exist_ok=True); C.to_csv("cache/cnpj8_candidatos.csv.gz", sep=";", index=False, compression="gzip")
 # PNCP: quem tem contrato com a prefeitura
@@ -59,6 +63,14 @@ for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
     uf = d.uf if "uf" in d else os.path.basename(f)[:2].upper()
     TCE |= set(zip(pd.Series(uf, index=d.index).str.upper(), d.mun.map(norm), d.cnpj.map(dig).str.zfill(14)))
 UFS_TCE = {u for u, _, _ in TCE}
+OBRAS = set()
+try:
+    SI = pd.read_csv("site_dados/siconfi_pix_mun.csv.gz", sep=";", dtype={"natureza": str})
+    SI["mun_n"] = SI.mun.map(norm); SI["ob"] = SI.pago.where(SI.natureza.fillna("").str.startswith("4490"), 0)
+    G = SI.groupby(["uf", "mun_n"])[["ob", "pago"]].sum()
+    OBRAS = set(G[G.ob >= 0.6 * G.pago].index)  # prefeituras que gastam 60%+ da emenda PIX em obras
+except Exception as e:
+    print("sem siconfi", e)
 CONH = {}
 for u, m, c in TCE: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
 cand = E[["cnpj8", "uf", "mun"]].drop_duplicates().merge(C, on="cnpj8", how="left", suffixes=("", "_c"))
@@ -71,6 +83,8 @@ def escolhe(g, usa_tce=True):
         if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo Tribunal de Contas", "n": len(g)})
     temc = pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
     ativa = g.situacao == "02"
+    obra_mun = (g.uf.iloc[0], g.mun.iloc[0]) in OBRAS
+    constr = g.get("cnae", pd.Series("", index=g.index)).fillna("").str[:2].isin(["41", "42", "43", "71"]) & obra_mun
     cid = g.mun_c == g.mun
     est = g.uf_c == g.uf
     cuf = pd.Series([(u, c) in PNUF for u, c in zip(g.uf, g.cnpj)], index=g.index, dtype=bool) & est
@@ -79,10 +93,10 @@ def escolhe(g, usa_tce=True):
     # cada nível: regra principal e, se der mais de uma, desempate só dentro dela; nunca sobe de nível depois de um empate
     for nome, f, desempates in [("mesma cidade + contrato", cid & temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
                                  ("contrato com a prefeitura", temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
-                                 ("mesma cidade", cid, [("empresa ativa", ativa), ("com contrato no estado", cuf), ("já recebe emenda no estado", conh)]),
+                                 ("mesma cidade", cid, [("empresa ativa", ativa), ("com contrato no estado", cuf), ("já recebe emenda no estado", conh), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
                                  ("já recebe emenda de outra prefeitura do estado", conh, []),
-                                 ("contrato com outra prefeitura do estado", cuf, [("empresa ativa", ativa)]),
-                                 ("mesmo estado", est, [("empresa ativa", ativa), ("com contrato no estado", cuf)])]:
+                                 ("contrato com outra prefeitura do estado", cuf, [("empresa ativa", ativa), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
+                                 ("mesmo estado", est, [("empresa ativa", ativa), ("com contrato no estado", cuf), ("construtora, em prefeitura que gasta a emenda em obras", constr & ativa)])]:
         h = g[f]
         if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": nome, "n": len(g)})
         if len(h) > 1:
