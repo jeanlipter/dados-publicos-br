@@ -23,8 +23,11 @@ SH = "gn672Ad4CF8N6TK"; DAV = "https://arquivos.receitafederal.gov.br/public.php
 def lista(u):
     r = requests.request("PROPFIND", u, auth=(SH, ""), headers={**UA, "Depth": "1"}, timeout=120)
     return re.findall(r"<d:href>([^<]+)</d:href>", r.text)
-meses = sorted({m for h in lista(DAV) for m in re.findall(r"/(\d{4}-\d{2})/?$", h)}); base = DAV + meses[-1] + "/"
-arqs = sorted({h.rstrip("/").split("/")[-1] for h in lista(base) if re.search(r"(Estabelecimentos\d+|Municipios)\.zip$", h)})
+try:
+    meses = sorted({m for h in lista(DAV) for m in re.findall(r"/(\d{4}-\d{2})/?$", h)}); base = DAV + meses[-1] + "/"
+except Exception as e:  # servidor da Receita fora do ar: segue com o cache, sem razão social
+    print("Receita indisponível:", type(e).__name__, flush=True); meses, base = [], None
+arqs = sorted({h.rstrip("/").split("/")[-1] for h in lista(base) if re.search(r"(Estabelecimentos\d+|Municipios)\.zip$", h)}) if base else []
 def baixa(a):
     for k in range(3):
         try: return zipfile.ZipFile(io.BytesIO(requests.get(base + a, auth=(SH, ""), headers=UA, timeout=3600).content))
@@ -107,7 +110,7 @@ def chave(x): return hashlib.sha1(re.sub(r"\b(LTDA|ME|EPP|EIRELI|S A|SA|MEI)\b",
 CHV = {}
 try:
     FS = pd.read_csv("site_dados/fornecedores_scpi.csv.gz", sep=";", dtype=str)
-    if len(FS):
+    if len(FS) and base:
         bases = set(C.cnpj.str[:8])
         from concurrent.futures import ThreadPoolExecutor as TPE
         def emp(a):
