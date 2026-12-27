@@ -180,7 +180,7 @@ def escolhe(g, usa_tce=True):
             for dn, df in desempates:
                 hh = h[df.loc[h.index]]
                 if len(hh) == 1: return pd.Series({"cnpj": hh.cnpj.iloc[0], "como": f"{nome}, {dn}", "n": len(g)})
-            return pd.Series({"cnpj": None, "como": f"ambíguo ({nome})", "n": len(h)})
+            return pd.Series({"cnpj": None, "como": f"ambíguo ({nome})", "n": len(h), "candidatas": ",".join(sorted(h.cnpj)) if len(h) <= 5 else ""})
     h = g[conhn]
     if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": "fora do estado, já recebe emenda PIX em outra prefeitura do país", "n": len(g)})
     return pd.Series({"cnpj": None, "como": "fora do estado", "n": len(g)})
@@ -210,6 +210,8 @@ R["confianca"] = [conf(c) if pd.notna(k) else None for c, k in zip(R.como, R.cnp
 baixa = R.cnpj.notna() & R.confianca.isna()
 R.loc[baixa, "como"] = "ambíguo (regra com acerto abaixo de 80%: " + R.loc[baixa, "como"] + ")"
 R.loc[baixa, "cnpj"] = None
+if "candidatas" not in R: R["candidatas"] = ""
+R["candidatas"] = R.candidatas.fillna("")
 E = E.merge(R, on=["cnpj8", "uf", "mun"], how="left")
 E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
 E["relatorio"] = [(u, m, c) in REL for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
@@ -231,6 +233,7 @@ out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × T
        f"Pagamentos a empresas (extrato): {len(E):,} · R$ {v/1e9:,.2f} bi",
        "\n## Identificação\n" + E.groupby("como").valor.agg(["count", "sum"]).assign(pct=lambda d: (d["sum"] / v * 100).round(1)).sort_values("sum", ascending=False).to_string(),
        f"\nIdentificados (uma única empresa): R$ {E[E.cnpj.notna()].valor.sum()/1e9:,.2f} bi ({E[E.cnpj.notna()].valor.sum()/v:.0%})",
+       f"Sem empresa única, mas com 2 a 5 candidatas (o site mostra 'uma destas empresas'): R$ {E[E.cnpj.isna() & (E.candidatas.fillna('') != '')].valor.sum()/1e9:,.2f} bi",
        "Por confiança: " + ", ".join(f"{k}: R$ {x/1e9:,.2f} bi ({x/v:.0%})" for k, x in E.groupby("confianca").valor.sum().items())]
 if len(TT):
     d = TT[TT.decidiu]
