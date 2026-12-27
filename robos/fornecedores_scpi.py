@@ -1,45 +1,54 @@
-# Fornecedores pagos por prefeituras que usam o portal SCPI (<cidade>.scpiweb.com.br), página pública "Despesas por Fornecedor".
-# Para não publicar nome de pessoa física, guarda só a IMPRESSÃO (sha1) do nome normalizado, que a identificação compara com a razão social das empresas candidatas.
-import requests, re, io, hashlib, unicodedata, urllib3, time
+# Fornecedores pagos por prefeituras com portal SCPI (<cidade>.scpiweb.com.br), página pública "Despesas por Fornecedor",
+# baixados pelo botão público "Exportar JSON" num navegador automático (o mesmo clique que qualquer pessoa faz).
+# Para não publicar nome de pessoa física, guarda só a IMPRESSÃO (sha1) do nome normalizado.
+import subprocess, sys
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "playwright"], check=True)
+subprocess.run([sys.executable, "-m", "playwright", "install", "--with-deps", "chromium"], check=True, capture_output=True)
+import re, json, hashlib, unicodedata, os
 import pandas as pd
-from concurrent.futures import ThreadPoolExecutor
-urllib3.disable_warnings()
-H = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia publica)"}
+from playwright.sync_api import sync_playwright
 def norm(s): return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper())).strip()
 def chave(s): return hashlib.sha1(re.sub(r"\b(LTDA|ME|EPP|EIRELI|S A|SA|MEI)\b", "", norm(s)).replace(" ", "").encode()).hexdigest()[:16]
 E = pd.read_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", dtype=str, usecols=["uf", "mun"]).drop_duplicates()
-E = E[E.uf.isin(["AP", "RR", "TO", "MA", "PI", "AM", "PA", "AC", "RO", "BA", "AL", "CE"])]
-def campos(t): return dict(re.findall(r'<input[^>]*name="(__[A-Z]+)"[^>]*value="([^"]*)"', t))
+E = E[E.uf.isin(["AP", "RR", "TO", "MA", "PI", "AM", "PA", "AC", "RO"])]
 DBG, L = [], []
-def um(r):
-    slug = norm(r.mun).lower().replace(" ", "")
-    b = f"https://{slug}.scpiweb.com.br/transparencia"
-    s = requests.Session(); s.headers.update(H)
-    try:
-        x = s.get(f"{b}/", timeout=30, verify=False)
-        if x.status_code != 200 or "SCPI" not in x.text: return []
-    except Exception: return []
-    out = []
-    for ano in range(2020, 2027):
+with sync_playwright() as pw:
+    br = pw.chromium.launch()
+    ctx = br.new_context(accept_downloads=True, ignore_https_errors=True, user_agent="Mozilla/5.0 (pesquisa transparencia publica)")
+    pg = ctx.new_page(); pg.set_default_timeout(60000)
+    for _, r in E.iterrows():
+        slug = norm(r.mun).lower().replace(" ", "")
+        b = f"https://{slug}.scpiweb.com.br/transparencia"
         try:
-            f = campos(x.text)
-            x = s.post(f"{b}/", data={**f, "__EVENTTARGET": "btnCallBackTrocaEntExercicio", "cmbExercicio": str(ano), "cmbExercicio_VI": str(ano)}, timeout=60, verify=False)
-            p = s.get(f"{b}/DespesasPorEntidade.aspx", timeout=90, verify=False)
-            f2 = campos(p.text)
-            c = s.post(f"{b}/DespesasPorEntidade.aspx", data={**f2, "__EVENTTARGET": "", "btnExportarCSV": "CSV"}, timeout=180, verify=False)
-            txt = c.content.decode("utf-8", "replace") if c.content[:3] != b"\xef\xbb\xbf" else c.content[3:].decode("utf-8", "replace")
-            if "<html" in txt[:500].lower(): DBG.append(f"{slug} {ano}: export não veio CSV"); continue
-            d = pd.read_csv(io.StringIO(txt), sep=None, engine="python", dtype=str)
-            col = next((k for k in d.columns if re.search(r"descri|fornec|nome|credor", k, re.I)), d.columns[1])
-            for nome in d[col].dropna(): out.append({"uf": r.uf, "mun": r.mun, "ano": ano, "chave": chave(nome)})
-            DBG.append(f"{slug} {ano}: {len(d)} fornecedores · colunas {list(d.columns)[:6]}")
-        except Exception as e:
-            DBG.append(f"{slug} {ano}: erro {type(e).__name__}")
-    print("ok", r.uf, r.mun, len(out), flush=True)
-    return out
-with ThreadPoolExecutor(6) as ex:
-    for res in ex.map(um, [r for _, r in E.iterrows()]): L += res
+            resp = pg.goto(f"{b}/", wait_until="domcontentloaded")
+            if not resp or resp.status != 200 or "SCPI" not in pg.title(): continue
+        except Exception:
+            continue
+        n0 = len(L)
+        for ano in range(2020, 2027):
+            try:
+                pg.goto(f"{b}/", wait_until="networkidle")
+                inp = pg.locator("#cmbExercicio_I")
+                inp.click(); inp.fill(str(ano)); inp.press("Enter")
+                pg.wait_for_load_state("networkidle"); pg.wait_for_timeout(1500)
+                pg.goto(f"{b}/DespesasPorEntidade.aspx", wait_until="networkidle")
+                with pg.expect_download(timeout=120000) as d:
+                    pg.locator("[id*=btnExportarJSON]").first.click()
+                f = d.value.path()
+                txt = open(f, "rb").read().decode("utf-8-sig", "replace")
+                j = json.loads(txt)
+                rows = j if isinstance(j, list) else next((v for v in j.values() if isinstance(v, list)), [])
+                if not rows: DBG.append(f"{slug} {ano}: json vazio"); continue
+                k = next((c for c in rows[0] if re.search(r"descri|fornec|nome|credor", c, re.I)), None)
+                anos_ok = sum(1 for x in rows if x.get(k))
+                for x in rows:
+                    if x.get(k): L.append({"uf": r.uf, "mun": r.mun, "ano": ano, "chave": chave(x[k])})
+                DBG.append(f"{slug} {ano}: {anos_ok} fornecedores · campos {list(rows[0])[:5]}")
+            except Exception as e:
+                DBG.append(f"{slug} {ano}: erro {type(e).__name__} {str(e)[:80]}")
+        print("ok", r.uf, r.mun, len(L) - n0, flush=True)
+    br.close()
 D = pd.DataFrame(L).drop_duplicates() if L else pd.DataFrame(columns=["uf", "mun", "ano", "chave"])
 D.to_csv("site_dados/fornecedores_scpi.csv.gz", sep=";", index=False, compression="gzip")
-rel = ["# Fornecedores das prefeituras com portal SCPI (só impressão do nome)\n", f"Prefeituras: {D.groupby(['uf','mun']).ngroups if len(D) else 0} · registros {len(D)}", D.groupby("uf").mun.nunique().to_string() if len(D) else "", "\n## Diagnóstico\n" + "\n".join(DBG[:60])]
+rel = ["# Fornecedores das prefeituras com portal SCPI (só impressão do nome)\n", f"Prefeituras: {D.groupby(['uf','mun']).ngroups if len(D) else 0} · registros {len(D)}", D.groupby("uf").mun.nunique().to_string() if len(D) else "", "\n## Diagnóstico\n" + "\n".join(DBG[:80])]
 open("relatorios/fornecedores_scpi.md", "w").write("\n".join(rel)); print("\n".join(rel))
