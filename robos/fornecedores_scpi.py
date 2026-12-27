@@ -13,7 +13,7 @@ E = pd.read_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", dtype=str, u
 E = E[E.uf.isin(["AP", "RR", "TO", "MA", "PI", "AM", "PA", "AC", "RO"])]
 E = E.sort_values("uf", key=lambda s: s != "RR")
 DBG0 = [f"municípios a testar: {len(E)}"]
-DBG, L = [], []
+DBG, L, CN = [], [], []
 with sync_playwright() as pw:
     br = pw.chromium.launch()
     ctx = br.new_context(accept_downloads=True, ignore_https_errors=True, user_agent="Mozilla/5.0 (pesquisa transparencia publica)")
@@ -64,7 +64,10 @@ with sync_playwright() as pw:
                     DBG.append(f"{slug} {ano}: json sem linhas · estrutura {est} · {len(txt)} bytes"); continue
                 k = next((c for c in rows[0] if re.search(r"descri|fornec|nome|credor", c, re.I)), None)
                 anos_ok = sum(1 for x in rows if x.get(k))
+                kd = next((c for c in rows[0] if re.search(r"insmf|cnpj|cpf|documento", c, re.I)), None)
                 for x in rows:
+                    doc = re.sub(r"\D", "", str(x.get(kd) or "")) if kd else ""
+                    if len(doc) == 14: CN.append({"uf": r.uf, "mun": r.mun, "ano": ano, "cnpj": doc})  # só empresa; CPF descartado
                     if x.get(k): L.append({"uf": r.uf, "mun": r.mun, "ano": ano, "chave": chave(x[k])})
                 DBG.append(f"{slug} {ano}: {anos_ok} fornecedores · campos {list(rows[0])[:5]}")
             except Exception as e:
@@ -72,6 +75,7 @@ with sync_playwright() as pw:
         print("ok", r.uf, r.mun, len(L) - n0, flush=True)
     br.close()
 D = pd.DataFrame(L).drop_duplicates() if L else pd.DataFrame(columns=["uf", "mun", "ano", "chave"])
+pd.DataFrame(CN, columns=["uf", "mun", "ano", "cnpj"]).drop_duplicates().to_csv("site_dados/credores_scpi.csv.gz", sep=";", index=False, compression="gzip")
 D.to_csv("site_dados/fornecedores_scpi.csv.gz", sep=";", index=False, compression="gzip")
-rel = ["# Fornecedores das prefeituras com portal SCPI (só impressão do nome)\n", f"Prefeituras: {D.groupby(['uf','mun']).ngroups if len(D) else 0} · registros {len(D)}", D.groupby("uf").mun.nunique().to_string() if len(D) else "", "\n## Diagnóstico\n" + "\n".join(DBG0 + DBG[:80])]
+rel = ["# Fornecedores das prefeituras com portal SCPI (só impressão do nome)\n", f"Prefeituras: {D.groupby(['uf','mun']).ngroups if len(D) else 0} · registros {len(D)} · CNPJs de empresa: {len({c['cnpj'] for c in CN})}", D.groupby("uf").mun.nunique().to_string() if len(D) else "", "\n## Diagnóstico\n" + "\n".join(DBG0 + DBG[:80])]
 open("relatorios/fornecedores_scpi.md", "w").write("\n".join(rel)); print("\n".join(rel))
