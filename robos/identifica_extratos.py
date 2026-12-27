@@ -108,6 +108,8 @@ try:
     print("credores dos portais:", len(CRED), flush=True)
 except Exception as e:
     print("sem credores dos portais", e)
+CONHN = {}  # empresa -> prefeituras do país onde já recebe emenda PIX (Tribunal ou relatório)
+for u, m, c in TCE | REL: CONHN.setdefault(c, set()).add((u, m))
 CONH = {}
 for u, m, c in TCE | REL: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
 PV = {k: set(v.round().astype(int)) for k, v in E.groupby(["cnpj8", "uf", "mun"]).valor}
@@ -135,6 +137,7 @@ def escolhe(g, usa_tce=True):
     # só conta OUTRA prefeitura (a própria já é a regra do Tribunal)
     conh = pd.Series([len(CONH.get((u, c), set()) - {m}) > 0 for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool) & est
     # cada nível: regra principal e, se der mais de uma, desempate só dentro dela; nunca sobe de nível depois de um empate
+    conhn = pd.Series([len(CONHN.get(c, set()) - {(u, m)}) > 0 for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)  # só OUTRA prefeitura
     cred = pd.Series([(u, m, c) in CRED for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
     for nome, f, desempates in [("credor da prefeitura no portal de transparência", cred, [("ativa", ativa), ("mesma cidade", cid)]),
                                  ("mesma cidade + contrato", cid & temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
@@ -143,7 +146,7 @@ def escolhe(g, usa_tce=True):
                                  ("já recebe emenda de outra prefeitura do estado", conh, []),
                                  ("cidade vizinha (mesma região do IBGE) + contrato no estado", viz & cuf, [("empresa ativa", ativa)]),
                                  ("contrato com outra prefeitura do estado", cuf, [("empresa de cidade vizinha (mesma região do IBGE)", viz), ("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
-                                 ("mesmo estado", est, [("empresa de cidade vizinha (mesma região do IBGE)", viz), ("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("construtora, em prefeitura que gasta a emenda em obras", constr & ativa)])]:
+                                 ("mesmo estado", est, [("já recebe emenda PIX em outra prefeitura do país", conhn), ("empresa de cidade vizinha (mesma região do IBGE)", viz), ("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("construtora, em prefeitura que gasta a emenda em obras", constr & ativa)])]:
         h = g[f]
         if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": nome, "n": len(g)})
         if nome.startswith("credor") and len(h) > 1:
@@ -155,6 +158,8 @@ def escolhe(g, usa_tce=True):
                 hh = h[df.loc[h.index]]
                 if len(hh) == 1: return pd.Series({"cnpj": hh.cnpj.iloc[0], "como": f"{nome}, {dn}", "n": len(g)})
             return pd.Series({"cnpj": None, "como": f"ambíguo ({nome})", "n": len(h)})
+    h = g[conhn]
+    if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": "fora do estado, já recebe emenda PIX em outra prefeitura do país", "n": len(g)})
     return pd.Series({"cnpj": None, "como": "fora do estado", "n": len(g)})
 cand = cand.rename(columns={"uf": "uf_e", "mun": "mun_e"})
 def rodada():
