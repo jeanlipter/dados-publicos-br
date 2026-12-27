@@ -70,6 +70,15 @@ for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
     uf = d.uf if "uf" in d else os.path.basename(f)[:2].upper()
     TCE |= set(zip(pd.Series(uf, index=d.index).str.upper(), d.mun.map(norm), d.cnpj.map(dig).str.zfill(14)))
 UFS_TCE = {u for u, _, _ in TCE}
+# pagamentos que a própria prefeitura declarou no Relatório de Gestão da emenda (CNPJ completo do recebedor)
+REL = set()
+try:
+    RG = pd.read_csv("site_dados/pix_relatorios_pagamentos.csv.gz", sep=";", dtype=str, usecols=["uf", "ente", "cnpj"])
+    RG["mun"] = RG.ente.map(lambda s: norm(re.sub(r"^(MUNIC[IÍ]PIO|PREFEITURA MUNICIPAL) D[EOA]S? ", "", str(s), flags=re.I)))
+    REL = set(zip(RG.uf.str.upper(), RG.mun, RG.cnpj.map(dig).str.zfill(14)))
+    print("pagamentos do relatório de gestão:", len(REL), flush=True)
+except Exception as e:
+    print("sem relatório de gestão", e)
 OBRAS = set()
 try:
     SI = pd.read_csv("site_dados/siconfi_pix_mun.csv.gz", sep=";", dtype={"natureza": str})
@@ -79,7 +88,7 @@ try:
 except Exception as e:
     print("sem siconfi", e)
 CONH = {}
-for u, m, c in TCE: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
+for u, m, c in TCE | REL: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
 PV = {k: set(v.round().astype(int)) for k, v in E.groupby(["cnpj8", "uf", "mun"]).valor}
 cand = E[["cnpj8", "uf", "mun"]].drop_duplicates().merge(C, on="cnpj8", how="left", suffixes=("", "_c"))
 def escolhe(g, usa_tce=True):
@@ -89,6 +98,8 @@ def escolhe(g, usa_tce=True):
     if usa_tce:
         t = g[[(u, m, c) in TCE for u, m, c in zip(g.uf, g.mun, g.cnpj)]]
         if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo Tribunal de Contas", "n": len(g)})
+        t = g[[(u, m, c) in REL for u, m, c in zip(g.uf, g.mun, g.cnpj)]]
+        if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo relatório de gestão da prefeitura", "n": len(g)})
     temc = pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
     ativa = g.situacao == "02"
     pv = PV.get((g.cnpj8.iloc[0] if "cnpj8" in g else None, g.uf.iloc[0], g.mun.iloc[0]), set())
@@ -143,11 +154,12 @@ R.loc[baixa, "como"] = "ambíguo (regra com acerto abaixo de 80%: " + R.loc[baix
 R.loc[baixa, "cnpj"] = None
 E = E.merge(R, on=["cnpj8", "uf", "mun"], how="left")
 E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
-E["status"] = E.apply(lambda r: "confirmado pelo Tribunal de Contas" if r.tce else ("provável" if pd.notna(r.cnpj) else r.como), axis=1)
+E["relatorio"] = [(u, m, c) in REL for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
+E["status"] = E.apply(lambda r: "confirmado pelo Tribunal de Contas" if r.tce else ("confirmado pelo relatório de gestão da prefeitura" if r.relatorio else ("provável" if pd.notna(r.cnpj) else r.como)), axis=1)
 PROP.groupby(["uf", "ente", "ano"]).valor.agg(["count", "sum"]).reset_index().to_csv("site_dados/pix_saida_conta_propria.csv.gz", sep=";", index=False, compression="gzip")
 E.drop(columns=["cnpj8"]).to_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", index=False, compression="gzip")
 v = E.valor.sum()
-out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × Tribunais de Contas\n",
+out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × Tribunais de Contas × Relatórios de Gestão\n",
        f"Saídas para outra conta da própria prefeitura (perda de rastro, vira pergunta): {len(PROP):,} · R$ {PROP.valor.sum()/1e9:,.2f} bi em {PROP.ente.nunique():,} entes",
        f"Pagamentos a empresas (extrato): {len(E):,} · R$ {v/1e9:,.2f} bi",
        "\n## Identificação\n" + E.groupby("como").valor.agg(["count", "sum"]).assign(pct=lambda d: (d["sum"] / v * 100).round(1)).sort_values("sum", ascending=False).to_string(),
@@ -155,7 +167,7 @@ out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × T
        "Por confiança: " + ", ".join(f"{k}: R$ {x/1e9:,.2f} bi ({x/v:.0%})" for k, x in E.groupby("confianca").valor.sum().items())]
 if len(TT):
     d = TT[TT.decidiu]
-    out.append(f"\n## Teste de acerto (onde o Tribunal sabe a resposta, o método SEM o Tribunal escolheu a mesma empresa?)\nCasos com resposta do Tribunal: {len(TT):,} · o método sem Tribunal decidiu em {len(d):,} · acertou {d.acertou.mean():.0%}")
+    out.append(f"\n## Teste de acerto (onde o Tribunal ou o relatório de gestão sabe a resposta, o método SEM eles escolheu a mesma empresa?)\nCasos com resposta do Tribunal: {len(TT):,} · o método sem Tribunal decidiu em {len(d):,} · acertou {d.acertou.mean():.0%}")
     out.append("Acerto por regra: " + ", ".join(f"{k}: {v:.0%} ({n})" for (k, v), n in zip(d.groupby('como_sem').acertou.mean().items(), d.groupby('como_sem').size())))
 out.append("\n## Por estado (identificados / total, R$ mi)\n" + E.assign(idv=E.valor.where(E.cnpj.notna(), 0)).groupby("uf")[["idv", "valor"]].sum().div(1e6).round(1).to_string())
 open("relatorios/identifica_extratos.md", "w").write("\n".join(out) + "\n"); print("\n".join(out))
