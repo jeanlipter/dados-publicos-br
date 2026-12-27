@@ -173,6 +173,14 @@ E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
 E["relatorio"] = [(u, m, c) in REL for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
 E["status"] = E.apply(lambda r: "confirmado pelo Tribunal de Contas" if r.tce else ("confirmado pelo relatório de gestão da prefeitura" if r.relatorio else ("provável" if pd.notna(r.cnpj) else r.como)), axis=1)
 PROP.groupby(["uf", "ente", "ano"]).valor.agg(["count", "sum"]).reset_index().to_csv("site_dados/pix_saida_conta_propria.csv.gz", sep=";", index=False, compression="gzip")
+# pergunta para a Etapa 2: emenda PIX com pagamentos a empresa, mas sem Relatório de Gestão enviado pela prefeitura
+try:
+    RGP = set(pd.read_csv("site_dados/pix_relatorios_pagamentos.csv.gz", sep=";", dtype=str, usecols=["plano"]).plano)
+    SR = E[~E.plano.astype(str).isin(RGP)].groupby(["plano", "ano_emenda", "uf", "ente", "parlamentar"], dropna=False).agg(pagamentos=("valor", "size"), valor_pago=("valor", "sum"), valor_sem_empresa_identificada=("valor", lambda x: x[E.loc[x.index, "cnpj"].isna()].sum())).reset_index()
+    SR.sort_values("valor_pago", ascending=False).to_csv("site_dados/pix_sem_relatorio_gestao.csv.gz", sep=";", index=False, compression="gzip")
+    print("planos sem relatório:", len(SR), "R$", round(SR.valor_pago.sum()/1e9, 2), "bi", flush=True)
+except Exception as e:
+    print("sem lista de planos sem relatório", e)
 E.drop(columns=["cnpj8"]).to_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", index=False, compression="gzip")
 v = E.valor.sum()
 out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × Tribunais de Contas × Relatórios de Gestão\n",
