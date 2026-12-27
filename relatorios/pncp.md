@@ -1,9 +1,9 @@
 # Parte 1.8 — contratos publicados no PNCP
 
-Dias baixados: 2,096 de 1,456 (desde 01/01/2023) · faltam 0 · nesta rodada: 0 dias · falhas: 7
+Dias baixados: 2,096 de 1,456 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
 Conferência — contratos que a API diz ter = contratos baixados: confere em 2,096 dias; não confere em 0
 
-Contratos guardados: 5,415,015 · valor R$ 46,157,608,203,387.03 · com campo de emenda parlamentar preenchido: 1,005
+Contratos guardados: 5,415,079 · valor R$ 46,157,611,317,926.22 · com campo de emenda parlamentar preenchido: 1,005
 
 Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):
 
@@ -11,13 +11,13 @@ Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não inform
 |:---------|-------------:|----------------------:|
 | D        |     4,515.00 |  4,048,227,329,867.73 |
 | E        |   785,464.00 |  2,855,107,916,725.06 |
-| F        |   707,051.00 | 15,040,811,218,900.96 |
-| M        | 3,810,393.00 | 21,369,155,689,850.16 |
+| F        |   707,069.00 | 15,040,811,670,041.36 |
+| M        | 3,810,439.00 | 21,369,158,353,248.96 |
 | N        |   107,592.00 |  2,844,306,048,043.12 |
 
 Cidades com pelo menos um contrato no PNCP: 4,756 de 5.570 · órgãos municipais diferentes: 11,886
 
-Valores suspeitos de erro de digitação: 178 contratos somando R$ 42,289,406,950,727.35. Sem eles, o total fica R$ 3,868,201,252,659.68.
+Valores suspeitos de erro de digitação: 178 contratos somando R$ 42,289,406,950,727.35. Sem eles, o total fica R$ 3,868,204,367,198.87.
 
 Os 15 maiores (para conferência):
 
@@ -37,7 +37,7 @@ Os 15 maiores (para conferência):
 | 202504 | MA   | Tuntum               | MUNICIPIO DE TUNTUM                                                       | R. MACEDO SOARES                                     | [LICITANET] - Registro de Preço para contratação de empresa  | 1,120,234,527,795.00 |
 | 202511 | ES   | Vitória              | POLICIA PENAL DO ESPIRITO SANTO                                           | COMPANHIA BRASILEIRA DE CARTUCHOS                    | Espingarda calibre 12, tipo repetição (pump-action), cano de | 1,034,440,001,034.44 |
 | 202607 | MA   | Zé Doca              | MUNICIPIO DE ZE DOCA                                                      | P R C DUARTE                                         | Eventuais aquisições de equipamentos e materiais permanentes | 1,000,000,000,000.00 |
-| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | CENTRO OFTALMOLOGICO DE BELEM LTDA                   | PRESTAÇÃO DE SERVIÇOS DE OFTALMOLOGICO                       |   640,000,000,000.00 |
+| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | DIAGNOSTICO POR IMAGENS LTDA                         | PRESTAÇÃO DE SERVIÇOS DIAGNOSTICO POR IMAGEM                 |   640,000,000,000.00 |
 
 Por mês (sem os suspeitos):
 
@@ -106,7 +106,7 @@ Por mês (sem os suspeitos):
 | 202609 | 175,417.00 |  70,433,833,196.97 |
 | 202610 | 174,766.00 |  58,541,528,728.21 |
 | 202611 | 167,495.00 |  49,031,195,455.43 |
-| 202612 | 145,655.00 |  59,666,609,875.54 |
+| 202612 | 145,719.00 |  59,669,724,414.73 |
 
 Por mês:
 
@@ -175,18 +175,14 @@ Por mês:
 | 202609 | 175,421.00 |  1,205,702,043,274.97 |
 | 202610 | 174,771.00 |    321,312,014,718.62 |
 | 202611 | 167,500.00 |  1,620,634,982,780.43 |
-| 202612 | 145,663.00 |     84,942,420,785.54 |
+| 202612 | 145,727.00 |     84,945,535,324.73 |
 
 ## Esta rodada
 
-
-
-## Falhas
-
-2026-12-26: PNCP não respondeu: 20261226 página 1
-2026-12-25: PNCP não respondeu: 20261225 página 1
-2026-12-24: PNCP não respondeu: 20261224 página 1
-2026-12-23: PNCP não respondeu: 20261223 página 1
-2026-12-22: PNCP não respondeu: 20261222 página 1
-2026-12-21: PNCP não respondeu: 20261221 página 1
-2026-12-20: PNCP não respondeu: 20261220 página 1
+20261226: 125 de 125
+20261225: 75 de 75
+20261224: 966 de 966
+20261223: 6,049 de 6,049
+20261222: 7,292 de 7,292
+20261221: 6,248 de 6,248
+20261220: 238 de 238
