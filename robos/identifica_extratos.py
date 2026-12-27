@@ -54,6 +54,13 @@ for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
     except Exception: continue
     pn.append(d[d.esfera == "M"])
 pn = pd.concat(pn) if pn else pd.DataFrame(columns=["municipio", "uf", "fornecedor_id"])
+VALC = {}
+for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
+    try: d = pd.read_csv(f, sep=";", dtype=str, usecols=lambda c: c in ["fornecedor_id", "valor_global"])
+    except Exception: continue
+    d = d.dropna()
+    for c, v in zip(d.fornecedor_id.map(dig), pd.to_numeric(d.valor_global, errors="coerce")):
+        if v and v > 1000: VALC.setdefault(c, set()).add(round(v))
 PN = set(zip(pn.uf, pn.municipio.map(norm), pn.fornecedor_id.map(dig)))
 PNUF = set(zip(pn.uf, pn.fornecedor_id.map(dig)))  # empresa com contrato com alguma prefeitura do mesmo estado
 # pagamentos confirmados pelos Tribunais de Contas
@@ -73,6 +80,7 @@ except Exception as e:
     print("sem siconfi", e)
 CONH = {}
 for u, m, c in TCE: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
+PV = {k: set(v.round().astype(int)) for k, v in E.groupby(["cnpj8", "uf", "mun"]).valor}
 cand = E[["cnpj8", "uf", "mun"]].drop_duplicates().merge(C, on="cnpj8", how="left", suffixes=("", "_c"))
 def escolhe(g, usa_tce=True):
     g = g.dropna(subset=["cnpj"])
@@ -83,6 +91,8 @@ def escolhe(g, usa_tce=True):
         if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo Tribunal de Contas", "n": len(g)})
     temc = pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
     ativa = g.situacao == "02"
+    pv = PV.get((g.cnpj8.iloc[0] if "cnpj8" in g else None, g.uf.iloc[0], g.mun.iloc[0]), set())
+    valor = pd.Series([bool(VALC.get(c, set()) & pv) for c in g.cnpj], index=g.index, dtype=bool)
     obra_mun = (g.uf.iloc[0], g.mun.iloc[0]) in OBRAS
     constr = g.get("cnae", pd.Series("", index=g.index)).fillna("").str[:2].isin(["41", "42", "43", "71"]) & obra_mun
     cid = g.mun_c == g.mun
@@ -93,10 +103,10 @@ def escolhe(g, usa_tce=True):
     # cada nível: regra principal e, se der mais de uma, desempate só dentro dela; nunca sobe de nível depois de um empate
     for nome, f, desempates in [("mesma cidade + contrato", cid & temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
                                  ("contrato com a prefeitura", temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
-                                 ("mesma cidade", cid, [("empresa ativa", ativa), ("com contrato no estado", cuf), ("já recebe emenda no estado", conh), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
+                                 ("mesma cidade", cid, [("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("já recebe emenda no estado", conh), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
                                  ("já recebe emenda de outra prefeitura do estado", conh, []),
-                                 ("contrato com outra prefeitura do estado", cuf, [("empresa ativa", ativa), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
-                                 ("mesmo estado", est, [("empresa ativa", ativa), ("com contrato no estado", cuf), ("construtora, em prefeitura que gasta a emenda em obras", constr & ativa)])]:
+                                 ("contrato com outra prefeitura do estado", cuf, [("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
+                                 ("mesmo estado", est, [("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("construtora, em prefeitura que gasta a emenda em obras", constr & ativa)])]:
         h = g[f]
         if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": nome, "n": len(g)})
         if len(h) > 1:
