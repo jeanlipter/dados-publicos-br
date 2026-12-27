@@ -92,13 +92,20 @@ def escolhe(g, usa_tce=True):
             return pd.Series({"cnpj": None, "como": f"ambíguo ({nome})", "n": len(h)})
     return pd.Series({"cnpj": None, "como": "fora do estado", "n": len(g)})
 cand = cand.rename(columns={"uf": "uf_e", "mun": "mun_e"})
-linhas = []
-teste = []
-for (k8, uf, mun), g in cand.groupby(["cnpj8", "uf_e", "mun_e"], dropna=False):
-    r = escolhe(g); linhas.append({"cnpj8": k8, "uf": uf, "mun": mun, **r.to_dict()})
-    if r["como"].startswith("confirmado"):
-        s = escolhe(g, usa_tce=False)
-        teste.append({"cnpj8": k8, "uf": uf, "mun": mun, "como_sem": s["como"], "acertou": s["cnpj"] == r["cnpj"], "decidiu": pd.notna(s["cnpj"])})
+def rodada():
+    linhas, teste = [], []
+    for (k8, uf, mun), g in cand.groupby(["cnpj8", "uf_e", "mun_e"], dropna=False):
+        r = escolhe(g); linhas.append({"cnpj8": k8, "uf": uf, "mun": mun, **r.to_dict()})
+        if r["como"].startswith("confirmado"):
+            s2 = escolhe(g, usa_tce=False)
+            teste.append({"cnpj8": k8, "uf": uf, "mun": mun, "como_sem": s2["como"], "acertou": s2["cnpj"] == r["cnpj"], "decidiu": pd.notna(s2["cnpj"])})
+    return linhas, teste
+linhas, teste = rodada()
+# 2ª rodada: empresas identificadas com confiança alta (regras de 99–100% de acerto) em qualquer estado também contam como "já recebe emenda"
+ALTA = {"contrato com a prefeitura", "mesma cidade + contrato"}
+for l in linhas:
+    if l["cnpj"] and l["como"] in ALTA: CONH.setdefault((l["uf"], l["cnpj"]), set()).add(l["mun"])
+linhas, teste = rodada()
 R = pd.DataFrame(linhas); TT = pd.DataFrame(teste)
 # regra só vale se, no teste contra os Tribunais, acertou 80% ou mais com pelo menos 20 casos; senão vira 'ambíguo'
 ACC = TT[TT.decidiu].groupby("como_sem").acertou.agg(["mean", "size"]) if len(TT) else pd.DataFrame(columns=["mean", "size"])
