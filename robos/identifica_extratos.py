@@ -146,6 +146,10 @@ def escolhe(g, usa_tce=True):
                                  ("mesmo estado", est, [("empresa de cidade vizinha (mesma região do IBGE)", viz), ("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("construtora, em prefeitura que gasta a emenda em obras", constr & ativa)])]:
         h = g[f]
         if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": nome, "n": len(g)})
+        if nome.startswith("credor") and len(h) > 1:
+            hh = h[(temc | cid).loc[h.index]]  # entre os credores, o que tem contrato ou é da cidade
+            if len(hh) == 1: return pd.Series({"cnpj": hh.cnpj.iloc[0], "como": nome + ", com contrato ou da cidade", "n": len(g)})
+            continue  # vários credores: deixa as outras regras decidirem
         if len(h) > 1:
             for dn, df in desempates:
                 hh = h[df.loc[h.index]]
