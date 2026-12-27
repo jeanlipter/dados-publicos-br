@@ -37,11 +37,13 @@ with sync_playwright() as pw:
                 pg.locator("#cmbExercicio_B-1").click()
                 pg.locator(f"#cmbExercicio_DDD_L td:text-is('{ano}')").first.click(timeout=15000)
                 pg.wait_for_load_state("networkidle"); pg.wait_for_timeout(1500)
-                pg.goto(f"{b}/DespesasPorEntidade.aspx", wait_until="networkidle")
-                try: pg.wait_for_selector("[id*=gridDespesas_DXDataRow]", timeout=45000)  # espera a tabela carregar antes de exportar
+                # entra pelo menu público "Despesas por Fornecedor" (a página abre dentro de um quadro, já no modo fornecedor)
+                pg.locator("a", has_text="Despesas por Fornecedor").first.evaluate("e => e.click()")
+                fr = pg.frame_locator("#frmPaginaAspx")
+                try: fr.locator("[id*=DXDataRow]").first.wait_for(timeout=60000)
                 except Exception: DBG.append(f"{slug} {ano}: tabela sem linhas na tela"); continue
                 with pg.expect_download(timeout=120000) as d:
-                    pg.locator("[id*=btnExportarJSON]").first.click()
+                    fr.locator("[id*=btnExportarJSON]").first.click()
                 f = d.value.path()
                 txt = open(f, "rb").read().decode("utf-8-sig", "replace")
                 j = json.loads(txt)
