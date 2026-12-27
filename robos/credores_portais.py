@@ -21,7 +21,10 @@ def coleta(r):
     if not b: return []
     s = requests.Session(); s.headers.update(H); out = set()
     try:
-        x = s.get(f"{b}/credores/", timeout=40, verify=False)
+        for t in range(4):  # portal APPM às vezes responde 403 por excesso de acessos: espera e tenta de novo
+            x = s.get(f"{b}/credores/", timeout=40, verify=False)
+            if x.status_code != 403: break
+            time.sleep(30 * (t + 1))
         if x.status_code != 200 or "dados_rel_cpfCnpjCredor" not in x.text:
             DBG.append(f"{b} {x.status_code} {'credor' in x.text.lower()}"); return []
     except Exception as e:
@@ -40,7 +43,7 @@ def coleta(r):
     return [{"uf": r.uf, "mun": mun, "ano": a, "cnpj": c, "portal": b} for a, c in out]
 DBG = []
 L = []
-with ThreadPoolExecutor(8) as ex:
+with ThreadPoolExecutor(4) as ex:
     for res in ex.map(coleta, [r for _, r in P.iterrows()]): L += res
 D = pd.DataFrame(L)
 if len(D): D.to_csv("site_dados/credores_portais.csv.gz", sep=";", index=False, compression="gzip")
