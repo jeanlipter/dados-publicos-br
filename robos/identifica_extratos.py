@@ -9,6 +9,9 @@ def dig(s): return re.sub(r"\D", "", str(s))
 X = pd.read_csv("site_dados/pix_extratos_saidas.csv.gz", sep=";", dtype={"cnpj8": str, "tp": str, "ente_cnpj": str})
 X = X[~X.op.fillna("").str.contains(r"APLIC|Aplica|Resgate|RENDE|Provis|Movimento do Dia", case=False)]
 E = X[X.cnpj8.fillna("").str.len() == 8].copy()
+# imposto, INSS e contas de consumo não são pagamento a fornecedor da obra/serviço: ficam à parte
+TRIB = E.op.fillna("").str.contains(r"Impostos|INSS|Pagamento conta", case=False)
+TRB = E[TRIB].copy(); E = E[~TRIB].copy()
 # saída para outra conta da própria prefeitura (mesmo CNPJ): o TCU aponta isso como perda de rastro — não é empresa
 E["ente14"] = E.ente_cnpj.map(dig).str.zfill(14)
 propria = E.cnpj8 == E.ente14.str[3:11]
@@ -174,6 +177,7 @@ E.drop(columns=["cnpj8"]).to_csv("site_dados/pix_extratos_empresas.csv.gz", sep=
 v = E.valor.sum()
 out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × Tribunais de Contas × Relatórios de Gestão\n",
        f"Saídas para outra conta da própria prefeitura (perda de rastro, vira pergunta): {len(PROP):,} · R$ {PROP.valor.sum()/1e9:,.2f} bi em {PROP.ente.nunique():,} entes",
+       f"Impostos, INSS e contas de consumo (à parte): {len(TRB):,} · R$ {TRB.valor.sum()/1e6:,.1f} mi",
        f"Pagamentos a empresas (extrato): {len(E):,} · R$ {v/1e9:,.2f} bi",
        "\n## Identificação\n" + E.groupby("como").valor.agg(["count", "sum"]).assign(pct=lambda d: (d["sum"] / v * 100).round(1)).sort_values("sum", ascending=False).to_string(),
        f"\nIdentificados (uma única empresa): R$ {E[E.cnpj.notna()].valor.sum()/1e9:,.2f} bi ({E[E.cnpj.notna()].valor.sum()/v:.0%})",
