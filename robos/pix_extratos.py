@@ -20,7 +20,7 @@ def get(url, **p):
     raise RuntimeError("falhou")
 # lista de planos de ação (API de dados abertos)
 fp = f"{C}/planos2.json.gz"
-if not os.path.exists(fp):
+if not os.path.exists(fp) or time.time() - os.path.getmtime(fp) > 6 * 86400:
     P, off = [], 0
     while True:
         lote = get(D, select="id_plano_acao,ano_plano_acao,cnpj_beneficiario_plano_acao,nome_beneficiario_plano_acao,uf_beneficiario_plano_acao,codigo_parlamentar_emenda_plano_acao,nome_parlamentar_emenda_plano_acao", limit=1000, offset=off, order="id_plano_acao")
