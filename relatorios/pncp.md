@@ -3,7 +3,7 @@
 Dias baixados: 2,097 de 1,457 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
 Conferência — contratos que a API diz ter = contratos baixados: confere em 2,097 dias; não confere em 0
 
-Contratos guardados: 5,415,086 · valor R$ 46,157,613,224,429.94 · com campo de emenda parlamentar preenchido: 1,005
+Contratos guardados: 5,415,100 · valor R$ 46,157,613,814,440.46 · com campo de emenda parlamentar preenchido: 1,005
 
 Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):
 
@@ -11,13 +11,13 @@ Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não inform
 |:---------|-------------:|----------------------:|
 | D        |     4,515.00 |  4,048,227,329,867.73 |
 | E        |   785,464.00 |  2,855,107,916,725.06 |
-| F        |   707,071.00 | 15,040,811,755,297.83 |
-| M        | 3,810,444.00 | 21,369,160,174,496.20 |
+| F        |   707,078.00 | 15,040,811,887,254.78 |
+| M        | 3,810,451.00 | 21,369,160,632,549.78 |
 | N        |   107,592.00 |  2,844,306,048,043.12 |
 
 Cidades com pelo menos um contrato no PNCP: 4,756 de 5.570 · órgãos municipais diferentes: 11,886
 
-Valores suspeitos de erro de digitação: 178 contratos somando R$ 42,289,406,950,727.35. Sem eles, o total fica R$ 3,868,206,273,702.59.
+Valores suspeitos de erro de digitação: 178 contratos somando R$ 42,289,406,950,727.35. Sem eles, o total fica R$ 3,868,206,863,713.11.
 
 Os 15 maiores (para conferência):
 
@@ -37,7 +37,7 @@ Os 15 maiores (para conferência):
 | 202504 | MA   | Tuntum               | MUNICIPIO DE TUNTUM                                                       | R. MACEDO SOARES                                     | [LICITANET] - Registro de Preço para contratação de empresa  | 1,120,234,527,795.00 |
 | 202511 | ES   | Vitória              | POLICIA PENAL DO ESPIRITO SANTO                                           | COMPANHIA BRASILEIRA DE CARTUCHOS                    | Espingarda calibre 12, tipo repetição (pump-action), cano de | 1,034,440,001,034.44 |
 | 202607 | MA   | Zé Doca              | MUNICIPIO DE ZE DOCA                                                      | P R C DUARTE                                         | Eventuais aquisições de equipamentos e materiais permanentes | 1,000,000,000,000.00 |
-| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | DIAGNOSTICO POR IMAGENS LTDA                         | PRESTAÇÃO DE SERVIÇOS DIAGNOSTICO POR IMAGEM                 |   640,000,000,000.00 |
+| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | CENTRO OFTALMOLOGICO DE BELEM LTDA                   | PRESTAÇÃO DE SERVIÇOS DE OFTALMOLOGICO                       |   640,000,000,000.00 |
 
 Por mês (sem os suspeitos):
 
@@ -106,7 +106,7 @@ Por mês (sem os suspeitos):
 | 202609 | 175,417.00 |  70,433,833,196.97 |
 | 202610 | 174,766.00 |  58,541,528,728.21 |
 | 202611 | 167,495.00 |  49,031,195,455.43 |
-| 202612 | 145,726.00 |  59,671,630,918.45 |
+| 202612 | 145,740.00 |  59,672,220,928.97 |
 
 Por mês:
 
@@ -175,11 +175,11 @@ Por mês:
 | 202609 | 175,421.00 |  1,205,702,043,274.97 |
 | 202610 | 174,771.00 |    321,312,014,718.62 |
 | 202611 | 167,500.00 |  1,620,634,982,780.43 |
-| 202612 | 145,734.00 |     84,947,441,828.45 |
+| 202612 | 145,748.00 |     84,948,031,838.97 |
 
 ## Esta rodada
 
-20261227: 3 de 3
+20261227: 17 de 17
 20261226: 129 de 129
 20261225: 75 de 75
 20261224: 966 de 966
