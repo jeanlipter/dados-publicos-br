@@ -11,6 +11,8 @@ def norm(s): return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", unicodedata.n
 def chave(s): return hashlib.sha1(re.sub(r"\b(LTDA|ME|EPP|EIRELI|S A|SA|MEI)\b", "", norm(s)).replace(" ", "").encode()).hexdigest()[:16]
 E = pd.read_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", dtype=str, usecols=["uf", "mun"]).drop_duplicates()
 E = E[E.uf.isin(["AP", "RR", "TO", "MA", "PI", "AM", "PA", "AC", "RO"])]
+E = E.sort_values("uf", key=lambda s: s != "RR")
+DBG0 = [f"municípios a testar: {len(E)}"]
 DBG, L = [], []
 with sync_playwright() as pw:
     br = pw.chromium.launch()
@@ -20,9 +22,12 @@ with sync_playwright() as pw:
         slug = norm(r.mun).lower().replace(" ", "")
         b = f"https://{slug}.scpiweb.com.br/transparencia"
         try:
-            resp = pg.goto(f"{b}/", wait_until="domcontentloaded")
-            if not resp or resp.status != 200 or "SCPI" not in pg.title(): continue
-        except Exception:
+            resp = pg.goto(f"{b}/", wait_until="domcontentloaded", timeout=20000)
+            if not resp or resp.status != 200 or "SCPI" not in pg.title():
+                if slug in ("altoalegre", "pacaraima", "bonfim"): DBG.append(f"{slug}: status {resp.status if resp else None} título {pg.title()[:40]}")
+                continue
+        except Exception as e:
+            if slug in ("altoalegre", "pacaraima", "bonfim"): DBG.append(f"{slug}: erro abrir {type(e).__name__} {str(e)[:120]}")
             continue
         n0 = len(L)
         for ano in range(2020, 2027):
@@ -50,5 +55,5 @@ with sync_playwright() as pw:
     br.close()
 D = pd.DataFrame(L).drop_duplicates() if L else pd.DataFrame(columns=["uf", "mun", "ano", "chave"])
 D.to_csv("site_dados/fornecedores_scpi.csv.gz", sep=";", index=False, compression="gzip")
-rel = ["# Fornecedores das prefeituras com portal SCPI (só impressão do nome)\n", f"Prefeituras: {D.groupby(['uf','mun']).ngroups if len(D) else 0} · registros {len(D)}", D.groupby("uf").mun.nunique().to_string() if len(D) else "", "\n## Diagnóstico\n" + "\n".join(DBG[:80])]
+rel = ["# Fornecedores das prefeituras com portal SCPI (só impressão do nome)\n", f"Prefeituras: {D.groupby(['uf','mun']).ngroups if len(D) else 0} · registros {len(D)}", D.groupby("uf").mun.nunique().to_string() if len(D) else "", "\n## Diagnóstico\n" + "\n".join(DBG0 + DBG[:80])]
 open("relatorios/fornecedores_scpi.md", "w").write("\n".join(rel)); print("\n".join(rel))
