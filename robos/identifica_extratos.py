@@ -100,6 +100,14 @@ try:
     print("municípios com região:", len(REG), flush=True)
 except Exception as e:
     print("sem IBGE", e)
+# credores-empresa que a própria prefeitura publica no portal de transparência
+CRED = set()
+try:
+    CP = pd.read_csv("site_dados/credores_portais.csv.gz", sep=";", dtype=str)
+    CRED = set(zip(CP.uf, CP.mun, CP.cnpj.str.zfill(14)))
+    print("credores dos portais:", len(CRED), flush=True)
+except Exception as e:
+    print("sem credores dos portais", e)
 CONH = {}
 for u, m, c in TCE | REL: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
 PV = {k: set(v.round().astype(int)) for k, v in E.groupby(["cnpj8", "uf", "mun"]).valor}
@@ -127,7 +135,9 @@ def escolhe(g, usa_tce=True):
     # só conta OUTRA prefeitura (a própria já é a regra do Tribunal)
     conh = pd.Series([len(CONH.get((u, c), set()) - {m}) > 0 for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool) & est
     # cada nível: regra principal e, se der mais de uma, desempate só dentro dela; nunca sobe de nível depois de um empate
-    for nome, f, desempates in [("mesma cidade + contrato", cid & temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
+    cred = pd.Series([(u, m, c) in CRED for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
+    for nome, f, desempates in [("credor da prefeitura no portal de transparência", cred, [("ativa", ativa), ("mesma cidade", cid)]),
+                                 ("mesma cidade + contrato", cid & temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
                                  ("contrato com a prefeitura", temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
                                  ("mesma cidade", cid, [("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("já recebe emenda no estado", conh), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
                                  ("já recebe emenda de outra prefeitura do estado", conh, []),
