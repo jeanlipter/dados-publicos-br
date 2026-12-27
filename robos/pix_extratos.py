@@ -29,9 +29,11 @@ if not os.path.exists(fp):
         if len(lote) < 1000: break
     json.dump(P, gzip.open(fp, "wt"))
 P = json.load(gzip.open(fp, "rt"))
+RECENTES = {p["id_plano_acao"] for p in P if int(p.get("ano_plano_acao") or 0) >= time.localtime().tm_year - 2}
 def um(pid):
     f = f"{C}/{pid}.json.gz"
-    if os.path.exists(f): return "cache"
+    # planos dos últimos anos ainda movimentam a conta: relê se o arquivo tem mais de 6 dias
+    if os.path.exists(f) and not (pid in RECENTES and time.time() - os.path.getmtime(f) > 6 * 86400): return "cache"
     if time.time() - T0 > LIM: return "tempo"
     contas = get(f"{B}/extrato-bancario/contas", planoAcaoId=pid) or []
     saidas = []
