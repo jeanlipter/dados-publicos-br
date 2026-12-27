@@ -87,6 +87,16 @@ try:
     OBRAS = set(G[G.ob >= 0.6 * G.pago].index)  # prefeituras que gastam 60%+ da emenda PIX em obras
 except Exception as e:
     print("sem siconfi", e)
+# região imediata do IBGE (cidades vizinhas que formam uma mesma região)
+REG = {}
+try:
+    for m in requests.get("https://servicodados.ibge.gov.br/api/v1/localidades/municipios", headers=UA, timeout=120).json():
+        ri = m.get("regiao-imediata") or {}
+        uf = (((ri.get("regiao-intermediaria") or {}).get("UF")) or {}).get("sigla")
+        if uf and ri.get("id"): REG[(uf, norm(m["nome"]))] = ri["id"]
+    print("municípios com região:", len(REG), flush=True)
+except Exception as e:
+    print("sem IBGE", e)
 CONH = {}
 for u, m, c in TCE | REL: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
 PV = {k: set(v.round().astype(int)) for k, v in E.groupby(["cnpj8", "uf", "mun"]).valor}
@@ -108,6 +118,8 @@ def escolhe(g, usa_tce=True):
     constr = g.get("cnae", pd.Series("", index=g.index)).fillna("").str[:2].isin(["41", "42", "43", "71"]) & obra_mun
     cid = g.mun_c == g.mun
     est = g.uf_c == g.uf
+    rg = REG.get((g.uf.iloc[0], g.mun.iloc[0]))
+    viz = pd.Series([rg is not None and REG.get((u, m)) == rg for u, m in zip(g.uf_c, g.mun_c.fillna(""))], index=g.index, dtype=bool) & est
     cuf = pd.Series([(u, c) in PNUF for u, c in zip(g.uf, g.cnpj)], index=g.index, dtype=bool) & est
     # só conta OUTRA prefeitura (a própria já é a regra do Tribunal)
     conh = pd.Series([len(CONH.get((u, c), set()) - {m}) > 0 for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool) & est
@@ -116,8 +128,9 @@ def escolhe(g, usa_tce=True):
                                  ("contrato com a prefeitura", temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
                                  ("mesma cidade", cid, [("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("já recebe emenda no estado", conh), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
                                  ("já recebe emenda de outra prefeitura do estado", conh, []),
-                                 ("contrato com outra prefeitura do estado", cuf, [("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
-                                 ("mesmo estado", est, [("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("construtora, em prefeitura que gasta a emenda em obras", constr & ativa)])]:
+                                 ("cidade vizinha (mesma região do IBGE) + contrato no estado", viz & cuf, [("empresa ativa", ativa)]),
+                                 ("contrato com outra prefeitura do estado", cuf, [("empresa de cidade vizinha (mesma região do IBGE)", viz), ("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("construtora, em prefeitura que gasta a emenda em obras", constr)]),
+                                 ("mesmo estado", est, [("empresa de cidade vizinha (mesma região do IBGE)", viz), ("pagamento com o mesmo valor de um contrato da empresa", valor), ("empresa ativa", ativa), ("com contrato no estado", cuf), ("construtora, em prefeitura que gasta a emenda em obras", constr & ativa)])]:
         h = g[f]
         if len(h) == 1: return pd.Series({"cnpj": h.cnpj.iloc[0], "como": nome, "n": len(g)})
         if len(h) > 1:
