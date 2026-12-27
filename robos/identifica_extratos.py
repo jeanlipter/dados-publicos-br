@@ -100,6 +100,29 @@ try:
     print("municípios com região:", len(REG), flush=True)
 except Exception as e:
     print("sem IBGE", e)
+# razão social das candidatas (só para comparar com listas de fornecedores por nome; não vai para nenhum arquivo público)
+import hashlib
+def normn(x): return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", unicodedata.normalize("NFKD", str(x)).encode("ascii", "ignore").decode().upper())).strip()
+def chave(x): return hashlib.sha1(re.sub(r"\b(LTDA|ME|EPP|EIRELI|S A|SA|MEI)\b", "", normn(x)).replace(" ", "").encode()).hexdigest()[:16]
+CHV = {}
+try:
+    FS = pd.read_csv("site_dados/fornecedores_scpi.csv.gz", sep=";", dtype=str)
+    if len(FS):
+        bases = set(C.cnpj.str[:8])
+        from concurrent.futures import ThreadPoolExecutor as TPE
+        def emp(a):
+            z = baixa(a); o = {}
+            for ch in pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1", chunksize=2_000_000, usecols=[0, 1]):
+                ch = ch[ch[0].isin(bases)]
+                o.update({b: chave(n) for b, n in zip(ch[0], ch[1])})
+            return o
+        with TPE(4) as ex:
+            for o in ex.map(emp, [x for x in sorted({h.rstrip("/").split("/")[-1] for h in lista(base) if re.search(r"Empresas\d+\.zip$", h)})]): CHV.update(o)
+        FSET = set(zip(FS.uf, FS.mun, FS.chave))
+        print("razões sociais:", len(CHV), "fornecedores SCPI:", len(FSET), flush=True)
+    else: FSET = set()
+except Exception as e:
+    FSET = set(); print("sem fornecedores SCPI", e)
 # credores-empresa que a própria prefeitura publica no portal de transparência
 CRED = set()
 try:
@@ -138,7 +161,7 @@ def escolhe(g, usa_tce=True):
     conh = pd.Series([len(CONH.get((u, c), set()) - {m}) > 0 for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool) & est
     # cada nível: regra principal e, se der mais de uma, desempate só dentro dela; nunca sobe de nível depois de um empate
     conhn = pd.Series([len(CONHN.get(c, set()) - {(u, m)}) > 0 for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)  # só OUTRA prefeitura
-    cred = pd.Series([(u, m, c) in CRED for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
+    cred = pd.Series([(u, m, c) in CRED or (u, m, CHV.get(c[:8], "")) in FSET for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
     for nome, f, desempates in [("credor da prefeitura no portal de transparência", cred, [("ativa", ativa), ("mesma cidade", cid)]),
                                  ("mesma cidade + contrato", cid & temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
                                  ("contrato com a prefeitura", temc, [("ativa", ativa), ("já recebe emenda no estado", conh)]),
