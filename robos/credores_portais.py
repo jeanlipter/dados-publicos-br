@@ -9,6 +9,7 @@ H = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia publica)"}
 def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper().replace("-", " ").replace("'", " ")).strip()
 P = pd.read_csv("site_dados/portais_prefeituras_13uf.csv.gz", sep=";", dtype=str)
 P = P[P.entidade.fillna("").str.contains("Prefeitura", case=False)]
+P = P.sort_values("entidade", key=lambda s: ~s.str.contains("Alagoinha"))
 ANOS = range(2020, 2027)
 def base(r):
     u = r.url_final if isinstance(r.url_final, str) and r.url_final.startswith("http") else r.url
@@ -21,13 +22,15 @@ def coleta(r):
     s = requests.Session(); s.headers.update(H); out = set()
     try:
         x = s.get(f"{b}/credores/", timeout=40, verify=False)
-        if x.status_code != 200 or "dados_rel_cpfCnpjCredor" not in x.text: return []
-    except Exception: return []
+        if x.status_code != 200 or "dados_rel_cpfCnpjCredor" not in x.text:
+            DBG.append(f"{b} {x.status_code} {'credor' in x.text.lower()}"); return []
+    except Exception as e:
+        DBG.append(f"{b} erro {type(e).__name__}"); return []
     for ano in ANOS:
         for pg in range(1, 400):
             try: t = s.get(f"{b}/credores", params={"offset": 100, "ano": ano, "page": pg}, timeout=60, verify=False).text
             except Exception: break
-            v = [re.sub(r"\D", "", c) for c in re.findall(r'name="dados_rel_cpfCnpjCredor\[\]"\s+value="([^"]*)"', t)]
+            v = [re.sub(r"\D", "", (re.search(r'value=["\']([^"\']*)', tag) or [None, ""])[1]) for tag in re.findall(r"<input[^>]*dados_rel_cpfCnpjCredor[^>]*>", t)]
             if not v: break
             novos = {c for c in v if len(c) == 14}  # só CNPJ
             antes = len(out); out |= {(ano, c) for c in novos}
@@ -35,6 +38,7 @@ def coleta(r):
     mun = norm(re.sub(r"^Prefeitura Municipal d[eoa]s? ", "", r.entidade, flags=re.I))
     print("ok", r.uf, mun, len(out), flush=True)
     return [{"uf": r.uf, "mun": mun, "ano": a, "cnpj": c, "portal": b} for a, c in out]
+DBG = []
 L = []
 with ThreadPoolExecutor(8) as ex:
     for res in ex.map(coleta, [r for _, r in P.iterrows()]): L += res
@@ -42,4 +46,5 @@ D = pd.DataFrame(L)
 if len(D): D.to_csv("site_dados/credores_portais.csv.gz", sep=";", index=False, compression="gzip")
 rel = [f"# Credores-empresa publicados nos portais das prefeituras (plataforma APPM)\n", f"Prefeituras com portal lido: {D.mun.nunique() if len(D) else 0} · CNPJs distintos: {D.cnpj.nunique() if len(D) else 0}"]
 if len(D): rel.append(D.groupby("uf").mun.nunique().to_string())
+rel.append("\n## Não lidos (amostra)\n" + "\n".join(DBG[:40]))
 open("relatorios/credores_portais.md", "w").write("\n".join(rel)); print("\n".join(rel))
