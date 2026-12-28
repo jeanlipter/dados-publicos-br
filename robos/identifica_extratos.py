@@ -79,11 +79,14 @@ PNUF = set(zip(pn.uf, pn.fornecedor_id.map(dig))) | set(zip(DO.uf, DO.cnpj.str.z
 # empresa que tem contrato com alguma prefeitura do país (PNCP ou DOU)
 PNBR = set(pn.fornecedor_id.map(dig)) | set(DO.cnpj.str.zfill(14))  # empresa com contrato com alguma prefeitura do mesmo estado
 # pagamentos confirmados pelos Tribunais de Contas
-TCE = set()
+TCE, FIOR = set(), set()  # FIOR: pagamento com a fonte da emenda PIX no portal da própria prefeitura (Fiorilli)
 for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
     d = pd.read_csv(f, sep=";", dtype=str)
+    if not len(d): continue
     uf = d.uf if "uf" in d else os.path.basename(f)[:2].upper()
-    TCE |= set(zip(pd.Series(uf, index=d.index).str.upper(), d.mun.map(norm), d.cnpj.map(dig).str.zfill(14)))
+    par = set(zip(pd.Series(uf, index=d.index).str.upper(), d.mun.map(norm), d.cnpj.map(dig).str.zfill(14)))
+    if "fiorilli" in os.path.basename(f): FIOR |= par
+    else: TCE |= par
 UFS_TCE = {u for u, _, _ in TCE}
 # pagamentos que a própria prefeitura declarou no Relatório de Gestão da emenda (CNPJ completo do recebedor)
 REL = set()
@@ -147,9 +150,9 @@ try:
 except Exception as e:
     print("sem credores dos portais", e)
 CONHN = {}  # empresa -> prefeituras do país onde já recebe emenda PIX (Tribunal ou relatório)
-for u, m, c in TCE | REL: CONHN.setdefault(c, set()).add((u, m))
+for u, m, c in TCE | REL | FIOR: CONHN.setdefault(c, set()).add((u, m))
 CONH = {}
-for u, m, c in TCE | REL: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
+for u, m, c in TCE | REL | FIOR: CONH.setdefault((u, c), set()).add(m)  # prefeituras do estado em que o Tribunal mostra a empresa recebendo emenda PIX
 PV = {k: set(v.round().astype(int)) for k, v in E.groupby(["cnpj8", "uf", "mun"]).valor}
 cand = E[["cnpj8", "uf", "mun"]].drop_duplicates().merge(C, on="cnpj8", how="left", suffixes=("", "_c"))
 def escolhe(g, usa_tce=True):
@@ -161,6 +164,8 @@ def escolhe(g, usa_tce=True):
         if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo Tribunal de Contas", "n": len(g)})
         t = g[[(u, m, c) in REL for u, m, c in zip(g.uf, g.mun, g.cnpj)]]
         if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo relatório de gestão da prefeitura", "n": len(g)})
+        t = g[[(u, m, c) in FIOR for u, m, c in zip(g.uf, g.mun, g.cnpj)]]
+        if len(t) == 1: return pd.Series({"cnpj": t.cnpj.iloc[0], "como": "confirmado pelo portal da prefeitura (fonte da emenda)", "n": len(g)})
     temc = pd.Series([(u, m, c) in PN for u, m, c in zip(g.uf, g.mun, g.cnpj)], index=g.index, dtype=bool)
     ativa = g.situacao == "02"
     pv = PV.get((g.cnpj8.iloc[0] if "cnpj8" in g else None, g.uf.iloc[0], g.mun.iloc[0]), set())
