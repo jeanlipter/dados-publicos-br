@@ -21,21 +21,27 @@ def doc_de(f):
         txt = str(f or "")
     m = re.search(r"\d{2}\.?\d{3}\.?\d{3}/?\d{4}-?\d{2}", txt)
     return dig(m[0]) if m else ""
-def get(u, p):
+def get(u, p, ent=None):
+    h = dict(H)
+    if ent is not None: h.update({"entidade": str(ent), "exercicio": str(p.get("exercicio", ""))})
     for t in (0, 5, 20):
         time.sleep(t)
         try:
-            r = requests.get(u, params=p, headers=H, timeout=120, verify=False)
+            r = requests.get(u, params=p, headers=h, timeout=120, verify=False)
             if r.ok and r.text.strip().startswith("{"): return r.json()
         except Exception: pass
     return None
 def cidade(r):
     out = []; achou_ent = False
-    for ent in (1, 2, 3):
+    try:
+        ents = [e["id"] for e in requests.get(r.api + "/api/entidades", headers=H, timeout=60, verify=False).json() if isinstance(e, dict) and e.get("id") is not None]
+    except Exception:
+        ents = [1, 2, 3]
+    for ent in ents:
         for ano in (2023, 2024, 2025, 2026):
             pg = 0
             while pg < 400:
-                j = get(r.api + "/api/liquidacoes/pagas", {"entidade": ent, "exercicio": ano, "page": pg, "size": 500})
+                j = get(r.api + "/api/liquidacoes/pagas", {"entidade": ent, "exercicio": ano, "page": pg, "size": 500}, ent)
                 if not j or not j.get("content"): break
                 achou_ent = True
                 for x in j["content"]:
@@ -50,7 +56,6 @@ def cidade(r):
                     out.append({"uf": r.uf, "ano": ano, "mun": r.mun, "cnpj": d, "pago": v})
                 if j.get("last", True): break
                 pg += 1
-        if not achou_ent and ent == 1: continue
     print("ok", r.uf, r.mun, "pares", len(out), "dados" if achou_ent else "sem resposta", flush=True)
     return out
 with ThreadPoolExecutor(6) as ex:
