@@ -1,5 +1,5 @@
 # Elotech (API pública)
 
-Prefeituras: 20 · com emenda PIX a empresas: 0 · R$ 0
+Prefeituras: 20 · com emenda PIX a empresas: 7 · R$ 52347364
 
-Fontes mais vistas (códigos): []
+Fontes mais vistas (códigos): [('1000 - Recur', 147222), ('1001 - Recur', 57640), ('15000000 - R', 56230), ('0 - Recursos', 41901), ('00000 - RECU', 30263), ('41 - 1.500.0', 27156), ('1000 - RECUR', 26275), ('303 - Saude ', 24208), ('15000200 - R', 15329), ('1104 - Demai', 14820), ('1486 - Atenç', 13498), ('1303 - Saúde', 13207), ('43 - 1.500.1', 13160), ('303 - Saúde ', 12126), ('15000100 - R', 11739), ('1500 - Recur', 10976), ('1039 - Saúde', 9535), ('104 - Demais', 9128), ('1303 - SAúDE', 9105), ('3000 - Recur', 6538), ('42 - 1.500.1', 5954), ('303 - SAUDE ', 5946), ('1 - Recursos', 5939), ('15001002 - R', 5252), ('16000010 - S', 5072)]
