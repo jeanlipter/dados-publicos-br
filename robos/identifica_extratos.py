@@ -207,7 +207,9 @@ cand = cand.rename(columns={"uf": "uf_e", "mun": "mun_e"})
 def rodada():
     linhas, teste = [], []
     for (k8, uf, mun), g in cand.groupby(["cnpj8", "uf_e", "mun_e"], dropna=False):
-        r = escolhe(g); linhas.append({"cnpj8": k8, "uf": uf, "mun": mun, **r.to_dict()})
+        r = escolhe(g)
+        ce = sorted(set(g[g.uf_c == uf].cnpj)) or sorted(set(g.cnpj))
+        linhas.append({"cnpj8": k8, "uf": uf, "mun": mun, **r.to_dict(), "cands_estado": ",".join(ce) if len(ce) <= 10 else ""})
         if r["como"].startswith("confirmado"):
             s2 = escolhe(g, usa_tce=False)
             teste.append({"cnpj8": k8, "uf": uf, "mun": mun, "como_sem": s2["como"], "acertou": s2["cnpj"] == r["cnpj"], "decidiu": pd.notna(s2["cnpj"])})
@@ -231,6 +233,10 @@ R.loc[baixa, "como"] = "ambíguo (regra com acerto abaixo de 80%: " + R.loc[baix
 R.loc[baixa, "cnpj"] = None
 if "candidatas" not in R: R["candidatas"] = ""
 R["candidatas"] = R.candidatas.fillna("")
+# sem empresa única: o site mostra TODAS as empresas que batem com o trecho do CNPJ (até 10), sem destacar nenhuma
+sem = R.cnpj.isna() & (R.candidatas == "") & (R.cands_estado.fillna("") != "")
+R.loc[sem, "candidatas"] = R.loc[sem, "cands_estado"]
+R = R.drop(columns=["cands_estado"])
 E = E.merge(R, on=["cnpj8", "uf", "mun"], how="left")
 E["tce"] = [(u, m, c) in TCE for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
 E["relatorio"] = [(u, m, c) in REL for u, m, c in zip(E.uf, E.mun, E.cnpj.fillna(""))]
@@ -273,7 +279,7 @@ out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × T
        f"Pagamentos a empresas (extrato): {len(E):,} · R$ {v/1e9:,.2f} bi",
        "\n## Identificação\n" + E.groupby("como").valor.agg(["count", "sum"]).assign(pct=lambda d: (d["sum"] / v * 100).round(1)).sort_values("sum", ascending=False).to_string(),
        f"\nIdentificados (uma única empresa): R$ {E[E.cnpj.notna()].valor.sum()/1e9:,.2f} bi ({E[E.cnpj.notna()].valor.sum()/v:.0%})",
-       f"Sem empresa única, mas com 2 a 5 candidatas (o site mostra 'uma destas empresas'): R$ {E[E.cnpj.isna() & (E.candidatas.fillna('') != '')].valor.sum()/1e9:,.2f} bi",
+       f"Sem empresa única, mas com até 10 candidatas (o site mostra todas, sem destacar nenhuma): R$ {E[E.cnpj.isna() & (E.candidatas.fillna('') != '')].valor.sum()/1e9:,.2f} bi",
        "Por confiança: " + ", ".join(f"{k}: R$ {x/1e9:,.2f} bi ({x/v:.0%})" for k, x in E.groupby("confianca").valor.sum().items())]
 if len(TT):
     d = TT[TT.decidiu]
