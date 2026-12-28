@@ -244,6 +244,27 @@ try:
     print("planos sem relatório:", len(SR), "R$", round(SR.valor_pago.sum()/1e9, 2), "bi", flush=True)
 except Exception as e:
     print("sem lista de planos sem relatório", e)
+# o que ainda não tem empresa única, cidade por cidade, com o motivo (vira pergunta da Etapa 2)
+try:
+    _rg = set(pd.read_csv("site_dados/pix_relatorios_pagamentos.csv.gz", sep=";", dtype=str, usecols=["plano"]).plano)
+    _cid_portal = {(u, m) for u, m, _ in CRED} | {(u, m) for u, m, _ in FSET}
+    _cid_dou = set(zip(DO.uf, DO.mun.map(norm))) if len(DO) else set()
+    _cid_pncp = set(zip(pn.uf, pn.municipio.map(norm)))
+    S = E[E.cnpj.isna()].copy()
+    S["tem_relatorio"] = S.plano.astype(str).isin(_rg)
+    G = S.groupby(["uf", "mun"]).agg(valor_sem_empresa=("valor", "sum"), pagamentos=("valor", "size"),
+                                        planos_sem_relatorio=("plano", lambda x: x[~S.loc[x.index, "tem_relatorio"]].nunique()),
+                                        com_candidatas=("candidatas", lambda x: (x.fillna("") != "").sum())).reset_index()
+    def motivo(r):
+        k = (r.uf, r.mun); falta = []
+        if r.planos_sem_relatorio: falta.append("não enviou o Relatório de Gestão da emenda")
+        if k not in _cid_portal: falta.append("portal não publica a lista de fornecedores com CNPJ")
+        if k not in _cid_dou and k not in _cid_pncp: falta.append("não publica contratos no DOU nem no PNCP")
+        return "; ".join(falta) or "várias empresas possíveis com o mesmo trecho de CNPJ"
+    G["motivo"] = G.apply(motivo, axis=1)
+    G.sort_values("valor_sem_empresa", ascending=False).to_csv("site_dados/pix_sem_empresa_por_cidade.csv.gz", sep=";", index=False, compression="gzip")
+except Exception as e:
+    print("sem lista por cidade", e)
 E.drop(columns=["cnpj8"]).to_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", index=False, compression="gzip")
 v = E.valor.sum()
 out = ["# Quem recebeu a emenda PIX — extrato público × Receita × PNCP × Tribunais de Contas × Relatórios de Gestão\n",
