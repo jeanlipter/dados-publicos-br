@@ -85,7 +85,7 @@ for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
     if not len(d): continue
     uf = d.uf if "uf" in d else os.path.basename(f)[:2].upper()
     par = set(zip(pd.Series(uf, index=d.index).str.upper(), d.mun.map(norm), d.cnpj.map(dig).str.zfill(14)))
-    if "fiorilli" in os.path.basename(f): FIOR |= par
+    if re.search(r"fiorilli|elotech", os.path.basename(f)): FIOR |= par
     else: TCE |= par
 UFS_TCE = {u for u, _, _ in TCE}
 # pagamentos que a própria prefeitura declarou no Relatório de Gestão da emenda (CNPJ completo do recebedor)
