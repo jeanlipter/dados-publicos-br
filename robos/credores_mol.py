@@ -21,6 +21,7 @@ print("prefeituras Município Online:", len(ALVO), flush=True)
 pd.DataFrame(ALVO, columns=["uf", "mun", "url"]).to_csv("site_dados/mol_prefeituras.csv.gz", sep=";", index=False, compression="gzip")
 CN = re.compile(r"\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}")
 OUT = set()
+T_INI = time.time()
 def periodo(pg, ini, fim):
     pg.fill("#body_txtDtInicioPagamentos, input[name$='txtDtInicioPagamentos']", ini)
     pg.fill("#body_txtDtFimPagamentos, input[name$='txtDtFimPagamentos']", fim)
@@ -29,6 +30,7 @@ def periodo(pg, ini, fim):
 with sync_playwright() as pw:
     br = pw.chromium.launch()
     for uf, mun, u in ALVO:
+        if time.time() - T_INI > 115 * 60: print('tempo esgotado; resto fica para a próxima rodada', flush=True); break
         n0 = len(OUT); t0 = time.time()
         try:
             pg = br.new_page(); pg.set_default_timeout(90000)
@@ -36,7 +38,7 @@ with sync_playwright() as pw:
             pg.locator("a:text-is('Pagamentos')").first.click(); pg.wait_for_timeout(3000)
             for ano in (2023, 2024, 2025, 2026):
                 for m in range(1, 13):
-                    if time.time() - t0 > 1500: break
+                    if time.time() - t0 > 900 or time.time() - T_INI > 125 * 60: break
                     fim_dia = 28 if m == 2 else (30 if m in (4, 6, 9, 11) else 31)
                     try: periodo(pg, "01/%02d/%d" % (m, ano), "%02d/%02d/%d" % (fim_dia, m, ano))
                     except Exception: continue
