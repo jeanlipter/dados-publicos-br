@@ -118,7 +118,7 @@ def normn(x): return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", unicodedata.
 def chave(x): return hashlib.sha1(re.sub(r"\b(LTDA|ME|EPP|EIRELI|S A|SA|MEI)\b", "", normn(x)).replace(" ", "").encode()).hexdigest()[:16]
 CHV = {}
 try:
-    FS = pd.read_csv("site_dados/fornecedores_scpi.csv.gz", sep=";", dtype=str)
+    FS = pd.concat([pd.read_csv(f, sep=";", dtype=str) for f in glob.glob("site_dados/fornecedores_scpi*.csv.gz")])
     if len(FS) and base:
         bases = set(C.cnpj.str[:8])
         from concurrent.futures import ThreadPoolExecutor as TPE
@@ -140,9 +140,9 @@ CRED = set()
 try:
     CP = pd.read_csv("site_dados/credores_portais.csv.gz", sep=";", dtype=str)
     CRED = set(zip(CP.uf, CP.mun, CP.cnpj.str.zfill(14)))
-    if os.path.exists("site_dados/credores_scpi.csv.gz"):
-        CS = pd.read_csv("site_dados/credores_scpi.csv.gz", sep=";", dtype=str)
-        CRED |= set(zip(CS.uf, CS.mun, CS.cnpj.str.zfill(14)))
+    for fcs in glob.glob("site_dados/credores_scpi*.csv.gz"):
+        CS = pd.read_csv(fcs, sep=";", dtype=str)
+        if len(CS): CRED |= set(zip(CS.uf, CS.mun, CS.cnpj.str.zfill(14)))
     print("credores dos portais:", len(CRED), flush=True)
 except Exception as e:
     print("sem credores dos portais", e)

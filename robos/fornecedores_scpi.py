@@ -10,7 +10,9 @@ from playwright.sync_api import sync_playwright
 def norm(s): return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper())).strip()
 def chave(s): return hashlib.sha1(re.sub(r"\b(LTDA|ME|EPP|EIRELI|S A|SA|MEI)\b", "", norm(s)).replace(" ", "").encode()).hexdigest()[:16]
 E = pd.read_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", dtype=str, usecols=["uf", "mun"]).drop_duplicates()
-E = E[E.uf.isin(["AP", "RR", "TO", "MA", "PI", "AM", "PA", "AC", "RO"])]
+SUF = os.environ.get("SUF", "")
+UFS = os.environ.get("UFS", "AP,RR,TO,MA,PI,AM,PA,AC,RO").split(",")
+E = E[E.uf.isin(UFS)]
 E = E.sort_values("uf", key=lambda s: s != "RR")
 DBG0 = [f"municípios a testar: {len(E)}"]
 DBG, L, CN = [], [], []
@@ -40,10 +42,10 @@ with sync_playwright() as pw:
                 # entra pelo menu público "Despesas por Fornecedor" (a página abre dentro de um quadro, já no modo fornecedor)
                 pg.locator("a", has_text="Despesas por Fornecedor").first.evaluate("e => e.click()")
                 fr = pg.frame_locator("#frmPaginaAspx")
-                try: fr.locator("[id*=DXDataRow]").first.wait_for(timeout=60000)
+                try: fr.locator("[id*=DXDataRow]").first.wait_for(timeout=120000)
                 except Exception: DBG.append(f"{slug} {ano}: tabela sem linhas na tela"); continue
                 with pg.expect_download(timeout=120000) as d:
-                    fr.locator("[id*=btnExportarJSON]").first.click()
+                    fr.locator("[id*=btnExportarJSON]").first.click(timeout=120000)
                 f = d.value.path()
                 txt = open(f, "rb").read().decode("utf-8-sig", "replace")
                 j = json.loads(txt)
@@ -75,7 +77,7 @@ with sync_playwright() as pw:
         print("ok", r.uf, r.mun, len(L) - n0, flush=True)
     br.close()
 D = pd.DataFrame(L).drop_duplicates() if L else pd.DataFrame(columns=["uf", "mun", "ano", "chave"])
-pd.DataFrame(CN, columns=["uf", "mun", "ano", "cnpj"]).drop_duplicates().to_csv("site_dados/credores_scpi.csv.gz", sep=";", index=False, compression="gzip")
-D.to_csv("site_dados/fornecedores_scpi.csv.gz", sep=";", index=False, compression="gzip")
+pd.DataFrame(CN, columns=["uf", "mun", "ano", "cnpj"]).drop_duplicates().to_csv(f"site_dados/credores_scpi{SUF}.csv.gz", sep=";", index=False, compression="gzip")
+D.to_csv(f"site_dados/fornecedores_scpi{SUF}.csv.gz", sep=";", index=False, compression="gzip")
 rel = ["# Fornecedores das prefeituras com portal SCPI (só impressão do nome)\n", f"Prefeituras: {D.groupby(['uf','mun']).ngroups if len(D) else 0} · registros {len(D)} · CNPJs de empresa: {len({c['cnpj'] for c in CN})}", D.groupby("uf").mun.nunique().to_string() if len(D) else "", "\n## Diagnóstico\n" + "\n".join(DBG0 + DBG[:80])]
-open("relatorios/fornecedores_scpi.md", "w").write("\n".join(rel)); print("\n".join(rel))
+open(f"relatorios/fornecedores_scpi{SUF}.md", "w").write("\n".join(rel)); print("\n".join(rel))
