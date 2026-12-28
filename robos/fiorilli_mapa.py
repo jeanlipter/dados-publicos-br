@@ -25,10 +25,10 @@ def url_desp(base, ano, emp, mes_fim):
 
 
 def json_ok(base):
-    for emp in ("1", "2", "3", "4", "5"):
-        for ano in (2025, 2024):
+    for emp in ("1", "2", "3"):
+        for ano in (2025,):
             try:
-                r = requests.get(url_desp(base, ano, emp, "02"), headers=H, timeout=60, verify=False)
+                r = requests.get(url_desp(base, ano, emp, "02"), headers=H, timeout=20, verify=False)
                 if r.ok and r.text.strip()[:1] == "[" and len(r.json()) > 0:
                     return emp
             except Exception:
@@ -44,8 +44,7 @@ def bases_de(url):
         seg = p.path.lower().split("/transparencia")[0]
         out.append("%s://%s%s/transparencia" % (p.scheme, p.netloc, seg))
     if re.match(r"^\d+\.\d+\.\d+\.\d+$", host) or "fiorilli" in host or "siafic" in host or "scpiweb" in host:
-        for sc, port in (("http", 8079), ("http", 8080), ("http", 8081), ("http", 8076), ("http", 8078), ("https", 8443),
-                         ("https", 8447), ("https", 8445), ("http", 5661), ("http", 5662), ("http", 80), ("https", 443)):
+        for sc, port in (("http", 8079), ("http", 8080), ("https", 8443), ("http", 8076), ("http", 8078), ("https", 443)):
             out.append("%s://%s:%s/transparencia" % (sc, host, port))
     return out
 
@@ -75,7 +74,7 @@ def descobre(r):
     return None
 
 
-with ThreadPoolExecutor(16) as ex:
+with ThreadPoolExecutor(40) as ex:
     achados = [x for x in ex.map(descobre, D.itertuples()) if x]
 B = pd.DataFrame(achados, columns=["uf", "mun", "base", "emp"])
 print("Fiorilli achados (2a leva):", len(B), flush=True)
@@ -100,7 +99,7 @@ def pega(base, ano, emp):
     for t in (0, 15, 45):
         time.sleep(t)
         try:
-            r = requests.get(url_desp(base, ano, emp, "12"), headers=H, timeout=1200, verify=False)
+            r = requests.get(url_desp(base, ano, emp, "12"), headers=H, timeout=600, verify=False)
             if r.ok and r.text.strip()[:1] == "[":
                 return r.json()
         except Exception:
