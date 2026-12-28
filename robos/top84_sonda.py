@@ -53,5 +53,5 @@ def um(r):
 with ThreadPoolExecutor(12) as ex:
     R = pd.DataFrame(list(ex.map(um, G.itertuples())))
 R.to_csv("site_dados/top_entes_portais.csv.gz", sep=";", index=False, compression="gzip")
-txt = "# Maiores entes sem empresa — portal e sistema\n\n" + R.to_markdown(index=False)
+txt = "# Maiores entes sem empresa — portal e sistema\n\n" + R.to_string(index=False)
 open("relatorios/top_entes_portais.md", "w").write(txt); print(txt)
