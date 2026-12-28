@@ -257,9 +257,9 @@ try:
                                         com_candidatas=("candidatas", lambda x: (x.fillna("") != "").sum())).reset_index()
     def motivo(r):
         k = (r.uf, r.mun); falta = []
-        if r.planos_sem_relatorio: falta.append("não enviou o Relatório de Gestão da emenda")
-        if k not in _cid_portal: falta.append("portal não publica a lista de fornecedores com CNPJ")
-        if k not in _cid_dou and k not in _cid_pncp: falta.append("não publica contratos no DOU nem no PNCP")
+        if r.planos_sem_relatorio: falta.append("Relatório de Gestão da emenda não encontrado no Transferegov")
+        if k not in _cid_portal: falta.append("lista de fornecedores do portal da prefeitura ainda não lida pelo sistema")
+        if k not in _cid_dou and k not in _cid_pncp: falta.append("nenhum contrato encontrado no DOU nem no PNCP")
         return "; ".join(falta) or "várias empresas possíveis com o mesmo trecho de CNPJ"
     G["motivo"] = G.apply(motivo, axis=1)
     G.sort_values("valor_sem_empresa", ascending=False).to_csv("site_dados/pix_sem_empresa_por_cidade.csv.gz", sep=";", index=False, compression="gzip")
