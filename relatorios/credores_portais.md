@@ -1,13 +1,13 @@
 # Credores-empresa publicados nos portais das prefeituras (plataforma APPM)
 
-Prefeituras com portal lido: 38 · CNPJs distintos: 15478
+Prefeituras com portal lido: 38 · CNPJs distintos: 15484
 uf
 PI    38
 
 ## Não lidos (amostra)
 https://acessoainformacao.paranaiguara.go.gov.br/cidadao 200 True
 https://penha.atende.net/cidadao 404 False
-https://pedrasgrandes.sc.gov.br/estrutura 404 True
+https://pedrasgrandes.sc.gov.br/estrutura erro ConnectTimeout
 https://pedrao.ba.gov.br/acessoainformacao 500 False
 https://www.gp.srv.br/transparencia_peixotodeazevedo 404 False
 https://paraiso.atende.net/cidadao 404 False
