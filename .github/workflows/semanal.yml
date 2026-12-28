@@ -6,6 +6,7 @@ on:
     - cron: "27 6 5 * *"
     - cron: "37 9 * * 2"
     - cron: "47 6 * * 0"
+    - cron: "57 5 8 * *"
   workflow_dispatch: {}
 permissions: {actions: write, contents: read}
 jobs:
@@ -18,6 +19,7 @@ jobs:
           case "${{ github.event.schedule }}" in
             "17 6 * * 1") gh api -X POST repos/$R/actions/workflows/brasil.yml/dispatches -f ref=main -f "inputs[script]=pix_extratos.py" ;;
             "27 6 5 * *") gh api -X POST repos/$R/actions/workflows/brasil.yml/dispatches -f ref=main -f "inputs[script]=siconfi_pix.py" ;;
+            "57 5 8 * *") gh api -X POST repos/$R/actions/workflows/dou.yml/dispatches -f ref=main ;;
             "47 6 * * 0") gh api -X POST repos/$R/actions/workflows/brasil.yml/dispatches -f ref=main -f "inputs[script]=pix_relatorios.py" ;;
             "37 9 * * 2") gh api -X POST repos/$R/actions/workflows/identifica.yml/dispatches -f ref=main ;;
           esac
