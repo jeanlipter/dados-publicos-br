@@ -14,7 +14,8 @@ for meth in ["get", "post"]:
         r = s.get(b + "/pesquisar", params=d, timeout=90, verify=False) if meth == "get" else s.post(b + "/pesquisar", data=d, timeout=90, verify=False)
         t = r.text
         th = [re.sub(r"<[^>]+>|\s+", " ", x).strip() for x in re.findall(r"<th[^>]*>(.*?)</th>", t, re.S)]
-        out.append(f"{meth}: {r.status_code} {len(t)} bytes · colunas: {th[:25]} · linhas: {len(re.findall(r'<tr', t))} · CNPJs: {len(re.findall(r'\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}', t))}")
+        ncnpj = len(re.findall(r"\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}", t)); ntr = len(re.findall(r"<tr", t))
+        out.append(f"{meth}: {r.status_code} {len(t)} bytes · colunas: {th[:25]} · linhas: {ntr} · CNPJs: {ncnpj}")
         out.append("links de exportar/detalhe: " + str(sorted(set(re.findall(r'href="([^"]*(?:json|csv|xls|detalh|export)[^"]*)"', t, re.I)))[:10]))
     except Exception as e:
         out.append(f"{meth} erro {e}")
