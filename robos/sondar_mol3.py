@@ -9,25 +9,16 @@ with sync_playwright() as pw:
     pg.goto(u, wait_until="networkidle")
     print("abas:", [x.strip() for x in pg.locator("a[data-toggle=tab], .nav-tabs a, a[href^='#']").all_inner_texts() if x.strip()][:30])
     print("anos opções:", pg.locator("select[name$='ddlAnoPagamentos'] option").all_inner_texts())
-    try:
-        pg.locator("text=Pagamentos").first.click(); pg.wait_for_timeout(3000)
-    except Exception as e:
-        print("clique Pagamentos falhou", type(e).__name__)
     reqs = []
     pg.on("request", lambda r: reqs.append(r.method + " " + r.url.split("?")[0]) if r.resource_type in ("xhr", "fetch", "document") else None)
-    btns = pg.locator("input[type=submit], button, a.btn").all()
-    nomes = []
-    for b in btns:
-        try:
-            v = (b.get_attribute("id") or "") + "|" + (b.get_attribute("value") or b.inner_text() or "")[:20]
-            nomes.append(v)
-        except Exception: pass
-    print("botoes:", [n for n in nomes if re.search(r"Pagament|Filtr", n, re.I)][:15])
-    for b in btns:
-        try:
-            if re.search(r"Pagamento", b.get_attribute("id") or "") and re.search(r"Filtr", b.get_attribute("id") or ""):
-                b.click(); pg.wait_for_timeout(8000); break
-        except Exception: pass
+    pg.locator("a:text-is('Pagamentos')").first.click(); pg.wait_for_timeout(5000)
+    op = pg.locator("select[name$='ddlAnoPagamentos'] option").all_inner_texts()
+    print("anos apos aba:", op)
+    anos = [o for o in op if re.match(r"20\d\d", o.strip())]
+    if anos:
+        pg.select_option("select[name$='ddlAnoPagamentos']", label=anos[0]); pg.wait_for_timeout(3000)
+    pg.evaluate("document.getElementById('btnFiltrarPagamentos') && document.getElementById('btnFiltrarPagamentos').click()")
+    pg.wait_for_timeout(15000)
     print("requisicoes:", sorted(set(reqs))[:20])
     for tb in pg.locator("table").all()[:12]:
         try:
