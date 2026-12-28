@@ -77,7 +77,10 @@ with sync_playwright() as pw:
         print("ok", r.uf, r.mun, len(L) - n0, flush=True)
     br.close()
 D = pd.DataFrame(L).drop_duplicates() if L else pd.DataFrame(columns=["uf", "mun", "ano", "chave"])
-pd.DataFrame(CN, columns=["uf", "mun", "ano", "cnpj"]).drop_duplicates().to_csv(f"site_dados/credores_scpi{SUF}.csv.gz", sep=";", index=False, compression="gzip")
+_cn = pd.DataFrame(CN, columns=["uf", "mun", "ano", "cnpj"])
+if os.path.exists(f"site_dados/credores_scpi{SUF}.csv.gz"): _cn = pd.concat([pd.read_csv(f"site_dados/credores_scpi{SUF}.csv.gz", sep=";", dtype=str), _cn])  # soma com o que já foi coletado
+_cn.drop_duplicates().to_csv(f"site_dados/credores_scpi{SUF}.csv.gz", sep=";", index=False, compression="gzip")
+if os.path.exists(f"site_dados/fornecedores_scpi{SUF}.csv.gz"): D = pd.concat([pd.read_csv(f"site_dados/fornecedores_scpi{SUF}.csv.gz", sep=";", dtype=str), D]).drop_duplicates()
 D.to_csv(f"site_dados/fornecedores_scpi{SUF}.csv.gz", sep=";", index=False, compression="gzip")
 rel = ["# Fornecedores das prefeituras com portal SCPI (só impressão do nome)\n", f"Prefeituras: {D.groupby(['uf','mun']).ngroups if len(D) else 0} · registros {len(D)} · CNPJs de empresa: {len({c['cnpj'] for c in CN})}", D.groupby("uf").mun.nunique().to_string() if len(D) else "", "\n## Diagnóstico\n" + "\n".join(DBG0 + DBG[:80])]
 open(f"relatorios/fornecedores_scpi{SUF}.md", "w").write("\n".join(rel)); print("\n".join(rel))
