@@ -1,0 +1,3 @@
+linhas da tabela: 0 · exemplos: []
+links de arquivo (3): ['https://sigdoc.ap.gov.br/public/verArquivo.jsf?token=5a66c9c86e85982f7fa67135711cff65', 'https://transparencia.ap.gov.br/relatorios/CGE - Pesquisa de Satisfação-2023.xlsx', 'https://transparencia.ap.gov.br/relatorios/junho_2026_Relatorio.pdf']
+primeiro arquivo: 200 text/html;charset=UTF-8 None 16636 bytes · início: b'<?xml version="1.0" encoding="UTF-8" ?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml"><head id="j_idt3"><li'
