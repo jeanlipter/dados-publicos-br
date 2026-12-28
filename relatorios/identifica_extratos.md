@@ -13,9 +13,9 @@ contrato com a prefeitura                                                       
 já recebe emenda de outra prefeitura do estado                                                                                             19394  1.823720e+09   8.7
 mesma cidade + contrato                                                                                                                    15792  9.859815e+08   4.7
 mesma cidade                                                                                                                               18394  7.348262e+08   3.5
-ambíguo (mesmo estado)                                                                                                                     10158  5.813679e+08   2.8
+ambíguo (mesmo estado)                                                                                                                     10159  5.826454e+08   2.8
 ambíguo (regra com acerto abaixo de 80%: contrato com outra prefeitura do estado)                                                           8701  5.768792e+08   2.8
-credor da prefeitura no portal de transparência                                                                                             1620  3.067679e+08   1.5
+credor da prefeitura no portal de transparência                                                                                             1619  3.054904e+08   1.5
 cidade vizinha (mesma região do IBGE) + contrato no estado                                                                                  5419  2.840623e+08   1.4
 ambíguo (regra com acerto abaixo de 80%: mesmo estado, empresa de cidade vizinha (mesma região do IBGE))                                    4244  1.684203e+08   0.8
 ambíguo (regra com acerto abaixo de 80%: mesmo estado, empresa ativa)                                                                       1362  1.150076e+08   0.5
@@ -79,7 +79,7 @@ PR   640.9   688.1
 RJ   125.2   138.5
 RN   384.2   426.4
 RO   634.9   695.1
-RR  1116.1  1179.8
+RR  1114.8  1179.8
 RS   625.7   651.3
 SC   413.3   455.2
 SE   256.5   311.2
