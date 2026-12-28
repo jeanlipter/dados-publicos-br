@@ -48,7 +48,7 @@ ambíguo (regra com acerto abaixo de 80%: mesma cidade, já recebe emenda no est
 ambíguo (regra com acerto abaixo de 80%: mesmo estado, pagamento com o mesmo valor de um contrato da empresa)                                  2  1.000000e+05   0.0
 
 Identificados (uma única empresa): R$ 18.98 bi (91%)
-Sem empresa única, mas com 2 a 5 candidatas (o site mostra 'uma destas empresas'): R$ 0.32 bi
+Sem empresa única, mas com até 10 candidatas (o site mostra todas, sem destacar nenhuma): R$ 1.06 bi
 Por confiança: alta: R$ 5.91 bi (28%), confirmado: R$ 10.19 bi (49%), média: R$ 2.88 bi (14%)
 
 ## Teste de acerto (onde o Tribunal ou o relatório de gestão sabe a resposta, o método SEM eles escolheu a mesma empresa?)
