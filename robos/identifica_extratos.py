@@ -68,7 +68,14 @@ for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
     for c, v in zip(d.fornecedor_id.map(dig), pd.to_numeric(d.valor_global, errors="coerce")):
         if v and v > 1000: VALC.setdefault(c, set()).add(round(v))
 PN = set(zip(pn.uf, pn.municipio.map(norm), pn.fornecedor_id.map(dig)))
-PNUF = set(zip(pn.uf, pn.fornecedor_id.map(dig)))  # empresa com contrato com alguma prefeitura do mesmo estado
+# extratos de contrato publicados pela prefeitura no Diário Oficial da União também contam como "contrato com a prefeitura"
+try:
+    DO = pd.read_csv("site_dados/dou_contratos_prefeituras.csv.gz", sep=";", dtype=str)
+    PN |= set(zip(DO.uf, DO.mun.map(norm), DO.cnpj.str.zfill(14)))
+    print("contratos do DOU:", len(DO), flush=True)
+except Exception as e:
+    DO = pd.DataFrame(columns=["uf", "cnpj"]); print("sem DOU", e)
+PNUF = set(zip(pn.uf, pn.fornecedor_id.map(dig))) | set(zip(DO.uf, DO.cnpj.str.zfill(14)))  # empresa com contrato com alguma prefeitura do mesmo estado
 # pagamentos confirmados pelos Tribunais de Contas
 TCE = set()
 for f in glob.glob("site_dados/*_pix_pares.csv.gz"):
