@@ -1,17 +1,19 @@
-"""Procura downloads em massa de despesas municipais nos Tribunais de Contas (PB, PE, CE, RS, PR)."""
-import re, requests
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131 Safari/537.36"}
-out = ["# Tribunais de Contas — dados das prefeituras\n"]
-for nome, u in [("TCE-PB", "https://dados-abertos.tce.pb.gov.br/"), ("TCE-PE", "https://www.tcepe.tc.br/internet/index.php/dados-abertos"),
-                ("TCE-PE 2", "https://sistemas.tce.pe.gov.br/DadosAbertos/"), ("TCM-CE", "https://api.tcm.ce.gov.br/"),
-                ("TCE-RS", "https://dados.tce.rs.gov.br/"), ("TCE-PR", "https://www1.tce.pr.gov.br/conteudo/dados-abertos/")]:
+# Sonda (só estrutura): páginas de dados abertos dos Tribunais de Contas dos estados que ainda faltam.
+import re, requests, urllib3
+from urllib.parse import urljoin
+urllib3.disable_warnings()
+H = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia publica)"}
+T = {"GO-TCM": "https://www.tcmgo.tc.br/", "MT": "https://www.tce.mt.gov.br/", "TO": "https://www.tceto.tc.br/", "PI": "https://www.tcepi.tc.br/",
+     "AL": "https://www.tceal.tc.br/", "BA-TCM": "https://www.tcm.ba.gov.br/", "RN": "https://www.tce.rn.gov.br/", "SC": "https://www.tcesc.tc.br/",
+     "RO": "https://www.tce.ro.gov.br/", "PA-TCM": "https://www.tcm.pa.gov.br/", "SE": "https://www.tce.se.gov.br/", "MA": "https://www.tcema.tc.br/",
+     "RR": "https://www.tcerr.tc.br/", "AC": "https://www.tce.ac.gov.br/", "MS": "https://www.tce.ms.gov.br/", "ES": "https://www.tcees.tc.br/"}
+out = []
+for k, u in T.items():
     try:
-        r = requests.get(u, headers=UA, timeout=60)
-        links = sorted(set(re.findall(r'href="([^"]+)"', r.text)))
-        bons = [l for l in links if re.search(r"despes|empenh|pagament|\.zip|\.csv|download|dataset|municip|sagres", l, re.I)]
-        out.append(f"\n## {nome} — {u} → {r.status_code}, {len(r.text):,}")
-        out += [f"- {l}" for l in bons[:40]]
+        r = requests.get(u, headers=H, timeout=40, verify=False); t = r.text
+        lk = sorted(set(urljoin(r.url, h) for h in re.findall(r'href="([^"#]+)"', t)
+                        if re.search(r"dados.?abertos|dadosabertos|/api|open.?data|despesa|sagres|sicap|aplic|radar|siga|painel|consulta", h, re.I)))[:15]
+        out.append("%s %s st=%d -> %s" % (k, r.url, r.status_code, lk))
     except Exception as e:
-        out.append(f"\n## {nome}: {type(e).__name__}: {str(e)[:150]}")
-open("relatorios/tces_sonda.md", "w").write("\n".join(out) + "\n")
-print("\n".join(out)[:8000])
+        out.append("%s %s erro %s" % (k, u, type(e).__name__))
+open("relatorios/sondar_tces.md", "w").write("\n".join(out)); print("\n".join(out))
