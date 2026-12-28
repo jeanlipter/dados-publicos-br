@@ -10,6 +10,13 @@ def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).en
 P = pd.read_csv("site_dados/portais_prefeituras_13uf.csv.gz", sep=";", dtype=str)
 P = P[P.entidade.fillna("").str.contains("Prefeitura", case=False)]
 P = P.sort_values("entidade", key=lambda s: ~s.str.contains("Alagoinha"))
+# soma as prefeituras de qualquer estado em que o site aponta para um portal com a estrutura APPM (/cidade/credores, /empenho...)
+try:
+    D = pd.read_csv("site_dados/plataformas_prefeituras_sem_empresa.csv.gz", sep=";", dtype=str)
+    D = D[D.plataforma == "appm"]
+    P = pd.concat([P, pd.DataFrame({"uf": D.uf, "entidade": "Prefeitura Municipal de " + D.mun.str.title(), "url_final": D.endereco, "url": D.endereco})], ignore_index=True)
+except Exception as e:
+    print("sem lista de plataformas", e)
 ANOS = range(2020, 2027)
 def base(r):
     u = r.url_final if isinstance(r.url_final, str) and r.url_final.startswith("http") else r.url
