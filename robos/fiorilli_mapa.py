@@ -1,7 +1,8 @@
 # Segunda leva Fiorilli: prefeituras que o mapa de plataformas marcou como Fiorilli mas ainda sem JSON coletado.
 # Testa a base de transparência a partir do endereço do mapa (mesmo servidor, portas comuns, links da página).
 # Guarda SÓ CNPJ de 14 dígitos e valor (nenhum nome, nenhum CPF).
-import re, time, requests, urllib3
+import re, time, requests, urllib3, os
+SUF = "4" if os.environ.get("RUNNER_ENVIRONMENT") == "github-hosted" else "3"
 import pandas as pd
 from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
@@ -78,7 +79,7 @@ with ThreadPoolExecutor(16) as ex:
     achados = [x for x in ex.map(descobre, D.itertuples()) if x]
 B = pd.DataFrame(achados, columns=["uf", "mun", "base", "emp"])
 print("Fiorilli achados (2a leva):", len(B), flush=True)
-B.to_csv("site_dados/fiorilli3_bases_descobertas.csv.gz", sep=";", index=False, compression="gzip")
+B.to_csv("site_dados/fiorilli%s_bases_descobertas.csv.gz" % SUF, sep=";", index=False, compression="gzip")
 
 
 def dig(s):
@@ -129,7 +130,7 @@ P = pd.DataFrame(L, columns=["uf", "ano", "mun", "cnpj", "pago"])
 if len(P):
     P = P.groupby(["uf", "ano", "mun", "cnpj"]).pago.sum().reset_index()
     P = P[P.pago > 0]
-P.to_csv("site_dados/fiorilli3_pix_pares.csv.gz", sep=";", index=False, compression="gzip")
+P.to_csv("site_dados/fiorilli%s_pix_pares.csv.gz" % SUF, sep=";", index=False, compression="gzip")
 tot = P.pago.sum() if len(P) else 0
-open("relatorios/fiorilli_mapa.md", "w").write("# Fiorilli 2a leva\n\nPrefeituras com JSON aberto: %d · emenda PIX paga a empresas: R$ %.0f\n" % (len(B), tot))
+open("relatorios/fiorilli_mapa%s.md" % SUF, "w").write("# Fiorilli 2a leva\n\nPrefeituras com JSON aberto: %d · emenda PIX paga a empresas: R$ %.0f\n" % (len(B), tot))
 print("fim", len(B), tot)
