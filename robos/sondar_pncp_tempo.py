@@ -12,9 +12,13 @@ def t(nome, u, **p):
         return j
     except Exception as e:
         out.append("%s erro %s %.1fs" % (nome, type(e).__name__, time.time() - a))
-j = t("lista cidade+ano", C, dataInicial="20240101", dataFinal="20241231", codigoModalidadeContratacao=6, codigoMunicipioIbge=2211209, pagina=1, tamanhoPagina=50)
-t("lista estado+mes", C, dataInicial="20240601", dataFinal="20240630", codigoModalidadeContratacao=6, uf="PI", pagina=1, tamanhoPagina=50)
-t("lista brasil+1dia", C, dataInicial="20240603", dataFinal="20240603", codigoModalidadeContratacao=6, pagina=1, tamanhoPagina=50)
+import pandas as pd, re
+E = pd.read_csv("site_dados/pix_extratos_empresas.csv.gz", sep=";", dtype=str, usecols=["uf", "mun", "ente_cnpj"])
+cnpj = re.sub(r"\D", "", E[(E.uf == "PI") & (E.mun == "VALENCA DO PIAUI")].ente_cnpj.iloc[0]).zfill(14)
+j = t("por CNPJ da prefeitura+ano", C, dataInicial="20240101", dataFinal="20241231", codigoModalidadeContratacao=6, cnpj=cnpj, pagina=1, tamanhoPagina=50)
+j2 = t("cidade+mes", C, dataInicial="20240601", dataFinal="20240630", codigoModalidadeContratacao=6, codigoMunicipioIbge=2211209, pagina=1, tamanhoPagina=50)
+j3 = t("cidade+ano pagina 10", C, dataInicial="20240101", dataFinal="20241231", codigoModalidadeContratacao=8, uf="PI", codigoMunicipioIbge=2211209, pagina=1, tamanhoPagina=10)
+j = j or j2 or j3
 for x in ((j or {}).get("data") or [])[:3]:
     b = "https://pncp.gov.br/api/pncp/v1/orgaos/%s/compras/%s/%s/itens" % (x["orgaoEntidade"]["cnpj"], x["anoCompra"], x["sequencialCompra"])
     its = t("itens", b, pagina=1, tamanhoPagina=100)
