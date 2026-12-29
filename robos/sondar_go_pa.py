@@ -12,12 +12,13 @@ def ver(u):
                         if re.search(r"dados.?abertos|dadosabertos|/api|swagger|empenho|pagamento|credor|despesa|\.csv|\.zip|webservice", h, re.I)))
         out.append("%s -> %s st=%d len=%d" % (u, r.url, r.status_code, len(t)))
         out.extend("    " + x for x in lk[:30])
-        if len(t) < 600: out.append("    corpo: " + " ".join(t.split())[:300])
+        out.append("    texto: " + " ".join(re.sub(r"<(script|style).*?</\1>|<[^>]+>", " ", t, flags=re.S).split())[:2500])
+        out.extend("    link " + urljoin(r.url, h) for h in re.findall(r'href="([^"#]+)"', t)[:40])
         return lk
     except Exception as e:
         out.append("%s erro %s" % (u, type(e).__name__)); return []
 vistos = set()
-for base in ["https://ws.tcm.go.gov.br/", "https://www.tcmgo.tc.br/site/", "https://www.tcmpa.tc.br/", "https://www.tcmpa.tc.br/dados-abertos/"]:
+for base in ["https://ws.tcm.go.gov.br/api/"]:
     for l in ver(base)[:10]:
         if l not in vistos and re.search(r"dados.?abertos|dadosabertos|swagger|webservice", l, re.I):
             vistos.add(l); ver(l)
