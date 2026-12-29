@@ -68,6 +68,22 @@ for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
     for c, v in zip(d.fornecedor_id.map(dig), pd.to_numeric(d.valor_global, errors="coerce")):
         if v and v > 1000: VALC.setdefault(c, set()).add(round(v))
 PN = set(zip(pn.uf, pn.municipio.map(norm), pn.fornecedor_id.map(dig)))
+# pagamentos do próprio governo do estado: valem os contratos estaduais do PNCP
+ENTE_UF = {(u, m) for u, m in zip(E.uf, E.mun) if m.startswith(("ESTADO D", "GOVERNO D"))}
+pe = []
+for f in sorted(glob.glob("dl/dados-pncp/*.csv.gz")):
+    try: d = pd.read_csv(f, sep=";", dtype=str, usecols=lambda c: c in ["esfera", "uf", "fornecedor_id"])
+    except Exception: continue
+    pe.append(d[d.esfera == "E"])
+if pe:
+    pe = pd.concat(pe).drop_duplicates()
+    for u, m in ENTE_UF:
+        PN |= {(u, m, c) for c in pe[pe.uf == u].fornecedor_id.map(dig)}
+    print("contratos estaduais:", len(pe), "para", ENTE_UF, flush=True)
+# vencedores de licitações e dispensas da própria prefeitura no PNCP (muitas publicam a compra e não o contrato)
+for f in glob.glob("site_dados/pncp_vencedores*.csv.gz"):
+    d = pd.read_csv(f, sep=";", dtype=str)
+    if len(d): PN |= set(zip(d.uf, d.mun, d.cnpj.str.zfill(14)))
 # extratos de contrato publicados pela prefeitura no Diário Oficial da União também contam como "contrato com a prefeitura"
 try:
     DO = pd.read_csv("site_dados/dou_contratos_prefeituras.csv.gz", sep=";", dtype=str)
