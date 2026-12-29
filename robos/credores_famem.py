@@ -1,6 +1,9 @@
 # Diário Oficial da FAMEM (municípios do Maranhão), edições em PDF públicas no painel.siganet.net.br.
 # Lê os extratos de contrato e guarda SÓ (MA, cidade, CNPJ de 14 dígitos) — nada de nome, nada de CPF.
-import subprocess, sys, re, io, time, unicodedata
+import subprocess, sys, re, io, time, unicodedata, os
+PARTE = re.search(r"famem_(\d+)_(\d+)", os.path.basename(__file__))
+INI, FIM = (int(PARTE.group(1)), int(PARTE.group(2))) if PARTE else (4060, 2600)
+SUF = ("_%d_%d" % (INI, FIM)) if PARTE else ""
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pypdf"], check=True)
 import requests, urllib3, pandas as pd
 from pypdf import PdfReader
@@ -43,10 +46,10 @@ def edicao(n):
     print("edicao", n, len(out), flush=True)
     return out
 with ThreadPoolExecutor(10) as ex:
-    L = [x for xs in ex.map(edicao, range(4060, 2600, -1)) for x in xs]
+    L = [x for xs in ex.map(edicao, range(INI, FIM, -1)) for x in xs]
 D = pd.DataFrame(sorted(set(L)), columns=["uf", "mun", "cnpj"]); D["ano"] = ""; D["portal"] = "diario_famem"
 D = D[D.mun.isin(set(G[G.uf == "MA"].mun)) | True]
-D.to_csv("site_dados/credores_famem.csv.gz", sep=";", index=False, compression="gzip")
+D.to_csv("site_dados/credores_famem%s.csv.gz" % SUF, sep=";", index=False, compression="gzip")
 alvo = D[D.mun.isin(set(G[G.uf == "MA"].mun))]
-open("relatorios/credores_famem.md", "w").write("# Diário da FAMEM (MA)\n\nPares cidade×CNPJ: %d em %d cidades · %d dessas cidades ainda têm pagamento sem empresa única\n" % (len(D), D.mun.nunique(), alvo.mun.nunique()))
+open("relatorios/credores_famem%s.md" % SUF, "w").write("# Diário da FAMEM (MA)\n\nPares cidade×CNPJ: %d em %d cidades · %d dessas cidades ainda têm pagamento sem empresa única\n" % (len(D), D.mun.nunique(), alvo.mun.nunique()))
 print("fim", len(D), D.mun.nunique(), alvo.mun.nunique())
