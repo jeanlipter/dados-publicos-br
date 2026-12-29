@@ -13,8 +13,8 @@ def detecta(pat):
     fs = sorted(glob.glob(pat))
     if not fs: return None
     cols = list(pd.read_csv(fs[0], sep=";", dtype=str, nrows=5).columns)
-    cm = next((c for c in cols if re.search(r"^munic|nome_?munic|municipio", c, re.I)), None) or next((c for c in cols if re.search(r"ente|entidade|unidade|orgao|órgão", c, re.I)), None)
-    cc = next((c for c in cols if re.search(r"cnpj|cpf|credor_id|documento|nr_doc|cd_credor", c, re.I)), None)
+    cm = next((c for c in cols if re.search(r"^munic|nome_?munic|municipio", c, re.I)), None) or next((c for c in cols if re.search(r"nome_orgao|^ente$|entidade|unidadegestora|nome.*unidade", c, re.I)), None) or next((c for c in cols if re.search(r"unidade|orgao", c, re.I)), None)
+    cc = next((c for c in cols if re.search(r"cnpj|cpf|credor_id|documento|nr_doc|cd_credor|codigocredor", c, re.I)), None)
     print(pat, "colunas:", cols[:25], "->", cm, cc, flush=True)
     return (pat, cm, cc, not re.search(r"^munic|nome_?munic|municipio", cm or "", re.I)) if cm and cc else None
 for uf, pat in (("RS", "dl/dados-rs/pagamentos_*.csv.gz"), ("RJ", "dl/dados-rj/pagamentos_*.csv.gz"), ("ES", "dl/dados-es/empenhos_*.csv.gz")):
@@ -36,6 +36,11 @@ for uf, (pat, cm, cc, unid) in R.items():
             rel.append("%s %s erro %s" % (uf, f, e))
     rel.append("%s: %d arquivos, %d pares cidade×CNPJ" % (uf, len(arqs), len(OUT) - n0))
 D = pd.DataFrame(sorted(OUT), columns=["uf", "mun", "cnpj"]); D["ano"] = ""; D["portal"] = "tribunal"
+try:  # soma com a rodada anterior: cidades já resolvidas saem da lista de alvos, mas os credores delas continuam valendo
+    A = pd.read_csv("site_dados/credores_tce.csv.gz", sep=";", dtype=str).fillna("")
+    D = pd.concat([A, D.astype(str)]).drop_duplicates(["uf", "mun", "cnpj"])
+except Exception:
+    pass
 D.to_csv("site_dados/credores_tce.csv.gz", sep=";", index=False, compression="gzip")
 open("relatorios/credores_tce.md", "w").write("# Credores das prefeituras nos dados dos Tribunais de Contas\n\n" + "\n".join(rel) + "\n\nCidades: %d · pares: %d\n" % (D[["uf", "mun"]].drop_duplicates().shape[0], len(D)))
 print("\n".join(rel), len(D))
