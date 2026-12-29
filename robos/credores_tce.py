@@ -9,6 +9,17 @@ def cidade_de(s):
 R = {"SP": ("dl/dados-sp/pagamentos_*.csv.gz", "municipio", "credor_id", False), "PE": ("dl/dados-pe/pagamentos_*.csv.gz", "NOMEUNIDADEGESTORA", "CPF_CNPJ", True),
      "PB": ("dl/dados-pb/pagamentos_*.csv.gz", "municipio", "cpf_cnpj", False), "PR": ("dl/dados-pr/pagamentos_*.csv.gz", "municipio", "credor_id", False),
      "AM": ("dl/dados-am/empenhos_*.csv.gz", "nomeUnidadeGestora", "cnpjCnpjCredor", True), "CE": ("dl/dados-ce/pagamentos_*.csv.gz", "municipio", "credor_id", False)}
+def detecta(pat):
+    fs = sorted(glob.glob(pat))
+    if not fs: return None
+    cols = list(pd.read_csv(fs[0], sep=";", dtype=str, nrows=5).columns)
+    cm = next((c for c in cols if re.search(r"^munic|nome_?munic|municipio", c, re.I)), None) or next((c for c in cols if re.search(r"ente|entidade|unidade|orgao|órgão", c, re.I)), None)
+    cc = next((c for c in cols if re.search(r"cnpj|cpf|credor_id|documento|nr_doc|cd_credor", c, re.I)), None)
+    print(pat, "colunas:", cols[:25], "->", cm, cc, flush=True)
+    return (pat, cm, cc, not re.search(r"^munic|nome_?munic|municipio", cm or "", re.I)) if cm and cc else None
+for uf, pat in (("RS", "dl/dados-rs/pagamentos_*.csv.gz"), ("RJ", "dl/dados-rj/pagamentos_*.csv.gz"), ("ES", "dl/dados-es/empenhos_*.csv.gz")):
+    x = detecta(pat)
+    if x: R[uf] = x
 G = pd.read_csv("site_dados/pix_sem_empresa_por_cidade.csv.gz", sep=";")
 ALVO = set(zip(G.uf, G.mun.map(_n)))
 OUT = set(); rel = []

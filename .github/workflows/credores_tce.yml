@@ -13,7 +13,7 @@ jobs:
         with:
           fetch-depth: 1
       - run: pip install pandas
-      - run: for u in sp pe pb pr am ce; do mkdir -p dl/dados-$u; gh release download dados-$u -D dl/dados-$u -p "*.csv.gz" || true; done; ls dl/*
+      - run: for u in sp pe pb pr am ce rs rj es; do mkdir -p dl/dados-$u; gh release download dados-$u -D dl/dados-$u -p "*.csv.gz" || true; done; ls dl/*
       - run: mkdir -p relatorios && python robos/credores_tce.py
       - run: |
           git config user.name "robo-cade"; git config user.email "robo@users.noreply.github.com"
