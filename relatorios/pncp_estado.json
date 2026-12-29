@@ -3253,12 +3253,12 @@
 "baixados": 7290
 },
 "20261223": {
-"registros_api": 6047,
-"baixados": 6047
+"registros_api": 6046,
+"baixados": 6046
 },
 "20261224": {
-"registros_api": 965,
-"baixados": 965
+"registros_api": 964,
+"baixados": 964
 },
 "20261225": {
 "registros_api": 75,
@@ -3273,8 +3273,12 @@
 "baixados": 86
 },
 "20261228": {
-"registros_api": 794,
-"baixados": 846
+"registros_api": 1965,
+"baixados": 1977
+},
+"20261229": {
+"registros_api": 0,
+"baixados": 0
 }
 }
 }
