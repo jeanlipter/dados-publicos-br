@@ -20,8 +20,8 @@ with sync_playwright() as pw:
     reqs = []
     pg.on("response", lambda r: reqs.append("%s %s" % (r.status, r.url[:120])) if r.request.resource_type in ("xhr", "fetch") else None)
     if v:
-        pg.select_option("select[name=fonte]", v[0]); b = pg.locator("button:has-text(\"BUSCAR\"), input[value=\"BUSCAR\"]"); print("botoes buscar:", b.count(), [x.is_visible() for x in b.all()]); [x.click() for x in b.all() if x.is_visible()][:1]; pg.wait_for_timeout(8000)
+        t0 = pg.locator("button:text-is(\"BUSCA\"), a:text-is(\"BUSCA\"), button:has-text(\"BUSCA\")"); [x.click() for x in t0.all() if x.is_visible() and (x.inner_text() or "").strip() == "BUSCA"][:1]; pg.wait_for_timeout(1500); pg.select_option("select[name=fonte]", v[0]); b = pg.locator("button:has-text(\"BUSCAR\"), input[value=\"BUSCAR\"]"); print("botoes buscar:", b.count(), [x.is_visible() for x in b.all()]); [x.click() for x in b.all() if x.is_visible()][:1]; pg.wait_for_timeout(8000)
         t = pg.inner_text("body")
         print("apos buscar: linhas", pg.locator("table tbody tr").count(), "cnpjs", len(CN.findall(t)), "desafio", pg.locator("iframe[title*='desafio'], iframe[title*='challenge']").count(), "xhr", reqs[-5:])
-        print("credor exemplo tem digitos:", bool(re.search(r"\d{2}\.\d{3}\.\d{3}", " ".join(pg.locator("table tbody tr td:nth-child(4)").all_inner_texts()[:5]))))
+        print("amostra credor (só formato):", [re.sub(r"[A-Za-zÀ-ú]", "x", c)[:40] for c in pg.locator("table tbody tr td:nth-child(4)").all_inner_texts()[:4]]); print("credor exemplo tem digitos:", bool(re.search(r"\d{2}\.\d{3}\.\d{3}", " ".join(pg.locator("table tbody tr td:nth-child(4)").all_inner_texts()[:5]))))
     br.close()
