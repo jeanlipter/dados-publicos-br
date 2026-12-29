@@ -2,7 +2,7 @@
 
 Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explicações legítimas possíveis para todos.
 
-## P1 — empresa com punição recebendo dinheiro de emenda: 1,478 casos · R$ 38,360,285.40
+## P1 — empresa com punição recebendo dinheiro de emenda: 1,478 casos · R$ 38,341,626.27
 
 - A empresa CONSTRUTORA ZAG LTDA recebeu R$ 1,417,071.40 de dinheiro de emenda da prefeitura de RIO ACIMA/MG em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 11/03/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa CONSTRUTORA CARVALHO'S & OLIVEIRA'S LTDA recebeu R$ 1,358,886.22 de dinheiro de emenda da prefeitura de AGUA BOA/MG em 2025, 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 19/09/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
@@ -13,7 +13,7 @@ Cada ponto é uma PERGUNTA a partir de dados oficiais, com a fonte. Há explica�
 - A empresa R. P. CONSTRUBASE MOGI GUACU LTDA recebeu R$ 850,149.65 de dinheiro de emenda da prefeitura de MUNHOZ/MG em 2026, ano(s) em que constava no cadastro de punidos (CEIS: Impedimento/proibição de contratar com prazo determinado, desde 04/07/2025). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 - A empresa ORGANIZACAO SOCIAL VITALE SAUDE recebeu R$ 772,000.00 de dinheiro de emenda da prefeitura de BARIRI/SP em 2025, ano(s) em que constava no cadastro de punidos (CEIS: Declaração de Inidoneidade sem prazo determinado, desde 10/10/2018). O pagamento foi antes ou depois da data da punição? A punição alcançava contratos com prefeituras?
 
-## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,763 casos · R$ 2,015,628,134.17
+## P2 — pagamento com emenda (≥ R$ 500 mil) sem contrato no PNCP: 1,788 casos · R$ 2,054,798,187.07
 
 - A prefeitura de MACAPA/AP pagou R$ 28,339,019.77 de dinheiro de emenda à empresa SANTA RITA ENGENHARIA LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
 - A prefeitura de MANAUS/AM pagou R$ 23,288,618.66 de dinheiro de emenda à empresa LUC SERVICOS DE CONSTRUCAO LTDA, mas não há contrato dela com essa empresa no Portal Nacional de Contratações Públicas (PNCP). Onde está o contrato?
