@@ -27,12 +27,18 @@ with sync_playwright() as pw:
         try:
             pg = br.new_page(); pg.set_default_timeout(30000)
             pg.goto(u, wait_until="domcontentloaded"); pg.wait_for_timeout(3000)
+            JS_LEN = "() => { try { $.fn.dataTable.tables().forEach(t => $(t).DataTable().page.len(1000).draw(false)); return 1 } catch(e) { return 0 } }"
+            JS_NEXT = "() => { let m = 0; try { $.fn.dataTable.tables().forEach(t => { const d = $(t).DataTable(); const i = d.page.info(); if (i.page < i.pages - 1) { d.page('next').draw('page'); m = 1 } }) } catch(e) {} return m }"
+            dt = pg.evaluate(JS_LEN); pg.wait_for_timeout(4000)
             for _ in range(400):
                 if time.time() - t0 > 600: break
                 pags += 1
                 for c in CN.findall(pg.inner_text("body")):
                     OUT.add((uf, mun, re.sub(r"\D", "", c)))
-                nx = pg.locator("a.paginate_button.next:not(.disabled), li.next:not(.disabled) a, li.page-item:not(.disabled) a[aria-label*='Pr'], a[rel=next], a:text-is('Próximo'), a:text-is('Próxima'), a:text-is('›'), a:text-is('»'), button:text-is('Próximo')")
+                if dt:
+                    if not pg.evaluate(JS_NEXT): break
+                    pg.wait_for_timeout(2500); continue
+                nx = pg.locator("a.paginate_button.next:not(.disabled), li.next:not(.disabled) a, a[rel=next], a:text-is('Próximo'), a:text-is('Próxima'), a:text-is('›'), a:text-is('»')")
                 if nx.count() == 0: break
                 antes = pg.inner_text("body")[:3000]
                 try:
