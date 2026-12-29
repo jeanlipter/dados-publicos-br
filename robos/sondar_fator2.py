@@ -16,4 +16,12 @@ with sync_playwright() as pw:
     fontes = [o for o in pg.locator("select[name=fonte] option").all_inner_texts() if re.search(r"706|especial", o, re.I)]
     print("fontes 706:", fontes[:6])
     print("botoes:", [ (b.inner_text() or b.get_attribute("value") or "")[:25] for b in pg.locator("button, input[type=submit], input[type=button]").all()][:15])
+    v = [o.get_attribute("value") for o in pg.locator("select[name=fonte] option").all() if "Transfer" in (o.inner_text() or "") and "Especial" in (o.inner_text() or "")]
+    reqs = []
+    pg.on("response", lambda r: reqs.append("%s %s" % (r.status, r.url[:120])) if r.request.resource_type in ("xhr", "fetch") else None)
+    if v:
+        pg.select_option("select[name=fonte]", v[0]); pg.locator("text=BUSCAR").first.click(); pg.wait_for_timeout(8000)
+        t = pg.inner_text("body")
+        print("apos buscar: linhas", pg.locator("table tbody tr").count(), "cnpjs", len(CN.findall(t)), "desafio", pg.locator("iframe[title*='desafio'], iframe[title*='challenge']").count(), "xhr", reqs[-5:])
+        print("credor exemplo tem digitos:", bool(re.search(r"\d{2}\.\d{3}\.\d{3}", " ".join(pg.locator("table tbody tr td:nth-child(4)").all_inner_texts()[:5]))))
     br.close()
