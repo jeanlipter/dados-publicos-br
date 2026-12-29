@@ -9,24 +9,24 @@ Pagamentos a empresas (extrato): 256,579 · R$ 20.92 bi
 como                                                                                                                                                                
 confirmado pelo relatório de gestão da prefeitura                                                                                          48120  5.122489e+09  24.5
 confirmado pelo Tribunal de Contas                                                                                                         75315  5.043093e+09  24.1
-contrato com a prefeitura                                                                                                                  33636  4.064985e+09  19.4
-já recebe emenda de outra prefeitura do estado                                                                                             15989  1.612108e+09   7.7
-credor da prefeitura no portal de transparência                                                                                            18441  1.577044e+09   7.5
-mesma cidade + contrato                                                                                                                    13961  8.950113e+08   4.3
-mesma cidade                                                                                                                               16366  6.474334e+08   3.1
-ambíguo (mesmo estado)                                                                                                                      8757  5.140620e+08   2.5
-ambíguo (regra com acerto abaixo de 80%: contrato com outra prefeitura do estado)                                                           7230  4.788628e+08   2.3
-cidade vizinha (mesma região do IBGE) + contrato no estado                                                                                  4626  2.390400e+08   1.1
-ambíguo (regra com acerto abaixo de 80%: mesmo estado, empresa de cidade vizinha (mesma região do IBGE))                                    3478  1.389981e+08   0.7
+contrato com a prefeitura                                                                                                                  33254  3.977643e+09  19.0
+credor da prefeitura no portal de transparência                                                                                            19489  1.790920e+09   8.6
+já recebe emenda de outra prefeitura do estado                                                                                             15791  1.571572e+09   7.5
+mesma cidade + contrato                                                                                                                    13861  8.446216e+08   4.0
+mesma cidade                                                                                                                               16215  6.259945e+08   3.0
+ambíguo (mesmo estado)                                                                                                                      8731  5.133894e+08   2.5
+ambíguo (regra com acerto abaixo de 80%: contrato com outra prefeitura do estado)                                                           7165  4.726903e+08   2.3
+cidade vizinha (mesma região do IBGE) + contrato no estado                                                                                  4506  2.353929e+08   1.1
+ambíguo (regra com acerto abaixo de 80%: mesmo estado, empresa de cidade vizinha (mesma região do IBGE))                                    3471  1.372157e+08   0.7
 ambíguo (regra com acerto abaixo de 80%: mesmo estado, empresa ativa)                                                                       1323  1.133450e+08   0.5
 confirmado pelo portal da prefeitura (fonte da emenda)                                                                                      1291  9.174644e+07   0.4
 ambíguo (regra com acerto abaixo de 80%: mesmo estado, construtora, em prefeitura que gasta a emenda em obras)                              1284  7.211246e+07   0.3
 ambíguo (mesma cidade)                                                                                                                      1456  5.017600e+07   0.2
-ambíguo (contrato com outra prefeitura do estado)                                                                                           1195  4.920902e+07   0.2
+ambíguo (contrato com outra prefeitura do estado)                                                                                           1202  4.931984e+07   0.2
 ambíguo (já recebe emenda de outra prefeitura do estado)                                                                                     364  4.090200e+07   0.2
 ambíguo (regra com acerto abaixo de 80%: mesmo estado)                                                                                       348  3.627002e+07   0.2
 mesma cidade, empresa ativa                                                                                                                 1271  3.222660e+07   0.2
-ambíguo (regra com acerto abaixo de 80%: mesmo estado, única com contrato com prefeitura no país)                                            330  2.364709e+07   0.1
+ambíguo (regra com acerto abaixo de 80%: mesmo estado, única com contrato com prefeitura no país)                                            324  2.164080e+07   0.1
 ambíguo (regra com acerto abaixo de 80%: credor da prefeitura no portal de transparência, com contrato ou da cidade)                         114  1.774053e+07   0.1
 ambíguo (regra com acerto abaixo de 80%: contrato com outra prefeitura do estado, construtora, em prefeitura que gasta a emenda em obras)    212  9.947400e+06   0.0
 fora do estado                                                                                                                               318  8.609949e+06   0.0
@@ -48,13 +48,13 @@ ambíguo (regra com acerto abaixo de 80%: cidade vizinha (mesma região do IBGE)
 ambíguo (regra com acerto abaixo de 80%: mesma cidade, já recebe emenda no estado)                                                             6  1.548106e+05   0.0
 ambíguo (regra com acerto abaixo de 80%: mesmo estado, pagamento com o mesmo valor de um contrato da empresa)                                  2  1.000000e+05   0.0
 
-Identificados (uma única empresa): R$ 19.33 bi (92%)
+Identificados (uma única empresa): R$ 19.34 bi (92%)
 Sem empresa única, mas com até 10 candidatas (o site mostra todas, sem destacar nenhuma): R$ 0.92 bi
-Por confiança: alta: R$ 6.54 bi (31%), confirmado: R$ 10.26 bi (49%), média: R$ 2.53 bi (12%)
+Por confiança: alta: R$ 6.61 bi (32%), confirmado: R$ 10.26 bi (49%), média: R$ 2.47 bi (12%)
 
 ## Teste de acerto (onde o Tribunal ou o relatório de gestão sabe a resposta, o método SEM eles escolheu a mesma empresa?)
-Casos com resposta do Tribunal: 16,122 · o método sem Tribunal decidiu em 14,311 · acertou 88%
-Acerto por regra: cidade vizinha (mesma região do IBGE) + contrato no estado: 94% (508), contrato com a prefeitura: 99% (3906), contrato com a prefeitura, já recebe emenda no estado: 75% (12), contrato com outra prefeitura do estado: 58% (1066), contrato com outra prefeitura do estado, construtora, em prefeitura que gasta a emenda em obras: 47% (36), contrato com outra prefeitura do estado, empresa ativa: 23% (13), contrato com outra prefeitura do estado, pagamento com o mesmo valor de um contrato da empresa: 100% (4), credor da prefeitura no portal de transparência: 100% (2066), credor da prefeitura no portal de transparência, com contrato ou da cidade: 74% (19), fora do estado, já recebe emenda PIX em outra prefeitura do país: 100% (11), já recebe emenda de outra prefeitura do estado: 93% (2845), mesma cidade: 82% (1847), mesma cidade + contrato: 99% (1025), mesma cidade + contrato, já recebe emenda no estado: 100% (1), mesma cidade, com contrato no estado: 100% (12), mesma cidade, construtora, em prefeitura que gasta a emenda em obras: 47% (17), mesma cidade, empresa ativa: 82% (83), mesma cidade, já recebe emenda no estado: 100% (3), mesmo estado: 17% (18), mesmo estado, construtora, em prefeitura que gasta a emenda em obras: 12% (175), mesmo estado, empresa ativa: 18% (77), mesmo estado, empresa de cidade vizinha (mesma região do IBGE): 31% (503), mesmo estado, já recebe emenda PIX em outra prefeitura do país: 73% (11), mesmo estado, única com contrato com prefeitura no país: 49% (53)
+Casos com resposta do Tribunal: 16,122 · o método sem Tribunal decidiu em 14,313 · acertou 88%
+Acerto por regra: cidade vizinha (mesma região do IBGE) + contrato no estado: 94% (507), contrato com a prefeitura: 99% (3902), contrato com a prefeitura, já recebe emenda no estado: 75% (12), contrato com outra prefeitura do estado: 58% (1065), contrato com outra prefeitura do estado, construtora, em prefeitura que gasta a emenda em obras: 47% (36), contrato com outra prefeitura do estado, empresa ativa: 23% (13), contrato com outra prefeitura do estado, pagamento com o mesmo valor de um contrato da empresa: 100% (4), credor da prefeitura no portal de transparência: 100% (2077), credor da prefeitura no portal de transparência, com contrato ou da cidade: 74% (19), fora do estado, já recebe emenda PIX em outra prefeitura do país: 100% (11), já recebe emenda de outra prefeitura do estado: 93% (2844), mesma cidade: 82% (1847), mesma cidade + contrato: 99% (1024), mesma cidade + contrato, já recebe emenda no estado: 100% (1), mesma cidade, com contrato no estado: 100% (12), mesma cidade, construtora, em prefeitura que gasta a emenda em obras: 47% (17), mesma cidade, empresa ativa: 82% (83), mesma cidade, já recebe emenda no estado: 100% (3), mesmo estado: 17% (18), mesmo estado, construtora, em prefeitura que gasta a emenda em obras: 12% (175), mesmo estado, empresa ativa: 18% (77), mesmo estado, empresa de cidade vizinha (mesma região do IBGE): 31% (502), mesmo estado, já recebe emenda PIX em outra prefeitura do país: 73% (11), mesmo estado, única com contrato com prefeitura no país: 49% (53)
 
 ## Por estado (identificados / total, R$ mi)
        idv   valor
@@ -68,7 +68,7 @@ CE  1628.8  1642.5
 DF     0.0     1.5
 ES    39.7    41.1
 GO   242.2   307.5
-MA  1336.5  1585.8
+MA  1347.0  1585.8
 MG  2555.8  2626.2
 MS   161.4   183.5
 MT   336.0   388.7
