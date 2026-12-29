@@ -4,7 +4,7 @@
 import pandas as pd, glob, re, unicodedata
 def _n(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper().replace("-", " ").replace("'", " ")).strip()
 def cidade_de(s):
-    s = _n(s); m = re.search(r"(?:PREFEITURA|FUNDO|SECRETARIA|CAMARA)[A-Z ]* (?:MUNICIPAL )?D[EOA]S? (.+)$", s)
+    s = _n(s); m = re.search(r"(?:^P\.? ?M\.?|PREFEITURA|FUNDO|SECRETARIA|CAMARA|MUNICIPIO)[A-Z ]* (?:MUNICIPAL )?D[EOA]S? (.+)$", s)
     return m.group(1).strip() if m else s
 R = {"SP": ("dl/dados-sp/pagamentos_*.csv.gz", "municipio", "credor_id", False), "PE": ("dl/dados-pe/pagamentos_*.csv.gz", "NOMEUNIDADEGESTORA", "CPF_CNPJ", True),
      "PB": ("dl/dados-pb/pagamentos_*.csv.gz", "municipio", "cpf_cnpj", False), "PR": ("dl/dados-pr/pagamentos_*.csv.gz", "municipio", "credor_id", False),
