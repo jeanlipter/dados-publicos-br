@@ -126,7 +126,9 @@ try:
         bases = set(C.cnpj.str[:8])
         from concurrent.futures import ThreadPoolExecutor as TPE
         def emp(a):
-            z = baixa(a); o = {}
+            try: z = baixa(a)
+            except BaseException as e: print("sem razão social de", a, flush=True); return {}
+            o = {}
             for ch in pd.read_csv(z.open(z.namelist()[0]), sep=";", header=None, dtype=str, encoding="latin-1", chunksize=2_000_000, usecols=[0, 1]):
                 ch = ch[ch[0].isin(bases)]
                 o.update({b: chave(n) for b, n in zip(ch[0], ch[1])})
