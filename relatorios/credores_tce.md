@@ -8,5 +8,6 @@ AM: 4 arquivos, 3822 pares cidade×CNPJ
 CE: 16 arquivos, 24253 pares cidade×CNPJ
 RS: 4 arquivos, 0 pares cidade×CNPJ
 RJ: 4 arquivos, 10697 pares cidade×CNPJ
+ES: 4 arquivos, 9811 pares cidade×CNPJ
 
-Cidades: 215 · pares: 217054
+Cidades: 379 · pares: 363610
