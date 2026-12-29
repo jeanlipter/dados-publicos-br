@@ -1,3 +1,12 @@
-lista cidade+ano st=504 70.1s 
-lista estado+mes st=200 21.1s {'totalRegistros': 507, 'totalPaginas': 11}
-lista brasil+1dia st=200 15.3s {'totalRegistros': 1501, 'totalPaginas': 31}
+por CNPJ da prefeitura+ano st=504 70.1s 
+cidade+mes st=200 35.2s {'totalRegistros': 4, 'totalPaginas': 1}
+cidade+ano pagina 10 st=504 70.1s 
+itens st=200 0.1s 2
+resultado st=200 0.1s 1
+resultado st=200 0.1s 1
+itens st=200 0.1s 1
+resultado st=200 7.5s 1
+itens st=200 0.1s 55
+resultado st=200 0.1s 1
+resultado st=200 0.1s 1
+resultado st=200 0.1s 1
