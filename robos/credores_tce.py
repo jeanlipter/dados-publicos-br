@@ -35,6 +35,9 @@ for uf, (pat, cm, cc, unid) in R.items():
         except Exception as e:
             rel.append("%s %s erro %s" % (uf, f, e))
     rel.append("%s: %d arquivos, %d pares cidade×CNPJ" % (uf, len(arqs), len(OUT) - n0))
+    if len(OUT) == n0 and arqs:
+        amostra = pd.read_csv(arqs[-1], sep=";", dtype=str, usecols=[cm], nrows=300000)[cm].value_counts().head(15)
+        print(uf, "amostra de nomes:", list(amostra.index), "->", [cidade_de(x) for x in amostra.index][:15], flush=True)
 D = pd.DataFrame(sorted(OUT), columns=["uf", "mun", "cnpj"]); D["ano"] = ""; D["portal"] = "tribunal"
 try:  # soma com a rodada anterior: cidades já resolvidas saem da lista de alvos, mas os credores delas continuam valendo
     A = pd.read_csv("site_dados/credores_tce.csv.gz", sep=";", dtype=str).fillna("")
