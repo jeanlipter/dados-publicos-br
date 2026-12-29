@@ -7,8 +7,9 @@ b = "https://www.diariomunicipal.com.br/ama/pesquisar"
 t = requests.get(b, headers=H, timeout=40, verify=False).text
 ents = re.findall(r'<option value="(\d+)"[^>]*>([^<]+)</option>', re.search(r'name="busca_avancada\[entidade\]".*?</select>', t, re.S)[0])
 print("entidades exemplo:", ents[:5], len(ents))
-e = next((v for v, n in ents if "JUNDI" in n.upper()), ents[1][0])
-p = {"busca_avancada[texto]": "", "busca_avancada[titulo]": "extrato", "busca_avancada[entidade]": e, "busca_avancada[dataInicio]": "01/01/2023",
+e = next((v for v, n in ents if "JUNDI" in n.upper()), next(v for v, n in ents if "Prefeitura" in n))
+print("entidade usada", e)
+p = {"busca_avancada[texto]": "extrato de contrato CNPJ", "busca_avancada[titulo]": "", "busca_avancada[entidade]": e, "busca_avancada[dataInicio]": "01/01/2023",
      "busca_avancada[dataFim]": "31/12/2026", "busca_avancada[pagina]": 1}
 r = requests.get(b, params=p, headers=H, timeout=60, verify=False); x = r.text
 print("st", r.status_code, "len", len(x), "cnpjs na lista", len(re.findall(r"\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}", x)))
