@@ -15,7 +15,10 @@ def rodar(codigo, uf, parte=0, partes=1, desde="2022-01-01", minutos=135):
     base = f"https://www.diariomunicipal.com.br/{codigo}/"
     s = requests.Session(); s.headers.update(H)
     def token():
-        t = s.get(base, timeout=90).text
+        for n in range(5):
+            try: t = s.get(base, timeout=90).text; break
+            except requests.RequestException:
+                t = ""; time.sleep(30 * (n + 1))
         f = re.search(r'<form name="calendar".*?</form>', t, re.S)
         return dict(re.findall(r'name="(calendar\[[^\]]+\])"[^>]*?value="([^"]*)"', f.group(0))) if f else None
     campos = token()
