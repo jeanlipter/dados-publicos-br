@@ -1,0 +1,3 @@
+campos=['calendar[_token]', 'calendar[day]', 'calendar[month]', 'calendar[year]']
+st=200 tipo=application/json len=389 final=https://www.diariomunicipal.com.br/ama/materia/calendario
+{"edicao":[{"id":115289,"numero_edicao":"2792","link_diario":"publicado_115289_2026-04-23_642da6fb7ed26f54f837750bfcff360a","data_circulacao":"2026-04-24","url_arquivo":"https:\/\/www-storage.voxtecnologia.com.br\/?m=sigpub.publicacao\u0026f=9878\u0026i="}],"url_arquivos":"https:\/\/www-storage.voxtecnologia.com.br\/?m=sigpub.publicacao\u0026f=9878\u0026i=","data_controle":"2026-04-24"}
