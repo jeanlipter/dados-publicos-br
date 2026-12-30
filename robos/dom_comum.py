@@ -8,10 +8,10 @@ logging.getLogger("pypdf").setLevel(logging.ERROR)
 H = {"User-Agent": "Mozilla/5.0 (dados publicos; cadeaemenda)"}
 def norm(s): return re.sub(r"[ \t]+", " ", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().upper().replace("-", " ").replace("'", " "))
 CONTR = re.compile(r"CONTRATAD[AO]S?\b(?:(?!CONTRATANTE).){0,260}?(\d{2}\.\d{3}\.\d{3}\s?/\s?\d{4}\s+?\d{2}|\d{2}\.\d{3}\.\d{3}\s?/\s?\d{4}\s?\d{2})", re.S)
-def rodar(codigo, uf, parte=0, partes=1, desde="2022-01-01", minutos=135):
+def rodar(codigo, uf, parte=0, partes=1, desde="2022-01-01", minutos=135, ate=None, sufixo=""):
     T0 = time.time()
-    saida = f"site_dados/pncp_vencedores_dom_{codigo}_{parte}.csv.gz"
-    rel = f"relatorios/dom_{codigo}_{parte}.md"
+    saida = f"site_dados/pncp_vencedores_dom_{codigo}_{parte}{sufixo}.csv.gz"
+    rel = f"relatorios/dom_{codigo}_{parte}{sufixo}.md"
     base = f"https://www.diariomunicipal.com.br/{codigo}/"
     s = requests.Session(); s.headers.update(H)
     def token():
@@ -28,7 +28,7 @@ def rodar(codigo, uf, parte=0, partes=1, desde="2022-01-01", minutos=135):
     muns = sorted({m for m in E[E.uf == uf].mun.dropna() if not m.startswith(("ESTADO D", "GOVERNO D"))}, key=len, reverse=True)
     CID = re.compile(r"(?:PREFEITURA(?: MUNICIPAL)? (?:DE|DO|DA)|MUNICIPIO (?:DE|DO|DA))\s+(" + "|".join(re.escape(m) for m in muns) + r")\b")
     linhas, vistas, dias, falhas, eds = set(), set(), 0, 0, 0
-    d, fim = dt.date.today(), dt.date.fromisoformat(desde)
+    d, fim = (dt.date.fromisoformat(ate) if ate else dt.date.today()), dt.date.fromisoformat(desde)
     while d >= fim and time.time() - T0 < minutos * 60:
         dia, d = d, d - dt.timedelta(days=1)
         if dia.toordinal() % partes != parte: continue
