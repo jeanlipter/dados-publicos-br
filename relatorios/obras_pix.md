@@ -1,12 +1,12 @@
 # Do pagamento à obra — empresas pagas com emenda PIX × contratos no PNCP
 
-Contratos municipais no PNCP (2023–2026): 3,813,445
-Contratos municipais que o próprio órgão marcou como emenda parlamentar: 370 · R$ 79,850,675.47
+Contratos municipais no PNCP (2023–2026): 3,814,413
+Contratos municipais que o próprio órgão marcou como emenda parlamentar: 371 · R$ 80,035,675.47
 
 Por UF (marcados como emenda):
 | uf   |   count |           sum |
 |:-----|--------:|--------------:|
-| SP   |  275.00 | 73,091,266.46 |
+| SP   |  276.00 | 73,276,266.46 |
 | RS   |   95.00 |  6,759,409.01 |
 
 ## ES
