@@ -1,6 +1,6 @@
 # Parte 1.8 — contratos publicados no PNCP
 
-Dias baixados: 2,099 de 1,459 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
+Dias baixados: 2,099 de 1,460 (desde 01/01/2023) · faltam 1 · nesta rodada: 0 dias · falhas: 7
 Conferência — contratos que a API diz ter = contratos baixados: confere em 2,099 dias; não confere em 0
 
 Contratos guardados: 5,422,975 · valor R$ 46,163,238,226,875.32 · com campo de emenda parlamentar preenchido: 1,022
@@ -37,7 +37,7 @@ Os 15 maiores (para conferência):
 | 202504 | MA   | Tuntum               | MUNICIPIO DE TUNTUM                                                       | R. MACEDO SOARES                                     | [LICITANET] - Registro de Preço para contratação de empresa  | 1,120,234,527,795.00 |
 | 202511 | ES   | Vitória              | POLICIA PENAL DO ESPIRITO SANTO                                           | COMPANHIA BRASILEIRA DE CARTUCHOS                    | Espingarda calibre 12, tipo repetição (pump-action), cano de | 1,034,440,001,034.44 |
 | 202607 | MA   | Zé Doca              | MUNICIPIO DE ZE DOCA                                                      | P R C DUARTE                                         | Eventuais aquisições de equipamentos e materiais permanentes | 1,000,000,000,000.00 |
-| 202510 | PA   | Belém                | COMANDO DO EXERCITO                                                       | ASSOCIACAO HOSPITAL MODELO DE ANANINDEUA             | A FINALIDADE DESTE CONTRATO É GARANTIR A PRESTAÇÃO DE SERVIÇ |   640,000,000,000.00 |
+| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | CENTRO OFTALMOLOGICO DE BELEM LTDA                   | PRESTAÇÃO DE SERVIÇOS DE OFTALMOLOGICO                       |   640,000,000,000.00 |
 
 Por mês (sem os suspeitos):
 
@@ -179,10 +179,14 @@ Por mês:
 
 ## Esta rodada
 
-20261229: 2,839 de 2,839
-20261228: 4,976 de 4,976
-20261227: 86 de 86
-20261226: 129 de 129
-20261225: 75 de 75
-20261224: 963 de 963
-20261223: 6,045 de 6,045
+
+
+## Falhas
+
+2026-12-30: PNCP não respondeu: 20261230 página 1
+2026-12-29: PNCP não respondeu: 20261229 página 1
+2026-12-28: PNCP não respondeu: 20261228 página 1
+2026-12-27: PNCP não respondeu: 20261227 página 1
+2026-12-26: PNCP não respondeu: 20261226 página 1
+2026-12-25: PNCP não respondeu: 20261225 página 1
+2026-12-24: PNCP não respondeu: 20261224 página 1
