@@ -3,7 +3,10 @@ import requests, json
 H = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia publica)", "Accept": "application/json"}
 B = "https://tce-api.apps.tcema.tc.br"
 out = []
-spec = requests.get(B + "/v3/api-docs", headers=H, timeout=60).json()
+x = requests.get(B + "/v3/api-docs", headers=H, timeout=60)
+out.append("api-docs st=%d tipo=%s len=%d" % (x.status_code, x.headers.get("content-type"), len(x.content)))
+try: spec = x.json()
+except Exception: spec = {"paths": {}}; out.append(" ".join(x.text.split())[:300])
 for p in ("/sacop/contrato", "/sacop/fornecedor", "/sacop/ente"):
     for par in spec["paths"].get(p, {}).get("get", {}).get("parameters", []):
         out.append("%s param %s %s" % (p, par["name"], json.dumps(par.get("schema"))[:200]))
