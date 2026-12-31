@@ -1,6 +1,8 @@
 # Diario Oficial do Estado do Tocantins: secao "Publicacoes dos Municipios". Guarda SO (UF, cidade, CNPJ citado, ano). Sem nomes e sem CPF.
 import requests, re, io, sys, time, subprocess, unicodedata, urllib.robotparser
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pypdf"], check=True)
+try: import pypdf
+except ImportError:
+    if subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--user", "pypdf"]).returncode: subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--user", "--break-system-packages", "pypdf"], check=True)
 import logging, pandas as pd
 from pypdf import PdfReader
 logging.getLogger("pypdf").setLevel(logging.ERROR)
