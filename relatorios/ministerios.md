@@ -18,16 +18,16 @@ Fonte: Portal da Transparência, despesas-execucao (um arquivo por mês).
 - 2025-12 `202512_Despesas.csv`: 92,907 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 - 2026-01 `202601_Despesas.csv`: 48,518 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 - 2026-02 `202602_Despesas.csv`: 54,560 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
-- 2026-03 `202603_Despesas.csv`: 62,094 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
-- 2026-04 `202604_Despesas.csv`: 64,014 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
+- 2026-03 `202603_Despesas.csv`: 62,203 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
+- 2026-04 `202604_Despesas.csv`: 64,350 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 - 2026-05 `202605_Despesas.csv`: 67,683 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 - 2026-06 `202606_Despesas.csv`: 66,053 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 - 2026-07 `202607_Despesas.csv`: 66,062 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 - 2026-08 `202608_Despesas.csv`: 66,467 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 - 2026-09 `202609_Despesas.csv`: 67,692 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 - 2026-10 `202610_Despesas.csv`: 69,813 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
-- 2026-11 `202611_Despesas.csv`: 75,510 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
-- 2026-12 `202612_Despesas.csv`: 67,765 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
+- 2026-11 `202611_Despesas.csv`: 75,711 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
+- 2026-12 `202612_Despesas.csv`: 79,134 linhas · colunas usadas: Nome Órgão Superior, Código Modalidade da Despesa, Valor Empenhado (R$), Valor Liquidado (R$), Valor Pago (R$), Valor Restos a Pagar Pagos (R$)
 
 ## Meses que falharam
 
@@ -112,69 +112,69 @@ Total do governo (soma de todos os órgãos):
 
 |              |                   R$ |
 |:-------------|---------------------:|
-| empenhado    | 5,734,945,959,182.71 |
-| liquidado    | 5,398,296,181,320.20 |
-| pago         | 5,379,531,111,960.13 |
-| restos_pagos |   252,038,987,522.57 |
+| empenhado    | 5,793,241,351,912.15 |
+| liquidado    | 5,527,025,965,412.07 |
+| pago         | 5,471,363,327,803.76 |
+| restos_pagos |   258,903,582,556.52 |
 
 Linhas sem número e linhas negativas, que são estornos (contadas, não apagadas):
 
 |                         |   linhas |
 |:------------------------|---------:|
 | empenhado_sem_numero    |        0 |
-| empenhado_negativos     |    48950 |
+| empenhado_negativos     |    55361 |
 | liquidado_sem_numero    |        0 |
-| liquidado_negativos     |    12771 |
+| liquidado_negativos     |    12924 |
 | pago_sem_numero         |        0 |
-| pago_negativos          |    11250 |
+| pago_negativos          |    11471 |
 | restos_pagos_sem_numero |        0 |
-| restos_pagos_negativos  |     4806 |
+| restos_pagos_negativos  |     4834 |
 
 Por ministério (órgão superior):
 
 | orgao                                        |            empenhado |            liquidado |                 pago |      restos_pagos |
 |:---------------------------------------------|---------------------:|---------------------:|---------------------:|------------------:|
-| Ministério da Fazenda                        | 3,090,571,735,717.03 | 2,997,713,870,156.69 | 2,997,439,615,061.50 | 44,360,324,086.45 |
-| Ministério da Previdência Social             | 1,207,649,750,171.28 | 1,124,931,105,822.17 | 1,123,887,620,451.79 | 67,786,756,931.80 |
-| Ministério da Saúde                          |   256,342,149,526.29 |   238,701,364,348.54 |   236,613,457,886.86 | 22,684,654,853.47 |
-| Ministério da Educação                       |   268,959,978,347.89 |   226,919,581,783.10 |   223,342,964,536.60 | 33,715,352,888.36 |
-| Ministério do Desenvolvimento e Assistência  |   172,721,877,163.99 |   171,419,118,629.62 |   171,312,281,514.83 |  1,263,205,691.69 |
-| Ministério do Trabalho e Emprego             |   121,139,659,774.68 |   120,560,192,239.10 |   120,446,665,219.76 |  5,587,912,073.36 |
-| Ministério da Defesa                         |   140,889,436,675.00 |   125,392,227,059.19 |   119,523,278,597.85 | 13,818,023,656.25 |
-| Ministério de Minas e Energia                |   111,309,965,186.16 |   108,220,131,872.04 |   108,149,958,939.13 |  8,500,265,831.57 |
-| Ministério das Cidades                       |    57,924,209,624.59 |    43,421,214,698.64 |    43,346,899,888.78 | 12,876,151,556.31 |
-| Ministério da Gestão e da Inovação em Ser    |    42,779,443,388.47 |    38,807,609,178.09 |    38,151,098,779.65 |  3,158,439,842.08 |
-| Ministério do Meio Ambiente e Mudança do Cl  |    47,109,040,933.45 |    35,339,602,467.33 |    34,505,619,385.62 |  8,063,391,588.13 |
-| Ministério da Integração e do Desenvolvime   |    42,267,362,925.18 |    34,499,746,212.29 |    34,330,549,797.98 |  6,094,882,732.86 |
-| Ministério da Ciência, Tecnologia e Inovaç   |    32,751,606,713.28 |    22,290,545,868.88 |    21,091,087,794.01 |  4,631,870,150.24 |
-| Ministério da Justiça e Segurança Pública    |    24,826,094,962.79 |    20,460,951,262.44 |    19,407,113,311.94 |  3,287,049,557.95 |
-| Ministério da Agricultura e Pecuária         |    18,565,417,411.51 |    16,562,349,441.37 |    15,976,322,660.02 |  2,820,995,884.88 |
-| Ministério dos Transportes                   |    16,798,614,566.23 |    12,863,463,860.14 |    12,535,454,165.75 |  4,252,451,668.46 |
-| Ministério de Portos e Aeroportos            |    14,482,567,595.69 |    11,962,010,260.31 |    11,929,687,762.48 |    286,435,961.79 |
-| Ministério do Desenvolvimento Agrário e Agr  |     8,024,827,785.92 |     6,147,369,332.57 |     6,053,712,778.78 |  1,544,543,525.18 |
-| Ministério do Planejamento e Orçamento       |     7,047,436,981.06 |     6,058,006,588.66 |     5,945,216,868.31 |    392,691,523.57 |
-| Ministério do Desenvolvimento, Indústria, C  |     6,131,495,725.40 |     5,944,758,313.64 |     5,921,760,996.91 |    180,572,256.24 |
-| Ministério das Relações Exteriores           |     5,312,256,441.16 |     5,035,685,810.24 |     5,010,142,553.24 |    202,603,926.64 |
-| Presidência da República                     |    13,224,235,125.60 |     5,050,608,462.19 |     4,966,371,757.09 |    609,744,196.87 |
-| Advocacia-Geral da União                     |     5,384,534,771.21 |     4,724,075,589.60 |     4,717,121,936.71 |    447,987,906.13 |
-| Banco Central do Brasil - Orçamento Fiscal e |     5,039,928,682.73 |     4,529,647,553.26 |     4,492,296,733.49 |    386,776,183.38 |
-| Ministério da Cultura                        |     4,616,241,295.06 |     3,513,989,803.37 |     3,478,336,925.50 |    760,397,136.46 |
-| Ministério das Comunicações                  |     4,185,654,056.92 |     1,945,832,808.89 |     1,921,325,236.30 |    565,586,053.79 |
-| Controladoria-Geral da União                 |     1,619,804,451.56 |     1,442,486,583.06 |     1,399,978,723.28 |    199,041,305.45 |
-| Ministério dos Povos Indígenas               |     1,179,972,134.78 |       907,287,905.74 |       880,602,808.65 |    233,067,940.14 |
-| Ministério do Empreendedorismo, da Microempr |       971,172,785.23 |       878,711,987.91 |       875,871,622.94 |     46,029,711.88 |
-| Ministério do Esporte                        |     1,780,106,039.43 |       827,774,252.21 |       788,851,878.79 |  1,075,139,018.76 |
-| Ministério do Turismo                        |     2,370,295,839.70 |       596,279,573.73 |       469,243,615.71 |  1,401,957,095.13 |
-| Ministério dos Direitos Humanos e Cidadania  |       508,836,608.61 |       330,894,171.12 |       326,736,444.12 |    133,442,793.19 |
-| Ministério das Mulheres                      |       245,631,804.47 |       127,092,630.16 |       126,167,940.45 |    132,765,684.15 |
-| Ministério da Pesca e Aquicultura            |       154,042,487.09 |       124,425,296.75 |       122,443,242.19 |     47,682,437.11 |
-| Ministério da Igualdade Racial               |        60,575,483.27 |        46,169,497.16 |        45,254,143.12 |      9,233,477.99 |
+| Ministério da Fazenda                        | 3,086,027,577,675.34 | 3,017,073,492,128.34 | 3,014,474,210,121.55 | 47,015,039,022.83 |
+| Ministério da Previdência Social             | 1,213,747,803,538.15 | 1,154,041,496,585.53 | 1,144,130,690,755.08 | 67,822,773,658.65 |
+| Ministério da Saúde                          |   269,929,117,108.49 |   250,842,642,635.12 |   245,184,285,789.22 | 23,086,050,497.57 |
+| Ministério da Educação                       |   272,626,343,878.33 |   247,013,455,872.03 |   234,768,051,595.13 | 34,162,470,399.43 |
+| Ministério do Desenvolvimento e Assistência  |   173,065,404,745.54 |   172,244,622,329.25 |   172,112,158,008.10 |  1,408,037,747.78 |
+| Ministério de Minas e Energia                |   138,128,911,241.37 |   128,516,690,240.55 |   127,487,278,640.59 |  8,502,170,911.32 |
+| Ministério da Defesa                         |   141,589,034,694.38 |   133,699,995,710.89 |   122,788,215,995.27 | 14,608,481,107.22 |
+| Ministério do Trabalho e Emprego             |   123,061,097,965.91 |   122,685,060,489.62 |   122,518,179,806.43 |  5,606,281,583.52 |
+| Ministério das Cidades                       |    58,347,618,307.79 |    43,940,575,018.86 |    43,785,944,688.47 | 13,078,659,018.42 |
+| Ministério da Gestão e da Inovação em Ser    |    42,746,933,694.32 |    41,465,250,330.50 |    38,296,141,844.08 |  3,250,427,826.74 |
+| Ministério da Integração e do Desenvolvime   |    43,331,803,018.31 |    36,271,971,409.43 |    36,157,422,566.28 |  6,486,284,136.06 |
+| Ministério do Meio Ambiente e Mudança do Cl  |    51,566,175,961.62 |    35,897,518,419.26 |    35,519,541,477.08 |  8,071,289,846.87 |
+| Ministério da Ciência, Tecnologia e Inovaç   |    32,774,508,515.65 |    22,828,960,353.64 |    22,189,281,770.16 |  5,654,777,293.29 |
+| Ministério da Justiça e Segurança Pública    |    25,285,295,022.05 |    22,548,342,904.40 |    19,796,989,496.40 |  3,345,023,889.04 |
+| Ministério da Agricultura e Pecuária         |    19,232,160,350.70 |    17,312,057,592.36 |    16,332,914,030.17 |  2,989,571,352.68 |
+| Ministério dos Transportes                   |    16,607,914,467.57 |    13,491,673,741.48 |    13,076,694,854.32 |  4,379,524,974.33 |
+| Ministério de Portos e Aeroportos            |    15,017,712,365.94 |    12,951,347,810.36 |    12,846,318,121.98 |    291,124,296.30 |
+| Ministério do Desenvolvimento Agrário e Agr  |     8,270,636,379.16 |     6,651,597,542.43 |     6,382,059,927.76 |  1,572,331,008.46 |
+| Ministério do Planejamento e Orçamento       |     7,236,105,185.59 |     6,482,237,651.58 |     6,114,581,720.49 |    394,469,953.65 |
+| Ministério do Desenvolvimento, Indústria, C  |     6,174,785,043.53 |     6,050,811,639.08 |     5,960,581,952.32 |    187,685,630.00 |
+| Ministério das Relações Exteriores           |     5,505,193,665.72 |     5,291,406,154.06 |     5,144,380,760.47 |    205,845,947.43 |
+| Presidência da República                     |    13,232,529,900.02 |     5,317,616,128.69 |     5,109,530,946.52 |    637,255,854.38 |
+| Advocacia-Geral da União                     |     5,383,463,671.45 |     5,505,441,072.33 |     4,752,233,283.51 |    449,430,692.98 |
+| Banco Central do Brasil - Orçamento Fiscal e |     5,053,927,813.89 |     5,191,942,377.50 |     4,546,803,349.46 |    388,409,324.78 |
+| Ministério da Cultura                        |     5,861,663,501.52 |     5,009,385,618.86 |     3,695,021,664.74 |    779,658,447.43 |
+| Ministério das Comunicações                  |     4,229,700,772.32 |     2,282,363,433.75 |     2,171,043,830.64 |    587,851,169.37 |
+| Controladoria-Geral da União                 |     1,632,281,528.76 |     1,574,179,647.69 |     1,409,224,967.26 |    199,537,281.79 |
+| Ministério do Turismo                        |     2,558,024,814.23 |     1,295,771,357.21 |     1,285,666,939.18 |  1,436,875,994.06 |
+| Ministério dos Povos Indígenas               |     1,194,817,082.53 |     1,021,042,400.47 |       906,744,698.21 |    247,616,658.70 |
+| Ministério do Empreendedorismo, da Microempr |       978,279,866.41 |       884,165,865.90 |       880,827,083.77 |     48,483,286.75 |
+| Ministério do Esporte                        |     1,843,190,968.41 |       966,941,193.87 |       877,430,254.69 |  1,164,268,193.35 |
+| Ministério dos Direitos Humanos e Cidadania  |       509,340,792.08 |       359,570,018.62 |       359,128,457.07 |    170,345,800.43 |
+| Ministério das Mulheres                      |       274,566,086.10 |       137,557,537.21 |       131,110,495.95 |    135,669,984.15 |
+| Ministério da Pesca e Aquicultura            |       156,314,043.88 |       127,197,358.24 |       125,791,019.43 |     46,565,893.91 |
+| Ministério da Igualdade Racial               |        61,118,245.09 |        51,584,842.96 |        46,846,891.98 |     11,733,477.99 |
 | Sem informação                               |                 0.00 |                 0.00 |                 0.00 |    481,560,394.86 |
 
 Para quem foi (modalidade de aplicação):
 
 | modalidade   |            empenhado |            liquidado |                 pago |       restos_pagos |
 |:-------------|---------------------:|---------------------:|---------------------:|-------------------:|
-| (sem coluna) | 5,734,945,959,182.71 | 5,398,296,181,320.20 | 5,379,531,111,960.13 | 252,038,987,522.57 |
+| (sem coluna) | 5,793,241,351,912.15 | 5,527,025,965,412.07 | 5,471,363,327,803.76 | 258,903,582,556.52 |
 
 Conferência interna: diferença órgãos x total = R$ 0.00; modalidades x total = R$ 0.00

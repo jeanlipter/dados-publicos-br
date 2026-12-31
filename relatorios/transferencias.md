@@ -23,15 +23,15 @@ Fonte: Portal da Transparência, transferencias (um arquivo por mês).
 - 2026-01 `202601_Transferencias.csv`: 122,528 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 - 2026-02 `202602_Transferencias.csv`: 106,662 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 - 2026-03 `202603_Transferencias.csv`: 119,844 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
-- 2026-04 `202604_Transferencias.csv`: 180,836 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
+- 2026-04 `202604_Transferencias.csv`: 180,835 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 - 2026-05 `202605_Transferencias.csv`: 241,394 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 - 2026-06 `202606_Transferencias.csv`: 142,515 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 - 2026-07 `202607_Transferencias.csv`: 142,644 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 - 2026-08 `202608_Transferencias.csv`: 144,358 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 - 2026-09 `202609_Transferencias.csv`: 235,146 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 - 2026-10 `202610_Transferencias.csv`: 220,548 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
-- 2026-11 `202611_Transferencias.csv`: 152,804 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
-- 2026-12 `202612_Transferencias.csv`: 78,832 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
+- 2026-11 `202611_Transferencias.csv`: 173,369 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
+- 2026-12 `202612_Transferencias.csv`: 117,213 linhas · colunas usadas: TIPO TRANSFERÊNCIA, LINGUAGEM CIDADÃ, NOME AÇÃO, TIPO FAVORECIDO, UF, CÓDIGO MUNICÍPIO SIAFI, NOME MUNICÍPIO, NOME ÓRGÃO, VALOR TRANSFERIDO
 
 ## Meses que falharam
 
@@ -419,151 +419,151 @@ Cidades diferentes que receberam: 5,573 (o Brasil tem 5.570)
 
 ## 2026
 
-Total transferido: **R$ 827,813,360,832.20** · linhas: 1,888,111 · sem número: 0 · negativas (estornos): 863
+Total transferido: **R$ 884,731,308,686.18** · linhas: 1,947,056 · sem número: 0 · negativas (estornos): 876
 
 Por tipo de transferência:
 
 | tipo                              |                 R$ |
 |:----------------------------------|-------------------:|
-| Constitucionais e Royalties       | 538,096,400,584.59 |
-| Legais, Voluntárias e Específicas | 289,716,960,247.61 |
+| Constitucionais e Royalties       | 567,029,485,156.05 |
+| Legais, Voluntárias e Específicas | 317,701,823,530.13 |
 
 Por ação, em linguagem cidadã (40 maiores):
 
 | linguagem_cidada                                            |                 R$ |
 |:------------------------------------------------------------|-------------------:|
-| Sem informação                                              | 221,387,596,346.78 |
+| Sem informação                                              | 249,133,915,199.40 |
+| FPM - CF art. 159                                           | 168,612,736,060.69 |
 | FPE- CF art. 159                                            | 161,118,834,590.85 |
-| FPM - CF art. 159                                           | 150,485,234,177.31 |
-| TETO MAC                                                    |  83,564,154,627.35 |
-| FUNDEB                                                      |  79,169,087,270.19 |
+| TETO MAC                                                    |  86,017,643,953.09 |
+| FUNDEB                                                      |  84,975,006,773.62 |
 | Royalties                                                   |  70,111,796,733.51 |
-| Cota-parte dos Estados e DF do Salário-Educação             |  19,705,373,322.68 |
+| Cota-parte dos Estados e DF do Salário-Educação             |  21,660,997,823.88 |
 | Cota-Parte IPI -LC n.º 61                                   |   7,422,097,718.59 |
 | Merenda Escolar                                             |   6,675,972,316.81 |
 | CFEM                                                        |   5,820,115,019.33 |
-| Estruturação/DAB                                            |   2,674,085,382.40 |
-| Estruturação/DAE                                            |   2,506,416,089.55 |
-| Transferência - ITR - Municípios                            |   2,484,317,777.16 |
+| Transferência - ITR - Municípios                            |   2,746,372,548.82 |
+| Estruturação/DAB                                            |   2,737,120,279.39 |
+| Estruturação/DAE                                            |   2,681,462,817.99 |
 | Excepcionais                                                |   2,238,565,901.39 |
-| PDDE                                                        |   1,937,029,591.05 |
-| CT-INFRA                                                    |   1,923,273,227.50 |
-| FARMÁCIA BÁSICA                                             |   1,648,866,460.10 |
-| SARAH                                                       |   1,624,451,849.00 |
+| PDDE                                                        |   1,955,213,833.05 |
+| CT-INFRA                                                    |   1,935,872,227.50 |
+| FARMÁCIA BÁSICA                                             |   1,797,627,903.76 |
+| SARAH                                                       |   1,624,801,853.00 |
 | Vigilância em Saúde                                         |   1,598,136,159.52 |
 | CIDE - Combustíveis                                         |     999,073,356.38 |
-| PNATE                                                       |     954,548,762.98 |
-| Múltiplo                                                    |     495,476,412.09 |
-| Vigilância Sanitária                                        |     281,627,116.90 |
+| PNATE                                                       |     954,674,966.74 |
+| Múltiplo                                                    |     497,803,976.31 |
+| Vigilância Sanitária                                        |     307,031,356.90 |
+| Promed                                                      |     226,342,589.96 |
+| PAA                                                         |     145,701,465.36 |
 | OPAS                                                        |     130,089,661.58 |
-| PAA                                                         |     129,544,797.94 |
-| Promed                                                      |     125,708,856.48 |
-| Administração de unidade                                    |     110,267,676.12 |
+| Administração de unidade                                    |     112,318,341.17 |
 | Estratégico                                                 |      95,834,591.21 |
 | Inovação                                                    |      60,352,975.08 |
 | OMS                                                         |      54,422,093.00 |
 | Urgências                                                   |      50,666,503.20 |
 | Cota de contribuição a organismos internacionais            |      40,807,667.63 |
 | Estruturação                                                |      30,123,104.00 |
-| Assistência Médica e Odontológica                           |      23,648,847.39 |
+| Assistência Médica e Odontológica                           |      24,148,847.39 |
 | CNS                                                         |      23,000,000.00 |
-| Desenvolvimento do Associativismo Rural e do Cooperativismo |      22,324,779.75 |
+| Desenvolvimento do Associativismo Rural e do Cooperativismo |      22,515,779.75 |
 | Gestão Descentralizada                                      |      12,680,090.00 |
-| Saneamento Ruaral                                           |      12,312,578.50 |
+| Saneamento Ruaral                                           |      12,352,578.50 |
 | Infraestrutura para Esporte Recreativo e de Lazer           |       9,681,281.73 |
-| Sangue                                                      |       7,881,743.40 |
+| Sangue                                                      |       8,662,953.82 |
 
 Por UF:
 
 | uf       |                 R$ |
 |:---------|-------------------:|
-| RJ       | 110,203,376,109.05 |
-| SP       |  74,036,131,003.63 |
-| BA       |  68,424,291,297.46 |
-| MG       |  65,039,346,089.08 |
-| CE       |  45,389,651,009.12 |
-| MA       |  41,825,105,243.97 |
-| PA       |  41,098,493,440.54 |
-| PE       |  39,073,912,501.43 |
-| PR       |  34,599,600,856.49 |
-| RS       |  30,649,354,034.15 |
-| PI       |  24,735,511,581.56 |
-| PB       |  23,981,774,305.34 |
-| GO       |  22,385,790,034.38 |
-| AL       |  21,048,865,642.88 |
-| AM       |  20,968,102,028.78 |
-| SC       |  19,151,617,128.87 |
-| RN       |  19,094,375,174.50 |
-| ES       |  16,147,340,481.97 |
-| SE       |  15,268,927,373.01 |
-| DF       |  13,776,262,510.40 |
-| TO       |  13,496,781,880.80 |
-| MT       |  12,812,713,216.40 |
-| AC       |  10,539,582,421.27 |
-| RO       |  10,276,731,110.31 |
-| AP       |  10,253,789,564.36 |
-| MS       |  10,183,358,486.54 |
-| RR       |   8,647,173,219.91 |
-| (sem UF) |   4,703,799,951.58 |
+| RJ       | 128,260,232,536.88 |
+| SP       |  79,191,983,263.85 |
+| BA       |  72,532,832,824.01 |
+| MG       |  68,673,449,251.41 |
+| CE       |  47,929,057,735.65 |
+| MA       |  44,009,599,883.22 |
+| PA       |  43,077,459,504.60 |
+| PE       |  40,984,450,909.54 |
+| PR       |  36,871,150,786.70 |
+| RS       |  32,574,274,573.10 |
+| PI       |  25,941,925,690.38 |
+| PB       |  25,146,882,817.23 |
+| GO       |  23,552,568,421.31 |
+| AM       |  23,170,060,913.61 |
+| AL       |  22,025,630,481.63 |
+| SC       |  20,323,178,814.74 |
+| RN       |  20,009,326,575.86 |
+| ES       |  16,763,979,487.67 |
+| SE       |  15,832,966,550.44 |
+| DF       |  14,099,119,608.64 |
+| TO       |  14,031,458,146.51 |
+| MT       |  13,447,082,368.11 |
+| AC       |  10,863,634,089.33 |
+| MS       |  10,735,460,682.51 |
+| RO       |  10,599,178,866.62 |
+| AP       |  10,490,098,422.78 |
+| RR       |   8,888,426,220.19 |
+| (sem UF) |   4,704,236,125.24 |
 | MU       |       1,603,134.42 |
 
-O que está em "Sem informação" (R$ 221,387,596,346.78), pelo nome oficial da ação (40 maiores):
+O que está em "Sem informação" (R$ 249,133,915,199.40), pelo nome oficial da ação (40 maiores):
 
 | acao                                                                                                                                                                          |                R$ |
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------:|
-| COMPLEMENTACAO DA UNIAO AO FUNDO DE MANUTENCAO E DESENVOLVIMENTO DA EDUCACAO BASICA E DE VALORIZACAO DOS PROFISSIONAIS DA EDUCACAO - FUNDEB                                   | 57,272,646,983.29 |
-| PISO DE ATENCAO PRIMARIA A SAUDE                                                                                                                                              | 30,139,400,611.98 |
-| SUBVENCAO ECONOMICA A PRODUCAO E A IMPORTACAO DE OLEO DIESEL DE USO RODOVIARIO (MEDIDA PROVISORIA N. 1.363, DE 2026)                                                          | 19,845,623,959.58 |
-| INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ATENCAO PRIMARIA A SAUDE PARA CUMPRIMENTO DE METAS                                                                           | 11,619,380,541.58 |
-| INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS                                                              | 11,514,166,352.00 |
+| COMPLEMENTACAO DA UNIAO AO FUNDO DE MANUTENCAO E DESENVOLVIMENTO DA EDUCACAO BASICA E DE VALORIZACAO DOS PROFISSIONAIS DA EDUCACAO - FUNDEB                                   | 62,007,605,474.36 |
+| PISO DE ATENCAO PRIMARIA A SAUDE                                                                                                                                              | 30,738,696,942.98 |
+| SUBVENCAO ECONOMICA A PRODUCAO E A IMPORTACAO DE OLEO DIESEL DE USO RODOVIARIO (MEDIDA PROVISORIA N. 1.363, DE 2026)                                                          | 20,135,241,474.20 |
+| SUBVENCAO ECONOMICA AOS PRODUTORES E IMPORTADORES DE OLEO DIESEL E SUAS CORRENTES (MP N. 1.391, DE 11 DE SETEMBRO DE 2026)                                                    | 20,073,695,676.85 |
+| INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ASSISTENCIA HOSPITALAR E AMBULATORIAL PARA CUMPRIMENTO DE METAS                                                              | 12,153,051,268.00 |
+| INCREMENTO TEMPORARIO AO CUSTEIO DOS SERVICOS DE ATENCAO PRIMARIA A SAUDE PARA CUMPRIMENTO DE METAS                                                                           | 11,765,537,531.67 |
 | TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES COMUNITARIOS DE SAUDE                                                                        | 11,374,681,438.00 |
-| ASSISTENCIA FINANCEIRA COMPLEMENTAR AOS ESTADOS, AO DISTRITO FEDERAL E AOS MUNICIPIOS PARA O PAGAMENTO DO PISO SALARIAL DOS PROFISSIONAIS DA ENFERMAGEM                       |  8,158,831,034.23 |
+| ASSISTENCIA FINANCEIRA COMPLEMENTAR AOS ESTADOS, AO DISTRITO FEDERAL E AOS MUNICIPIOS PARA O PAGAMENTO DO PISO SALARIAL DOS PROFISSIONAIS DA ENFERMAGEM                       |  8,158,809,120.67 |
 | TRANSFERENCIAS ESPECIAIS                                                                                                                                                      |  6,731,701,049.25 |
 | SUBVENCAO ECONOMICA A COMERCIALIZACAO DE OLEO DIESEL DE USO RODOVIARIO NO TERRITORIO NACIONAL (MEDIDA PROVISORIA N. 1.340, DE 2026)                                           |  6,684,872,939.29 |
-| SUBVENCAO ECONOMICA A PRODUCAO E A IMPORTACAO DE COMBUSTIVEIS DERIVADOS DE PETROLEO (MEDIDA PROVISORIA N. 1.358 DE 2026)                                                      |  4,768,057,156.61 |
+| SUBVENCAO ECONOMICA A PRODUCAO E A IMPORTACAO DE COMBUSTIVEIS DERIVADOS DE PETROLEO (MEDIDA PROVISORIA N. 1.358 DE 2026)                                                      |  4,778,744,614.69 |
 | TRANSFERENCIA TEMPORARIA A ESTADOS, DISTRITO FEDERAL E MUNICIPIOS NOS TERMOS DA LEI COMPLEMENTAR N. 176/2020                                                                  |  3,652,292,006.41 |
-| MANUTENCAO DE CONTRATOS DE GESTAO COM A AGENCIA BRASILEIRA DE APOIO A GESTAO DO SUS (AGSUS)                                                                                   |  3,188,373,518.46 |
-| APOIO A PRODUCAO HABITACIONAL DE INTERESSE SOCIAL                                                                                                                             |  2,895,029,411.43 |
+| MANUTENCAO DE CONTRATOS DE GESTAO COM A AGENCIA BRASILEIRA DE APOIO A GESTAO DO SUS (AGSUS)                                                                                   |  3,274,525,112.65 |
+| APOIO A PRODUCAO HABITACIONAL DE INTERESSE SOCIAL                                                                                                                             |  3,072,020,514.11 |
 | TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES DE COMBATE AS ENDEMIAS                                                                       |  2,663,079,302.00 |
 | TRANSFERENCIAS DE COTAS-PARTES DA COMPENSACAO FINANCEIRA PELA UTILIZACAO DE RECURSOS HIDRICOS PARA FINS DE GERACAO DE ENERGIA ELETRICA (LEI N. 8.001, DE 1990 - ART.1.)       |  2,045,084,505.65 |
-| APOIO A PROJETOS DE DESENVOLVIMENTO SUSTENTAVEL LOCAL INTEGRADO                                                                                                               |  1,781,577,847.77 |
+| APOIO A PROJETOS DE DESENVOLVIMENTO SUSTENTAVEL LOCAL INTEGRADO                                                                                                               |  1,909,480,428.02 |
+| APOIO A POLITICA NACIONAL DE DESENVOLVIMENTO URBANO VOLTADO A IMPLANTACAO E QUALIFICACAO VIARIA                                                                               |  1,689,119,497.17 |
 | AQUISICAO E DISTRIBUICAO DE IMUNOBIOLOGICOS E INSUMOS PARA PREVENCAO E CONTROLE DE DOENCAS                                                                                    |  1,651,989,011.95 |
-| APOIO A POLITICA NACIONAL DE DESENVOLVIMENTO URBANO VOLTADO A IMPLANTACAO E QUALIFICACAO VIARIA                                                                               |  1,618,942,588.18 |
-| APOIO A INFRAESTRUTURA PARA A EDUCACAO BASICA                                                                                                                                 |  1,566,355,121.35 |
-| ESTRUTURACAO DA REDE DE SERVICOS E FORTALECIMENTO DA GESTAO DO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS)                                                                     |  1,404,502,689.15 |
-| SUBVENCAO ECONOMICA A PROJETOS DE DESENVOLVIMENTO TECNOLOGICO (LEI N. 10.973, DE 2004)                                                                                        |  1,306,871,836.31 |
-| APOIO A IMPLANTACAO DE ESCOLAS PARA EDUCACAO INFANTIL                                                                                                                         |  1,276,869,710.96 |
-| SUBVENCAO ECONOMICA AOS PRODUTORES E IMPORTADORES DE OLEO DIESEL E SUAS CORRENTES (MP N. 1.391, DE 11 DE SETEMBRO DE 2026)                                                    |  1,270,901,095.52 |
+| APOIO A INFRAESTRUTURA PARA A EDUCACAO BASICA                                                                                                                                 |  1,646,571,616.51 |
+| ESTRUTURACAO DA REDE DE SERVICOS E FORTALECIMENTO DA GESTAO DO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS)                                                                     |  1,490,941,928.90 |
+| SUBVENCAO ECONOMICA A PROJETOS DE DESENVOLVIMENTO TECNOLOGICO (LEI N. 10.973, DE 2004)                                                                                        |  1,325,540,025.28 |
+| APOIO A IMPLANTACAO DE ESCOLAS PARA EDUCACAO INFANTIL                                                                                                                         |  1,317,758,433.66 |
 | TRANSFERENCIA DE RECURSOS PARA A CONTA DE DESENVOLVIMENTO ENERGETICO (LEI N. 10.438, DE 26 DE ABRIL DE 2002)                                                                  |  1,246,246,161.19 |
+| ACOES DE PROTECAO E DEFESA CIVIL                                                                                                                                              |  1,166,395,531.83 |
 | TRANSFERENCIA DE COTAS-PARTES DA COMPENSACAO FINANCEIRA - TRATADO DE ITAIPU (LEI N. 8.001, DE 1990 - ART.1.)                                                                  |  1,129,803,296.16 |
-| ACOES DE PROTECAO E DEFESA CIVIL                                                                                                                                              |  1,092,169,613.30 |
+| COFINANCIAMENTO DA PROTECAO SOCIAL BASICA                                                                                                                                     |  1,055,845,006.18 |
 | FOMENTO A PESQUISA E DESENVOLVIMENTO EM AREAS BASICAS E ESTRATEGICAS                                                                                                          |  1,043,633,868.95 |
 | SERVICOS PUBLICOS DE SAUDE DO DISTRITO FEDERAL                                                                                                                                |  1,007,631,204.02 |
-| COFINANCIAMENTO DA PROTECAO SOCIAL BASICA                                                                                                                                     |    964,683,283.83 |
-| DESENVOLVIMENTO DE ATIVIDADES E APOIO A PROGRAMAS, EVENTOS E PROJETOS DE ESPORTE AMADOR, EDUCACAO, LAZER E INCLUSAO SOCIAL                                                    |    858,525,426.28 |
-| IMPLEMENTACAO DA POLITICA NACIONAL ALDIR BLANC DE FOMENTO A CULTURA                                                                                                           |    782,006,819.86 |
-| APOIO AOS ENTES FEDERADOS POR MEIO DO INDICE DE GESTAO DESCENTRALIZADA DO PROGRAMA BOLSA FAMILIA E DO CADASTRO UNICO PARA PROGRAMAS SOCIAIS DO GOVERNO FEDERAL - IGD          |    757,598,528.03 |
-| FOMENTO AO SETOR AGROPECUARIO                                                                                                                                                 |    744,188,495.49 |
+| DESENVOLVIMENTO DE ATIVIDADES E APOIO A PROGRAMAS, EVENTOS E PROJETOS DE ESPORTE AMADOR, EDUCACAO, LAZER E INCLUSAO SOCIAL                                                    |    952,879,999.45 |
+| FOMENTO AO SETOR AGROPECUARIO                                                                                                                                                 |    846,784,630.17 |
+| APOIO AOS ENTES FEDERADOS POR MEIO DO INDICE DE GESTAO DESCENTRALIZADA DO PROGRAMA BOLSA FAMILIA E DO CADASTRO UNICO PARA PROGRAMAS SOCIAIS DO GOVERNO FEDERAL - IGD          |    824,428,131.83 |
+| IMPLEMENTACAO DA POLITICA NACIONAL ALDIR BLANC DE FOMENTO A CULTURA                                                                                                           |    785,617,999.52 |
 | APOIO A PROJETOS DE PESQUISA, DESENVOLVIMENTO E INOVACAO DESENVOLVIDOS PELAS ORGANIZACOES SOCIAIS COM CONTRATO DE GESTAO COM O MCTI (LEI N. 11.540 DE 12 DE NOVEMBRO DE 2007) |    668,950,000.00 |
-| APOIO A PROJETOS DE INFRAESTRUTURA TURISTICA                                                                                                                                  |    572,595,811.63 |
-| APOIO A IMPLANTACAO E MODERNIZACAO DE INFRAESTRUTURA PARA ESPORTE AMADOR, EDUCACIONAL, RECREATIVO E DE LAZER                                                                  |    565,935,664.48 |
+| COFINANCIAMENTO DA PROTECAO SOCIAL ESPECIAL DE MEDIA E ALTA COMPLEXIDADE                                                                                                      |    611,812,962.73 |
+| APOIO A IMPLANTACAO E MODERNIZACAO DE INFRAESTRUTURA PARA ESPORTE AMADOR, EDUCACIONAL, RECREATIVO E DE LAZER                                                                  |    601,978,421.81 |
+| APOIO A PROJETOS DE INFRAESTRUTURA TURISTICA                                                                                                                                  |    598,651,244.02 |
 | FOMENTO A PESQUISA E A INOVACAO TECNOLOGICA (CT-VERDE AMARELO)                                                                                                                |    559,442,112.55 |
-| COFINANCIAMENTO DA PROTECAO SOCIAL ESPECIAL DE MEDIA E ALTA COMPLEXIDADE                                                                                                      |    556,997,152.01 |
-| FISCALIZACAO EM METROLOGIA E QUALIDADE                                                                                                                                        |    494,107,763.22 |
+| FISCALIZACAO EM METROLOGIA E QUALIDADE                                                                                                                                        |    498,574,181.31 |
 | APOIO A SISTEMAS DE TRANSPORTE PUBLICO COLETIVO URBANO                                                                                                                        |    458,274,419.25 |
 
 Por tipo de quem recebeu:
 
 | favorecido                                            |              valor |   cidades |
 |:------------------------------------------------------|-------------------:|----------:|
-| Administração Pública Municipal                       | 327,160,854,753.70 |  5,570.00 |
-| Administração Pública Estadual ou do Distrito Federal | 264,014,152,245.00 |     29.00 |
-| Administração Pública                                 | 173,900,134,803.14 |  5,571.00 |
-| Entidades Empresariais Privadas                       |  35,598,206,331.88 |    259.00 |
-| Entidades Sem Fins Lucrativos                         |  21,342,862,925.21 |  5,429.00 |
-| Agentes Intermediários                                |   3,652,338,193.29 |      1.00 |
-| Organizações Internacionais                           |   2,120,460,321.91 |      5.00 |
-| Sem Informação                                        |      24,052,222.28 |      1.00 |
+| Administração Pública Municipal                       | 358,293,923,638.13 |  5,570.00 |
+| Administração Pública Estadual ou do Distrito Federal | 265,162,751,774.82 |     29.00 |
+| Administração Pública                                 | 178,517,360,522.14 |  5,571.00 |
+| Entidades Empresariais Privadas                       |  54,815,578,835.34 |    264.00 |
+| Entidades Sem Fins Lucrativos                         |  22,104,734,744.38 |  5,430.00 |
+| Agentes Intermediários                                |   3,652,334,201.62 |      1.00 |
+| Organizações Internacionais                           |   2,160,271,169.86 |      5.00 |
+| Sem Informação                                        |      24,054,764.10 |      1.00 |
 | Administração Pública Federal                         |         299,035.79 |      1.00 |
 
 Códigos de cidade sem nome válido (0):
@@ -578,118 +578,120 @@ Por ministério que repassou:
 
 | orgao                                                                                              |                 R$ |
 |:---------------------------------------------------------------------------------------------------|-------------------:|
-| Sem informação                                                                                     | 538,096,400,584.59 |
-| Ministério da Saúde - Unidades com vínculo direto                                                  | 178,401,766,219.62 |
-| Agência Nacional do Petróleo, Gás Natural e Biocombustíveis                                        |  32,975,455,299.33 |
-| Fundo Nacional de Desenvolvimento da Educação                                                      |  32,415,521,482.30 |
+| Sem informação                                                                                     | 567,029,485,156.05 |
+| Ministério da Saúde - Unidades com vínculo direto                                                  | 182,763,638,284.36 |
+| Agência Nacional do Petróleo, Gás Natural e Biocombustíveis                                        |  52,078,554,853.36 |
+| Fundo Nacional de Desenvolvimento da Educação                                                      |  34,683,758,594.87 |
 | Ministério da Gestão e da Inovação em Serviços Públicos - Unidades com vínculo direto              |   6,884,704,164.94 |
-| Fundo Nacional de Desenvolvimento Científico e Tecnológico                                         |   4,648,840,703.23 |
-| Fundo Nacional de Assistência Social                                                               |   4,094,501,533.95 |
-| Ministério das Cidades - Unidades com vínculo direto                                               |   3,763,711,107.70 |
+| Fundo Nacional de Desenvolvimento Científico e Tecnológico                                         |   4,681,275,210.97 |
+| Fundo Nacional de Assistência Social                                                               |   4,463,129,206.75 |
+| Ministério das Cidades - Unidades com vínculo direto                                               |   3,983,568,958.28 |
+| Ministério da Integração e do Desenvolvimento Regional - Unidades com vínculo direto               |   3,718,238,748.77 |
 | Ministério da Fazenda - Unidades com vínculo direto                                                |   3,653,548,831.60 |
-| Ministério da Integração e do Desenvolvimento Regional - Unidades com vínculo direto               |   3,479,651,501.79 |
-| Fundo Nacional de Habitação de Interesse Social                                                    |   2,906,380,496.70 |
-| Ministério da Ciência, Tecnologia e Inovação - Unidades com vínculo direto                         |   1,945,141,770.39 |
-| Ministério do Esporte - Unidades com vínculo direto                                                |   1,519,378,843.02 |
-| Agência Nacional de Energia Elétrica                                                               |   1,268,551,271.98 |
+| Fundo Nacional de Habitação de Interesse Social                                                    |   3,083,371,599.38 |
+| Ministério da Ciência, Tecnologia e Inovação - Unidades com vínculo direto                         |   2,165,230,486.82 |
+| Ministério do Esporte - Unidades com vínculo direto                                                |   1,653,089,106.35 |
+| Agência Nacional de Energia Elétrica                                                               |   1,269,073,486.03 |
 | Ministério do Planejamento e Orçamento - Unidades com vínculo direto                               |   1,169,867,334.13 |
 | Fundo Constitucional do Distrito Federal                                                           |   1,007,631,204.02 |
-| Ministério do Turismo - Unidades com vínculo direto                                                |     942,404,900.23 |
-| Fundo Nacional de Cultura                                                                          |     857,567,036.00 |
-| Ministério da Agricultura e Pecuária - Unidades com vínculo direto                                 |     776,700,383.91 |
-| Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vín    |     725,812,514.48 |
-| Fundo Nacional de Segurança Pública                                                                |     572,027,693.75 |
-| Instituto Nacional de Metrologia, Qualidade e Tecnologia                                           |     496,172,756.56 |
-| Ministério da Cultura - Unidades com vínculo direto                                                |     387,155,968.75 |
-| Fundo Penitenciário Nacional                                                                       |     367,823,924.75 |
-| Comando da Aeronáutica                                                                             |     345,557,778.56 |
-| Fundação Nacional de Saúde                                                                         |     297,089,170.06 |
-| Ministério dos Direitos Humanos e Cidadania - Unidades com vínculo direto                          |     223,744,563.45 |
-| Ministério do Desenvolvimento Agrário e Agricultura Familiar - Unidades com vínculo direto         |     215,810,735.88 |
-| Ministério da Defesa - Unidades com vínculo direto                                                 |     204,522,160.28 |
-| Instituto do Patrimônio Histórico e Artístico Nacional                                             |     191,222,917.39 |
-| Ministério das Comunicações - Unidades com vínculo direto                                          |     183,726,805.20 |
+| Ministério do Turismo - Unidades com vínculo direto                                                |     986,056,622.67 |
+| Ministério da Agricultura e Pecuária - Unidades com vínculo direto                                 |     880,813,944.92 |
+| Fundo Nacional de Cultura                                                                          |     857,764,036.00 |
+| Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vín    |     834,664,259.67 |
+| Fundo Nacional de Segurança Pública                                                                |     576,450,958.24 |
+| Instituto Nacional de Metrologia, Qualidade e Tecnologia                                           |     500,639,174.65 |
+| Ministério da Cultura - Unidades com vínculo direto                                                |     409,621,379.41 |
+| Fundo Penitenciário Nacional                                                                       |     406,089,457.91 |
+| Comando da Aeronáutica                                                                             |     364,047,402.91 |
+| Ministério da Defesa - Unidades com vínculo direto                                                 |     338,597,334.67 |
+| Fundação Nacional de Saúde                                                                         |     305,492,451.70 |
+| Ministério dos Direitos Humanos e Cidadania - Unidades com vínculo direto                          |     268,922,823.39 |
+| Ministério do Desenvolvimento Agrário e Agricultura Familiar - Unidades com vínculo direto         |     267,612,925.58 |
+| Ministério das Comunicações - Unidades com vínculo direto                                          |     226,126,805.20 |
+| Instituto do Patrimônio Histórico e Artístico Nacional                                             |     201,465,824.06 |
+| Agência Nacional de Águas e Saneamento Básico                                                      |     180,919,193.84 |
 | Departamento Nacional de Infraestrutura de Transportes                                             |     178,783,056.98 |
-| Agência Nacional de Águas e Saneamento Básico                                                      |     169,518,093.17 |
+| Ministério das Mulheres - Unidades com vínculo direto                                              |     168,099,211.24 |
 | Universidade Federal de Juiz de Fora                                                               |     165,944,521.34 |
-| Ministério das Mulheres - Unidades com vínculo direto                                              |     160,649,661.24 |
-| Ministério da Justiça e Segurança Pública - Unidades com vínculo direto                            |     147,724,219.36 |
-| Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba                              |     133,464,470.56 |
-| Ministério da Educação - Unidades com vínculo direto                                               |     132,872,568.82 |
-| Ministério das Relações Exteriores - Unidades com vínculo direto                                   |     117,329,453.15 |
-| Fundo Nacional de Aviação Civil                                                                    |     111,250,024.55 |
-| Fundo de Amparo ao Trabalhador                                                                     |     106,986,637.66 |
-| Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte - Unidades com víncu |      94,643,922.11 |
-| Superintendência de Desenvolvimento do Centro-Oeste                                                |      84,908,416.43 |
-| Ministério de Portos e Aeroportos - Unidades com vínculo direto                                    |      75,299,683.45 |
-| Universidade Federal do Rio de Janeiro                                                             |      72,551,388.41 |
+| Ministério da Justiça e Segurança Pública - Unidades com vínculo direto                            |     150,544,730.34 |
+| Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba                              |     137,500,653.64 |
+| Ministério da Educação - Unidades com vínculo direto                                               |     134,872,568.82 |
+| Fundo de Amparo ao Trabalhador                                                                     |     133,474,258.07 |
+| Ministério das Relações Exteriores - Unidades com vínculo direto                                   |     122,548,145.16 |
+| Fundo Nacional de Aviação Civil                                                                    |     115,546,959.61 |
+| Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte - Unidades com víncu |      96,396,039.08 |
+| Superintendência de Desenvolvimento do Centro-Oeste                                                |      93,419,855.19 |
+| Comando da Marinha                                                                                 |      78,619,172.66 |
+| Ministério de Portos e Aeroportos - Unidades com vínculo direto                                    |      75,345,483.45 |
+| Universidade Federal do Rio de Janeiro                                                             |      73,285,673.41 |
 | Conselho Nacional de Desenvolvimento Científico e Tecnológico                                      |      62,786,458.84 |
-| Universidade Federal de Minas Gerais                                                               |      56,095,693.75 |
-| Fundo Nacional Antidrogas                                                                          |      55,068,870.68 |
-| Presidência da República                                                                           |      50,388,785.36 |
+| Universidade Federal de Minas Gerais                                                               |      59,774,195.91 |
+| Fundo Nacional Antidrogas                                                                          |      56,195,932.55 |
+| Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto                       |      55,597,884.65 |
+| Ministério do Trabalho e Emprego - Unidades com vínculo direto                                     |      53,258,631.84 |
+| Presidência da República                                                                           |      51,638,785.36 |
+| Fundação Nacional de Artes                                                                         |      49,482,183.67 |
 | Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira                             |      49,051,856.59 |
-| Empresa Brasileira de Pesquisa Agropecuária                                                        |      48,230,058.50 |
-| Fundação Nacional de Artes                                                                         |      47,382,183.67 |
-| Ministério do Meio Ambiente e Mudança do Clima - Unidades com vínculo direto                       |      46,770,409.65 |
-| Ministério do Trabalho e Emprego - Unidades com vínculo direto                                     |      45,851,281.84 |
-| Instituto Nacional de Colonização e Reforma Agrária                                                |      41,061,408.44 |
+| Empresa Brasileira de Pesquisa Agropecuária                                                        |      48,424,088.50 |
+| Instituto Nacional de Colonização e Reforma Agrária                                                |      41,316,840.21 |
+| Ministério do Desenvolvimento, Indústria, Comércio e Serviços - Unidades com vínculo direto        |      40,103,001.50 |
 | Departamento Nacional de Obras Contra as Secas                                                     |      35,981,401.29 |
-| Ministério do Desenvolvimento, Indústria, Comércio e Serviços - Unidades com vínculo direto        |      30,912,569.50 |
 | Fundo para o Desenvolvimento Tecnológico das Telecomunicações                                      |      30,000,000.00 |
-| Ministério da Pesca e Aquicultura - Unidades com vínculo direto                                    |      28,305,697.46 |
-| Comando da Marinha                                                                                 |      27,105,637.10 |
-| Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior                               |      26,194,872.64 |
-| Superintendência do Desenvolvimento da Amazônia                                                    |      25,118,131.31 |
+| Ministério da Pesca e Aquicultura - Unidades com vínculo direto                                    |      28,831,697.46 |
+| Superintendência do Desenvolvimento da Amazônia                                                    |      26,695,971.14 |
+| Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior                               |      26,596,737.48 |
 | Polícia Federal                                                                                    |      22,637,820.90 |
+| Fundo de Desenvolvimento do Nordeste                                                               |      20,889,683.00 |
+| Fundação Instituto Brasileiro de Geografia e Estatística                                           |      20,763,401.13 |
 | Instituto Chico Mendes de Conservação da Biodiversidade                                            |      19,703,334.17 |
-| Universidade Federal do Paraná                                                                     |      18,785,907.92 |
+| Universidade Federal do Paraná                                                                     |      19,655,822.27 |
 | Agência Nacional de Vigilância Sanitária                                                           |      18,506,941.76 |
+| Ministério da Igualdade Racial - Unidades com vínculo direto                                       |      16,495,606.94 |
 | Universidade Federal Rural do Semi-Árido                                                           |      15,207,665.34 |
-| Ministério da Igualdade Racial - Unidades com vínculo direto                                       |      13,995,606.94 |
+| Fundo Nacional do Meio Ambiente                                                                    |      14,368,362.73 |
 | Fundo de Defesa de Direitos Difusos                                                                |      12,326,749.68 |
-| Fundação Universidade Federal do Pampa                                                             |      11,482,997.97 |
-| Fundação Oswaldo Cruz                                                                              |      11,230,269.15 |
+| Fundação Universidade Federal do Pampa                                                             |      12,070,000.44 |
+| Fundação Oswaldo Cruz                                                                              |      11,430,269.15 |
+| VALEC Engenharia, Construções e Ferrovias S.A.                                                     |      10,797,704.97 |
+| Ministério dos Povos Indígenas - Unidades com vínculo direto                                       |      10,467,985.00 |
 | Universidade Federal Rural de Pernambuco                                                           |      10,360,024.18 |
 | Fundo Nacional para a Criança e o Adolescente                                                      |      10,280,521.89 |
-| Ministério dos Povos Indígenas - Unidades com vínculo direto                                       |       9,667,985.00 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Ceará                                       |       9,296,210.31 |
-| Fundo de Desenvolvimento do Nordeste                                                               |       9,225,764.00 |
+| Universidade Federal do Rio Grande                                                                 |       8,638,600.06 |
 | Fundo Nacional sobre Mudança no Clima                                                              |       8,540,411.79 |
-| Universidade Federal do Rio Grande                                                                 |       8,488,600.06 |
-| Fundação Joaquim Nabuco                                                                            |       6,773,118.17 |
+| Fundação Joaquim Nabuco                                                                            |       7,473,118.17 |
 | Universidade Federal de Lavras                                                                     |       6,724,092.63 |
+| Fundação Cultural Palmares                                                                         |       6,607,106.33 |
 | Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais                                |       6,524,345.03 |
-| Fundação Escola Nacional de Administração Pública                                                  |       6,389,963.64 |
+| Fundação Escola Nacional de Administração Pública                                                  |       6,434,963.64 |
 | Universidade Federal do Rio Grande do Sul                                                          |       6,009,045.30 |
-| Fundação Cultural Palmares                                                                         |       5,757,106.33 |
-| Fundo Nacional do Meio Ambiente                                                                    |       5,670,424.28 |
-| VALEC Engenharia, Construções e Ferrovias S.A.                                                     |       5,000,000.00 |
-| Banco Central do Brasil - Orçamento Fiscal e Seguridade Social - Unidades com vínculo direto       |       4,871,699.11 |
-| Instituto Brasileiro de Museus                                                                     |       4,527,738.23 |
-| Superintendência do Desenvolvimento do Nordeste                                                    |       4,432,768.12 |
+| Superintendência do Desenvolvimento do Nordeste                                                    |       5,781,858.71 |
+| Universidade Federal do Sul e Sudeste do Pará                                                      |       5,626,356.75 |
+| Banco Central do Brasil - Orçamento Fiscal e Seguridade Social - Unidades com vínculo direto       |       4,936,243.70 |
+| Instituto Brasileiro de Museus                                                                     |       4,766,684.73 |
 | Universidade Federal da Integração Latino-Americana                                                |       4,088,301.36 |
-| Fundação Universidade do Maranhão                                                                  |       3,732,616.37 |
-| Universidade Federal do Sul e Sudeste do Pará                                                      |       3,643,641.57 |
+| Fundação Universidade do Maranhão                                                                  |       3,742,866.37 |
+| Instituto Federal de Educação, Ciência e Tecnologia do Amapá                                       |       3,731,611.92 |
 | Autoridade Nacional de Proteção de Dados                                                           |       3,437,673.51 |
 | Instituto Federal de Educação, Ciência e Tecnologia de Sergipe                                     |       2,894,766.83 |
-| Universidade Federal de Ouro Preto                                                                 |       2,652,932.90 |
+| Universidade Federal de Ouro Preto                                                                 |       2,654,932.90 |
 | Fundação Universidade Federal de Pelotas                                                           |       2,650,729.99 |
-| Instituto Federal de Educação, Ciência e Tecnologia do Amapá                                       |       2,531,611.92 |
 | Fundação Universidade Federal do Mato Grosso                                                       |       2,276,215.48 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Acre                                        |       2,239,437.51 |
 | Serviço Florestal Brasileiro                                                                       |       1,776,426.92 |
 | Agência Espacial Brasileira                                                                        |       1,714,433.37 |
 | Receita Federal do Brasil                                                                          |       1,670,338.06 |
+| Fundação Universidade Federal de Rondônia                                                          |       1,549,128.97 |
 | Fundação Nacional dos Povos Indígenas                                                              |       1,500,000.00 |
-| Fundação Universidade Federal de Rondônia                                                          |       1,371,293.94 |
+| Universidade Federal do Espírito Santo                                                             |       1,495,919.40 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Piauí                                       |       1,253,616.36 |
 | Empresa Brasileira de Serviços Hospitalares                                                        |       1,227,113.34 |
 | Ministério dos Transportes - Unidades com vínculo direto                                           |       1,140,096.33 |
-| Instituto Federal de Educação, Ciência e Tecnologia de São Paulo                                   |       1,120,029.42 |
-| Fundação Universidade Federal de Uberlândia                                                        |         928,376.41 |
+| Instituto Federal de Educação, Ciência e Tecnologia de São Paulo                                   |       1,134,046.56 |
+| Agência Nacional do Cinema                                                                         |         979,100.00 |
+| Fundação Universidade Federal de Uberlândia                                                        |         930,176.41 |
 | Ministério da Previdência Social - Unidades com vínculo direto                                     |         802,211.72 |
 | Instituto de Pesquisa Econômica Aplicada                                                           |         800,000.00 |
-| Universidade Federal do Espírito Santo                                                             |         766,184.40 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Amazonas                                    |         753,899.45 |
 | Universidade Federal dos Vales do Jequitinhonha e Mucuri                                           |         737,581.77 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais                       |         690,616.83 |
@@ -697,37 +699,37 @@ Por ministério que repassou:
 | Fundação Biblioteca Nacional                                                                       |         640,761.98 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Maranhão                                    |         613,384.40 |
 | Fundação Casa de Rui Barbosa                                                                       |         603,330.14 |
-| Agência Nacional do Cinema                                                                         |         579,100.00 |
+| Instituto Federal de Educação, Ciência e Tecnologia Catarinense                                    |         573,756.20 |
 | Comissão de Valores Mobiliários                                                                    |         566,030.65 |
 | Universidade Federal do Delta do Parnaíba                                                          |         530,189.37 |
+| Universidade Federal do Norte do Tocantins                                                         |         504,644.63 |
 | Instituto Nacional do Seguro Social                                                                |         441,530.64 |
+| Controladoria-Geral da União - Unidades com vínculo direto                                         |         413,332.50 |
 | Agência Nacional de Aviação Civil                                                                  |         411,600.00 |
+| Agêncial Nacional de Telecomunicações                                                              |         409,638.00 |
 | Conselho Administrativo de Defesa Econômica                                                        |         377,979.20 |
 | Empresa de Pesquisa Energética                                                                     |         346,072.42 |
-| Instituto Federal de Educação, Ciência e Tecnologia Catarinense                                    |         338,730.20 |
 | Universidade Federal de Pernambuco                                                                 |         325,982.19 |
 | Universidade Federal do Pará                                                                       |         313,231.86 |
-| Agêncial Nacional de Telecomunicações                                                              |         300,000.00 |
 | Instituto Nacional da Propriedade Industrial                                                       |         300,000.00 |
 | Universidade Federal de Santa Catarina                                                             |         290,508.90 |
 | Fundação Nacional do Índio - Patrimônio Indígena                                                   |         274,000.46 |
-| Universidade Federal do Rio Grande do Norte                                                        |         262,132.21 |
-| Universidade Federal de Rondonópolis                                                               |         255,513.76 |
+| Universidade Federal de Rondonópolis                                                               |         272,152.08 |
+| Instituto Federal de Educação, Ciência e Tecnologia da Bahia                                       |         266,108.06 |
+| Universidade Federal do Rio Grande do Norte                                                        |         258,699.93 |
 | Universidade Federal de Santa Maria                                                                |         251,351.45 |
 | Universidade Federal de Goiás                                                                      |         245,332.30 |
 | Fundação Universidade de Brasília                                                                  |         236,945.06 |
-| Universidade Federal do Norte do Tocantins                                                         |         207,803.60 |
 | Universidade Federal da Paraíba                                                                    |         200,417.30 |
-| Universidade Federal Fluminense                                                                    |         182,165.00 |
+| Universidade Federal da Bahia                                                                      |         193,445.61 |
+| Fundação Universidade do Amazonas                                                                  |         190,401.71 |
+| Universidade Federal Fluminense                                                                    |         185,474.01 |
 | Instituto Federal de Educação, Ciência e Tecnologia Fluminense                                     |         180,440.40 |
-| Universidade Federal da Bahia                                                                      |         173,206.50 |
-| Fundação Universidade do Amazonas                                                                  |         169,936.61 |
-| Fundação Universidade Federal do Tocantins                                                         |         157,637.06 |
+| Fundação Universidade Federal do Tocantins                                                         |         158,587.06 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte                         |         144,043.78 |
-| Instituto Federal de Educação, Ciência e Tecnologia da Bahia                                       |         138,119.14 |
 | Universidade Federal do Ceará                                                                      |         138,079.49 |
-| Universidade Federal de Alagoas                                                                    |         134,376.77 |
-| Universidade Federal de São Paulo                                                                  |         129,075.26 |
+| Universidade Federal de Alagoas                                                                    |         136,351.77 |
+| Universidade Federal de São Paulo                                                                  |         131,075.26 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Mato Grosso                                 |         123,567.70 |
 | Fundação Universidade Federal de São Carlos                                                        |         121,311.40 |
 | Fundação Universidade Federal do Piauí                                                             |         120,033.29 |
@@ -735,16 +737,16 @@ Por ministério que repassou:
 | Centro Federal de Educação Tecnológica Celso Suckow da Fonseca                                     |         117,687.87 |
 | Instituto Federal de Educação, Ciência e Tecnologia Goiano                                         |         116,148.38 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo                              |         115,499.21 |
+| Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina                              |         115,447.80 |
 | Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco                                  |         113,654.20 |
-| Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina                              |         110,947.80 |
 | Companhia de Pesquisa de Recursos Minerais                                                         |         108,640.51 |
 | Instituto Federal de Educação, Ciência e Tecnologia de Goiás                                       |         107,989.74 |
 | Fundação Universidade Federal de São João Del-Rei                                                  |         105,238.97 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul                           |         104,921.20 |
 | Fundação Universidade Federal de Ciências da Saúde de Porto Alegre                                 |         103,811.52 |
+| Universidade Federal Rural do Rio de Janeiro                                                       |         100,503.74 |
 | Colégio Pedro II                                                                                   |         100,334.39 |
 | Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense                              |          99,879.33 |
-| Universidade Federal Rural do Rio de Janeiro                                                       |          98,903.74 |
 | Instituto Federal de Educação, Ciência e Tecnologia de Alagoas                                     |          97,800.70 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Pará                                        |          97,630.13 |
 | Universidade Federal do Estado do Rio de Janeiro                                                   |          95,485.44 |
@@ -760,10 +762,11 @@ Por ministério que repassou:
 | Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais                         |          70,739.88 |
 | Instituto Federal de Educação, Ciência e Tecnologia de Rondônia                                    |          70,446.88 |
 | Universidade Federal de Alfenas                                                                    |          70,318.97 |
+| Fundação Universidade Federal do ABC                                                               |          70,057.76 |
 | Universidade Federal do Recôncavo da Bahia                                                         |          69,518.40 |
 | Instituto Federal de Educação, Ciência e Tecnologia de Brasília                                    |          68,987.19 |
 | Centro Federal de Educação Tecnológica de Minas Gerais                                             |          68,611.23 |
-| Fundação Universidade Federal do ABC                                                               |          68,357.76 |
+| Fundação Universidade Federal do Vale do São Francisco                                             |          66,862.92 |
 | Universidade Federal de Viçosa                                                                     |          66,749.22 |
 | Superintendência Nacional de Previdência Complementar                                              |          65,426.92 |
 | Instituto Federal de Educação, Ciência e Tecnologia do Tocantins                                   |          64,873.00 |
@@ -773,23 +776,20 @@ Por ministério que repassou:
 | Universidade Federal de Jataí                                                                      |          61,427.32 |
 | Instituto Federal de Educação, Ciência e Tecnologia Farroupilha                                    |          60,200.00 |
 | Universidade Federal do Oeste do Pará                                                              |          60,097.29 |
-| Fundação Universidade Federal do Amapá                                                             |          56,778.01 |
-| Fundação Instituto Brasileiro de Geografia e Estatística                                           |          53,643.41 |
-| Fundação Universidade Federal do Vale do São Francisco                                             |          47,938.56 |
-| Universidade Tecnológica Federal do Paraná                                                         |          44,814.70 |
+| Fundação Universidade Federal do Amapá                                                             |          59,815.93 |
+| Universidade Tecnológica Federal do Paraná                                                         |          54,946.38 |
 | Universidade Federal do Sul da Bahia                                                               |          44,129.47 |
 | Universidade Federal do Agreste de Pernambuco                                                      |          44,098.33 |
 | Fundação Universidade Federal do Mato Grosso do Sul                                                |          43,928.42 |
 | Instituto Federal de Educação, Ciência e Tecnologia da Paraíba                                     |          39,688.50 |
 | Universidade Federal do Oeste da Bahia                                                             |          39,025.75 |
 | Universidade Federal de Catalão                                                                    |          38,152.29 |
+| Universidade Federal de Itajubá                                                                    |          38,002.11 |
 | Ministério de Minas e Energia - Unidades com vínculo direto                                        |          34,773.00 |
 | Instituto Federal de Educação, Ciência e Tecnologia de Roraima                                     |          33,989.07 |
-| Agência Nacional de Mineração                                                                      |          33,450.00 |
 | Agência Nacional de Transportes Terrestres                                                         |          33,450.00 |
+| Agência Nacional de Mineração                                                                      |          33,450.00 |
 | Universidade da Integração Internacional da Lusofonia Afro-Brasileira                              |          31,907.75 |
-| Controladoria-Geral da União - Unidades com vínculo direto                                         |          30,000.00 |
-| Universidade Federal de Itajubá                                                                    |          29,908.88 |
 | Universidade Federal do Cariri                                                                     |          29,351.46 |
 | Universidade Federal Rural da Amazônia                                                             |          28,978.52 |
 | Nuclebrás Equipamentos Pesados S.A.                                                                |          24,999.96 |

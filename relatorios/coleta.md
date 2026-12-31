@@ -2,78 +2,78 @@
 
 ## Emendas — arquivo único do Portal da Transparência
 
-Baixado: 47,811,596 bytes de https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip
+Baixado: 48,189,833 bytes de https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip
 
-- arquivo no zip: `EmendasParlamentares.csv` (49,178,981 bytes)
-- arquivo no zip: `EmendasParlamentares_Convenios.csv` (26,631,136 bytes)
-- arquivo no zip: `EmendasParlamentares_Parcerias.csv` (26,024,716 bytes)
-- arquivo no zip: `EmendasParlamentares_PlanodeTrabalhoParcerias.csv` (152,250,950 bytes)
-- arquivo no zip: `EmendasParlamentares_PlanodeTrabalhoTransferenciasEspeciais.csv` (26,746,639 bytes)
-- arquivo no zip: `EmendasParlamentares_PorFavorecido.csv` (187,578,325 bytes)
+- arquivo no zip: `EmendasParlamentares.csv` (49,268,750 bytes)
+- arquivo no zip: `EmendasParlamentares_Convenios.csv` (26,799,524 bytes)
+- arquivo no zip: `EmendasParlamentares_Parcerias.csv` (26,552,175 bytes)
+- arquivo no zip: `EmendasParlamentares_PlanodeTrabalhoParcerias.csv` (157,051,474 bytes)
+- arquivo no zip: `EmendasParlamentares_PlanodeTrabalhoTransferenciasEspeciais.csv` (26,754,262 bytes)
+- arquivo no zip: `EmendasParlamentares_PorFavorecido.csv` (188,393,575 bytes)
 
 ### `EmendasParlamentares.csv`
 
-Linhas: **95,239** · Colunas: Código da Emenda, Ano da Emenda, Tipo de Emenda, Código do Autor da Emenda, Nome do Autor da Emenda, Número da emenda, Possui Apoiador/Solicitante? , Localidade de aplicação do recurso, Código Município IBGE, Município, Código UF IBGE, UF, Região, Código Função, Nome Função, Código Subfunção, Nome Subfunção, Código Programa, Nome Programa, Código Ação, Nome Ação, Código Plano Orçamentário, Nome Plano Orçamentário, Valor Empenhado, Valor Liquidado, Valor Pago, Valor Restos A Pagar Inscritos, Valor Restos A Pagar Cancelados, Valor Restos A Pagar Pagos
+Linhas: **95,402** · Colunas: Código da Emenda, Ano da Emenda, Tipo de Emenda, Código do Autor da Emenda, Nome do Autor da Emenda, Número da emenda, Possui Apoiador/Solicitante? , Localidade de aplicação do recurso, Código Município IBGE, Município, Código UF IBGE, UF, Região, Código Função, Nome Função, Código Subfunção, Nome Subfunção, Código Programa, Nome Programa, Código Ação, Nome Ação, Código Plano Orçamentário, Nome Plano Orçamentário, Valor Empenhado, Valor Liquidado, Valor Pago, Valor Restos A Pagar Inscritos, Valor Restos A Pagar Cancelados, Valor Restos A Pagar Pagos
 
-- **Valor Empenhado**: soma R$ 346,481,016,924.39 · linhas sem número: 0 · negativos: 0
-- **Valor Liquidado**: soma R$ 203,338,779,808.50 · linhas sem número: 0 · negativos: 0
-- **Valor Pago**: soma R$ 200,899,315,773.06 · linhas sem número: 0 · negativos: 0
-- **Valor Restos A Pagar Inscritos**: soma R$ 111,547,608,534.14 · linhas sem número: 0 · negativos: 9
-- **Valor Restos A Pagar Cancelados**: soma R$ 14,154,618,364.41 · linhas sem número: 0 · negativos: 0
-- **Valor Restos A Pagar Pagos**: soma R$ 97,577,788,551.51 · linhas sem número: 0 · negativos: 0
+- **Valor Empenhado**: soma R$ 348,828,039,829.01 · linhas sem número: 0 · negativos: 1
+- **Valor Liquidado**: soma R$ 204,658,719,822.22 · linhas sem número: 0 · negativos: 0
+- **Valor Pago**: soma R$ 202,085,491,317.78 · linhas sem número: 0 · negativos: 0
+- **Valor Restos A Pagar Inscritos**: soma R$ 110,740,565,383.58 · linhas sem número: 0 · negativos: 174
+- **Valor Restos A Pagar Cancelados**: soma R$ 14,171,069,742.30 · linhas sem número: 0 · negativos: 0
+- **Valor Restos A Pagar Pagos**: soma R$ 98,368,380,324.18 · linhas sem número: 0 · negativos: 1
 
 Por ano:
 
 |   Ano da Emenda |   Valor Empenhado |   Valor Liquidado |   Valor Pago |   Valor Restos A Pagar Inscritos |   Valor Restos A Pagar Cancelados |   Valor Restos A Pagar Pagos |
 |----------------:|------------------:|------------------:|-------------:|---------------------------------:|----------------------------------:|-----------------------------:|
-|            2014 |       6.09431e+09 |       1.83167e+08 |  1.33325e+08 |                      9.22517e+07 |                       1.39613e+09 |                  4.50805e+09 |
-|            2015 |       3.38346e+09 |       3.58613e+07 |  2.42761e+07 |                      8.27325e+07 |                       5.66872e+08 |                  2.74582e+09 |
-|            2016 |       2.5922e+10  |       1.62969e+10 |  1.62216e+10 |                      4.0306e+08  |                       1.64852e+09 |                  7.6811e+09  |
-|            2017 |       1.75319e+10 |       5.4717e+09  |  5.34719e+09 |                      5.60808e+08 |                       1.80136e+09 |                  9.91054e+09 |
-|            2018 |       1.2011e+10  |       5.57326e+09 |  5.47412e+09 |                      2.56167e+08 |                       1.07661e+09 |                  5.26324e+09 |
-|            2019 |       1.38631e+10 |       6.08517e+09 |  6.03659e+09 |                      8.53243e+09 |                       9.35999e+08 |                  6.3479e+09  |
-|            2020 |       3.75407e+10 |       1.82201e+10 |  1.76317e+10 |                      2.30141e+10 |                       3.39866e+09 |                  1.56392e+10 |
-|            2021 |       3.33986e+10 |       1.60102e+10 |  1.58988e+10 |                      3.92278e+10 |                       2.0222e+09  |                  1.31869e+10 |
-|            2022 |       2.54582e+10 |       1.72306e+10 |  1.70325e+10 |                      9.40287e+09 |                       6.01097e+08 |                  6.91042e+09 |
-|            2023 |       3.53786e+10 |       2.20534e+10 |  2.191e+10   |                      3.99822e+09 |                       4.76584e+08 |                  9.05999e+09 |
-|            2024 |       4.48144e+10 |       3.15117e+10 |  3.13982e+10 |                      1.75827e+10 |                       2.16385e+08 |                  9.19501e+09 |
-|            2025 |       4.70768e+10 |       3.1737e+10  |  3.15386e+10 |                      8.39448e+09 |                       1.42075e+07 |                  7.12958e+09 |
-|            2026 |       4.40081e+10 |       3.29296e+10 |  3.22525e+10 |                      0           |                       0           |                  0           |
+|            2014 |       6.09431e+09 |       1.83167e+08 |  1.33325e+08 |                      9.20764e+07 |                       1.39614e+09 |                  4.50821e+09 |
+|            2015 |       3.38346e+09 |       3.58613e+07 |  2.42761e+07 |                      8.21126e+07 |                       5.66907e+08 |                  2.7464e+09  |
+|            2016 |       2.5922e+10  |       1.62969e+10 |  1.62216e+10 |                      3.98549e+08 |                       1.65033e+09 |                  7.6838e+09  |
+|            2017 |       1.75319e+10 |       5.4717e+09  |  5.34719e+09 |                      5.46196e+08 |                       1.80262e+09 |                  9.92389e+09 |
+|            2018 |       1.2011e+10  |       5.57326e+09 |  5.47412e+09 |                      2.56012e+08 |                       1.07662e+09 |                  5.26338e+09 |
+|            2019 |       1.38631e+10 |       6.08517e+09 |  6.03659e+09 |                      8.53165e+09 |                       9.36302e+08 |                  6.34838e+09 |
+|            2020 |       3.75407e+10 |       1.82201e+10 |  1.76317e+10 |                      2.2984e+10  |                       3.40138e+09 |                  1.56666e+10 |
+|            2021 |       3.33986e+10 |       1.60102e+10 |  1.58988e+10 |                      3.91303e+10 |                       2.02398e+09 |                  1.32826e+10 |
+|            2022 |       2.54582e+10 |       1.72306e+10 |  1.70325e+10 |                      9.37349e+09 |                       6.03717e+08 |                  6.93717e+09 |
+|            2023 |       3.53786e+10 |       2.20534e+10 |  2.191e+10   |                      3.93529e+09 |                       4.80318e+08 |                  9.11918e+09 |
+|            2024 |       4.48144e+10 |       3.15117e+10 |  3.13982e+10 |                      1.745e+10   |                       2.18016e+08 |                  9.32612e+09 |
+|            2025 |       4.70768e+10 |       3.1737e+10  |  3.15386e+10 |                      7.96089e+09 |                       1.47477e+07 |                  7.56263e+09 |
+|            2026 |       4.63551e+10 |       3.42496e+10 |  3.34387e+10 |                      0           |                       0           |                  0           |
 
 Por ano e tipo (2023 em diante):
 
 |                                                                        |   Valor Empenhado |   Valor Liquidado |   Valor Pago |   Valor Restos A Pagar Inscritos |   Valor Restos A Pagar Cancelados |   Valor Restos A Pagar Pagos |
 |:-----------------------------------------------------------------------|------------------:|------------------:|-------------:|---------------------------------:|----------------------------------:|-----------------------------:|
 | ('2023', 'Emenda Individual - Transferências Especiais')               |       7.07891e+09 |       7.07891e+09 |  7.07891e+09 |                      0           |                       0           |                  0           |
-| ('2023', 'Emenda Individual - Transferências com Finalidade Definida') |       1.38084e+10 |       1.06312e+10 |  1.05784e+10 |                      6.09323e+08 |                       1.17354e+08 |                  2.51899e+09 |
-| ('2023', 'Emenda de Bancada')                                          |       7.62e+09    |       4.13713e+09 |  4.07522e+09 |                      1.07474e+09 |                       3.67991e+07 |                  2.46922e+09 |
-| ('2023', 'Emenda de Comissão')                                         |       6.8713e+09  |       2.06223e+08 |  1.77464e+08 |                      2.31416e+09 |                       3.22431e+08 |                  4.07178e+09 |
+| ('2023', 'Emenda Individual - Transferências com Finalidade Definida') |       1.38084e+10 |       1.06312e+10 |  1.05784e+10 |                      5.94763e+08 |                       1.19403e+08 |                  2.5315e+09  |
+| ('2023', 'Emenda de Bancada')                                          |       7.62e+09    |       4.13713e+09 |  4.07522e+09 |                      1.05684e+09 |                       3.72875e+07 |                  2.48663e+09 |
+| ('2023', 'Emenda de Comissão')                                         |       6.8713e+09  |       2.06223e+08 |  1.77464e+08 |                      2.28369e+09 |                       3.23627e+08 |                  4.10105e+09 |
 | ('2024', 'Emenda Individual - Transferências Especiais')               |       7.68245e+09 |       7.68245e+09 |  7.68245e+09 |                      0           |                       0           |                  0           |
-| ('2024', 'Emenda Individual - Transferências com Finalidade Definida') |       1.69944e+10 |       1.22404e+10 |  1.21858e+10 |                      5.68822e+09 |                       5.64177e+07 |                  3.88798e+09 |
-| ('2024', 'Emenda de Bancada')                                          |       8.40328e+09 |       4.18108e+09 |  4.13377e+09 |                      5.89832e+09 |                       1.15935e+08 |                  2.67108e+09 |
-| ('2024', 'Emenda de Comissão')                                         |       1.17342e+10 |       7.40777e+09 |  7.39614e+09 |                      5.99618e+09 |                       4.40314e+07 |                  2.63595e+09 |
-| ('2025', 'Emenda Individual - Transferências Especiais')               |       6.96579e+09 |       6.89625e+09 |  6.89625e+09 |                      3.42453e+07 |                       0           |                  3.52916e+07 |
-| ('2025', 'Emenda Individual - Transferências com Finalidade Definida') |       1.73095e+10 |       1.31402e+10 |  1.30301e+10 |                      1.38455e+09 |                       9.43584e+06 |                  2.88547e+09 |
-| ('2025', 'Emenda de Bancada')                                          |       1.15535e+10 |       6.34156e+09 |  6.27706e+09 |                      3.03761e+09 |                       1.0447e+06  |                  2.23776e+09 |
-| ('2025', 'Emenda de Comissão')                                         |       1.1248e+10  |       5.35897e+09 |  5.33512e+09 |                      3.93808e+09 |                       3.72693e+06 |                  1.97106e+09 |
-| ('2026', 'Emenda Individual - Transferências Especiais')               |       6.7317e+09  |       6.7317e+09  |  6.7317e+09  |                      0           |                       0           |                  0           |
-| ('2026', 'Emenda Individual - Transferências com Finalidade Definida') |       1.85766e+10 |       1.49252e+10 |  1.45959e+10 |                      0           |                       0           |                  0           |
-| ('2026', 'Emenda de Bancada')                                          |       7.89154e+09 |       5.37528e+09 |  5.1266e+09  |                      0           |                       0           |                  0           |
-| ('2026', 'Emenda de Comissão')                                         |       1.08082e+10 |       5.89742e+09 |  5.79828e+09 |                      0           |                       0           |                  0           |
+| ('2024', 'Emenda Individual - Transferências com Finalidade Definida') |       1.69944e+10 |       1.22404e+10 |  1.21858e+10 |                      5.66068e+09 |                       5.78503e+07 |                  3.91409e+09 |
+| ('2024', 'Emenda de Bancada')                                          |       8.40328e+09 |       4.18108e+09 |  4.13377e+09 |                      5.86312e+09 |                       1.16081e+08 |                  2.70614e+09 |
+| ('2024', 'Emenda de Comissão')                                         |       1.17342e+10 |       7.40777e+09 |  7.39614e+09 |                      5.92619e+09 |                       4.4085e+07  |                  2.70589e+09 |
+| ('2025', 'Emenda Individual - Transferências Especiais')               |       6.96579e+09 |       6.89625e+09 |  6.89625e+09 |                      3.33839e+07 |                       0           |                  3.61531e+07 |
+| ('2025', 'Emenda Individual - Transferências com Finalidade Definida') |       1.73095e+10 |       1.31402e+10 |  1.30301e+10 |                      1.25022e+09 |                       9.91783e+06 |                  3.01932e+09 |
+| ('2025', 'Emenda de Bancada')                                          |       1.15535e+10 |       6.34156e+09 |  6.27706e+09 |                      2.86317e+09 |                       1.1029e+06  |                  2.41214e+09 |
+| ('2025', 'Emenda de Comissão')                                         |       1.1248e+10  |       5.35897e+09 |  5.33512e+09 |                      3.81411e+09 |                       3.72693e+06 |                  2.09502e+09 |
+| ('2026', 'Emenda Individual - Transferências Especiais')               |       6.75919e+09 |       6.7317e+09  |  6.7319e+09  |                      0           |                       0           |                  0           |
+| ('2026', 'Emenda Individual - Transferências com Finalidade Definida') |       1.99758e+10 |       1.59738e+10 |  1.55243e+10 |                      0           |                       0           |                  0           |
+| ('2026', 'Emenda de Bancada')                                          |       8.324e+09   |       5.407e+09   |  5.17257e+09 |                      0           |                       0           |                  0           |
+| ('2026', 'Emenda de Comissão')                                         |       1.12961e+10 |       6.13702e+09 |  6.00987e+09 |                      0           |                       0           |                  0           |
 
 Primeiras 3 linhas (para conferir o formato):
 
-|    | Código da Emenda   |   Ano da Emenda | Tipo de Emenda                                             | Código do Autor da Emenda   | Nome do Autor da Emenda   | Número da emenda   | Possui Apoiador/Solicitante?    | Localidade de aplicação do recurso   | Código Município IBGE   | Município      |   Código UF IBGE | UF       | Região   |   Código Função | Nome Função         |   Código Subfunção | Nome Subfunção          |   Código Programa | Nome Programa                                  | Código Ação   | Nome Ação                                                                                       |   Código Plano Orçamentário | Nome Plano Orçamentário                                                        | Valor Empenhado   | Valor Liquidado   | Valor Pago   | Valor Restos A Pagar Inscritos   | Valor Restos A Pagar Cancelados   | Valor Restos A Pagar Pagos   |
-|---:|:-------------------|----------------:|:-----------------------------------------------------------|:----------------------------|:--------------------------|:-------------------|:--------------------------------|:-------------------------------------|:------------------------|:---------------|-----------------:|:---------|:---------|----------------:|:--------------------|-------------------:|:------------------------|------------------:|:-----------------------------------------------|:--------------|:------------------------------------------------------------------------------------------------|----------------------------:|:-------------------------------------------------------------------------------|:------------------|:------------------|:-------------|:---------------------------------|:----------------------------------|:-----------------------------|
-|  0 | Sem informação     |            2014 | Emenda Individual - Transferências com Finalidade Definida | S/I                         | Sem informação            | S/I                | Não se aplica                   | AMAZONAS (UF)                        | Sem informação          | Sem informação |          1300000 | AMAZONAS | Norte    |              21 | Organização agrária |                127 | Ordenamento territorial |              2029 | DESENVOLVIMENTO REGIONAL E TERRITORIAL         | 210X          | APOIO AO DESENVOLVIMENTO TERRITORIAL SUSTENTAVEL A INCLUSAO PRODUTIVA E A INFRAESTRUTURA RURAL  |                        0000 | APOIO AO DESENVOLVIMENTO SUSTENTAVEL DE TERRITORIOS RURAIS - DESPESAS DIVERSAS | 0,00              | 0,00              | 0,00         | 0,00                             | 600000,00                         | 0,00                         |
-|  1 | Sem informação     |            2014 | Emenda Individual - Transferências com Finalidade Definida | S/I                         | Sem informação            | S/I                | Não se aplica                   | ITAMBARACÁ - PR                      | 4111001                 | ITAMBARACÁ     |          4100000 | PARANÁ   | Sul      |              10 | Saúde               |                122 | Administração geral     |              2015 | FORTALECIMENTO DO SISTEMA UNICO DE SAUDE (SUS) | 4525          | APOIO A MANUTENCAO DE UNIDADES DE SAUDE                                                         |                        0000 | APOIO A MANUTENCAO DE UNIDADES DE SAUDE - DESPESAS DIVERSAS                    | 250000,00         | 0,00              | 0,00         | 0,00                             | 0,00                              | 250000,00                    |
-|  2 | Sem informação     |            2014 | Emenda Individual - Transferências com Finalidade Definida | S/I                         | Sem informação            | S/I                | Não se aplica                   | MACURURÉ - BA                        | 2919900                 | MACURURÉ       |          2900000 | BAHIA    | Nordeste |              15 | Urbanismo           |                451 | infra-estrutura urbana  |              2054 | PLANEJAMENTO URBANO                            | 1D73          | APOIO A POLITICA NACIONAL DE DESENVOLVIMENTO URBANO VOLTADO A IMPLANTACAO E QUALIFICACAO VIARIA |                        0000 | APOIO A POLITICA NACIONAL DE DESENVOLVIMENTO URBANO - DESPESAS DIVERSAS        | 394200,00         | 0,00              | 0,00         | 0,00                             | 0,00                              | 394200,00                    |
+|    | Código da Emenda   |   Ano da Emenda | Tipo de Emenda                                             | Código do Autor da Emenda   | Nome do Autor da Emenda   | Número da emenda   | Possui Apoiador/Solicitante?    | Localidade de aplicação do recurso   |   Código Município IBGE | Município          |   Código UF IBGE | UF        | Região   |   Código Função | Nome Função   |   Código Subfunção | Nome Subfunção      |   Código Programa | Nome Programa                                  |   Código Ação | Nome Ação                                                    |   Código Plano Orçamentário | Nome Plano Orçamentário                                                         | Valor Empenhado   | Valor Liquidado   | Valor Pago   | Valor Restos A Pagar Inscritos   | Valor Restos A Pagar Cancelados   | Valor Restos A Pagar Pagos   |
+|---:|:-------------------|----------------:|:-----------------------------------------------------------|:----------------------------|:--------------------------|:-------------------|:--------------------------------|:-------------------------------------|------------------------:|:-------------------|-----------------:|:----------|:---------|----------------:|:--------------|-------------------:|:--------------------|------------------:|:-----------------------------------------------|--------------:|:-------------------------------------------------------------|----------------------------:|:--------------------------------------------------------------------------------|:------------------|:------------------|:-------------|:---------------------------------|:----------------------------------|:-----------------------------|
+|  0 | Sem informação     |            2014 | Emenda Individual - Transferências com Finalidade Definida | S/I                         | Sem informação            | S/I                | Não se aplica                   | ÁGUAS DE SÃO PEDRO - SP              |                 3500600 | ÁGUAS DE SÃO PEDRO |          3500000 | SÃO PAULO | Sudeste  |              10 | Saúde         |                301 | Atenção básica      |              2015 | FORTALECIMENTO DO SISTEMA UNICO DE SAUDE (SUS) |          8581 | ESTRUTURACAO DA REDE DE SERVICOS DE ATENCAO PRIMARIA A SAUDE |                        0000 | ESTRUTURACAO DA REDE DE SERVICOS DE ATENCAO BASICA DE SAUDE - DESPESAS DIVERSAS | 150000,00         | 0,00              | 0,00         | 0,00                             | 0,00                              | 150000,00                    |
+|  1 | Sem informação     |            2014 | Emenda Individual - Transferências com Finalidade Definida | S/I                         | Sem informação            | S/I                | Não se aplica                   | CLEVELÂNDIA - PR                     |                 4105706 | CLEVELÂNDIA        |          4100000 | PARANÁ    | Sul      |              10 | Saúde         |                122 | Administração geral |              2015 | FORTALECIMENTO DO SISTEMA UNICO DE SAUDE (SUS) |          4525 | APOIO A MANUTENCAO DE UNIDADES DE SAUDE                      |                        0000 | APOIO A MANUTENCAO DE UNIDADES DE SAUDE - DESPESAS DIVERSAS                     | 210000,00         | 0,00              | 0,00         | 0,00                             | 0,00                              | 210000,00                    |
+|  2 | Sem informação     |            2014 | Emenda Individual - Transferências com Finalidade Definida | S/I                         | Sem informação            | S/I                | Não se aplica                   | ARAMINA - SP                         |                 3503000 | ARAMINA            |          3500000 | SÃO PAULO | Sudeste  |              10 | Saúde         |                301 | Atenção básica      |              2015 | FORTALECIMENTO DO SISTEMA UNICO DE SAUDE (SUS) |          8581 | ESTRUTURACAO DA REDE DE SERVICOS DE ATENCAO PRIMARIA A SAUDE |                        0000 | ESTRUTURACAO DA REDE DE SERVICOS DE ATENCAO BASICA DE SAUDE - DESPESAS DIVERSAS | 150000,00         | 0,00              | 0,00         | 0,00                             | 0,00                              | 150000,00                    |
 
 ### `EmendasParlamentares_Convenios.csv`
 
-Linhas: **87,361** · Colunas: Código da Emenda, Código Função, Nome Função, Código Subfunção, Nome Subfunção, Localidade do gasto, Tipo de Emenda, Data Publicação Convênio, Convenente, Objeto Convênio, Número Convênio, Valor Convênio
+Linhas: **87,917** · Colunas: Código da Emenda, Código Função, Nome Função, Código Subfunção, Nome Subfunção, Localidade do gasto, Tipo de Emenda, Data Publicação Convênio, Convenente, Objeto Convênio, Número Convênio, Valor Convênio
 
-- **Valor Convênio**: soma R$ 123,661,273,720.54 · linhas sem número: 0 · negativos: 0
+- **Valor Convênio**: soma R$ 124,131,049,565.72 · linhas sem número: 0 · negativos: 0
 
 Primeiras 3 linhas (para conferir o formato):
 
@@ -85,9 +85,9 @@ Primeiras 3 linhas (para conferir o formato):
 
 ### `EmendasParlamentares_Parcerias.csv`
 
-Linhas: **86,940** · Colunas: Emenda Parlamentar, Autor da Emenda, Código da Parceria, Situação da Parceria, Ente Repassador, CNPJ Ente Repassador, Beneficiário (Ente Recebedor), CNPJ Beneficiário (Ente Recebedor), UF, Município, Objeto, Início Período Execução, Fim Período Execução, Valor (R$)
+Linhas: **88,711** · Colunas: Emenda Parlamentar, Autor da Emenda, Código da Parceria, Situação da Parceria, Ente Repassador, CNPJ Ente Repassador, Beneficiário (Ente Recebedor), CNPJ Beneficiário (Ente Recebedor), UF, Município, Objeto, Início Período Execução, Fim Período Execução, Valor (R$)
 
-- **Valor (R$)**: soma R$ 52,283,898,298.99 · linhas sem número: 0 · negativos: 0
+- **Valor (R$)**: soma R$ 53,456,156,968.99 · linhas sem número: 0 · negativos: 0
 
 Primeiras 3 linhas (para conferir o formato):
 
@@ -99,9 +99,9 @@ Primeiras 3 linhas (para conferir o formato):
 
 ### `EmendasParlamentares_PlanodeTrabalhoParcerias.csv`
 
-Linhas: **359,966** · Colunas: Código da Parceria, Situação da Parceria, Ente Repassador, CNPJ Ente Repassador, Beneficiário (Ente Recebedor), CNPJ Beneficiário (Ente Recebedor), UF, Município, Objeto, Meta, Etapa, Item, Início Período Execução da Etapa, Fim Período Execução da Etapa, Valor do Item (R$)
+Linhas: **371,097** · Colunas: Código da Parceria, Situação da Parceria, Ente Repassador, CNPJ Ente Repassador, Beneficiário (Ente Recebedor), CNPJ Beneficiário (Ente Recebedor), UF, Município, Objeto, Meta, Etapa, Item, Início Período Execução da Etapa, Fim Período Execução da Etapa, Valor do Item (R$)
 
-- **Valor do Item (R$)**: soma R$ 52,283,898,268.00 · linhas sem número: 0 · negativos: 0
+- **Valor do Item (R$)**: soma R$ 53,442,565,755.00 · linhas sem número: 0 · negativos: 0
 
 Primeiras 3 linhas (para conferir o formato):
 
@@ -127,9 +127,9 @@ Primeiras 3 linhas (para conferir o formato):
 
 ### `EmendasParlamentares_PorFavorecido.csv`
 
-Linhas: **848,589** · Colunas: Código da Emenda, Código do Autor da Emenda, Nome do Autor da Emenda, Número da emenda, Tipo de Emenda, Ano/Mês, Código do Favorecido, Favorecido, Natureza Jurídica, Tipo Favorecido, UF Favorecido, Município Favorecido, Valor Recebido
+Linhas: **851,927** · Colunas: Código da Emenda, Código do Autor da Emenda, Nome do Autor da Emenda, Número da emenda, Tipo de Emenda, Ano/Mês, Código do Favorecido, Favorecido, Natureza Jurídica, Tipo Favorecido, UF Favorecido, Município Favorecido, Valor Recebido
 
-- **Valor Recebido**: soma R$ 289,206,653,745.48 · linhas sem número: 0 · negativos: 1,026
+- **Valor Recebido**: soma R$ 290,865,855,742.41 · linhas sem número: 0 · negativos: 1,028
 
 Por ano:
 
@@ -276,16 +276,16 @@ Por ano:
 |    202512 |      8.32143e+09 |
 |    202601 |      1.09458e+09 |
 |    202602 |      2.43248e+09 |
-|    202603 |      1.69217e+09 |
-|    202604 |      1.37559e+09 |
+|    202603 |      1.69021e+09 |
+|    202604 |      1.37389e+09 |
 |    202605 |      1.61407e+10 |
 |    202606 |      9.09167e+09 |
 |    202607 |      2.1737e+09  |
 |    202608 |      5.9736e+08  |
 |    202609 |      4.6116e+08  |
 |    202610 |      3.44982e+08 |
-|    202611 |      4.75054e+09 |
-|    202612 |      3.27454e+09 |
+|    202611 |      4.75043e+09 |
+|    202612 |      4.93749e+09 |
 
 Por ano e tipo (2023 em diante):
 
@@ -455,15 +455,15 @@ Por ano e tipo (2023 em diante):
 | ('202602', 'Emenda de Comissão')                                         |      7.0833e+08  |
 | ('202602', 'Emenda de Relator')                                          |      2.22894e+07 |
 | ('202603', 'Emenda Individual - Transferências Especiais')               |      1.7317e+06  |
-| ('202603', 'Emenda Individual - Transferências com Finalidade Definida') |      5.00609e+08 |
-| ('202603', 'Emenda de Bancada')                                          |      6.79536e+08 |
+| ('202603', 'Emenda Individual - Transferências com Finalidade Definida') |      5.00475e+08 |
+| ('202603', 'Emenda de Bancada')                                          |      6.77712e+08 |
 | ('202603', 'Emenda de Comissão')                                         |      3.52196e+08 |
 | ('202603', 'Emenda de Relator')                                          |      1.58093e+08 |
-| ('202604', 'Emenda Individual - Transferências Especiais')               |      2.3322e+06  |
-| ('202604', 'Emenda Individual - Transferências com Finalidade Definida') |      6.86881e+08 |
-| ('202604', 'Emenda de Bancada')                                          |      2.02375e+08 |
-| ('202604', 'Emenda de Comissão')                                         |      4.35372e+08 |
-| ('202604', 'Emenda de Relator')                                          |      4.86315e+07 |
+| ('202604', 'Emenda Individual - Transferências Especiais')               |      2.04297e+06 |
+| ('202604', 'Emenda Individual - Transferências com Finalidade Definida') |      6.86554e+08 |
+| ('202604', 'Emenda de Bancada')                                          |      2.01342e+08 |
+| ('202604', 'Emenda de Comissão')                                         |      4.35344e+08 |
+| ('202604', 'Emenda de Relator')                                          |      4.86118e+07 |
 | ('202605', 'Emenda Individual - Transferências Especiais')               |      2.87843e+09 |
 | ('202605', 'Emenda Individual - Transferências com Finalidade Definida') |      8.32395e+09 |
 | ('202605', 'Emenda de Bancada')                                          |      3.32821e+09 |
@@ -495,15 +495,15 @@ Por ano e tipo (2023 em diante):
 | ('202610', 'Emenda de Comissão')                                         |      9.42448e+07 |
 | ('202610', 'Emenda de Relator')                                          |      3.14822e+07 |
 | ('202611', 'Emenda Individual - Transferências Especiais')               |      1.58776e+09 |
-| ('202611', 'Emenda Individual - Transferências com Finalidade Definida') |      1.90269e+09 |
-| ('202611', 'Emenda de Bancada')                                          |      2.12727e+08 |
+| ('202611', 'Emenda Individual - Transferências com Finalidade Definida') |      1.90266e+09 |
+| ('202611', 'Emenda de Bancada')                                          |      2.12654e+08 |
 | ('202611', 'Emenda de Comissão')                                         |      1.01188e+09 |
 | ('202611', 'Emenda de Relator')                                          |      3.54807e+07 |
-| ('202612', 'Emenda Individual - Transferências Especiais')               |      6.18276e+08 |
-| ('202612', 'Emenda Individual - Transferências com Finalidade Definida') |      1.74673e+09 |
-| ('202612', 'Emenda de Bancada')                                          |      3.56947e+08 |
-| ('202612', 'Emenda de Comissão')                                         |      5.25003e+08 |
-| ('202612', 'Emenda de Relator')                                          |      2.75776e+07 |
+| ('202612', 'Emenda Individual - Transferências Especiais')               |      6.18452e+08 |
+| ('202612', 'Emenda Individual - Transferências com Finalidade Definida') |      2.79366e+09 |
+| ('202612', 'Emenda de Bancada')                                          |      4.99489e+08 |
+| ('202612', 'Emenda de Comissão')                                         |      9.02723e+08 |
+| ('202612', 'Emenda de Relator')                                          |      1.23167e+08 |
 
 Primeiras 3 linhas (para conferir o formato):
 
