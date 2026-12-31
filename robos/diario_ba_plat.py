@@ -51,7 +51,10 @@ def grava():
     open(f"relatorios/diario_ba_plat{SUF}.md", "w").write("# Diarios proprios BA (plataformas)\n" + "\n".join(rel) + f"\npares={len(linhas)}\n")
 def fim(): grava(); print("limite de tempo", flush=True); os._exit(0)
 w = threading.Timer(LIM + 120, fim); w.daemon = True; w.start()
-for mun in (g.mun if S < 0 else g.mun.iloc[S::4]):
+import glob
+feitas = {l.split(":")[0] for f in glob.glob("relatorios/diario_ba_plat*.md") if not f.endswith(f"plat{SUF}.md") for l in open(f) if ":" in l}
+resto = g.mun if S < 0 else g.mun[~g.mun.isin(feitas)].iloc[S % 4::4]
+for mun in resto:
     if time.time() - T0 > LIM: break
     slug = re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", mun).encode("ascii", "ignore").decode().lower())
     urls = []
