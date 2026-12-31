@@ -1,10 +1,10 @@
 # Diarios proprios de prefeituras da BA em duas plataformas publicas (acessoinformacao.com.br e transparenciaoficialba.com).
 # Respeita robots.txt. Guarda SO (UF, cidade, CNPJ citado como CONTRATADA(O), ano). Sem nomes e sem CPF.
-import requests, re, io, sys, time, html, unicodedata, subprocess, urllib.robotparser
+import requests, re, io, os, sys, time, html, unicodedata, subprocess, urllib.robotparser
 from urllib.parse import urljoin, urlparse
 from concurrent.futures import ThreadPoolExecutor
 try: import pypdf
-except ImportError: subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--user", "--break-system-packages", "pypdf"], check=True)
+except ImportError: subprocess.run([sys.executable, "-m", "pip", "install", "-q"] + ([] if os.environ.get("GITHUB_ACTIONS") and "hostedtoolcache" in sys.executable else ["--user", "--break-system-packages"]) + ["pypdf"], check=True); import importlib; importlib.invalidate_caches()
 import logging, pandas as pd
 from pypdf import PdfReader
 logging.getLogger("pypdf").setLevel(logging.ERROR)
