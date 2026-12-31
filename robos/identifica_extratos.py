@@ -7,6 +7,13 @@ UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
 def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper().replace("-", " ").replace("'", " ")).strip()
 def dig(s): return re.sub(r"\D", "", str(s))
 X = pd.read_csv("site_dados/pix_extratos_saidas.csv.gz", sep=";", dtype={"cnpj8": str, "tp": str, "ente_cnpj": str})
+# Várias emendas do mesmo ente caem na mesma conta, e o extrato é devolvido inteiro para cada plano: conta cada lançamento uma vez só.
+# Lançamentos iguais dentro de um mesmo extrato continuam valendo (occ); "planos_conta" guarda todos os planos que mostram o lançamento.
+CH = ["ente_cnpj", "data", "valor", "op", "tp", "cnpj8", "exec"]
+X["occ"] = X.groupby(CH + ["plano"], dropna=False).cumcount()
+X["planos_conta"] = X.groupby(CH + ["occ"], dropna=False).plano.transform(lambda s: ",".join(sorted(set(s.astype(str)))))
+_antes = len(X); X = X.drop_duplicates(CH + ["occ"]).drop(columns="occ")
+print("lançamentos repetidos entre planos removidos:", _antes - len(X), "de", _antes, flush=True)
 X = X[~X.op.fillna("").str.contains(r"APLIC|Aplica|Resgate|RENDE|Provis|Movimento do Dia", case=False)]
 E = X[X.cnpj8.fillna("").str.len() == 8].copy()
 # imposto, INSS e contas de consumo não são pagamento a fornecedor da obra/serviço: ficam à parte
