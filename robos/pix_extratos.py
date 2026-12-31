@@ -77,6 +77,10 @@ if len(X):
     X["ano"] = X.data.astype(str).str[:4]
     pag = X[~X.op.str.contains(r"APLIC|Aplica|Resgate|RENDE|Provis|Movimento do Dia", case=False, na=False)]
     X.to_csv("site_dados/pix_extratos_saidas.csv.gz", sep=";", index=False, compression="gzip")
+    # várias emendas usam a mesma conta: nos totais, cada lançamento conta uma vez (o arquivo guarda todos, por plano)
+    CH = ["ente_cnpj", "data", "valor", "op", "tp", "cnpj8", "exec"]
+    X = X.assign(occ=X.groupby(CH + ["plano"], dropna=False).cumcount()).drop_duplicates(CH + ["occ"]).drop(columns="occ")
+    pag = X[~X.op.str.contains(r"APLIC|Aplica|Resgate|RENDE|Provis|Movimento do Dia", case=False, na=False)]
     rel.append(f"Saídas: {len(X):,} · R$ {X.valor.sum()/1e9:,.2f} bi · sem aplicação/resgate: R$ {pag.valor.sum()/1e9:,.2f} bi")
     rel.append("Por tipo de pessoa (sem aplicações): " + ", ".join(f"{ {'2':'empresa','1':'pessoa física','0':'não informado'}.get(k,k)}: R$ {v/1e6:,.0f} mi" for k, v in pag.groupby('tp').valor.sum().items()))
     rel.append("Empresas com 8 dígitos visíveis: " + f"{(pag.cnpj8 != '').sum():,} pagamentos, R$ {pag[pag.cnpj8 != ''].valor.sum()/1e9:,.2f} bi")

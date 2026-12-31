@@ -275,9 +275,12 @@ PROP.groupby(["uf", "ente", "ano"]).valor.agg(["count", "sum"]).reset_index().to
 # pergunta para a Etapa 2: emenda PIX com pagamentos a empresa, mas sem Relatório de Gestão enviado pela prefeitura
 try:
     RGP = set(pd.read_csv("site_dados/pix_relatorios_pagamentos.csv.gz", sep=";", dtype=str, usecols=["plano"]).plano)
-    SR = E[~E.plano.astype(str).isin(RGP)].groupby(["plano", "ano_emenda", "uf", "ente", "parlamentar"], dropna=False).agg(pagamentos=("valor", "size"), valor_pago=("valor", "sum"), valor_sem_empresa_identificada=("valor", lambda x: x[E.loc[x.index, "cnpj"].isna()].sum())).reset_index()
+    # conta compartilhada: o pagamento só fica "sem relatório" se NENHUMA das emendas da conta tiver relatório
+    _sem = E[[not (set(str(x).split(",")) & RGP) for x in E.planos_conta]].copy()
+    _sem["compartilhado"] = _sem.planos_conta.astype(str).str.contains(",")
+    SR = _sem.groupby(["ente_cnpj", "uf", "ente", "planos_conta", "compartilhado"], dropna=False).agg(pagamentos=("valor", "size"), valor_pago=("valor", "sum"), valor_sem_empresa_identificada=("valor", lambda x: x[E.loc[x.index, "cnpj"].isna()].sum())).reset_index()
     SR.sort_values("valor_pago", ascending=False).to_csv("site_dados/pix_sem_relatorio_gestao.csv.gz", sep=";", index=False, compression="gzip")
-    print("planos sem relatório:", len(SR), "R$", round(SR.valor_pago.sum()/1e9, 2), "bi", flush=True)
+    print("contas/conjuntos de emendas sem relatório:", len(SR), "R$", round(SR.valor_pago.sum()/1e9, 2), "bi", flush=True)
 except Exception as e:
     print("sem lista de planos sem relatório", e)
 # o que ainda não tem empresa única, cidade por cidade, com o motivo (vira pergunta da Etapa 2)
@@ -287,7 +290,7 @@ try:
     _cid_dou = set(zip(DO.uf, DO.mun.map(norm))) if len(DO) else set()
     _cid_pncp = set(zip(pn.uf, pn.municipio.map(norm)))
     S = E[E.cnpj.isna()].copy()
-    S["tem_relatorio"] = S.plano.astype(str).isin(_rg)
+    S["tem_relatorio"] = [bool(set(str(x).split(",")) & _rg) for x in S.planos_conta]
     G = S.groupby(["uf", "mun"]).agg(valor_sem_empresa=("valor", "sum"), pagamentos=("valor", "size"),
                                         planos_sem_relatorio=("plano", lambda x: x[~S.loc[x.index, "tem_relatorio"]].nunique()),
                                         com_candidatas=("candidatas", lambda x: (x.fillna("") != "").sum())).reset_index()
