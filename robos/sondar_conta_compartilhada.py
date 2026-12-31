@@ -1,6 +1,6 @@
 # Dois planos com extrato idêntico usam a mesma conta? Imprime só sim/não (nunca número de banco, agência ou conta).
 import json, hashlib, requests
-B="https://api.transferegov.gestao.gov.br/transferenciasespeciais"
+B="https://especiais.transferegov.sistema.gov.br/maisbrasil-transferencia-especial-backend/api/public"
 H={"User-Agent":"Mozilla/5.0 (pesquisa transparencia)"}
 out=[]
 for a,b in json.load(open("docs/pares_extrato_igual.json")):
