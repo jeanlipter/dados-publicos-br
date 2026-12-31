@@ -10,6 +10,8 @@ from pypdf import PdfReader
 logging.getLogger("pypdf").setLevel(logging.ERROR)
 H = {"User-Agent": "Mozilla/5.0 (dados publicos; cadeaemenda)"}
 CONTR = re.compile(r"(?:CONTRATAD[AO]|VENCEDORA?)S?\b(?:(?!CONTRATANTE).){0,260}?(\d{2}\.\d{3}\.\d{3}\s?/\s?\d{4}\s?-?\s?\d{2})", re.I | re.S)
+import os, threading
+S = int(os.environ.get("SHARD", -1)); LIM = int(os.environ.get("LIMITE_MIN", 150)) * 60; SUF = "" if S < 0 else f"_{S}"
 T0 = time.time(); ROBOTS = {}
 def pode(u):
     b = "{0.scheme}://{0.netloc}".format(urlparse(u))
@@ -45,10 +47,12 @@ g = pd.read_csv("site_dados/pix_sem_empresa_por_cidade.csv.gz", sep=";")
 g = g[(g.uf == "BA") & ~g.mun.str.startswith("ESTADO")].sort_values("valor_sem_empresa", ascending=False)
 linhas, rel = set(), []
 def grava():
-    pd.DataFrame(sorted(linhas), columns=["uf", "mun", "cnpj", "ano"]).to_csv("site_dados/pncp_vencedores_diario_ba_plat.csv.gz", sep=";", index=False, compression="gzip")
-    open("relatorios/diario_ba_plat.md", "w").write("# Diarios proprios BA (plataformas)\n" + "\n".join(rel) + f"\npares={len(linhas)}\n")
-for mun in g.mun:
-    if time.time() - T0 > 150 * 60: break
+    pd.DataFrame(sorted(linhas), columns=["uf", "mun", "cnpj", "ano"]).to_csv(f"site_dados/pncp_vencedores_diario_ba_plat{SUF}.csv.gz", sep=";", index=False, compression="gzip")
+    open(f"relatorios/diario_ba_plat{SUF}.md", "w").write("# Diarios proprios BA (plataformas)\n" + "\n".join(rel) + f"\npares={len(linhas)}\n")
+def fim(): grava(); print("limite de tempo", flush=True); os._exit(0)
+w = threading.Timer(LIM + 120, fim); w.daemon = True; w.start()
+for mun in (g.mun if S < 0 else g.mun.iloc[S::4]):
+    if time.time() - T0 > LIM: break
     slug = re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", mun).encode("ascii", "ignore").decode().lower())
     urls = []
     a = f"https://www.acessoinformacao.com.br/ba/{slug}/diario-oficial"
