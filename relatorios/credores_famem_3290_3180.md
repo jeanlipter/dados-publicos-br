@@ -1,3 +1,3 @@
 # Diário da FAMEM (MA)
 
-Pares cidade×CNPJ: 3744 em 147 cidades · 37 dessas cidades ainda têm pagamento sem empresa única
+Pares cidade×CNPJ: 3192 em 83 cidades · 21 dessas cidades ainda têm pagamento sem empresa única
