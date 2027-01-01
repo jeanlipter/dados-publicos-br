@@ -53,7 +53,11 @@ def fim(): grava(); print("limite de tempo", flush=True); os._exit(0)
 w = threading.Timer(LIM + 120, fim); w.daemon = True; w.start()
 import glob
 feitas = {l.split(":")[0] for f in glob.glob("relatorios/diario_ba_plat*.md") if not f.endswith(f"plat{SUF}.md") for l in open(f) if ":" in l}
-resto = g.mun if S < 0 else g.mun[~g.mun.isin(feitas)].iloc[S % 4::4]
+PULAR = int(os.environ.get("PULAR", 0))
+if PULAR:
+    sobra = {m for f in glob.glob("relatorios/diario_ba_plat*.md") for m, n, l in re.findall(r"^(.+?): arquivos (\d+) · lidos (\d+)", open(f).read(), re.M) if int(n) > 900}
+    resto = g.mun[g.mun.isin(sobra)].iloc[S % 4::4]
+else: resto = g.mun if S < 0 else g.mun[~g.mun.isin(feitas)].iloc[S % 4::4]
 for mun in resto:
     if time.time() - T0 > LIM: break
     slug = re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", mun).encode("ascii", "ignore").decode().lower())
@@ -64,15 +68,16 @@ for mun in resto:
     for y in (2026, 2025, 2024, 2023, 2022):
         for f in ("contratos", "licitacoes"): urls += links(f"{t}?ano={y}&filtro={f}")
     urls = list(dict.fromkeys(urls))
+    urls = urls[PULAR:]
     if not urls: continue
     lidos, antes, ini = 0, len(linhas), time.time()
     with ThreadPoolExecutor(6) as ex:
-        for k in range(0, min(len(urls), 900), 30):
+        for k in range(0, min(len(urls), 3000), 30):
             for res in ex.map(pdf, urls[k:k + 30]):
                 if res is None: continue
                 lidos += 1
                 linhas.update(("BA", mun, c, y) for c, y in res)
-            if time.time() - ini > 15 * 60: break
+            if time.time() - ini > (60 if PULAR else 15) * 60: break
     rel.append(f"{mun}: arquivos {len(urls)} · lidos {lidos} · pares {len(linhas) - antes}"); grava()
     print(rel[-1], flush=True)
 grava()
