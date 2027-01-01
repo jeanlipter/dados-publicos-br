@@ -84,27 +84,27 @@ Fonte usada: “Transfer[eê]ncia Especial da Uni[aã]o”
 
 |   ano |   cidades_receberam |   cidades_pagaram |       recebido |           pago |
 |------:|--------------------:|------------------:|---------------:|---------------:|
-|  2023 |              156.00 |             56.00 | 374,129,972.50 |  80,404,709.33 |
-|  2024 |              148.00 |            103.00 | 351,158,816.00 | 299,455,978.32 |
+|  2023 |              156.00 |             57.00 | 374,129,972.50 |  80,404,709.33 |
+|  2024 |              148.00 |            104.00 | 351,158,816.00 | 299,455,978.32 |
 |  2025 |              153.00 |              1.00 | 324,396,976.86 |     136,379.70 |
-|  2026 |              151.00 |              1.00 | 340,198,601.31 |     988,101.56 |
+|  2026 |              151.00 |              2.00 | 340,198,601.31 |     988,101.56 |
 
-Nomes que não casaram (pagaram mas não aparecem recebendo): 0 → []
+Nomes que não casaram (pagaram mas não aparecem recebendo): 19 → ['ALMAS', 'AUTARQUIA DE MANUTENCAO E LIMPEZA URBANA DO RECIFE', 'AUTARQUIA DE URBANIZACAO DO RECIFE', 'BOA VISTA', 'CAPIBARIBE', 'CARRO', 'COROA GRANDE', 'EGITO', 'GOITA', 'GUARARAPES', 'ITAENGA', 'ITAMARACA', 'LERIO', 'MATA', 'NORTE']
 
 Maior dinheiro de emenda PIX ainda não pago:
 
-| mun          |      recebido |          pago |   ainda_nao_pago |
-|:-------------|--------------:|--------------:|-----------------:|
-| SAO CAETANO  | 42,752,109.05 |    533,227.44 |    42,218,881.61 |
-| BOM JARDIM   | 45,647,520.09 |  8,312,468.69 |    37,335,051.40 |
-| PAUDALHO     | 26,193,166.00 |          0.00 |    26,193,166.00 |
-| SURUBIM      | 24,050,451.00 |  1,533,012.79 |    22,517,438.21 |
-| JUCATI       | 18,872,322.91 |          0.00 |    18,872,322.91 |
-| SANHARO      | 27,288,000.00 |  9,074,509.33 |    18,213,490.67 |
-| BOM CONSELHO | 17,640,348.00 |          0.00 |    17,640,348.00 |
-| IATI         | 16,085,159.00 |          0.00 |    16,085,159.00 |
-| LAGOA GRANDE | 15,168,506.97 |          0.00 |    15,168,506.97 |
-| BREJINHO     | 36,240,161.50 | 21,427,224.89 |    14,812,936.61 |
+| mun                  |      recebido |         pago |   ainda_nao_pago |
+|:---------------------|--------------:|-------------:|-----------------:|
+| SAO CAETANO          | 42,752,109.05 |   533,227.44 |    42,218,881.61 |
+| BOM JARDIM           | 45,647,520.09 | 8,312,468.69 |    37,335,051.40 |
+| PAUDALHO             | 26,193,166.00 |         0.00 |    26,193,166.00 |
+| SURUBIM              | 24,050,451.00 | 1,533,012.79 |    22,517,438.21 |
+| RECIFE               | 21,491,049.00 | 1,418,361.90 |    20,072,687.10 |
+| JUCATI               | 18,872,322.91 |         0.00 |    18,872,322.91 |
+| SANHARO              | 27,288,000.00 | 9,074,509.33 |    18,213,490.67 |
+| BOM CONSELHO         | 17,640,348.00 |         0.00 |    17,640,348.00 |
+| SAO LOURENCO DA MATA | 16,251,640.63 |         0.00 |    16,251,640.63 |
+| IATI                 | 16,085,159.00 |         0.00 |    16,085,159.00 |
 
 Quem mais recebeu dinheiro de emenda das prefeituras:
 
