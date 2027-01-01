@@ -51,8 +51,8 @@ Cidades que mais receberam emenda:
 | SP|ITAPEVI            | ITAPEVI            | SP   |   234,701,813.75 |     93,304,641.06 | 12,000,000.00 |           0.13 |      2.00 |
 | RJ|NOVA FRIBURGO      | NOVA FRIBURGO      | RJ   |   300,518,722.61 |    129,291,813.32 | 11,937,274.00 |           0.09 |      4.00 |
 | RJ|CABO FRIO          | CABO FRIO          | RJ   |   752,699,736.64 |    238,327,443.28 | 10,001,400.00 |           0.04 |      3.00 |
-| RJ|DUQUE DE CAXIAS    | DUQUE DE CAXIAS    | RJ   | 1,095,389,637.04 |    732,783,135.62 | 10,000,000.00 |           0.01 |      1.00 |
 | SP|CAJAMAR            | CAJAMAR            | SP   |   155,180,729.97 |     64,581,477.64 | 10,000,000.00 |           0.15 |      1.00 |
+| RJ|DUQUE DE CAXIAS    | DUQUE DE CAXIAS    | RJ   | 1,095,389,637.04 |    732,783,135.62 | 10,000,000.00 |           0.01 |      1.00 |
 | CE|CAUCAIA            | CAUCAIA            | CE   |   892,216,917.56 |    266,344,352.69 |  9,213,976.00 |           0.03 |      1.00 |
 | SP|CARAPICUIBA        | CARAPICUIBA        | SP   |   252,653,399.19 |     97,856,759.16 |  8,316,000.00 |           0.08 |      1.00 |
 | RJ|RIO DE JANEIRO     | RIO DE JANEIRO     | RJ   | 7,962,612,397.90 |  6,140,481,472.79 |  8,299,792.00 |           0.00 |      5.00 |
@@ -67,61 +67,61 @@ nenhuma
 
 ## 2026
 
-Emendas pagas no ano: R$ 33,438,680,025.26 · com cidade definida: R$ 854,443,825.52 · sem cidade (estado, nacional ou várias): R$ 32,584,236,199.74
+Emendas pagas no ano: R$ 33,786,442,236.88 · com cidade definida: R$ 827,828,661.86 · sem cidade (estado, nacional ou várias): R$ 32,958,613,575.02
 
 Para onde vai a emenda sem cidade definida (15 maiores):
 
 | Localidade de aplicação do recurso   |                R$ |
 |:-------------------------------------|------------------:|
-| MÚLTIPLO                             | 30,015,114,185.06 |
-| Nacional                             |    317,992,572.81 |
-| MATO GROSSO (UF)                     |    248,435,638.82 |
-| RIO DE JANEIRO (UF)                  |    238,197,801.36 |
-| SÃO PAULO (UF)                       |    216,208,981.57 |
-| BAHIA (UF)                           |    197,706,893.17 |
-| DISTRITO FEDERAL (UF)                |    155,465,017.94 |
-| MATO GROSSO DO SUL (UF)              |    150,293,514.63 |
-| ACRE (UF)                            |    114,373,045.68 |
-| PARANÁ (UF)                          |    107,857,690.22 |
-| ALAGOAS (UF)                         |     96,624,735.42 |
-| RIO GRANDE DO SUL (UF)               |     82,612,183.26 |
-| CEARÁ (UF)                           |     82,065,621.39 |
-| MINAS GERAIS (UF)                    |     77,759,316.22 |
-| RORAIMA (UF)                         |     66,773,118.94 |
+| MÚLTIPLO                             | 30,311,845,677.55 |
+| Nacional                             |    325,967,751.07 |
+| MATO GROSSO (UF)                     |    250,427,864.73 |
+| RIO DE JANEIRO (UF)                  |    242,134,883.88 |
+| SÃO PAULO (UF)                       |    216,075,102.81 |
+| BAHIA (UF)                           |    206,397,775.57 |
+| DISTRITO FEDERAL (UF)                |    156,463,509.83 |
+| MATO GROSSO DO SUL (UF)              |    149,489,599.23 |
+| ACRE (UF)                            |    117,005,893.41 |
+| RIO GRANDE DO SUL (UF)               |    109,961,453.00 |
+| PARANÁ (UF)                          |    108,711,609.27 |
+| ALAGOAS (UF)                         |     96,772,306.92 |
+| CEARÁ (UF)                           |     82,113,250.27 |
+| MINAS GERAIS (UF)                    |     79,604,212.49 |
+| RORAIMA (UF)                         |     70,588,770.47 |
 
-Cidades ligadas: 5,570 · cidades com repasse e sem nenhuma emenda paga: 5,085 · cidades de emenda que não acharam repasse pelo nome: 0
+Cidades ligadas: 5,570 · cidades com repasse e sem nenhuma emenda paga: 5,091 · cidades de emenda que não acharam repasse pelo nome: 0
 
-Soma de conferência: emenda com cidade ligada R$ 854,443,825.52 + não ligada R$ 0.00 = R$ 854,443,825.52 (tem que dar R$ 854,443,825.52)
+Soma de conferência: emenda com cidade ligada R$ 827,828,661.86 + não ligada R$ 0.00 = R$ 827,828,661.86 (tem que dar R$ 827,828,661.86)
 
 Cidades que mais receberam emenda:
 
-| k                        | nome                  | uf   |    repasse_total |   nao_obrigatorio |   emenda_paga |   parte_emenda |   autores |
-|:-------------------------|:----------------------|:-----|-----------------:|------------------:|--------------:|---------------:|----------:|
-| SP|EMBU DAS ARTES        | EMBU DAS ARTES        | SP   |   310,951,918.11 |    174,804,744.97 | 33,852,007.00 |           0.19 |      2.00 |
-| RR|BOA VISTA             | BOA VISTA             | RR   | 1,644,225,481.18 |    486,290,244.24 | 27,402,478.70 |           0.06 |      7.00 |
-| CE|FORTALEZA             | FORTALEZA             | CE   | 5,369,288,432.60 |  2,454,046,317.93 | 25,400,000.00 |           0.01 |      5.00 |
-| MG|MURIAE                | MURIAE                | MG   |   410,980,439.02 |    306,343,496.63 | 24,620,000.00 |           0.08 |      3.00 |
-| AC|RIO BRANCO            | RIO BRANCO            | AC   | 1,062,602,902.97 |    370,409,225.58 | 22,589,184.60 |           0.06 |      4.00 |
-| AM|PARINTINS             | PARINTINS             | AM   |   454,387,081.30 |    255,220,132.40 | 20,206,375.99 |           0.08 |      2.00 |
-| PA|ANANINDEUA            | ANANINDEUA            | PA   |   808,046,407.76 |    401,736,024.20 | 20,130,000.00 |           0.05 |      1.00 |
-| AM|TEFE                  | TEFE                  | AM   |   520,205,427.66 |    285,109,343.41 | 19,950,000.00 |           0.07 |      1.00 |
-| MS|CAMPO GRANDE          | CAMPO GRANDE          | MS   | 1,478,040,870.81 |    973,168,103.76 | 19,828,482.95 |           0.02 |      3.00 |
-| MG|UBERLANDIA            | UBERLANDIA            | MG   |   871,113,810.16 |    565,665,080.54 | 19,702,905.52 |           0.03 |      4.00 |
-| PR|CURITIBA              | CURITIBA              | PR   | 3,142,544,506.19 |  2,340,287,347.03 | 19,489,348.93 |           0.01 |      2.00 |
-| AP|SANTANA               | SANTANA               | AP   |   336,098,747.81 |    191,146,739.89 | 13,025,207.00 |           0.07 |      3.00 |
-| SP|OSASCO                | OSASCO                | SP   |   423,056,831.56 |    253,502,229.44 | 13,000,000.00 |           0.05 |      2.00 |
-| RJ|SAO GONCALO           | SAO GONCALO           | RJ   |   907,154,274.05 |    705,801,640.07 | 12,500,000.00 |           0.02 |      2.00 |
-| SP|CARAPICUIBA           | CARAPICUIBA           | SP   |   260,431,162.73 |    125,939,530.60 | 11,940,000.00 |           0.09 |      1.00 |
-| SP|GUARULHOS             | GUARULHOS             | SP   |   745,034,557.55 |    534,327,636.59 | 11,002,906.82 |           0.02 |      4.00 |
-| RJ|SAO JOAO DE MERITI    | SAO JOAO DE MERITI    | RJ   |   523,669,500.18 |    325,794,482.47 | 10,360,789.73 |           0.03 |      1.00 |
-| GO|AGUAS LINDAS DE GOIAS | AGUAS LINDAS DE GOIAS | GO   |   389,758,169.73 |    166,476,722.81 | 10,000,000.00 |           0.06 |      1.00 |
-| CE|MARACANAU             | MARACANAU             | CE   |   788,576,814.17 |    272,319,267.09 |  9,000,007.00 |           0.03 |      1.00 |
-| SP|MOGI DAS CRUZES       | MOGI DAS CRUZES       | SP   |   340,320,726.77 |    178,576,467.68 |  8,000,000.00 |           0.04 |      1.00 |
-| RJ|CABO FRIO             | CABO FRIO             | RJ   |   844,510,575.54 |    312,587,452.21 |  8,000,000.00 |           0.03 |      3.00 |
-| CE|PACATUBA              | PACATUBA              | CE   |   255,162,196.88 |     77,059,687.85 |  7,847,500.00 |           0.10 |      1.00 |
-| PA|CURUCA                | CURUCA                | PA   |   159,012,262.54 |     60,168,006.71 |  7,462,500.00 |           0.12 |      1.00 |
-| PA|TERRA ALTA            | TERRA ALTA            | PA   |    76,504,935.07 |     44,778,466.48 |  7,462,500.00 |           0.17 |      1.00 |
-| RR|PACARAIMA             | PACARAIMA             | RR   |    99,247,102.71 |     45,865,234.09 |  7,194,918.00 |           0.16 |      3.00 |
+| k                     | nome               | uf   |    repasse_total |   nao_obrigatorio |   emenda_paga |   parte_emenda |   autores |
+|:----------------------|:-------------------|:-----|-----------------:|------------------:|--------------:|---------------:|----------:|
+| SP|EMBU DAS ARTES     | EMBU DAS ARTES     | SP   |   328,950,918.11 |    192,803,744.97 | 33,852,007.00 |           0.18 |      2.00 |
+| RR|BOA VISTA          | BOA VISTA          | RR   | 1,668,951,017.52 |    511,015,780.58 | 27,402,478.70 |           0.05 |      7.00 |
+| CE|FORTALEZA          | FORTALEZA          | CE   | 5,539,173,975.05 |  2,623,931,860.38 | 25,400,000.00 |           0.01 |      5.00 |
+| MG|MURIAE             | MURIAE             | MG   |   414,491,942.90 |    309,855,000.51 | 24,620,000.00 |           0.08 |      3.00 |
+| AC|RIO BRANCO         | RIO BRANCO         | AC   | 1,064,809,194.27 |    372,615,516.88 | 20,997,184.60 |           0.06 |      3.00 |
+| AM|PARINTINS          | PARINTINS          | AM   |   457,112,884.90 |    257,945,936.00 | 20,206,375.99 |           0.08 |      2.00 |
+| PA|ANANINDEUA         | ANANINDEUA         | PA   |   815,695,860.26 |    409,385,476.70 | 20,130,000.00 |           0.05 |      1.00 |
+| AM|TEFE               | TEFE               | AM   |   526,205,191.18 |    291,109,106.93 | 19,950,000.00 |           0.07 |      1.00 |
+| MS|CAMPO GRANDE       | CAMPO GRANDE       | MS   | 1,498,044,240.99 |    993,171,473.94 | 19,828,482.95 |           0.02 |      3.00 |
+| MG|UBERLANDIA         | UBERLANDIA         | MG   |   872,051,722.79 |    566,602,993.17 | 19,702,905.52 |           0.03 |      3.00 |
+| PR|CURITIBA           | CURITIBA           | PR   | 3,154,427,995.71 |  2,352,170,836.55 | 19,489,348.93 |           0.01 |      2.00 |
+| AP|SANTANA            | SANTANA            | AP   |   350,691,084.12 |    205,739,076.20 | 13,025,207.00 |           0.06 |      3.00 |
+| SP|OSASCO             | OSASCO             | SP   |   448,847,434.56 |    279,292,832.44 | 13,000,000.00 |           0.05 |      2.00 |
+| RJ|SAO GONCALO        | SAO GONCALO        | RJ   |   913,735,863.37 |    712,383,229.39 | 12,500,000.00 |           0.02 |      2.00 |
+| SP|CARAPICUIBA        | CARAPICUIBA        | SP   |   266,929,273.79 |    132,437,641.66 | 11,940,000.00 |           0.09 |      1.00 |
+| SP|GUARULHOS          | GUARULHOS          | SP   |   745,285,774.56 |    534,578,853.60 | 11,002,906.82 |           0.02 |      4.00 |
+| RJ|SAO JOAO DE MERITI | SAO JOAO DE MERITI | RJ   |   538,099,524.01 |    340,224,506.30 | 10,360,789.73 |           0.03 |      1.00 |
+| CE|MARACANAU          | MARACANAU          | CE   |   790,766,828.29 |    274,509,281.21 |  9,000,007.00 |           0.03 |      1.00 |
+| RJ|CABO FRIO          | CABO FRIO          | RJ   |   847,730,763.17 |    315,807,639.84 |  8,000,000.00 |           0.03 |      3.00 |
+| SP|MOGI DAS CRUZES    | MOGI DAS CRUZES    | SP   |   340,409,348.69 |    178,665,089.60 |  8,000,000.00 |           0.04 |      1.00 |
+| CE|PACATUBA           | PACATUBA           | CE   |   259,392,559.97 |     81,290,050.94 |  7,847,500.00 |           0.10 |      1.00 |
+| PA|TERRA ALTA         | TERRA ALTA         | PA   |    76,651,756.29 |     44,925,287.70 |  7,462,500.00 |           0.17 |      1.00 |
+| PA|CURUCA             | CURUCA             | PA   |   159,137,111.38 |     60,292,855.55 |  7,462,500.00 |           0.12 |      1.00 |
+| RR|PACARAIMA          | PACARAIMA          | RR   |    99,351,040.80 |     45,969,172.18 |  7,194,918.00 |           0.16 |      3.00 |
+| RJ|RIO DAS OSTRAS     | RIO DAS OSTRAS     | RJ   |   521,853,989.35 |    113,965,283.91 |  7,000,000.00 |           0.06 |      3.00 |
 
 Cidades com mais emenda paga do que repasse não obrigatório (0) — ponto para explicar, não acusação:
 
@@ -207,39 +207,39 @@ Cidades que mais receberam emenda:
 
 ## 2026
 
-Recebido por favorecidos: **R$ 45,088,670,784.43** · linhas: 108,405 · negativas: 126
+Recebido por favorecidos: **R$ 45,681,148,113.82** · linhas: 110,026 · negativas: 125
 
 Por tipo de quem recebeu:
 
 | Tipo Favorecido    |                R$ |
 |:-------------------|------------------:|
-| Pessoa Jurídica    | 44,934,940,680.34 |
-| Sem informação     |    111,565,532.29 |
-| Pessoa Fisica      |     22,284,088.80 |
-| Inscrição Genérica |     10,229,834.47 |
-| Inscrição Genéric  |      6,188,176.45 |
-| Unidade Gestora    |      3,462,472.08 |
+| Pessoa Jurídica    | 45,522,854,316.70 |
+| Sem informação     |    114,130,044.61 |
+| Pessoa Fisica      |     23,887,320.08 |
+| Inscrição Genérica |     10,384,208.35 |
+| Inscrição Genéric  |      6,181,706.45 |
+| Unidade Gestora    |      3,710,517.63 |
 
 Por tipo de emenda:
 
 | Tipo de Emenda                                             |                R$ |
 |:-----------------------------------------------------------|------------------:|
-| Emenda Individual - Transferências com Finalidade Definida | 19,319,779,556.55 |
-| Emenda de Comissão                                         | 10,045,334,266.73 |
-| Emenda de Bancada                                          |  8,376,106,977.93 |
-| Emenda Individual - Transferências Especiais               |  6,764,398,510.54 |
-| Emenda de Relator                                          |    583,051,472.68 |
+| Emenda Individual - Transferências com Finalidade Definida | 19,486,536,329.04 |
+| Emenda de Comissão                                         | 10,294,597,932.13 |
+| Emenda de Bancada                                          |  8,546,583,248.25 |
+| Emenda Individual - Transferências Especiais               |  6,764,896,010.54 |
+| Emenda de Relator                                          |    588,534,593.86 |
 
-Cidades com alguma emenda recebida: 5,557 de 5,570 · locais de emenda que não ligaram com cidade: 5 (R$ 142,005,855.15)
-Conferência: ligadas R$ 44,946,664,929.28 + não ligadas R$ 142,005,855.15 = R$ 45,088,670,784.43 (tem que dar R$ 45,088,670,784.43)
+Cidades com alguma emenda recebida: 5,559 de 5,570 · locais de emenda que não ligaram com cidade: 5 (R$ 144,579,347.55)
+Conferência: ligadas R$ 45,536,568,766.27 + não ligadas R$ 144,579,347.55 = R$ 45,681,148,113.82 (tem que dar R$ 45,681,148,113.82)
 
 Locais que não ligaram (maiores):
 
 | k                       |             R$ |
 |:------------------------|---------------:|
-| NAN|SEM INFORMACAO      | 125,707,097.41 |
+| NAN|SEM INFORMACAO      | 128,265,139.73 |
 | RN|PRESIDENTE JUSCELINO |  11,419,133.78 |
-| RN|AUGUSTO SEVERO       |   4,705,595.29 |
+| RN|AUGUSTO SEVERO       |   4,721,045.37 |
 | -1|SEM INFORMACAO       |     174,007.65 |
 | RO|BOA VISTA            |          21.02 |
 
@@ -247,33 +247,33 @@ Cidades que mais receberam emenda:
 
 | k                  | nome            | uf   |     repasse_total |   nao_obrigatorio |   emenda_recebida |   parte_emenda |   autores |
 |:-------------------|:----------------|:-----|------------------:|------------------:|------------------:|---------------:|----------:|
-| DF|BRASILIA        | BRASILIA        | DF   | 10,607,678,930.99 | 10,311,897,815.42 |  1,460,105,341.41 |           0.14 |    643.00 |
-| RJ|RIO DE JANEIRO  | RIO DE JANEIRO  | RJ   | 53,584,484,298.21 | 51,865,207,407.31 |    912,173,976.36 |           0.02 |    307.00 |
-| SP|SAO PAULO       | SAO PAULO       | SP   |  9,312,942,950.45 |  7,950,623,805.19 |    763,148,847.43 |           0.10 |    366.00 |
-| AP|MACAPA          | MACAPA          | AP   |  1,146,607,709.89 |    410,503,592.40 |    521,960,231.52 |           1.27 |     34.00 |
-| MT|CUIABA          | CUIABA          | MT   |  1,047,828,167.13 |    699,157,372.22 |    458,441,521.55 |           0.66 |     64.00 |
-| BA|SALVADOR        | SALVADOR        | BA   |  3,635,788,619.97 |  1,594,432,167.44 |    456,884,318.61 |           0.29 |    118.00 |
-| CE|FORTALEZA       | FORTALEZA       | CE   |  5,369,288,432.60 |  2,454,046,317.93 |    438,827,075.01 |           0.18 |    124.00 |
-| RS|PORTO ALEGRE    | PORTO ALEGRE    | RS   |  2,374,884,778.79 |  1,811,811,050.51 |    400,407,280.92 |           0.22 |    168.00 |
-| PR|CURITIBA        | CURITIBA        | PR   |  3,142,544,506.19 |  2,340,287,347.03 |    393,462,241.79 |           0.17 |    233.00 |
-| RR|BOA VISTA       | BOA VISTA       | RR   |  1,644,225,481.18 |    486,290,244.24 |    371,412,564.95 |           0.76 |     27.00 |
-| ES|VITORIA         | VITORIA         | ES   |    678,060,079.26 |    239,410,488.05 |    348,645,507.35 |           1.46 |     91.00 |
-| AC|RIO BRANCO      | RIO BRANCO      | AC   |  1,062,602,902.97 |    370,409,225.58 |    322,198,388.59 |           0.87 |     44.00 |
-| PI|TERESINA        | TERESINA        | PI   |  2,296,826,434.61 |    918,348,936.57 |    321,562,024.52 |           0.35 |    162.00 |
-| MG|BELO HORIZONTE  | BELO HORIZONTE  | MG   |  4,891,648,386.52 |  3,516,578,334.39 |    311,664,207.57 |           0.09 |    230.00 |
-| MG|POUSO ALEGRE    | POUSO ALEGRE    | MG   |    402,531,018.57 |    234,867,894.33 |    307,777,312.44 |           1.31 |     92.00 |
-| RO|PORTO VELHO     | PORTO VELHO     | RO   |  1,185,003,101.16 |    475,655,234.83 |    300,403,242.62 |           0.63 |     41.00 |
-| AL|MACEIO          | MACEIO          | AL   |  1,914,370,210.82 |    953,967,481.49 |    295,225,906.20 |           0.31 |     68.00 |
-| SC|FLORIANOPOLIS   | FLORIANOPOLIS   | SC   |    639,767,122.18 |    337,474,768.14 |    247,896,129.25 |           0.73 |     87.00 |
-| RJ|DUQUE DE CAXIAS | DUQUE DE CAXIAS | RJ   |  1,263,198,947.37 |    896,311,434.85 |    240,697,761.55 |           0.27 |     62.00 |
-| AM|MANAUS          | MANAUS          | AM   |  4,696,672,554.68 |  2,843,912,978.96 |    230,885,869.01 |           0.08 |    134.00 |
-| GO|GOIANIA         | GOIANIA         | GO   |  2,124,118,277.57 |  1,213,644,318.55 |    225,928,378.52 |           0.19 |    200.00 |
-| MS|CAMPO GRANDE    | CAMPO GRANDE    | MS   |  1,478,040,870.81 |    973,168,103.76 |    214,890,996.54 |           0.22 |     74.00 |
-| PE|RECIFE          | RECIFE          | PE   |  3,095,174,369.59 |  1,755,873,366.93 |    197,436,621.69 |           0.11 |    114.00 |
-| RN|NATAL           | NATAL           | RN   |  1,490,753,746.23 |    727,016,901.93 |    133,416,173.75 |           0.18 |     73.00 |
-| GO|CATALAO         | CATALAO         | GO   |    217,307,152.51 |     83,065,183.91 |    120,614,440.11 |           1.45 |     70.00 |
-| AM|TEFE            | TEFE            | AM   |    520,205,427.66 |    285,109,343.41 |    117,016,716.38 |           0.41 |     13.00 |
-| TO|PALMAS          | PALMAS          | TO   |    940,329,696.73 |    317,889,347.45 |    116,544,025.05 |           0.37 |     61.00 |
-| PA|BELEM           | BELEM           | PA   |  2,070,488,920.35 |    977,709,464.91 |    113,408,431.81 |           0.12 |     72.00 |
-| PB|JOAO PESSOA     | JOAO PESSOA     | PB   |  1,908,381,459.34 |    795,959,159.66 |    113,360,653.89 |           0.14 |     64.00 |
-| RJ|SAO GONCALO     | SAO GONCALO     | RJ   |    907,154,274.05 |    705,801,640.07 |    112,841,578.61 |           0.16 |     44.00 |
+| DF|BRASILIA        | BRASILIA        | DF   | 10,813,599,308.87 | 10,517,818,193.30 |  1,492,881,250.28 |           0.14 |    645.00 |
+| RJ|RIO DE JANEIRO  | RIO DE JANEIRO  | RJ   | 53,854,238,893.51 | 52,134,962,002.61 |    928,447,355.30 |           0.02 |    311.00 |
+| SP|SAO PAULO       | SAO PAULO       | SP   |  9,744,451,285.73 |  8,382,132,140.47 |    773,169,364.48 |           0.09 |    367.00 |
+| AP|MACAPA          | MACAPA          | AP   |  1,173,455,369.05 |    437,351,251.56 |    537,078,897.15 |           1.23 |     34.00 |
+| BA|SALVADOR        | SALVADOR        | BA   |  3,638,450,869.93 |  1,597,094,417.40 |    468,106,299.15 |           0.29 |    119.00 |
+| MT|CUIABA          | CUIABA          | MT   |  1,056,254,761.72 |    707,583,966.81 |    463,425,642.48 |           0.65 |     65.00 |
+| CE|FORTALEZA       | FORTALEZA       | CE   |  5,539,173,975.05 |  2,623,931,860.38 |    439,996,949.54 |           0.17 |    124.00 |
+| RS|PORTO ALEGRE    | PORTO ALEGRE    | RS   |  2,379,679,389.86 |  1,816,605,661.58 |    405,007,551.13 |           0.22 |    169.00 |
+| PR|CURITIBA        | CURITIBA        | PR   |  3,154,427,995.71 |  2,352,170,836.55 |    396,971,597.45 |           0.17 |    237.00 |
+| RR|BOA VISTA       | BOA VISTA       | RR   |  1,668,951,017.52 |    511,015,780.58 |    376,973,305.45 |           0.74 |     28.00 |
+| ES|VITORIA         | VITORIA         | ES   |    679,978,383.29 |    241,328,792.08 |    350,733,208.34 |           1.45 |     92.00 |
+| MG|POUSO ALEGRE    | POUSO ALEGRE    | MG   |    404,134,954.26 |    236,471,830.02 |    342,787,355.40 |           1.45 |     92.00 |
+| PI|TERESINA        | TERESINA        | PI   |  2,304,141,704.34 |    925,664,206.30 |    335,671,606.11 |           0.36 |    166.00 |
+| AC|RIO BRANCO      | RIO BRANCO      | AC   |  1,064,809,194.27 |    372,615,516.88 |    331,856,474.15 |           0.89 |     44.00 |
+| MG|BELO HORIZONTE  | BELO HORIZONTE  | MG   |  4,901,835,983.99 |  3,526,765,931.86 |    317,430,609.18 |           0.09 |    230.00 |
+| RO|PORTO VELHO     | PORTO VELHO     | RO   |  1,191,954,080.01 |    482,606,213.68 |    304,638,412.37 |           0.63 |     41.00 |
+| AL|MACEIO          | MACEIO          | AL   |  1,945,405,207.82 |    985,002,478.49 |    295,234,506.20 |           0.30 |     68.00 |
+| SC|FLORIANOPOLIS   | FLORIANOPOLIS   | SC   |    640,276,379.92 |    337,984,025.88 |    248,203,876.55 |           0.73 |     88.00 |
+| RJ|DUQUE DE CAXIAS | DUQUE DE CAXIAS | RJ   |  1,270,753,486.11 |    903,865,973.59 |    240,725,028.48 |           0.27 |     64.00 |
+| AM|MANAUS          | MANAUS          | AM   |  4,711,979,913.74 |  2,859,220,338.02 |    232,254,443.32 |           0.08 |    135.00 |
+| GO|GOIANIA         | GOIANIA         | GO   |  2,136,774,660.01 |  1,226,300,700.99 |    227,047,810.82 |           0.19 |    203.00 |
+| MS|CAMPO GRANDE    | CAMPO GRANDE    | MS   |  1,498,044,240.99 |    993,171,473.94 |    223,762,845.58 |           0.23 |     76.00 |
+| PE|RECIFE          | RECIFE          | PE   |  3,171,961,619.45 |  1,832,660,616.79 |    201,846,095.40 |           0.11 |    114.00 |
+| RN|NATAL           | NATAL           | RN   |  1,495,210,914.46 |    731,474,070.16 |    136,173,885.85 |           0.19 |     73.00 |
+| PB|JOAO PESSOA     | JOAO PESSOA     | PB   |  1,929,543,491.58 |    817,121,191.90 |    128,113,683.67 |           0.16 |     66.00 |
+| GO|CATALAO         | CATALAO         | GO   |    221,510,705.62 |     87,268,737.02 |    121,851,192.74 |           1.40 |     71.00 |
+| AM|TEFE            | TEFE            | AM   |    526,205,191.18 |    291,109,106.93 |    117,990,716.38 |           0.41 |     13.00 |
+| MA|SAO LUIS        | SAO LUIS        | MA   |  2,217,064,556.15 |    761,810,443.40 |    116,877,428.23 |           0.15 |     70.00 |
+| TO|PALMAS          | PALMAS          | TO   |    968,307,336.42 |    345,866,987.14 |    116,797,371.55 |           0.34 |     61.00 |
+| PA|BELEM           | BELEM           | PA   |  2,109,038,709.77 |  1,016,259,254.33 |    114,160,052.82 |           0.11 |     73.00 |

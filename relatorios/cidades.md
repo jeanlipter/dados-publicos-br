@@ -406,55 +406,55 @@ Conferência com o protótipo — Macedônia (SP): R$ 440,000.00
 
 ## 2026
 
-Total recebido: **R$ 45,088,670,784.43** · cidades: 5,562 · favorecidos: 28,848 · autores: 978
+Total recebido: **R$ 45,681,148,113.82** · cidades: 5,564 · favorecidos: 29,264 · autores: 978
 Conferência (cidades, categorias e autores somam o total): diferença R$ 0.00
 
 Para quem foi:
 
 | categoria                                                  |                R$ |
 |:-----------------------------------------------------------|------------------:|
-| Prefeitura e órgãos da cidade                              | 33,775,693,784.70 |
-| Governo do estado                                          |  4,292,449,129.44 |
-| Entidade sem fins lucrativos                               |  3,619,421,632.37 |
-| Empresa                                                    |  2,656,038,957.85 |
-| Banco ou empresa pública (ex.: Caixa, que opera contratos) |    396,968,742.22 |
+| Prefeitura e órgãos da cidade                              | 34,115,787,392.23 |
+| Governo do estado                                          |  4,333,245,523.43 |
+| Entidade sem fins lucrativos                               |  3,709,474,855.64 |
+| Empresa                                                    |  2,763,571,213.98 |
+| Banco ou empresa pública (ex.: Caixa, que opera contratos) |    406,470,248.88 |
 | Consórcio de cidades                                       |    194,938,976.07 |
-| Outro                                                      |    153,159,561.78 |
+| Outro                                                      |    157,659,903.59 |
 
 Natureza jurídica de quem recebeu, e em que categoria o robô colocou (40 maiores — conferir):
 
 |                                                                                                |                R$ |
 |:-----------------------------------------------------------------------------------------------|------------------:|
-| ('Fundo Público da Administração Direta Municipal', 'Prefeitura e órgãos da cidade')           | 23,764,472,838.52 |
-| ('Município', 'Prefeitura e órgãos da cidade')                                                 |  9,987,737,233.04 |
-| ('Fundo Público da Administração Direta Estadual ou do Distrito Federal', 'Governo do estado') |  2,956,223,567.45 |
-| ('Sociedade Empresária Limitada', 'Empresa')                                                   |  2,549,310,991.24 |
-| ('Associação Privada', 'Entidade sem fins lucrativos')                                         |  2,494,352,962.09 |
-| ('Fundação Privada', 'Entidade sem fins lucrativos')                                           |    894,883,390.73 |
-| ('Órgão Público do Poder Executivo Estadual ou do Distrito Federal', 'Governo do estado')      |    615,724,483.49 |
-| ('Estado ou Distrito Federal', 'Governo do estado')                                            |    498,154,343.93 |
-| ('Empresa Pública', 'Banco ou empresa pública (ex.: Caixa, que opera contratos)')              |    266,043,089.94 |
-| ('Autarquia Estadual ou do Distrito Federal', 'Governo do estado')                             |    197,214,589.08 |
+| ('Fundo Público da Administração Direta Municipal', 'Prefeitura e órgãos da cidade')           | 23,945,616,682.52 |
+| ('Município', 'Prefeitura e órgãos da cidade')                                                 | 10,146,686,996.57 |
+| ('Fundo Público da Administração Direta Estadual ou do Distrito Federal', 'Governo do estado') |  2,974,479,081.45 |
+| ('Sociedade Empresária Limitada', 'Empresa')                                                   |  2,655,586,857.09 |
+| ('Associação Privada', 'Entidade sem fins lucrativos')                                         |  2,560,212,042.81 |
+| ('Fundação Privada', 'Entidade sem fins lucrativos')                                           |    911,689,916.12 |
+| ('Órgão Público do Poder Executivo Estadual ou do Distrito Federal', 'Governo do estado')      |    629,363,309.93 |
+| ('Estado ou Distrito Federal', 'Governo do estado')                                            |    503,247,776.98 |
+| ('Empresa Pública', 'Banco ou empresa pública (ex.: Caixa, que opera contratos)')              |    267,749,706.57 |
+| ('Autarquia Estadual ou do Distrito Federal', 'Governo do estado')                             |    199,484,155.76 |
 | ('Consórcio Público de Direito Público (Associação Pública)', 'Consórcio de cidades')          |    194,938,976.07 |
-| ('Sem informação', 'Outro')                                                                    |    153,154,290.03 |
-| ('Sociedade de Economia Mista', 'Banco ou empresa pública (ex.: Caixa, que opera contratos)')  |    130,925,652.28 |
-| ('Cooperativa', 'Entidade sem fins lucrativos')                                                |     77,751,211.70 |
-| ('Sociedade Anônima Fechada', 'Empresa')                                                       |     63,652,749.41 |
-| ('Serviço Social Autônomo', 'Entidade sem fins lucrativos')                                    |     58,850,195.29 |
-| ('Organização Internacional', 'Entidade sem fins lucrativos')                                  |     49,255,983.03 |
-| ('Entidade Sindical', 'Entidade sem fins lucrativos')                                          |     24,970,832.69 |
-| ('Fundação Pública de Direito Público Estadual ou do Distrito Federal', 'Governo do estado')   |     20,237,482.21 |
-| ('Empresário (Individual)', 'Empresa')                                                         |     19,516,862.88 |
+| ('Sem informação', 'Outro')                                                                    |    157,654,631.84 |
+| ('Sociedade de Economia Mista', 'Banco ou empresa pública (ex.: Caixa, que opera contratos)')  |    138,720,542.31 |
+| ('Cooperativa', 'Entidade sem fins lucrativos')                                                |     80,018,038.86 |
+| ('Sociedade Anônima Fechada', 'Empresa')                                                       |     63,733,164.82 |
+| ('Serviço Social Autônomo', 'Entidade sem fins lucrativos')                                    |     60,232,235.29 |
+| ('Organização Internacional', 'Entidade sem fins lucrativos')                                  |     50,255,983.03 |
+| ('Entidade Sindical', 'Entidade sem fins lucrativos')                                          |     27,709,582.69 |
+| ('Fundação Pública de Direito Público Estadual ou do Distrito Federal', 'Governo do estado')   |     21,776,536.03 |
+| ('Empresário (Individual)', 'Empresa')                                                         |     19,792,168.43 |
 | ('Organização Social (OS)', 'Entidade sem fins lucrativos')                                    |     16,232,116.64 |
+| ('Sociedade Anônima Aberta', 'Empresa')                                                        |     16,032,545.26 |
 | ('Órgão Público do Poder Executivo Municipal', 'Prefeitura e órgãos da cidade')                |     15,470,888.00 |
-| ('Sociedade Anônima Aberta', 'Empresa')                                                        |     15,166,675.94 |
 | ('Órgão Público Autônomo Estadual ou do Distrito Federal', 'Governo do estado')                |      4,694,663.28 |
 | ('Consórcio de Sociedades', 'Empresa')                                                         |      4,015,576.69 |
 | ('Autarquia Municipal', 'Prefeitura e órgãos da cidade')                                       |      3,766,544.94 |
 | ('Fundação Pública de Direito Público Municipal', 'Prefeitura e órgãos da cidade')             |      3,300,000.00 |
 | ('Organização Religiosa', 'Entidade sem fins lucrativos')                                      |      3,124,940.20 |
 | ('Sociedade Simples Pura', 'Empresa')                                                          |      2,423,639.01 |
-| ('Sociedade Simples Limitada', 'Empresa')                                                      |      1,943,896.68 |
+| ('Sociedade Simples Limitada', 'Empresa')                                                      |      1,978,696.68 |
 | ('Fundação Pública de Direito Privado Municipal', 'Prefeitura e órgãos da cidade')             |        946,280.20 |
 | ('Órgão Público do Poder Judiciário Estadual', 'Governo do estado')                            |        200,000.00 |
 | ('Empresa Simples de Inovação - Inova Simples', 'Empresa')                                     |          8,566.00 |
@@ -465,71 +465,71 @@ Parlamentares e comissões que mais mandaram dinheiro (30 maiores):
 
 | Nome do Autor da Emenda                     |            valor |   cidades |
 |:--------------------------------------------|-----------------:|----------:|
-| COM. DA SAUDE                               | 4,043,666,463.79 |  2,961.00 |
-| COM. ASSUNTOS SOCIAIS                       | 1,847,913,872.52 |  1,745.00 |
-| COM. DESENV REGIONAL E TURISMO              | 1,595,845,167.25 |    846.00 |
-| COM. DE INTEGRACAO NACIONAL E DES. REGIONAL |   590,662,859.99 |    536.00 |
-| RELATOR GERAL                               |   574,122,033.14 |    417.00 |
-| COM. ESPORTE                                |   539,005,241.42 |    471.00 |
-| COM. TURISMO                                |   445,994,111.91 |    463.00 |
-| BANCADA DO MATO GROSSO                      |   434,388,447.51 |    101.00 |
-| BANCADA DE RONDONIA                         |   414,324,151.09 |    155.00 |
-| BANCADA DO AMAZONAS                         |   405,167,257.79 |     63.00 |
-| BANCADA DO DISTRITO FEDERAL                 |   387,712,673.84 |     58.00 |
-| BANCADA DO AMAPA                            |   385,435,577.23 |     41.00 |
-| BANCADA DO CEARA                            |   376,997,427.92 |    205.00 |
-| BANCADA DO ESPIRITO SANTO                   |   375,838,588.30 |    156.00 |
-| BANCADA DO RIO GRANDE DO SUL                |   368,611,294.48 |    216.00 |
-| BANCADA DE PERNAMBUCO                       |   367,164,958.71 |    215.00 |
-| BANCADA DO PIAUI                            |   360,654,978.07 |    260.00 |
-| BANCADA DE ALAGOAS                          |   355,057,879.48 |    137.00 |
-| BANCADA DO RIO DE JANEIRO                   |   350,349,250.99 |    126.00 |
-| BANCADA DE MINAS GERAIS                     |   349,686,558.35 |    377.00 |
-| BANCADA DO MARANHAO                         |   344,886,438.45 |    195.00 |
-| BANCADA DO RIO GRANDE DO NORTE              |   325,198,097.13 |    218.00 |
-| BANCADA DO PARA                             |   324,083,808.05 |    165.00 |
-| COM. DESENV. URBANO                         |   313,192,998.92 |    390.00 |
-| BANCADA DA BAHIA                            |   299,545,359.20 |    239.00 |
-| BANCADA DE GOIAS                            |   287,531,185.22 |    231.00 |
-| COM. AGRICULTURA E REFORMA AGRARIA          |   280,420,304.99 |    250.00 |
-| BANCADA DE SERGIPE                          |   254,517,096.32 |     97.00 |
-| BANCADA DE SANTA CATARINA                   |   233,204,313.25 |    198.00 |
-| BANCADA DO PARANA                           |   224,750,985.96 |    227.00 |
+| COM. DA SAUDE                               | 4,098,934,375.09 |  2,988.00 |
+| COM. ASSUNTOS SOCIAIS                       | 1,865,505,230.52 |  1,750.00 |
+| COM. DESENV REGIONAL E TURISMO              | 1,652,566,643.63 |    873.00 |
+| COM. DE INTEGRACAO NACIONAL E DES. REGIONAL |   612,519,596.30 |    551.00 |
+| RELATOR GERAL                               |   579,605,154.32 |    417.00 |
+| COM. ESPORTE                                |   565,829,167.01 |    500.00 |
+| COM. TURISMO                                |   460,987,489.84 |    472.00 |
+| BANCADA DO MATO GROSSO                      |   434,815,271.61 |    101.00 |
+| BANCADA DE RONDONIA                         |   422,042,282.87 |    157.00 |
+| BANCADA DO AMAZONAS                         |   418,528,115.79 |     63.00 |
+| BANCADA DO DISTRITO FEDERAL                 |   404,115,836.76 |     62.00 |
+| BANCADA DO AMAPA                            |   397,969,767.66 |     41.00 |
+| BANCADA DO RIO GRANDE DO SUL                |   393,460,396.11 |    216.00 |
+| BANCADA DO CEARA                            |   382,146,751.24 |    206.00 |
+| BANCADA DO ESPIRITO SANTO                   |   378,048,819.20 |    156.00 |
+| BANCADA DE PERNAMBUCO                       |   370,795,927.81 |    216.00 |
+| BANCADA DO PIAUI                            |   365,071,341.72 |    263.00 |
+| BANCADA DE MINAS GERAIS                     |   358,715,435.88 |    382.00 |
+| BANCADA DE ALAGOAS                          |   355,205,845.06 |    138.00 |
+| BANCADA DO MARANHAO                         |   354,123,581.45 |    195.00 |
+| BANCADA DO RIO DE JANEIRO                   |   351,083,949.50 |    126.00 |
+| COM. DESENV. URBANO                         |   339,420,333.31 |    410.00 |
+| BANCADA DO RIO GRANDE DO NORTE              |   330,770,219.03 |    220.00 |
+| BANCADA DO PARA                             |   326,941,325.91 |    165.00 |
+| BANCADA DA BAHIA                            |   318,309,962.54 |    243.00 |
+| COM. AGRICULTURA E REFORMA AGRARIA          |   289,168,184.13 |    268.00 |
+| BANCADA DE GOIAS                            |   287,656,399.98 |    231.00 |
+| BANCADA DE SERGIPE                          |   254,866,374.57 |     97.00 |
+| BANCADA DE SANTA CATARINA                   |   233,578,192.67 |    198.00 |
+| BANCADA DO PARANA                           |   226,498,565.23 |    227.00 |
 
 Maiores favorecidos (30):
 
 |                                                                                                                                     |             R$ |
 |:------------------------------------------------------------------------------------------------------------------------------------|---------------:|
+| ('XCMG BRASIL INDUSTRIA LTDA', 'Empresa', 'MG|POUSO ALEGRE')                                                                        | 333,108,603.28 |
 | ('FUNDO DE SAUDE DO DISTRITO FEDERAL', 'Governo do estado', 'DF|BRASILIA')                                                          | 332,474,918.68 |
-| ('XCMG BRASIL INDUSTRIA LTDA', 'Empresa', 'MG|POUSO ALEGRE')                                                                        | 298,098,560.32 |
-| ('FUNDO ESTADUAL DE SAUDE - FUNDES', 'Governo do estado', 'SP|SAO PAULO')                                                           | 292,990,974.00 |
+| ('FUNDO ESTADUAL DE SAUDE - FUNDES', 'Governo do estado', 'SP|SAO PAULO')                                                           | 294,790,974.00 |
 | ('FUNDO ESTADUAL DE SAUDE', 'Governo do estado', 'MT|CUIABA')                                                                       | 282,872,006.00 |
-| ('FIOTEC - FUNDACAO PARA O DESENVOLVIMENTO CIENTIFICO E TECNOLOGICO EM SAUDE', 'Entidade sem fins lucrativos', 'RJ|RIO DE JANEIRO') | 253,976,336.33 |
+| ('FIOTEC - FUNDACAO PARA O DESENVOLVIMENTO CIENTIFICO E TECNOLOGICO EM SAUDE', 'Entidade sem fins lucrativos', 'RJ|RIO DE JANEIRO') | 258,976,336.33 |
 | ('FUNDO ESTADUAL DE SAUDE', 'Governo do estado', 'AP|MACAPA')                                                                       | 240,115,430.26 |
 | ('FUNDO MUNICIPAL DE SAUDE DE DUQUE DE CAXIAS', 'Prefeitura e órgãos da cidade', 'RJ|DUQUE DE CAXIAS')                              | 228,553,998.00 |
-| ('FUNDO ESTADUAL DE SAUDE', 'Governo do estado', 'SC|FLORIANOPOLIS')                                                                | 195,365,166.00 |
+| ('FUNDO ESTADUAL DE SAUDE', 'Governo do estado', 'SC|FLORIANOPOLIS')                                                                | 195,560,925.00 |
 | ('FUNDO ESTADUAL DE SAUDE', 'Governo do estado', 'CE|FORTALEZA')                                                                    | 186,513,499.00 |
 | ('FUNDO ESTADUAL DE SAUDE DO PARANA - FUNSAUDE', 'Governo do estado', 'PR|CURITIBA')                                                | 183,544,771.84 |
-| ('CAIXA ECONOMICA FEDERAL', 'Banco ou empresa pública (ex.: Caixa, que opera contratos)', 'DF|BRASILIA')                            | 180,477,557.60 |
-| ('FUNDO ESTADUAL DE SAUDE', 'Governo do estado', 'RS|PORTO ALEGRE')                                                                 | 163,481,348.00 |
-| ('FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA', 'Governo do estado', 'BA|SALVADOR')                                                  | 156,480,622.00 |
+| ('CAIXA ECONOMICA FEDERAL', 'Banco ou empresa pública (ex.: Caixa, que opera contratos)', 'DF|BRASILIA')                            | 182,184,174.23 |
+| ('FUNDO ESTADUAL DE SAUDE', 'Governo do estado', 'RS|PORTO ALEGRE')                                                                 | 165,467,482.00 |
+| ('FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA', 'Prefeitura e órgãos da cidade', 'AP|MACAPA')                                   | 158,380,541.47 |
+| ('FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA', 'Governo do estado', 'BA|SALVADOR')                                                  | 156,753,775.00 |
 | ('FUNDO ESTADUAL DE SAUDE - FES', 'Governo do estado', 'ES|VITORIA')                                                                | 155,484,115.04 |
 | ('CONSORCIO INTERFEDERATIVO DE DESENVOLVIMENTO DO ESTADO DE RONDONIA', 'Consórcio de cidades', 'RO|PORTO VELHO')                    | 148,456,406.73 |
-| ('FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA', 'Prefeitura e órgãos da cidade', 'AP|MACAPA')                                   | 145,880,541.47 |
 | ('FUNDO ESTADUAL DE SAUDE', 'Governo do estado', 'AL|MACEIO')                                                                       | 139,519,251.00 |
-| ('BANCO DO BRASIL SA', 'Banco ou empresa pública (ex.: Caixa, que opera contratos)', 'DF|BRASILIA')                                 | 128,933,253.07 |
+| ('BANCO DO BRASIL SA', 'Banco ou empresa pública (ex.: Caixa, que opera contratos)', 'DF|BRASILIA')                                 | 136,664,791.88 |
 | ('FUNDO MUNICIPAL DE SAUDE DE MACEIO', 'Prefeitura e órgãos da cidade', 'AL|MACEIO')                                                | 124,571,292.00 |
-| ('FUNDO MUNICIPAL DE SAUDE', 'Prefeitura e órgãos da cidade', 'CE|FORTALEZA')                                                       | 114,356,711.00 |
-| ('SEM INFORMACAO', 'Outro', 'NAN|SEM INFORMACAO')                                                                                   | 111,565,532.29 |
+| ('FUNDO MUNICIPAL DE SAUDE', 'Prefeitura e órgãos da cidade', 'CE|FORTALEZA')                                                       | 115,156,711.00 |
+| ('SEM INFORMACAO', 'Outro', 'NAN|SEM INFORMACAO')                                                                                   | 114,130,044.61 |
+| ('HPE AUTOMOTORES DO BRASIL LTDA', 'Empresa', 'GO|CATALAO')                                                                         | 110,132,095.87 |
 | ('FUNDO MUNICIPAL DE SAUDE DE BOA VISTA', 'Prefeitura e órgãos da cidade', 'RR|BOA VISTA')                                          | 109,162,440.00 |
-| ('HPE AUTOMOTORES DO BRASIL LTDA', 'Empresa', 'GO|CATALAO')                                                                         | 108,895,343.24 |
 | ('FUNDO MUNICIPAL DE SAUDE DE CABO FRIO', 'Prefeitura e órgãos da cidade', 'RJ|CABO FRIO')                                          | 101,824,083.00 |
 | ('ESTADO DA BAHIA', 'Governo do estado', 'BA|SALVADOR')                                                                             | 100,966,359.22 |
 | ('FUNDO MUNICIPAL DE SAUDE', 'Prefeitura e órgãos da cidade', 'RJ|BELFORD ROXO')                                                    |  96,394,106.00 |
+| ('FUNDO ESTADUAL DE SAUDE DO ESTADO RORAIMA', 'Governo do estado', 'RR|BOA VISTA')                                                  |  91,048,467.00 |
 | ('FUNDO ESTADUAL DE SAUDE - FES', 'Governo do estado', 'AM|MANAUS')                                                                 |  87,933,776.00 |
-| ('FUNDO ESTADUAL DE SAUDE DO ESTADO RORAIMA', 'Governo do estado', 'RR|BOA VISTA')                                                  |  87,249,992.00 |
 | ('DEPARTAMENTO DE ESTRADAS DE RODAGEM DO PIAUI', 'Governo do estado', 'PI|TERESINA')                                                |  87,246,645.18 |
-| ('FUNDO MUNICIPAL DE SAUDE / TEFE-AM', 'Prefeitura e órgãos da cidade', 'AM|TEFE')                                                  |  84,290,726.00 |
+| ('GENERAL MOTORS DO BRASIL LTDA', 'Empresa', 'DF|BRASILIA')                                                                         |  85,508,996.64 |
 
 Conferência com o protótipo — Macedônia (SP): R$ 997,500.00
 
