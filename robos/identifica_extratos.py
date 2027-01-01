@@ -1,6 +1,7 @@
 """Quem recebeu cada pagamento da emenda PIX (extrato público): o extrato mostra 8 dígitos do CNPJ (posições 4 a 11).
 Cruza com o cadastro de CNPJ da Receita (empresas na mesma cidade/UF da prefeitura), contratos do PNCP e os pagamentos confirmados pelos Tribunais de Contas.
 Só empresas. Pessoa física nunca é identificada. Empresário individual (natureza 2135): só o CNPJ, sem o nome."""
+import gzip, json, time
 import requests, re, zipfile, io, os, glob, unicodedata, sys
 import pandas as pd
 UA = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia)"}
@@ -130,14 +131,28 @@ except Exception as e:
     print("sem siconfi", e)
 # região imediata do IBGE (cidades vizinhas que formam uma mesma região)
 REG = {}
+def municipios_ibge():
+    # a API do IBGE falha de vez em quando: guarda cópia no repositório; sem nenhuma das duas, para (não publica número degradado)
+    cache = "site_dados/ibge_municipios.json.gz"
+    for t in range(5):
+        try:
+            x = requests.get("https://servicodados.ibge.gov.br/api/v1/localidades/municipios", headers=UA, timeout=120).json()
+            assert len(x) > 5000
+            with gzip.open(cache, "wt") as fh: json.dump(x, fh)
+            return x
+        except Exception as e:
+            print("IBGE tentativa", t + 1, e, flush=True); time.sleep(20)
+    with gzip.open(cache, "rt") as fh: return json.load(fh)
+
 try:
-    for m in requests.get("https://servicodados.ibge.gov.br/api/v1/localidades/municipios", headers=UA, timeout=120).json():
+    for m in municipios_ibge():
         ri = m.get("regiao-imediata") or {}
         uf = (((ri.get("regiao-intermediaria") or {}).get("UF")) or {}).get("sigla")
         if uf and ri.get("id"): REG[(uf, norm(m["nome"]))] = ri["id"]
     print("municípios com região:", len(REG), flush=True)
 except Exception as e:
-    print("sem IBGE", e)
+    raise SystemExit(f"sem IBGE (API e cópia): {e}")
+
 # razão social das candidatas (só para comparar com listas de fornecedores por nome; não vai para nenhum arquivo público)
 import hashlib
 def normn(x): return re.sub(r"\s+", " ", re.sub(r"[^A-Z0-9 ]", " ", unicodedata.normalize("NFKD", str(x)).encode("ascii", "ignore").decode().upper())).strip()
