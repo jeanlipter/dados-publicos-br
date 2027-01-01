@@ -3,7 +3,7 @@
 Dias baixados: 2,102 de 1,462 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
 Conferência — contratos que a API diz ter = contratos baixados: confere em 2,102 dias; não confere em 0
 
-Contratos guardados: 5,431,719 · valor R$ 46,195,615,658,095.00 · com campo de emenda parlamentar preenchido: 1,043
+Contratos guardados: 5,431,723 · valor R$ 46,195,615,954,897.01 · com campo de emenda parlamentar preenchido: 1,043
 
 Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):
 
@@ -11,13 +11,13 @@ Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não inform
 |:---------|-------------:|----------------------:|
 | D        |     4,524.00 |  4,048,289,345,387.34 |
 | E        |   787,959.00 |  2,882,092,612,077.06 |
-| F        |   710,759.00 | 15,043,693,740,853.44 |
+| F        |   710,763.00 | 15,043,694,037,655.44 |
 | M        | 3,819,434.00 | 21,376,668,147,315.05 |
 | N        |   109,043.00 |  2,844,871,812,462.12 |
 
 Cidades com pelo menos um contrato no PNCP: 4,766 de 5.570 · órgãos municipais diferentes: 11,912
 
-Valores suspeitos de erro de digitação: 179 contratos somando R$ 42,291,494,060,727.35. Sem eles, o total fica R$ 3,904,121,597,367.66.
+Valores suspeitos de erro de digitação: 179 contratos somando R$ 42,291,494,060,727.35. Sem eles, o total fica R$ 3,904,121,894,169.66.
 
 Os 15 maiores (para conferência):
 
@@ -107,6 +107,7 @@ Por mês (sem os suspeitos):
 | 202610 | 174,766.00 |  58,541,528,728.21 |
 | 202611 | 167,495.00 |  49,031,195,455.43 |
 | 202612 | 162,358.00 |  95,586,954,583.52 |
+| 202701 |       4.00 |         296,802.00 |
 
 Por mês:
 
@@ -176,10 +177,11 @@ Por mês:
 | 202610 | 174,771.00 |    321,312,014,718.62 |
 | 202611 | 167,500.00 |  1,620,634,982,780.43 |
 | 202612 | 162,367.00 |    122,949,875,493.52 |
+| 202701 |       4.00 |            296,802.00 |
 
 ## Esta rodada
 
-20270101: 0 de 0
+20270101: 4 de 4
 20261231: 744 de 744
 20261230: 5,178 de 5,178
 20261229: 5,663 de 5,663
