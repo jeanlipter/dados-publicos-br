@@ -11,7 +11,11 @@ from concurrent.futures import ThreadPoolExecutor
 urllib3.disable_warnings()
 H = {"User-Agent": "Mozilla/5.0 (pesquisa transparencia publica)"}
 BASE = "http://painel.siganet.net.br/upload/0000000002/cms/publicacoes/diario/dom-federacao-dos-municipios-do-estado-do-maranhao-ano-%s-edicao-%d-assinado.pdf"
-ANOS = ["xx", "xix", "xviii", "xvii", "xxi"]
+ANOS = ["xx", "xix", "xviii", "xvii", "xxi", "xvi", "xv", "xiv", "xxii"]
+import urllib.robotparser
+_r = requests.get("http://painel.siganet.net.br/robots.txt", headers=H, timeout=60)
+_rp = urllib.robotparser.RobotFileParser(); _rp.parse(_r.text.splitlines() if _r.ok and "html" not in _r.headers.get("content-type", "") else [])
+if _r.status_code in (401, 403) or not _rp.can_fetch(H["User-Agent"], BASE % ("xx", 1)): raise SystemExit("robots nao permite")
 def norm(s): return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().upper()).strip()
 G = pd.read_csv("site_dados/pix_sem_empresa_por_cidade.csv.gz", sep=";")
 MUNS = sorted(set(G[G.uf == "MA"].mun) | set(), key=len, reverse=True)
