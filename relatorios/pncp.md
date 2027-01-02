@@ -1,23 +1,23 @@
 # Parte 1.8 — contratos publicados no PNCP
 
-Dias baixados: 2,102 de 1,462 (desde 01/01/2023) · faltam 0 · nesta rodada: 7 dias · falhas: 0
-Conferência — contratos que a API diz ter = contratos baixados: confere em 2,102 dias; não confere em 0
+Dias baixados: 2,103 de 1,463 (desde 01/01/2023) · faltam 0 · nesta rodada: 4 dias · falhas: 3
+Conferência — contratos que a API diz ter = contratos baixados: confere em 2,103 dias; não confere em 0
 
-Contratos guardados: 5,431,723 · valor R$ 46,195,615,954,897.01 · com campo de emenda parlamentar preenchido: 1,043
+Contratos guardados: 5,424,769 · valor R$ 46,028,571,809,969.09 · com campo de emenda parlamentar preenchido: 1,043
 
 Por esfera (M = prefeituras e câmaras, E = estados, F = União, N = não informado):
 
 | esfera   |         size |                   sum |
 |:---------|-------------:|----------------------:|
-| D        |     4,524.00 |  4,048,289,345,387.34 |
-| E        |   787,959.00 |  2,882,092,612,077.06 |
-| F        |   710,763.00 | 15,043,694,037,655.44 |
-| M        | 3,819,434.00 | 21,376,668,147,315.05 |
+| D        |     4,525.00 |  4,048,337,043,748.05 |
+| E        |   787,749.00 |  2,882,055,415,538.33 |
+| F        |   704,219.00 | 14,876,646,102,710.74 |
+| M        | 3,819,233.00 | 21,376,661,435,509.85 |
 | N        |   109,043.00 |  2,844,871,812,462.12 |
 
-Cidades com pelo menos um contrato no PNCP: 4,766 de 5.570 · órgãos municipais diferentes: 11,912
+Cidades com pelo menos um contrato no PNCP: 4,765 de 5.570 · órgãos municipais diferentes: 11,911
 
-Valores suspeitos de erro de digitação: 179 contratos somando R$ 42,291,494,060,727.35. Sem eles, o total fica R$ 3,904,121,894,169.66.
+Valores suspeitos de erro de digitação: 178 contratos somando R$ 42,124,822,137,182.97. Sem eles, o total fica R$ 3,903,749,672,786.12.
 
 Os 15 maiores (para conferência):
 
@@ -37,7 +37,7 @@ Os 15 maiores (para conferência):
 | 202504 | MA   | Tuntum               | MUNICIPIO DE TUNTUM                                                       | R. MACEDO SOARES                                     | [LICITANET] - Registro de Preço para contratação de empresa  | 1,120,234,527,795.00 |
 | 202511 | ES   | Vitória              | POLICIA PENAL DO ESPIRITO SANTO                                           | COMPANHIA BRASILEIRA DE CARTUCHOS                    | Espingarda calibre 12, tipo repetição (pump-action), cano de | 1,034,440,001,034.44 |
 | 202607 | MA   | Zé Doca              | MUNICIPIO DE ZE DOCA                                                      | P R C DUARTE                                         | Eventuais aquisições de equipamentos e materiais permanentes | 1,000,000,000,000.00 |
-| 202501 | PA   | Belém                | COMANDO DO EXERCITO                                                       | DIAGNOSTICO POR IMAGENS LTDA                         | PRESTAÇÃO DE SERVIÇOS DIAGNOSTICO POR IMAGEM                 |   640,000,000,000.00 |
+| 202510 | PA   | Belém                | COMANDO DO EXERCITO                                                       | ASSOCIACAO HOSPITAL MODELO DE ANANINDEUA             | A FINALIDADE DESTE CONTRATO É GARANTIR A PRESTAÇÃO DE SERVIÇ |   640,000,000,000.00 |
 
 Por mês (sem os suspeitos):
 
@@ -58,7 +58,6 @@ Por mês (sem os suspeitos):
 | 202209 |   5,731.00 |     184,351,906.08 |
 | 202210 |   4,569.00 |     399,795,596.09 |
 | 202211 |   5,387.00 |     767,441,201.77 |
-| 202212 |   6,989.00 |     425,519,887.59 |
 | 202301 |   3,343.00 |     269,123,303.49 |
 | 202302 |   3,287.00 |     260,771,526.82 |
 | 202303 |   5,529.00 |   1,360,518,725.69 |
@@ -107,7 +106,7 @@ Por mês (sem os suspeitos):
 | 202610 | 174,766.00 |  58,541,528,728.21 |
 | 202611 | 167,495.00 |  49,031,195,455.43 |
 | 202612 | 162,358.00 |  95,586,954,583.52 |
-| 202701 |       4.00 |         296,802.00 |
+| 202701 |      40.00 |      53,595,306.05 |
 
 Por mês:
 
@@ -128,7 +127,6 @@ Por mês:
 | 202209 |   5,731.00 |        184,351,906.08 |
 | 202210 |   4,569.00 |        399,795,596.09 |
 | 202211 |   5,387.00 |        767,441,201.77 |
-| 202212 |   6,990.00 |    167,097,443,431.97 |
 | 202301 |   3,343.00 |        269,123,303.49 |
 | 202302 |   3,287.00 |        260,771,526.82 |
 | 202303 |   5,529.00 |      1,360,518,725.69 |
@@ -177,14 +175,17 @@ Por mês:
 | 202610 | 174,771.00 |    321,312,014,718.62 |
 | 202611 | 167,500.00 |  1,620,634,982,780.43 |
 | 202612 | 162,367.00 |    122,949,875,493.52 |
-| 202701 |       4.00 |            296,802.00 |
+| 202701 |      40.00 |         53,595,306.05 |
 
 ## Esta rodada
 
-20270101: 4 de 4
+20270102: 1 de 1
+20270101: 39 de 39
 20261231: 744 de 744
 20261230: 5,178 de 5,178
-20261229: 5,663 de 5,663
-20261228: 4,974 de 4,974
-20261227: 86 de 86
-20261226: 129 de 129
+
+## Falhas
+
+2026-12-29: PNCP não respondeu: 20261229 página 1
+2026-12-28: PNCP não respondeu: 20261228 página 1
+2026-12-27: PNCP não respondeu: 20261227 página 1
