@@ -66,13 +66,14 @@ def cidade(uf, mun, minutos=7, maximo=700):
                         vistos.add(v); fila.append(v)
             if len(vistos) - len(fila) >= maximo: break
     return cnpjs, len(vistos) - len(fila), pdfs
-def rodar(parte, partes=5, minutos=115):
+def rodar(parte, partes=5, minutos=115, ufs=("MA", "TO", "GO", "MG", "PA", "MT"), tag=None):
+    tag = parte if tag is None else tag
     g = pd.read_csv("site_dados/pix_sem_empresa_por_cidade.csv.gz", sep=";")
-    g = g[g.uf.isin(["MA", "TO", "GO", "MG", "PA", "MT"]) & ~g.mun.str.startswith("ESTADO")].sort_values("valor_sem_empresa", ascending=False)
+    g = g[g.uf.isin(list(ufs)) & ~g.mun.str.startswith("ESTADO")].sort_values("valor_sem_empresa", ascending=False)
     linhas, rel, T0 = set(), [], time.time()
     def grava():
-        pd.DataFrame(sorted(linhas), columns=["uf", "mun", "cnpj", "ano"]).to_csv(f"site_dados/pncp_vencedores_sites2_{parte}.csv.gz", sep=";", index=False, compression="gzip")
-        open(f"relatorios/sites_topo_{parte}.md", "w").write("\n".join(rel) + f"\npares={len(linhas)}\n")
+        pd.DataFrame(sorted(linhas), columns=["uf", "mun", "cnpj", "ano"]).to_csv(f"site_dados/pncp_vencedores_sites2_{tag}.csv.gz", sep=";", index=False, compression="gzip")
+        open(f"relatorios/sites_topo_{tag}.md", "w").write("\n".join(rel) + f"\npares={len(linhas)}\n")
     def fim(): grava(); os._exit(0)
     w = threading.Timer((minutos + 10) * 60, fim); w.daemon = True; w.start()
     for uf, mun in g[["uf", "mun"]].iloc[parte::partes].itertuples(index=False):
